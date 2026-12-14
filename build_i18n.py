@@ -14,7 +14,7 @@ DEEP={
 'Sizes':("Das vollständige Bild","Es gibt keine einzige verbindliche internationale Norm für Damenkonfektionsgrößen: Jedes Land baute sein System auf anderen Durchschnittsmaßen auf, und Marken fügen ihre eigene Weitenzugabe hinzu. Deshalb kann EU 38 bei einer Marke US 6 entsprechen und bei einer anderen wie US 4 oder 8 sitzen. Schuhe und Ringe sind besser verankert: Fußlänge und Fingerumfang werden in Millimetern gemessen, mit Referenzen wie Mondopoint (ISO 9407) und ISO 8653. Die zuverlässige Methode bleibt überall gleich: in Zentimetern messen, mit der Tabelle umrechnen, dann nach Schnitt — schmal, gerade oder weit — und Material entscheiden."),
 'Fabric care':("Das vollständige Bild","Pflege beginnt mit der Faserchemie. Proteinfasern (Wolle, Kaschmir, Seide) vertragen keine Hitze, Laugen und Reibung; Zellulosefasern (Baumwolle, Leinen) vertragen heißes Wasser, laufen aber ein und knitteren; Regeneratfasern (Viskose, Modal, Lyocell) verlieren nass an Festigkeit; Synthetik (Polyester, Nylon) ist robust, aber hitzeempfindlich beim Bügeln. Das Pflegeetikett mit den GINETEX-Symbolen nach ISO 3758 — in den USA durch die FTC-Regel geregelt — geht immer vor generischen Einstellungen, weil es Färbung, Futter und Verarbeitung genau dieses Kleidungsstücks berücksichtigt."),
 'Stains':("Das vollständige Bild","Flecken behandelt man nach ihrer chemischen Familie: Fette brauchen einen Fettlöser, Proteine (Blut, Milch, Ei) kaltes Wasser und Enzyme, Pigmente (Wein, Kaffee, Obst) schnelle Behandlung vor Oxidation, Farbstoffe (Tinte, Make-up) ein stoffgerechtes Lösungsmittel. Der Stoff bestimmt, wie aggressiv man vorgehen darf: Baumwolle und Leinen vertragen fast alles, Seide und Wolle verlangen Vorsicht und Vorabtest, Synthetik fürchtet Hitze und starke Lösungsmittel. Absolute Sicherheitsregeln: Chlorbleiche nie mit Essig, Ammoniak oder Alkohol mischen; befleckte Kleidung nie in den Trockner, Hitze fixiert den Fleck; bei wertvollen Stücken rechtzeitig zur Reinigung."),
-'Alteration costs':("Das vollständige Bild","Der Preis einer Änderung ist Arbeitszeit mal Konstruktionskomplexität: ein einfacher Saum an gerader Baumwolle dauert Minuten; ein gefütterter Chiffonsaum mit Abtrennen, Bügeln und Handfinish ein Vielfaches. Stadt, Eilzuschlag, Futter, Perlen und Zugang zur Naht verändern das Angebot so stark wie die Änderung selbst. Die hier veröffentlichten Spannen sind datiert und in US/UK angegeben, weil ein Einzelpreis falsch wäre: Nur ein detailliertes Angebot, am Körper abgesteckt, nennt den echten Preis. Fragen Sie immer, was enthalten ist — Bügeln, Originalsaum, Kontrollanprobe — bevor Sie zwei Ateliers vergleichen."),
+'Alteration costs':("Das vollständige Bild","Der Preis einer Änderung ist Arbeitszeit mal Konstruktionskomplexität: ein einfacher Saum an gerader Baumwolle dauert Minuten; ein gefütterter Chiffonsaum mit Abtrennen, Bügeln und Handfinish ein Vielfaches. Stadt, Eilzuschlag, Futter, Perlen und Zugang zur Naht verändern das Angebot so stark wie die Änderung selbst. Die hier veröffentlichten Spannen sind datiert und in US/UK angegeben, weil ein Einzelpreis falsch wäre: Nur ein detailliertes Angebot, am Körper abgesteckt, nennt den echten Preis. Frag immer, was enthalten ist — Bügeln, Originalsaum, Kontrollanprobe — bevor Sie zwei Ateliers vergleichen."),
 'Tools':("Das vollständige Bild","Zahlen auf Etiketten — g/m², Momme, oz, mm Wassersäule — sind physikalische Messwerte, kein Marketing, wenn man sie lesen kann: Sie beschreiben Gewicht, Dichte oder Widerstand und sind nur zwischen gleich gemessenen Produkten vergleichbar. Umrechnen, auf der Skala einordnen, dann nach Einsatz urteilen: Schwerer ist nicht besser, sondern je nach Faser wärmer, fallender oder empfindlicher.")}}
 TRUST={
 'fr':[('about','À propos','Tenues à la Carte publie des réponses pratiques mode pour femmes : conversions de tailles, entretien des tissus, détachage et prix de retouches. Réponse rapide d\'abord, tableau, méthode en quatre gestes, sources fiables. Aucune marque dans le contenu informatif, aucun faux avis.'),
@@ -24,9 +24,9 @@ TRUST={
 ('contact','Nous contacter','Une correction, une taille qui ne correspond pas, un prix de retouche différent dans votre ville ? Écrivez-nous via le formulaire du site principal. Nous revérifions et datons chaque correction.')],
 'de':[('about','Über uns','Tenues à la Carte veröffentlicht praktische Mode-Antworten für Frauen: Größenumrechnung, Stoffpflege, Fleckenentfernung und Änderungskosten. Kurze Antwort zuerst, Tabelle, Methode in vier Schritten, vertrauenswürdige Quellen. Keine Marken in informativen Inhalten, keine Fake-Bewertungen.'),
 ('editorial-standards','Redaktionelle Standards','Maße zuerst, ehrliche Spannen bei abweichenden Konventionen, datierte Preise, Quellen ISO/GINETEX, FTC und American Cleaning Institute. Zuletzt geprüft: 13. Dez. 2026. Korrekturen über die Kontaktseite willkommen.'),
-('affiliate-disclosure','Affiliate-Offenlegung','Manche Links zu Werkzeugen und Pflegeprodukten können eine Provision bringen, ohne Kosten für Sie. Sie erscheinen nur auf Werkzeug- und Kaufseiten, sind gekennzeichnet und ändern unsere Antworten nie. Keine Fake-Tests, keine erfundenen Bewertungen.'),
+('affiliate-disclosure','Affiliate-Offenlegung','Manche Links zu Werkzeugen und Pflegeprodukten können eine Provision bringen, ohne Kosten für dich. Sie erscheinen nur auf Werkzeug- und Kaufseiten, sind gekennzeichnet und ändern unsere Antworten nie. Keine Fake-Tests, keine erfundenen Bewertungen.'),
 ('privacy','Datenschutz','Statische Website: kein Konto, kein eigenes Werbetracking. Messstatistiken, falls aktiviert, bleiben aggregiert. Keine persönlichen Daten werden verkauft.'),
-('contact','Kontakt aufnehmen','Eine Korrektur, eine Größe, die nicht passt, ein anderer Änderungspreis in Ihrer Stadt? Schreiben Sie uns über das Formular der Hauptseite. Wir prüfen und datieren jede Korrektur.')]}
+('contact','Kontakt aufnehmen','Eine Korrektur, eine Größe, die nicht passt, ein anderer Änderungspreis in deiner Stadt? Schreib uns über das Formular der Hauptseite. Wir prüfen und datieren jede Korrektur.')]}
 
 pages=json.loads((ROOT/'pages.json').read_text())
 UI={
@@ -101,33 +101,108 @@ def header_html(lang,slug='',active='',labels=None):
     languages=''.join('<a href="/{}{}" lang="{}"{}>{}</a>'.format((locale+'/') if locale else '',(slug+'/') if slug else '',locale or 'en',' aria-current="page"' if lang==(locale or 'en') else '',(locale or 'en').upper()) for locale in ('','fr','de'))
     ui=UI[lang]
     return f'<header class="top"><a class="logo" href="/" aria-label="Tenues à la Carte — {ui["home"]}"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><nav class="primary-nav" aria-label="{ui["nav"]}">{nav}</nav><div class="header-controls"><nav class="language-switcher" aria-label="{ui["language"]}">{languages}</nav><details class="mobile-menu"><summary aria-label="{ui["menu"]}"><span class="menu-icon"></span></summary><nav class="mobile-panel" aria-label="{ui["nav"]}">{nav}</nav></details></div></header>'
+# Layout strings that mirror the English templates in build.py, so every language renders the same page structure.
+UI['fr'].update(eyebrow='La mode pratique, montrée plutôt que racontée',cta='Convertir ma taille ↗',count='guides visuels',guides='Guides',start='Commencez par la pièce.',trust='Confiance',guide_label='Guide',e_table='Le tableau visuel',e_method='Méthode',e_deep='En détail',e_sources='Sources',e_faq='FAQ',e_next='À lire ensuite')
+UI['de'].update(eyebrow='Praktische Mode, gezeigt statt nur erklärt',cta='Meine Größe umrechnen ↗',count='visuelle Ratgeber',guides='Ratgeber',start='Beginne mit dem Kleidungsstück.',trust='Vertrauen',guide_label='Ratgeber',e_table='Die Tabelle',e_method='Methode',e_deep='Im Detail',e_sources='Quellen',e_faq='FAQ',e_next='Weiterlesen')
+GUIDES=json.loads((ROOT/'guides.json').read_text())
+UI['fr'].update(note_table='Les fourchettes sont de vraies fourchettes : marques, conventions et construction du vêtement varient. La ligne surlignée est le point de repère de ce guide.',e_decision='Règle de décision',h_decision='Vous hésitez entre deux options ?',h_mistakes='Les erreurs qui gâchent tout',e_diagram='Schéma',e_summary='Résumé visuel',h_summary='Tout le guide en une ligne',e_why='L’explication complète',h_why='Pourquoi ça marche',e_check='Avant de commencer',h_check='Liste de contrôle',method_note='Note de méthode : fourchettes et réglages vérifiés le 13 déc. 2026 d’après des tableaux publiés, des normes d’entretien et des grilles tarifaires de retoucheurs. L’étiquette et un devis détaillé priment sur les conseils généraux.',e_kit='Le kit',h_kit='Les outils utiles',affiliate='Transparence affiliation : les liens vers des catégories de produits peuvent nous rapporter une commission, sans coût supplémentaire pour vous. La réponse ci-dessus ne dépend jamais d’un achat.',kit_btn='Voir le kit ↗',howto='Comment utiliser ce guide : commencez par la réponse rapide, vérifiez avec le tableau, suivez la méthode dans l’ordre et appliquez la règle de décision si vous hésitez entre deux options. Si votre vêtement, son étiquette ou vos mesures contredisent les conseils généraux, fiez-vous à ce que vous avez sous les yeux : cette hiérarchie est voulue.')
+UI['de'].update(note_table='Die Spannen sind ehrliche Spannen: Marken, Konventionen und Verarbeitung variieren. Die hervorgehobene Zeile ist der Bezugspunkt dieses Ratgebers.',e_decision='Entscheidungsregel',h_decision='Zwischen zwei Möglichkeiten?',h_mistakes='Fehler, die alles verderben',e_diagram='Diagramm',e_summary='Visuelle Zusammenfassung',h_summary='Der ganze Ratgeber in einer Zeile',e_why='Die ausführliche Erklärung',h_why='Warum das funktioniert',e_check='Bevor du anfängst',h_check='Checkliste',method_note='Hinweis zur Methode: Spannen und Einstellungen wurden am 13. Dez. 2026 anhand veröffentlichter Tabellen, Pflegenormen und Preislisten von Änderungsschneidereien geprüft. Etikett und Einzelangebot gehen allgemeinen Ratschlägen vor.',e_kit='Die Ausstattung',h_kit='Hilfreiche Werkzeuge',affiliate='Affiliate-Offenlegung: Links zu Produktkategorien können uns eine Provision einbringen, ohne Mehrkosten für dich. Die Antwort oben hängt nie von einem Kauf ab.',kit_btn='Zur Ausstattung ↗',howto='So nutzt du diesen Ratgeber: Beginne mit der kurzen Antwort, prüfe sie anhand der Tabelle, folge der Methode Schritt für Schritt und wende die Entscheidungsregel an, wenn du zwischen zwei Möglichkeiten stehst. Widersprechen Kleidungsstück, Etikett oder deine Maße den allgemeinen Ratschlägen, vertraue dem, was du konkret vor dir hast – diese Rangfolge ist gewollt.')
+# Kit sentence of each English guide -> (French, German)
+KIT={
+"Iron-on hem tape, fabric scissors, pins, tailor's chalk and a pressing cloth.":('Ruban thermocollant pour ourlets, ciseaux de couture, épingles, craie tailleur et pattemouille.','Saumband zum Aufbügeln, Stoffschere, Stecknadeln, Schneiderkreide und ein Bügeltuch.'),
+"Mesh wash bag, enzyme-free delicates detergent, flat drying rack and a clothes steamer.":('Filet de lavage, lessive pour textiles délicats sans enzymes, séchoir à plat et défroisseur vapeur.','Wäschenetz, enzymfreies Feinwaschmittel, Liegetrockner und ein Dampfglätter.'),
+"Oxygen bleach, enzyme pre-treater, soft brush, white cloths and mesh wash bags.":('Blanchissant à l’oxygène actif, détachant enzymatique, brosse douce, chiffons blancs et filets de lavage.','Sauerstoffbleiche, enzymhaltiger Vorbehandler, weiche Bürste, weiße Tücher und Wäschenetze.'),
+"Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.":('Un mètre ruban souple, un filet de lavage et un petit kit de couture suffisent pour la plupart des gestes de ce guide.','Ein flexibles Maßband, ein Wäschenetz und ein einfaches Nähset reichen für die meisten Schritte dieses Ratgebers.'),
+"Soft tape measure, tailor's chalk, fabric scissors, seam ripper and iron-on hem tape for DIY jobs.":('Mètre ruban souple, craie tailleur, ciseaux de couture, découd-vite et ruban thermocollant pour les retouches maison.','Flexibles Maßband, Schneiderkreide, Stoffschere, Nahttrenner und Saumband zum Aufbügeln für Änderungen in Eigenregie.'),
+}
+# Visible strings of the interactive converters -> (French, German). Script logic and option values stay untouched.
+CALC_TERMS={
+'Enter bust, waist and hips in cm. We match the largest measurement, then translate it — measurement-first, like the best size finders, with honest ranges.':('Saisissez votre tour de poitrine, de taille et de hanches en cm. Nous partons de la mesure la plus grande, puis nous la convertissons : les mesures d’abord, avec des fourchettes réalistes.','Gib Brust-, Taillen- und Hüftumfang in cm ein. Wir gehen vom größten Maß aus und rechnen es um – Maße zuerst, mit ehrlichen Spannen.'),
+'Slim fit: stay with this size for stretch, consider one down only in oversized cuts.':('Coupe ajustée : gardez cette taille pour les matières extensibles ; ne prenez la taille en dessous que pour les coupes oversize.','Schmale Passform: Bleib bei dehnbaren Stoffen bei dieser Größe; eine Nummer kleiner nur bei Oversize-Schnitten.'),
+'Loose fit: consider the next size up in structured garments.':('Coupe ample : envisagez la taille au-dessus pour les vêtements structurés.','Lockere Passform: Bei strukturierten Kleidungsstücken die nächstgrößere Größe erwägen.'),
+'Regular fit: start here; structured garments may need the next size up.':('Coupe classique : commencez ici ; les vêtements structurés peuvent demander la taille au-dessus.','Normale Passform: Beginne hier; strukturierte Kleidungsstücke brauchen eventuell die nächstgrößere Größe.'),
+'EU clothing size to US/UK, using the table above. Measurements still decide fit.':('Taille de vêtement EU vers US/UK, d’après le tableau ci-dessus. Ce sont toujours les mesures qui décident.','EU-Konfektionsgröße in US/UK, nach der Tabelle oben. Über die Passform entscheiden weiterhin die Maße.'),
+'Enter garment complexity in the price list; ranges, never single prices.':('Tenez compte de la complexité du vêtement dans la grille tarifaire : des fourchettes, jamais un prix unique.','Berücksichtige die Komplexität des Kleidungsstücks in der Preisliste: Spannen, nie Einzelpreise.'),
+'Budget range: see table above':('Fourchette de budget : voir le tableau ci-dessus','Budgetspanne: siehe Tabelle oben'),
+'Find your size from measurements':('Trouvez votre taille à partir de vos mesures','Finde deine Größe anhand deiner Maße'),
+'Foot centimetres decide half sizes.':('La longueur du pied en centimètres départage les demi-pointures.','Die Fußlänge in Zentimetern entscheidet über halbe Größen.'),
+'EU/ISO size is circumference in mm.':('La taille EU/ISO correspond à la circonférence en mm.','Die EU/ISO-Größe ist der Umfang in mm.'),
+'Compare within the same garment type.':('Comparez au sein d’un même type de vêtement.','Vergleiche innerhalb derselben Kleidungsart.'),
+'Momme is weight, not quality grade.':('Le momme indique un poids, pas un niveau de qualité.','Momme ist ein Gewicht, keine Qualitätsstufe.'),
+'12 oz is the classic year-round weight.':('12 oz est le poids classique, portable toute l’année.','12 oz ist das klassische Ganzjahresgewicht.'),
+' mm diameter, ':(' mm de diamètre, ',' mm Durchmesser, '),
+' mm around':(' mm de circonférence',' mm Umfang'),
+' oz denim ':(' oz (denim) ',' oz Denim '),
+'>Interactive tool<':('>Outil interactif<','>Interaktives Tool<'),
+'>Size finder<':('>Trouver ma taille<','>Größenfinder<'),
+'>Convert it<':('>Convertir<','>Umrechnen<'),
+'>Try it<':('>Essayez<','>Ausprobieren<'),
+'<label>Value ':('<label>Valeur ','<label>Wert '),
+'<label>Bust cm ':('<label>Poitrine (cm) ','<label>Brust (cm) '),
+'<label>Waist cm ':('<label>Taille (cm) ','<label>Taille (cm) '),
+'<label>Hips cm ':('<label>Hanches (cm) ','<label>Hüfte (cm) '),
+'<label>Fit ':('<label>Coupe ','<label>Passform '),
+'<option>Slim</option>':('<option value="Slim">Ajustée</option>','<option value="Slim">Schmal</option>'),
+'<option selected>Regular</option>':('<option value="Regular" selected>Classique</option>','<option value="Regular" selected>Normal</option>'),
+'<option>Loose</option>':('<option value="Loose">Ample</option>','<option value="Loose">Locker</option>'),
+}
+HUB_IMG={'':'dresses.webp','sizes':'measuring.webp','fabric-care':'knitwear.webp','stains':'laundry.webp','alteration-costs':'tailor.webp','tools':'tailor.webp'}
+# Each guide keeps the image chosen for its English page.
+IMG={p['slug']:re.search(r'heroimg"><img src="\.\./assets/([^"]+)"',(ROOT/p['slug']/'index.html').read_text()).group(1) for p in pages}
+def eyebrow(text): return f'<span class="mono" style="color:var(--accent)">{esc(text)}</span>'
 for lang in ('fr','de'):
     trans={x['slug']:x for x in json.loads((ROOT/f'{lang}.json').read_text())}
     ui=UI[lang]
-    # home + hubs
-    for hub,title in [('',ui['home_title']),('sizes',ui['clusters']['Sizes']),('fabric-care',ui['clusters']['Fabric care']),('stains',ui['clusters']['Stains']),('alteration-costs',ui['clusters']['Alteration costs'])]:
-        items=[p for p in pages if not hub or ui['clusters'].get(p['cluster'])==title]
-        cards=''.join(f'<article class="card"><div class="body"><span class="mono">{esc(ui["clusters"].get(p["cluster"],p["cluster"]))}</span><h3><a href="../{p["slug"]}/">{esc(trans[p["slug"]]["title"])}</a></h3><p>{esc(trans[p["slug"]]["quick"])}</p></div></article>' for p in (items if hub else items[:12]))
-        if not hub:
-            cards=''.join(f'<article class="card"><div class="body"><span class="mono">{esc(ui["clusters"].get(p["cluster"],p["cluster"]))}</span><h3><a href="{p["slug"]}/">{esc(trans[p["slug"]]["title"])}</a></h3><p>{esc(trans[p["slug"]]["quick"])}</p></div></article>' for p in items[:24])
+    nav_labels={path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()}
+    def cluster_name(p): return ui['clusters'].get(p['cluster'],p['cluster'])
+    def footer_html(prefix):
+        links=' · '.join(f'<a href="{prefix}{slug_t}/">{esc(title_t)}</a>' for slug_t,title_t,_ in TRUST[lang])
+        return f'<footer><p style="color:#aaa59a">{ui["footer"]}</p><p>{links}</p></footer>'
+    def card(p,prefix,assets,text=True):
+        t=trans[p['slug']]
+        body=f'<p>{esc(t["quick"])}</p>' if text else ''
+        return f'<article class="card"><div class="ph"><img src="{assets}{IMG[p["slug"]]}" alt="{esc(t["title"])}"></div><div class="body"><span class="mono">{esc(cluster_name(p))}</span><h3><a href="{prefix}{p["slug"]}/">{esc(t["title"])}</a></h3>{body}</div></article>'
+    # home + hubs + tools: same hero and image cards as the English listing pages
+    hubs=[('',ui['home_title'],ui['home_intro'],pages[:12]),('tools',ui['tools'],ui['tools_desc'],pages[::7][:6])]
+    hubs+=[(hub,ui['clusters'][cluster],ui['hub_intro'][hub],[p for p in pages if p['cluster']==cluster]) for hub,cluster in NAV_PATHS.items()]
+    for hub,title,intro,items in hubs:
+        prefix='../' if hub else ''
+        assets=prefix+'../assets/'
+        cards=''.join(card(p,prefix,assets) for p in items)
         d=ROOT/lang/hub; d.mkdir(parents=True,exist_ok=True)
-        intro=ui['home_intro'] if not hub else ui['hub_intro'][hub]
         canonical='https://tenuesalacarte.com/'+lang+'/'+(hub+'/' if hub else '')
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(hub,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
-{header_html(lang,hub,ACTIVE_BY_CLUSTER.get(next((key for key,value in ui['clusters'].items() if value==title),''),''),{path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()})}
-<main><div class="wrap"><section><h1>{esc(title)}</h1><p style="font-size:19px;max-width:860px">{esc(intro)}</p><div class="grid">{cards}</div></section></div></main>
-<footer><p style="color:#aaa59a">{ui['footer']}</p></footer></body></html>''')
-    for p in pages:
-        t=trans[p['slug']]
+{header_html(lang,hub,hub if hub in NAV_PATHS else '',nav_labels)}
+<main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">{ui['cta']}</a></p></div>
+<div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(items)} {ui['count']}</label></div></div>
+<div class="wrap"><section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section></div></main>
+{footer_html(prefix)}</body></html>''')
+    detail={x['slug']:x for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
+    missing=[g['slug'] for g in GUIDES if g['slug'] not in detail]
+    if missing: raise SystemExit(f'{lang}_detail.json has no entry for: {missing}')
+    for p in GUIDES:
+        t=trans[p['slug']]; dt=detail[p['slug']]
         en=(ROOT/p['slug']/'index.html').read_text()
-        img=re.search(r'heroimg"><img src="\.\./assets/([^"]+)"',en).group(1)
+        img=IMG[p['slug']]
         source_match=re.search(r'<h2>Sources we relied on</h2>.*?(<ul[^>]*>.*?</ul>)',en,re.S)
         source_list=source_match.group(1) if source_match else ''
         table=translate_table(re.search(r'<table>.*?</table>',en,re.S).group(0),lang)
-        steps=''.join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(t['steps']))
-        faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in t['faqs'])
+        # Interactive converters are taken from the English page and their visible strings translated.
+        calc=re.search(r'guide</label></div></div>\n(.*?)\n<div class="wrap">\n<section>',en,re.S).group(1)
+        for src,dst in sorted(CALC_TERMS.items(),key=lambda kv:-len(kv[0])):
+            calc=calc.replace(src,dst[0 if lang=='fr' else 1])
+        steps=''.join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
+        faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in dt.get('faqs',t['faqs']))
+        answer=esc(dt['answer']).replace('&lt;b&gt;','<b>').replace('&lt;/b&gt;','</b>')
+        diagram=''
+        if p['diagram']:
+            bars=''.join(f'<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="width:130px;font-weight:700">{esc(a)}</div><div style="height:22px;border-radius:999px;background:linear-gradient(90deg,var(--rose),var(--accent));width:{w}%"></div><div style="color:var(--grey)">{esc(b)}</div></div>' for (a,b),(_,_,w) in zip(dt['diagram']['items'],p['diagram']['items']))
+            diagram=f'<section>{eyebrow(ui["e_diagram"])}<h2>{esc(dt["diagram"]["title"])}</h2><div class="diagram">{bars}</div></section>'
+        cells=''.join(f'<div style="flex:1;text-align:center;padding:18px 8px"><div style="width:64px;height:64px;margin:auto;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;color:var(--accent)">{i+1}</div><div style="font-weight:700;margin-top:10px">{esc(a)}</div><div style="color:var(--grey);font-size:14px">{esc(b)}</div></div>' for i,(a,b) in enumerate(dt['line']))
+        checklist=''.join(f'<li>{esc(c)}</li>' for c in dt['check'])
+        deep_title,deep_text=DEEP[lang].get(p['cluster'],DEEP[lang]['Tools'])
         rel=[x for x in pages if x['cluster']==p['cluster'] and x['slug']!=p['slug']][:3]
-        relcards=''.join(f'<article class="card"><div class="body"><h3><a href="../{x["slug"]}/">{esc(trans[x["slug"]]["title"])}</a></h3></div></article>' for x in rel)
+        relcards=''.join(card(x,'../','../../assets/',text=False) for x in rel)
         description=meta_description(t['quick'])
         article_schema={"@context":"https://schema.org","@type":"Article","headline":t['title'],"description":description,"dateModified":"2026-12-14","inLanguage":lang,"mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{lang}/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
         d=ROOT/lang/p['slug']; d.mkdir(parents=True,exist_ok=True)
@@ -136,30 +211,45 @@ for lang in ('fr','de'):
 <link rel="canonical" href="https://tenuesalacarte.com/{lang}/{p['slug']}/">{alternate_links(p['slug'],lang)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 <script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script>
-{header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),{path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()})}
-<main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(ui['clusters'].get(p['cluster'],p['cluster']))}</div>
-<span class="mono" style="color:var(--accent)">{esc(ui['clusters'].get(p['cluster'],p['cluster']))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
-<p class="quick"><b>{ui['quick']} :</b> {esc(t['quick'])}</p><div class="answer"><b>{esc(t['quick'])}</b></div></div>
-<div class="heroimg"><img src="../../assets/{img}" alt="{esc(t['title'])}"><label>{esc(ui['clusters'].get(p['cluster'],p['cluster']))}</label></div></div>
-<div class="wrap"><section><h2>{ui['table']}</h2><div class="table-wrap">{table}</div></section>
-<section><h2>{ui['method']}</h2><div class="steps">{steps}</div></section>
-<section><h2>{DEEP[lang].get(p['cluster'],DEEP[lang]['Tools'])[0]}</h2><p style="font-size:19px;max-width:860px">{DEEP[lang].get(p['cluster'],DEEP[lang]['Tools'])[1]}</p></section>
-<section><h2>{ui['sources']}</h2>{source_list}<p style="font-size:17px;max-width:880px">{ui['srcnote']}</p></section>
-<section><h2>{ui['faq']}</h2><div class="faq">{faqs}</div></section>
-<section><h2>{ui['next']}</h2><div class="grid">{relcards}</div></section></div></main>
-<footer><p style="color:#aaa59a">{ui['footer']}</p></footer></body></html>''')
+{header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),nav_labels)}
+<main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
+<span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
+<p class="quick"><b>{ui['quick']} :</b> {esc(t['quick'])}</p>
+<div class="answer">{answer}</div></div>
+<div class="heroimg"><img src="../../assets/{img}" alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
+{calc}
+<div class="wrap">
+<section>{eyebrow(ui['e_table'])}<h2>{ui['table']}</h2><div class="table-wrap">{table}</div>
+<p style="color:var(--grey)">{ui['note_table']}</p></section>
+<section>{eyebrow(ui['e_method'])}<h2>{ui['method']}</h2><div class="steps">{steps}</div></section>
+<section>{eyebrow(ui['e_decision'])}<h2>{ui['h_decision']}</h2><p style="font-size:20px;max-width:820px">{esc(dt['decision'])}</p>
+<h2 style="margin-top:44px">{ui['h_mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(dt['mistakes'])}</p></section>
+{diagram}
+<section>{eyebrow(ui['e_summary'])}<h2>{ui['h_summary']}</h2><div class="diagram"><div style="display:flex;flex-wrap:wrap;align-items:flex-start">{cells}</div></div></section>
+<section>{eyebrow(ui['e_why'])}<h2>{ui['h_why']}</h2>
+<p style="font-size:18px;max-width:860px">{esc(dt['why'])}</p>
+<p style="font-size:18px;max-width:860px">{esc(dt['expect'])}</p></section>
+<section>{eyebrow(ui['e_check'])}<h2>{ui['h_check']}</h2>
+<ul style="font-size:18px;line-height:1.9">{checklist}</ul>
+<p style="color:var(--grey)">{ui['method_note']}</p></section>
+<section><div class="kit"><div><span class="mono">{ui['e_kit']}</span><h2 style="margin:6px 0">{ui['h_kit']}</h2><p>{esc(KIT[p['kit']][0 if lang=='fr' else 1])}</p><p style="color:var(--grey);font-size:13px">{ui['affiliate']}</p></div><a class="btn" href="../tools/">{ui['kit_btn']}</a></div></section>
+<section>{eyebrow(ui['e_deep'])}<h2>{deep_title}</h2>
+<p style="font-size:18px;max-width:880px">{deep_text}</p>
+<p style="font-size:18px;max-width:880px">{ui['howto']}</p></section>
+<section>{eyebrow(ui['e_sources'])}<h2>{ui['sources']}</h2>{source_list}<p style="color:var(--grey);max-width:880px">{ui['srcnote']}</p></section>
+<section>{eyebrow(ui['e_faq'])}<h2>{ui['faq']}</h2><div class="faq">{faqs}</div></section>
+<section>{eyebrow(ui['e_next'])}<h2>{ui['next']}</h2><div class="grid">{relcards}</div></section>
+</div></main>
+{footer_html('../')}</body></html>''')
     print(lang,'done')
 
-    # trust pages + tools hub
-    hdr=header_html(lang,'')
-    ftr=f'<footer><p>{ui["footer"]}</p></footer>'
+    # trust pages: same block as the English ones
     for slug_t,title_t,body_t in TRUST[lang]:
         d=ROOT/lang/slug_t;d.mkdir(parents=True,exist_ok=True)
-        (d/'index.html').write_text(f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title_t)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(body_t,150))}"><link rel="canonical" href="https://tenuesalacarte.com/{lang}/{slug_t}/">{alternate_links(slug_t,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>{header_html(lang,slug_t,labels={path:ui["clusters"][cluster] for path,cluster in NAV_PATHS.items()})}<main><div class="wrap"><section><h1>{esc(title_t)}</h1><p style="font-size:20px;max-width:820px">{esc(body_t)}</p></section></div></main>{ftr}</body></html>')
-    d=ROOT/lang/'tools';d.mkdir(parents=True,exist_ok=True)
-    items=pages[::7][:6]
-    cards=''.join(f'<article class="card"><div class="body"><h3><a href="../{p["slug"]}/">{esc(trans[p["slug"]]["title"])}</a></h3><p>{esc(trans[p["slug"]]["quick"])}</p></div></article>' for p in items)
-    (d/'index.html').write_text(f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{ui["tools"]} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(ui["tools_desc"]))}"><link rel="canonical" href="https://tenuesalacarte.com/{lang}/tools/">{alternate_links("tools",lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>{header_html(lang,"tools",labels={path:ui["clusters"][cluster] for path,cluster in NAV_PATHS.items()})}<main><div class="wrap"><section><h1>{ui["tools"]}</h1><div class="grid">{cards}</div></section></div></main>{ftr}</body></html>')
+        (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title_t)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(body_t,150))}"><link rel="canonical" href="https://tenuesalacarte.com/{lang}/{slug_t}/">{alternate_links(slug_t,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
+{header_html(lang,slug_t,labels=nav_labels)}
+<main><div class="wrap"><section>{eyebrow(ui['trust'])}<h1 style="font-size:clamp(40px,6vw,72px)">{esc(title_t)}</h1><p style="font-size:18px;max-width:860px">{esc(body_t)}</p><p style="color:var(--grey)">{ui['updated']}.</p></section></div></main>
+{footer_html('../')}</body></html>''')
 # Rebuild the sitemap from every generated page, with canonical URLs only.
 urls=[]
 for path in sorted(ROOT.rglob('index.html')):

@@ -1,0 +1,2821 @@
+[
+ {
+  "slug": "womens-clothing-size-converter",
+  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, environ une taille S. Entre deux tailles, fiez-vous à vos mesures et pas seulement aux étiquettes.",
+  "decision": "Si vos mesures tombent sur deux lignes, choisissez selon le vêtement : pour une robe, la poitrine et les hanches ; pour un pantalon, la taille et les hanches ; pour une maille extensible, vous pouvez prendre la taille en dessous.",
+  "mistakes": "Considérer que FR et EU sont identiques ; se fier à une taille en lettres sans prendre ses mesures ; oublier les tailles flatteuses pratiquées par les marques.",
+  "why": "Les cinq systèmes sont de simples décalages les uns par rapport aux autres, pas des morphologies différentes : le UK se situe 4 au-dessus du US, le EU 28 au-dessus du UK, le FR 2 au-dessus du EU et le IT 4 au-dessus du EU. Ces décalages restent valables sur tout le tableau, mais pas le patron de base de chaque marque : c’est donc la colonne poitrine qui départage.",
+  "expect": "Attendez-vous à ce que la ligne soit juste pour la plupart des enseignes grand public, et décalée d’une taille pour les quelques marques qui taillent large. Si une marque indique les mesures du vêtement, comparez-les à une pièce que vous possédez déjà plutôt qu’à l’étiquette.",
+  "check": [
+   "Poitrine, taille et hanches en cm",
+   "Le système indiqué sur le vêtement : EU ou FR ?",
+   "La matière : chaîne et trame ou extensible",
+   "Le tableau de la marque, si elle en publie un"
+  ],
+  "line": [
+   [
+    "Taille connue",
+    "repérez votre ligne"
+   ],
+   [
+    "Décalages",
+    "UK +4, EU +32 par rapport au US"
+   ],
+   [
+    "Colonne poitrine",
+    "c’est elle qui départage"
+   ],
+   [
+    "Matière",
+    "rigide : au-dessus ; extensible : en dessous"
+   ]
+  ],
+  "diagram": {
+   "title": "Mesurez dans cet ordre",
+   "items": [
+    [
+     "Poitrine",
+     "point le plus fort"
+    ],
+    [
+     "Taille",
+     "creux naturel"
+    ],
+    [
+     "Hanches",
+     "point le plus fort"
+    ],
+    [
+     "Entrejambe",
+     "de la fourche à la cheville"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "eu-38-clothing-size-in-us",
+  "answer": "<b>Vêtement EU 38 = US 6, UK 10, FR 40, IT 42</b> — environ une taille S. Il s’agit de tailles de robes et de vêtements, pas de pointures.",
+  "decision": "Robe structurée : prenez la taille au-dessus. Maille extensible : restez sur le EU 38.",
+  "mistakes": "Confondre le EU 38 en vêtements avec le EU 38 en chaussures ; croire qu’un FR 38 correspond à la même morphologie.",
+  "why": "Un 38 sur une étiquette allemande ou néerlandaise et un 38 sur une étiquette française ne désignent pas le même vêtement : les tailles françaises sont décalées d’un cran vers le haut, si bien qu’un 38 français se rapproche d’un EU 36. Cette différence, ajoutée à la pointure qui porte le même numéro, explique la plupart des erreurs de commande dans cette taille.",
+  "expect": "Comptez qu’un EU 38 convient à un tour de poitrine d’environ 88–93 cm (34.5–36.5 in). Si votre poitrine se situe dans cette fourchette mais que vos hanches relèvent de la ligne suivante, achetez en fonction de la mesure la plus grande pour les tissus chaîne et trame.",
+  "check": [
+   "Le pays sur l’étiquette : 38 DE/NL ou 38 FR",
+   "Un tour de poitrine entre 34.5 et 36.5 in",
+   "Une fiche produit de vêtement, pas de chaussures",
+   "La part de fibres extensibles sur l’étiquette de composition"
+  ],
+  "line": [
+   [
+    "EU 38",
+    "US 6 · UK 10"
+   ],
+   [
+    "Étiquette FR",
+    "indique 40"
+   ],
+   [
+    "Étiquette IT",
+    "indique 42"
+   ],
+   [
+    "Lettre",
+    "environ S"
+   ]
+  ],
+  "diagram": {
+   "title": "Mesurez dans cet ordre",
+   "items": [
+    [
+     "Poitrine",
+     "point le plus fort"
+    ],
+    [
+     "Taille",
+     "creux naturel"
+    ],
+    [
+     "Hanches",
+     "point le plus fort"
+    ],
+    [
+     "Entrejambe",
+     "de la fourche à la cheville"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "what-size-is-a-medium",
+  "answer": "<b>M ≈ US 8–10, UK 12–14, EU 40–42.</b> Les tailles en lettres sont des fourchettes : voilà pourquoi deux M ne vont pas de la même façon.",
+  "decision": "Entre S et M, les vêtements ajustés demandent généralement un M ; pas forcément les coupes oversize.",
+  "mistakes": "Acheter du M par habitude d’un pays à l’autre ; oublier qu’un M couvre deux tailles numériques.",
+  "why": "Une lettre couvre deux tailles numériques : une marque peut donc couper son M du côté du US 8 ou du côté du US 10, et les deux sont honnêtes. Ajoutez l’aisance, c’est-à-dire l’ampleur prévue dans un modèle oversize ou près du corps, et deux M peuvent différer de plusieurs centimètres à la poitrine.",
+  "expect": "Attendez-vous à faire du M chez certaines marques et du S ou du L chez d’autres, sans que votre corps ait changé. Un tour de poitrine de 37–39 in se situe au milieu de la fourchette ; aux deux extrémités, c’est la coupe du vêtement qui décide.",
+  "check": [
+   "Votre tour de poitrine par rapport à la fourchette 37–39 in",
+   "La coupe : près du corps, classique ou oversize",
+   "La taille numérique que la marque associe au M",
+   "Le pays pour lequel la marque taille"
+  ],
+  "line": [
+   [
+    "M",
+    "US 8–10"
+   ],
+   [
+    "UK",
+    "12–14"
+   ],
+   [
+    "EU",
+    "40–42"
+   ],
+   [
+    "Poitrine",
+    "37–39 in"
+   ]
+  ]
+ },
+ {
+  "slug": "jeans-size-28-waist",
+  "answer": "<b>W26 ≈ US 2 / UK 6 / EU 34 ; W28 ≈ US 6 / UK 10 / EU 38 ; W30 ≈ US 10 / UK 14 / EU 42.</b> Ces étiquettes indiquent 26, 28 et 30 pouces (66, 71 et 76 cm) ; le tombé réel dépend de la hauteur de taille, de l’élasticité et de la marque.",
+  "decision": "Entre deux tailles, un denim rigide à taille haute peut demander la taille au-dessus ; un denim stretch se détend au porter.",
+  "mistakes": "Confondre la taille de l’étiquette avec son propre tour de taille ; négliger la hauteur de taille et l’élasticité du tissu.",
+  "why": "Le chiffre W correspond à la ceinture nominale en pouces, mais un jean femme se porte aussi bien sur les hanches qu’à la taille naturelle : un même corps a donc besoin d’un W différent en taille basse et en taille haute. Un denim contenant de l’élasthanne se détend en outre d’un centimètre ou deux au fil d’une journée.",
+  "expect": "Attendez-vous à ce que W26, W28 et W30 ne correspondent que de loin aux US 2, 6 et 10. Mesurer la ceinture d’un jean qui vous va, posé à plat, puis doubler le résultat donne un chiffre plus fiable que n’importe quelle conversion.",
+  "check": [
+   "La ceinture de votre jean le mieux ajusté, mesurée à plat puis doublée",
+   "La hauteur de taille : basse, moyenne ou haute",
+   "Le pourcentage d’élasthanne",
+   "L’entrejambe (le chiffre L), à vérifier séparément"
+  ],
+  "line": [
+   [
+    "W26",
+    "66 cm · US 2"
+   ],
+   [
+    "W28",
+    "71 cm · US 6"
+   ],
+   [
+    "W30",
+    "76 cm · US 10"
+   ],
+   [
+    "Hauteur de taille",
+    "change l’endroit où il se porte"
+   ]
+  ],
+  "diagram": {
+   "title": "Entrejambe selon la stature (approx.)",
+   "items": [
+    [
+     "L28",
+     "petite / longueur courte"
+    ],
+    [
+     "L30",
+     "moyenne"
+    ],
+    [
+     "L32",
+     "grande / pleine longueur"
+    ],
+    [
+     "L34",
+     "très grande"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "eu-39-shoe-size-in-us",
+  "answer": "<b>Les pointures EU 38–41 vont environ du US femme 7.5–10 et du UK 5.5–7.5.</b> Un EU 39 équivaut généralement à un US 8–8.5 / UK 6 ; servez-vous de la longueur du pied en centimètres pour trancher entre deux fourchettes du tableau.",
+  "decision": "Partez d’abord de la fourchette en centimètres ; entre deux pointures, un pied large ou un bout fermé peut demander la plus grande.",
+  "mistakes": "Convertir à partir de l’étiquette d’une autre chaussure ; mesurer le matin, quand les pieds sont au plus fin.",
+  "why": "Les pointures EU se comptent en points de Paris, soit deux tiers de centimètre, alors que les pointures US et UK se comptent en tiers de pouce à partir de points de départ différents. Les échelles ne coïncident jamais exactement : voilà pourquoi un EU 39 correspond à la fois au US 8 et au US 8.5.",
+  "expect": "Attendez-vous à une demi-pointure d’écart d’une marque à l’autre. La longueur du pied en centimètres, mesurée debout et le soir, permet de trancher : environ 24.5–25.0 cm correspond à un EU 39.",
+  "check": [
+   "La longueur du pied le plus long, debout",
+   "Une mesure prise en fin de journée",
+   "La chaussette ou le collant que vous porterez",
+   "La forme du bout : les modèles pointus demandent plus de longueur"
+  ],
+  "line": [
+   [
+    "EU 38",
+    "24.0–24.5 cm"
+   ],
+   [
+    "EU 39",
+    "24.5–25.0 cm"
+   ],
+   [
+    "EU 40",
+    "25.0–25.7 cm"
+   ],
+   [
+    "EU 41",
+    "25.7–26.4 cm"
+   ]
+  ],
+  "diagram": {
+   "title": "Échelle des longueurs de pied",
+   "items": [
+    [
+     "EU 38",
+     "24.0–24.5 cm"
+    ],
+    [
+     "EU 39",
+     "24.5–25.0 cm"
+    ],
+    [
+     "EU 40",
+     "25.0–25.7 cm"
+    ],
+    [
+     "EU 41",
+     "25.7–26.4 cm"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "bra-size-34c-sister-sizes",
+  "answer": "<b>Les tailles équivalentes du 34C sont le 32D et le 36B</b> — même volume de bonnet, tour de dos différent. 34C ≈ EU 75C, FR 90C.",
+  "decision": "Le dos remonte : essayez le 32D. Le dos cisaille : essayez le 36B.",
+  "mistakes": "Changer la lettre du bonnet sans toucher au tour de dos ; utiliser l’ancienne méthode du +4 sans le préciser.",
+  "why": "Les lettres de bonnet ne désignent pas des volumes fixes : un bonnet C sur un tour de dos 34 contient le même volume qu’un D sur un 32 et qu’un B sur un 36. Descendre d’un tour de dos en montant d’une lettre conserve donc le bonnet et ne change que la fermeté du maintien.",
+  "expect": "Attendez-vous à ce qu’une taille équivalente règle un problème de tour de dos, pas un problème de bonnet. Si les bonnets baillent ou débordent en 34C, ils feront de même dans les tailles équivalentes ; changez plutôt la lettre du bonnet en gardant le même tour de dos.",
+  "check": [
+   "Le dos remonte-t-il ?",
+   "Les bonnets baillent-ils ou débordent-ils ?",
+   "Un soutien-gorge neuf s’agrafe sur le cran le plus lâche",
+   "Le tour de dessous de poitrine en cm pour les étiquettes EU et FR"
+  ],
+  "line": [
+   [
+    "32D",
+    "dos plus serré"
+   ],
+   [
+    "34C",
+    "votre référence"
+   ],
+   [
+    "36B",
+    "dos plus lâche"
+   ],
+   [
+    "EU 75C",
+    "même taille, étiquette en cm"
+   ]
+  ]
+ },
+ {
+  "slug": "ring-size-7-in-mm",
+  "answer": "<b>Une bague US 7 = 17.3 mm de diamètre intérieur, 54.4 mm de circonférence</b>, environ UK N½ et EU/ISO 54.",
+  "decision": "Mesurez en fin de journée, les mains chaudes. Entre deux tailles, prenez la plus grande pour un anneau large.",
+  "mistakes": "Ne mesurer que la base du doigt en oubliant l’articulation ; utiliser une ficelle élastique.",
+  "why": "Les systèmes de tailles de bague décrivent le même trou de façons différentes : les tailles US progressent par pas d’environ 0.8 mm de diamètre intérieur, les tailles UK utilisent des lettres, et le chiffre ISO/EU n’est autre que la circonférence intérieure en millimètres. Passer par les millimètres évite d’arrondir deux fois.",
+  "expect": "Attendez-vous à ce que votre doigt varie jusqu’à une demi-taille entre un matin froid et une soirée chaude. Une taille 7 doit passer l’articulation avec une légère résistance et tenir en place sans tourner.",
+  "check": [
+   "Le diamètre intérieur d’une bague qui va à ce doigt",
+   "L’articulation, en plus de la base du doigt",
+   "La largeur de l’anneau : à partir de 6 mm, il serre davantage",
+   "Une mesure prise à chaud, en fin de journée"
+  ],
+  "line": [
+   [
+    "US 7",
+    "17.3 mm de diamètre"
+   ],
+   [
+    "Circonférence",
+    "54.4 mm"
+   ],
+   [
+    "UK",
+    "N½"
+   ],
+   [
+    "EU / ISO",
+    "54"
+   ]
+  ],
+  "diagram": {
+   "title": "Échelle des diamètres de bague",
+   "items": [
+    [
+     "US 6",
+     "16.5 mm"
+    ],
+    [
+     "US 7",
+     "17.3 mm"
+    ],
+    [
+     "US 8",
+     "18.1 mm"
+    ],
+    [
+     "US 9",
+     "18.9 mm"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "necklace-length-18-inches",
+  "answer": "<b>18 pouces (45 cm) tombent généralement sur les clavicules</b> pour un cou de taille moyenne. 16 in se porte à la base du cou ; 20 in juste sous les clavicules.",
+  "decision": "Chaque +2 in de tour de cou fait remonter la même chaîne d’environ une position.",
+  "mistakes": "Oublier la hauteur du pendentif ; croire qu’une même longueur rend pareil sur tous les cous.",
+  "why": "La hauteur de chute d’une chaîne dépend de la longueur que le cou lui prend. Sur un cou fin, une chaîne de 18 pouces tombe juste sous les clavicules ; sur un cou plus fort, la même chaîne se place au-dessus, plus près de la base de la gorge.",
+  "expect": "Attendez-vous à ce qu’un pendentif ajoute sa propre hauteur à la chute et à ce qu’une chaîne plus lourde forme un V plus profond. Si vous superposez plusieurs chaînes, un écart de 2 pouces entre elles évite qu’elles s’emmêlent.",
+  "check": [
+   "Le tour de cou à la base",
+   "La hauteur du pendentif, bélière comprise",
+   "L’encolure avec laquelle vous le porterez",
+   "Une chaînette d’extension, si le fermoir le permet"
+  ],
+  "line": [
+   [
+    "16 in",
+    "base du cou"
+   ],
+   [
+    "18 in",
+    "clavicules"
+   ],
+   [
+    "20 in",
+    "juste en dessous"
+   ],
+   [
+    "24 in",
+    "sur la poitrine"
+   ]
+  ],
+  "diagram": {
+   "title": "Où tombe chaque longueur",
+   "items": [
+    [
+     "14 in",
+     "ras-du-cou"
+    ],
+    [
+     "16 in",
+     "base du cou"
+    ],
+    [
+     "18 in",
+     "clavicules"
+    ],
+    [
+     "20 in",
+     "sous les clavicules"
+    ],
+    [
+     "24 in",
+     "sur la poitrine"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "how-to-measure-bust-waist-hips",
+  "answer": "Utilisez un <b>mètre ruban souple, bien à l’horizontale et ajusté sans serrer</b> : poitrine au point le plus fort, taille au creux naturel, hanches au point le plus fort.",
+  "decision": "Mesurez deux fois. Si les résultats diffèrent de plus de 1 cm, prenez une troisième mesure.",
+  "mistakes": "Mesurer par-dessus des vêtements épais ; trop serrer le mètre ; mesurer la taille au niveau du nombril par défaut.",
+  "why": "Les tableaux de tailles reposent sur trois circonférences horizontales prises à des repères précis. Un mètre qui descend dans le dos ajoute des centimètres au tour de poitrine ; une taille prise au nombril plutôt qu’au point le plus étroit peut fausser le résultat d’une taille entière. La régularité compte plus que le mètre lui-même.",
+  "expect": "Comptez environ trois minutes pour l’ensemble. Notez les chiffres avec la date : la poitrine, la taille et les hanches évoluent, et un tableau ne vaut que par votre dernière mesure.",
+  "check": [
+   "Un mètre ruban de couturière souple, pas un mètre métallique",
+   "Un miroir, pour vérifier que le mètre est bien horizontal",
+   "Un soutien-gorge sans rembourrage ou un haut fin",
+   "De quoi noter les cm et les pouces"
+  ],
+  "line": [
+   [
+    "Poitrine",
+    "point le plus fort"
+   ],
+   [
+    "Taille",
+    "point le plus étroit"
+   ],
+   [
+    "Hanches",
+    "point le plus fort"
+   ],
+   [
+    "Entrejambe",
+    "de la fourche à la cheville"
+   ]
+  ],
+  "diagram": {
+   "title": "Mesurez dans cet ordre",
+   "items": [
+    [
+     "Poitrine",
+     "point le plus fort"
+    ],
+    [
+     "Taille",
+     "creux naturel"
+    ],
+    [
+     "Hanches",
+     "point le plus fort"
+    ],
+    [
+     "Entrejambe",
+     "de la fourche à la cheville"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "how-to-wash-cashmere",
+  "answer": "<b>Lavage à la main à froid ou cycle laine à 30°C maximum</b>, lessive sans enzymes, séchage à plat sur une serviette. Ne tordez jamais le vêtement et ne le suspendez pas mouillé.",
+  "decision": "L’étiquette indique un nettoyage à sec uniquement ? Respectez-la pour les pièces structurées ; les mailles simples se lavent généralement très bien à la main.",
+  "mistakes": "L’eau chaude, la lessive aux enzymes, le séchage sur cintre, le lavage après chaque port.",
+  "why": "Le cachemire est une fibre protéique fine, recouverte de minuscules écailles. L’eau chaude et l’agitation font s’accrocher ces écailles entre elles : c’est le feutrage, et il est irréversible. Les lessives aux enzymes contiennent des protéases qui digèrent les protéines et affinent donc peu à peu la fibre.",
+  "expect": "Attendez-vous à ce qu’un pull correctement lavé ressorte plus doux qu’avant et mette environ une journée à sécher à plat. Un léger boulochage lors des premiers ports vient de fibres courtes qui se détachent, pas d’une détérioration ; retirez-le avec un peigne à cachemire.",
+  "check": [
+   "Une lessive pour laine ou cachemire, sans enzymes",
+   "Une bassine ou un programme laine à 30°C ou moins",
+   "Deux serviettes propres pour presser et faire sécher",
+   "Un peigne à cachemire pour les bouloches"
+  ],
+  "line": [
+   [
+    "Lavage",
+    "30°C maximum"
+   ],
+   [
+    "Lessive",
+    "sans enzymes"
+   ],
+   [
+    "Essorage",
+    "presser, ne jamais tordre"
+   ],
+   [
+    "Séchage",
+    "à plat sur une serviette"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-silk",
+  "answer": "<b>Lavage à la main à froid avec une lessive pour soie ou linge délicat</b> si l’étiquette l’autorise ; sinon, nettoyage à sec. Séchage à l’ombre, repassage à fer doux sur l’envers.",
+  "decision": "La soie à nettoyer à sec uniquement, les pièces doublées ou ornées se confient à un professionnel.",
+  "mistakes": "L’eau de Javel, les enzymes, le fer chaud, le séchage au soleil, le parfum vaporisé directement sur la soie.",
+  "why": "La soie perd une part sensible de sa résistance une fois mouillée, et ses teintures tiennent souvent mal à l’eau : le trempage et le frottement provoquent donc à la fois des déchirures et des dégorgements. Les lessives alcalines et les enzymes rendent la fibre rêche et ternissent son éclat.",
+  "expect": "Attendez-vous à ce que les auréoles d’eau ne disparaissent que si tout le vêtement est mouillé de façon uniforme. Une soie lavée sèche en deux ou trois heures et peut sembler un peu raide tant qu’elle n’a pas été repassée sur l’envers.",
+  "check": [
+   "Un test de tenue des couleurs sur une couture cachée, avec un linge blanc humide",
+   "Une lessive pour soie ou linge délicat",
+   "Une serviette propre pour enrouler le vêtement et en extraire l’eau",
+   "Un cintre rembourré, à l’abri du soleil"
+  ],
+  "line": [
+   [
+    "Test",
+    "couleur sur une couture"
+   ],
+   [
+    "Lavage",
+    "à froid, quelques minutes"
+   ],
+   [
+    "Essorage",
+    "rouler dans une serviette"
+   ],
+   [
+    "Repassage",
+    "fer doux, sur l’envers"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-linen",
+  "answer": "<b>Cycle délicat à 30–40°C</b>, remettez en forme pendant que c’est encore humide, repassez au fer chaud sur le tissu encore légèrement humide pour un fini net.",
+  "decision": "Lin fin ou brodé : cycle délicat. Les chemises et pantalons solides supportent un lavage doux ordinaire.",
+  "mistakes": "Trop sécher puis lutter contre les plis ; attendre du lin qu’il reste sans un pli.",
+  "why": "Le lin est constitué de cellulose issue de la plante : il est plus résistant mouillé que sec et supporte la chaleur, si bien que le lavage l’abîme rarement. Son point faible est sa faible élasticité. La fibre marque des plis nets, et des pliages répétés au même endroit finissent par la casser.",
+  "expect": "Prévoyez quelques pour cent de rétrécissement au premier lavage pour un lin qui n’a pas été prélavé, et attendez-vous à ce que le tissu s’assouplisse à chaque lavage suivant.",
+  "check": [
+   "Un tambour à moitié plein, pour que le tissu puisse bouger",
+   "Une lessive liquide, qui ne laisse pas de traces de poudre sur le lin foncé",
+   "Un cintre ou un fil à linge prêt à la fin du cycle",
+   "Un fer chaud ou un défroisseur vapeur tant que le tissu est humide"
+  ],
+  "line": [
+   [
+    "Lavage",
+    "30–40°C"
+   ],
+   [
+    "Charge",
+    "un demi-tambour"
+   ],
+   [
+    "Séchage",
+    "sur un fil, bien étiré à plat"
+   ],
+   [
+    "Repassage",
+    "chaud, encore humide"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-viscose-rayon",
+  "answer": "<b>Lavage délicat à froid dans un filet de lavage</b>, essorage doux, remise en forme et séchage à plat. La viscose est fragile une fois mouillée et peut rétrécir ou se détendre.",
+  "decision": "La viscose à nettoyer à sec uniquement est fréquente ; l’eau peut la déformer. Dans le doute, confiez-la à un professionnel.",
+  "mistakes": "Le lavage à chaud, le sèche-linge, le séchage sur cintre d’une viscose lourde et mouillée.",
+  "why": "La viscose peut perdre environ la moitié de sa résistance une fois mouillée et gonfle en absorbant l’eau : les fils se déplacent et le vêtement rétrécit ou s’allonge en séchant. La plupart des dégâts viennent du fait de la tordre, de l’essorer et de la suspendre alors qu’elle est gorgée d’eau.",
+  "expect": "Attendez-vous à ce que le tissu paraisse raide et plus petit une fois mouillé ; c’est normal, et il se détend en séchant. Le ramener doucement à ses mesures puis le passer à la vapeur lui rend son tombé.",
+  "check": [
+   "Les mesures du vêtement notées avant le lavage",
+   "Un filet de lavage",
+   "Le réglage d’essorage le plus bas",
+   "Un séchoir à plat et un défroisseur vapeur"
+  ],
+  "line": [
+   [
+    "Avant",
+    "notez la longueur"
+   ],
+   [
+    "Lavage",
+    "30°C, dans un filet"
+   ],
+   [
+    "Essorage",
+    "le plus bas"
+   ],
+   [
+    "Séchage",
+    "à plat, remis aux mesures"
+   ]
+  ]
+ },
+ {
+  "slug": "cashmere-vs-merino-wool",
+  "answer": "<b>Le cachemire est plus doux et plus chaud à poids égal ; le mérinos est plus résistant et plus facile d’entretien.</b> Choisissez le cachemire pour le luxe, le mérinos pour tous les jours.",
+  "decision": "Pull d’hiver du quotidien : mérinos. Pièce de luxe portée de temps en temps : cachemire.",
+  "mistakes": "Juger uniquement à la douceur ; négliger le nombre de fils, la densité du tricot et la longueur des fibres.",
+  "why": "Ce sont deux fibres protéiques, mais le cachemire provient du sous-poil de la chèvre, à environ 14–19 microns, alors que la laine du mouton mérinos se situe autour de 17–24. Plus fine et plus courte, la fibre de cachemire emprisonne davantage d’air et paraît plus douce ; pour la même raison, elle s’use et bouloche plus vite.",
+  "expect": "Attendez-vous à ce qu’un pull en mérinos supporte d’être porté chaque semaine et lavé en cycle laine, et à ce qu’un pull en cachemire réclame des jours de repos, un lavage à la main et un coup de peigne. Dans l’une ou l’autre fibre, un fil à deux brins dure nettement plus longtemps qu’un fil simple.",
+  "check": [
+   "Le pourcentage de fibre sur l’étiquette",
+   "Le nombre de fils : fil simple ou deux fils",
+   "La densité du tricot, jugée à contre-jour",
+   "La fréquence à laquelle vous le porterez réellement"
+  ],
+  "line": [
+   [
+    "Le plus doux",
+    "le cachemire"
+   ],
+   [
+    "Le plus résistant",
+    "le mérinos"
+   ],
+   [
+    "Chaleur par gramme",
+    "le cachemire"
+   ],
+   [
+    "Entretien facile",
+    "le mérinos"
+   ]
+  ]
+ },
+ {
+  "slug": "silk-vs-satin",
+  "answer": "<b>La soie est une fibre ; le satin est une armure.</b> Un satin peut être en soie, en polyester ou dans d’autres fibres — vérifiez l’étiquette de composition.",
+  "decision": "Vous cherchez la respirabilité et une fibre naturelle : la soie. Vous cherchez de la brillance à petit prix : le satin de polyester, au prix de compromis côté chaleur et transpiration.",
+  "mistakes": "Croire que satin veut dire soie ; laver un satin de polyester comme de la soie, ou l’inverse.",
+  "why": "Le satin décrit la façon dont les fils s’entrecroisent : chaque fil de chaîne passe par-dessus quatre fils de trame ou plus, ce qui laisse de longs flottés lisses qui réfléchissent la lumière. N’importe quelle fibre en filament continu peut être tissée ainsi : le mot « satin » sur une étiquette vous renseigne donc sur la brillance, et en rien sur la fibre.",
+  "expect": "Attendez-vous à ce qu’un satin de soie paraisse frais puis se réchauffe vite au contact de la peau, et à ce qu’un satin de polyester reste glissant et se charge d’électricité statique. Une soie tissée en crêpe ou en sergé reste de la soie, avec beaucoup moins de brillance.",
+  "check": [
+   "L’étiquette de composition : soie, polyester, acétate ou viscose",
+   "Les symboles d’entretien",
+   "L’envers, qui est mat sur un satin",
+   "Le prix au regard de la fibre annoncée"
+  ],
+  "line": [
+   [
+    "La soie",
+    "une fibre"
+   ],
+   [
+    "Le satin",
+    "une armure"
+   ],
+   [
+    "La brillance",
+    "vient des longs flottés"
+   ],
+   [
+    "L’entretien",
+    "dépend de la fibre"
+   ]
+  ]
+ },
+ {
+  "slug": "linen-vs-cotton",
+  "answer": "<b>Le lin est plus frais et sèche plus vite ; le coton est plus doux, plus lisse et plus facile à repasser.</b> Les deux respirent ; le lin se froisse davantage.",
+  "decision": "Journées chaudes et humides : le lin. Chemise lisse pour tous les jours : la popeline de coton.",
+  "mistakes": "Attendre du lin qu’il se comporte comme du coton ; trop assouplir le lin à l’adoucissant.",
+  "why": "Les fibres de lin sont plus longues et plus rigides que celles du coton, elles conduisent mieux la chaleur, et le lin restitue plus vite l’humidité absorbée. C’est de là que viennent à la fois son toucher frais et sec et sa tendance à se froisser. Les fibres de coton sont plus fines et vrillées, ce qui donne de la douceur et un tissage plus lisse.",
+  "expect": "Attendez-vous à ce que le lin soit ferme à l’état neuf et s’assouplisse en une saison, et à ce que le coton reste le même dès le premier port. Un mélange coton-lin se froisse sensiblement moins qu’un pur lin.",
+  "check": [
+   "Le climat dans lequel vous le porterez",
+   "Votre tolérance aux plis visibles",
+   "Le grammage du tissu : pour chemise ou pour pantalon",
+   "Le pourcentage du mélange"
+  ],
+  "line": [
+   [
+    "Par forte chaleur",
+    "le lin"
+   ],
+   [
+    "Fini lisse",
+    "le coton"
+   ],
+   [
+    "Séchage rapide",
+    "le lin"
+   ],
+   [
+    "Repassage facile",
+    "le coton"
+   ]
+  ]
+ },
+ {
+  "slug": "viscose-vs-modal-vs-lyocell",
+  "answer": "Ce sont toutes les trois des fibres de cellulose régénérée. <b>Le lyocell est le plus résistant à l’état mouillé, le modal est doux et stable, la viscose a un beau tombé mais c’est la plus fragile une fois mouillée.</b>",
+  "decision": "Lavages fréquents : modal ou lyocell. Tombé le plus fluide possible : viscose, avec un entretien délicat.",
+  "mistakes": "Considérer les trois comme identiques ; laver la viscose à chaud.",
+  "why": "Toutes les trois consistent à dissoudre de la cellulose de bois puis à la filer de nouveau ; c’est le procédé qui diffère. La viscose passe par une voie chimique qui donne une fibre plus fragile, le modal est une viscose modifiée, étirée pour mieux résister à l’état mouillé, et le lyocell est filé directement à partir d’un solvant en grande partie récupéré et réutilisé.",
+  "expect": "Attendez-vous à ce que les étiquettes les associent à du coton ou à de l’élasthanne. Dans un mélange, c’est la fibre la plus fragile à l’état mouillé qui fixe la règle de lavage : un mélange riche en viscose demande donc toujours le cycle délicat.",
+  "check": [
+   "Le nom exact des fibres sur l’étiquette de composition",
+   "Les pourcentages du mélange",
+   "La fréquence à laquelle la pièce sera lavée",
+   "Le poids du vêtement : une viscose lourde se détend sur cintre"
+  ],
+  "line": [
+   [
+    "Viscose",
+    "le plus de tombé, la plus fragile mouillée"
+   ],
+   [
+    "Modal",
+    "le plus doux"
+   ],
+   [
+    "Lyocell",
+    "le plus résistant mouillé"
+   ],
+   [
+    "Entretien",
+    "l’étiquette décide"
+   ]
+  ]
+ },
+ {
+  "slug": "what-does-200-gsm-mean",
+  "answer": "<b>200 gsm = 200 grammes par mètre carré</b> (environ 5.9 oz/yd²) : un tissu de poids moyen — épais pour un t-shirt, léger à moyen pour une robe.",
+  "decision": "T-shirt en coton de 200 gsm : opaque, avec de la tenue. Robe en viscose de 200 gsm : fluide, sans impression d’épaisseur. La fibre compte.",
+  "mistakes": "Prendre les gsm pour une note de qualité ; comparer des fibres ou des armures différentes.",
+  "why": "Le GSM est une masse par unité de surface : pesez un mètre carré du tissu, et vous avez le chiffre. Il augmente avec un fil plus gros et un tricotage ou un tissage plus serré ; il prédit donc assez bien l’opacité et la chaleur, mais pas la douceur ni la résistance, qui dépendent de la qualité de la fibre et du fil.",
+  "expect": "Attendez-vous à ce que ce chiffre ne soit utile qu’au sein d’un même type de vêtement. Un t-shirt de 200 gsm est plutôt lourd ; un sweat-shirt de 200 gsm serait inhabituellement léger.",
+  "check": [
+   "Le type de vêtement au sein duquel vous comparez",
+   "La fibre : coton, viscose ou polyester",
+   "Maille ou tissu chaîne et trame",
+   "L’opacité, vérifiée à la lumière du jour"
+  ],
+  "line": [
+   [
+    "200 gsm",
+    "5.9 oz/yd²"
+   ],
+   [
+    "En t-shirt",
+    "lourd, opaque"
+   ],
+   [
+    "En robe",
+    "léger à moyen"
+   ],
+   [
+    "En hoodie",
+    "trop léger"
+   ]
+  ],
+  "diagram": {
+   "title": "Échelle des grammages",
+   "items": [
+    [
+     "120 gsm",
+     "t-shirt léger"
+    ],
+    [
+     "160 gsm",
+     "t-shirt classique"
+    ],
+    [
+     "200 gsm",
+     "poids moyen"
+    ],
+    [
+     "280 gsm",
+     "sweat à capuche"
+    ],
+    [
+     "400 gsm",
+     "manteau / toile épaisse"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "silk-19-momme-meaning",
+  "answer": "<b>Une soie de 19 momme ≈ 82 g/m²</b> (1 momme ≈ 4.34 g/m²) : une soie de poids moyen polyvalente pour les chemisiers, les robes et les taies d’oreiller. Le momme indique un poids, pas un niveau de qualité.",
+  "decision": "Chemisier ou robe de tous les jours : 19 momme est le bon équilibre. Taie d’oreiller faite pour durer : 22–25.",
+  "mistakes": "Confondre momme et millimètres ; croire que plus lourd veut toujours dire meilleur.",
+  "why": "Le momme est une unité de poids japonaise appliquée à la soie : le poids en livres d’une pièce de 45 pouces de large et de 100 yards de long. Plus de momme signifie plus de soie par mètre carré : le tissu est plus opaque et dure plus longtemps, mais son tombé est moins souple.",
+  "expect": "Attendez-vous à ce qu’une charmeuse de 19 momme soit opaque dans les couleurs foncées et légèrement transparente en blanc ou en ivoire. À momme égal, la soie paraît plus fine en armure satin qu’en crêpe de Chine.",
+  "check": [
+   "L’armure : charmeuse, crêpe de Chine ou habotai",
+   "La couleur, car les teintes pâles sont plus transparentes",
+   "L’usage : vêtement ou linge de lit",
+   "Un momme indiqué pour le tissu, pas pour l’article fini"
+  ],
+  "line": [
+   [
+    "1 momme",
+    "4.34 g/m²"
+   ],
+   [
+    "19 momme",
+    "82 g/m²"
+   ],
+   [
+    "Chemisiers et robes",
+    "16–19"
+   ],
+   [
+    "Taies d’oreiller",
+    "19–25"
+   ]
+  ],
+  "diagram": {
+   "title": "Échelle des poids de soie",
+   "items": [
+    [
+     "12 momme",
+     "foulard"
+    ],
+    [
+     "16 momme",
+     "chemisier léger"
+    ],
+    [
+     "19 momme",
+     "robe / chemisier"
+    ],
+    [
+     "22 momme",
+     "haut de gamme"
+    ],
+    [
+     "25 momme",
+     "soie épaisse"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "how-to-remove-grease-stain",
+  "answer": "<b>Absorber d’abord, dégraisser ensuite, laver en dernier.</b> Commencer par l’eau étale la graisse. Talc ou fécule de maïs, puis liquide vaisselle, puis lavage et vérification après séchage à l’air.",
+  "decision": "Soie, cachemire ou nettoyage à sec uniquement : arrêtez-vous et faites appel à un professionnel ; les poudres et le savon peuvent marquer les textiles délicats.",
+  "mistakes": "Mouiller d’abord, frotter, passer au sèche-linge avant d’avoir vérifié, repasser sur la graisse.",
+  "why": "L’huile de cuisson et le beurre sont apolaires : l’eau seule ne peut pas les dissoudre et ne fait qu’étaler la tache dans le tissage. Une poudre absorbante aspire l’huile liquide par capillarité ; un tensioactif comme le liquide vaisselle enrobe ensuite ce qui reste pour que le lavage puisse l’emporter.",
+  "expect": "Attendez-vous à ce qu’une tache de graisse semble partie tant que le tissu est mouillé, puis réapparaisse sous forme de zone plus foncée une fois sec. C’est pour cela que la vérification après séchage à l’air compte : une seconde application de liquide vaisselle en vient généralement à bout.",
+  "check": [
+   "De la fécule de maïs, du talc ou du bicarbonate de soude",
+   "Un liquide vaisselle incolore, car les produits colorés peuvent teinter un tissu clair",
+   "Une brosse à dents souple",
+   "Un endroit où faire sécher à l’air avant de décider"
+  ],
+  "line": [
+   [
+    "Absorber",
+    "poudre, 30 min ou plus"
+   ],
+   [
+    "Dégraisser",
+    "liquide vaisselle"
+   ],
+   [
+    "Laver",
+    "aussi chaud que l’étiquette le permet"
+   ],
+   [
+    "Vérifier",
+    "sécher d’abord à l’air"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-red-wine-stain",
+  "answer": "<b>Tamponner, ne pas frotter. Eau froide par l’envers, puis traitement à l’oxygène actif sur les tissus grand teint.</b> Agissez avant que la tache sèche.",
+  "decision": "Le coton ou le lin blanc supporte le blanchissant à l’oxygène actif ; un tissu de couleur ou la soie demande un test de tenue des couleurs ou les soins d’un professionnel.",
+  "mistakes": "L’eau chaude, le frottement, les légendes autour du sel qui retardent le vrai traitement, l’eau de Javel sur les couleurs.",
+  "why": "La couleur du vin rouge vient des anthocyanes et des tanins, des pigments végétaux qui se fixent aux fibres à mesure que la tache sèche et s’oxyde. Rincer par l’envers les repousse par où ils sont entrés ; le blanchissant à l’oxygène actif casse ensuite les molécules colorées restantes sans décaper la plupart des teintures.",
+  "expect": "Attendez-vous à ce qu’une tache fraîche sur du coton parte entièrement et à ce qu’une tache sèche demande un trempage de plusieurs heures. Une légère ombre gris-bleu après le lavage est un reste de tanin, qui cède à un second trempage à l’oxygène actif.",
+  "check": [
+   "Des linges blancs ou de l’essuie-tout",
+   "De l’eau froide courante",
+   "Un blanchissant à l’oxygène actif (percarbonate de sodium)",
+   "Un test de tenue des couleurs sur une couture intérieure"
+  ],
+  "line": [
+   [
+    "Tamponner",
+    "soulever, ne pas frotter"
+   ],
+   [
+    "Rincer",
+    "à froid, par l’envers"
+   ],
+   [
+    "Tremper",
+    "blanchissant à l’oxygène actif"
+   ],
+   [
+    "Vérifier",
+    "avant toute chaleur"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-deodorant-stains",
+  "answer": "Les traces blanches fraîches s’enlèvent à sec en brossant. <b>Les dépôts demandent un acide (vinaigre blanc) ou un traitement à l’oxygène actif ; les taches jaunes de transpiration demandent un trempage aux enzymes ou à l’oxygène actif.</b>",
+  "decision": "Soie et laine : pas d’enzymes, pas de vinaigre sur la soie imprimée ; pour les pièces de valeur, adressez-vous d’abord à un professionnel.",
+  "mistakes": "L’eau de Javel sur des aisselles de couleur, le sèche-linge sur des dépôts, l’assouplissant qui emprisonne les résidus.",
+  "why": "Les traces blanches sont des sels et des cires d’antitranspirant restés en surface. La zone raide ou jaune qui se forme au fil des mois est faite de sels d’aluminium associés aux protéines de la sueur et au sébum, liés au cœur de la fibre : c’est pourquoi un lavage ordinaire ne la déloge pas.",
+  "expect": "Prévoyez plusieurs traitements pour des dépôts passés de nombreuses fois au sèche-linge. Laisser sécher l’antitranspirant avant de vous habiller et laver les chemises après chaque port les empêche de revenir.",
+  "check": [
+   "Un linge sec ou un bas en nylon propre pour les traces fraîches",
+   "Du vinaigre blanc",
+   "Un blanchissant à l’oxygène actif ou un prétraitant aux enzymes",
+   "Une brosse souple"
+  ],
+  "line": [
+   [
+    "Traces blanches",
+    "frotter à sec"
+   ],
+   [
+    "Dépôts raides",
+    "trempage au vinaigre"
+   ],
+   [
+    "Jaunissement",
+    "trempage aux enzymes ou à l’oxygène actif"
+   ],
+   [
+    "Ensuite",
+    "laver, sans assouplissant"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-ink-from-clothes",
+  "answer": "<b>Solvant à base d’alcool tamponné par l’envers</b> sur du papier absorbant, puis lavage. Testez d’abord la tenue des couleurs ; l’encre gel ou indélébile part plus difficilement.",
+  "decision": "L’acétate, le cuir et certains apprêts peuvent être abîmés par l’alcool — confiez-les à un professionnel ou n’y touchez pas.",
+  "mistakes": "Étaler l’encre en frottant, utiliser de l’eau chaude, commencer par l’eau de Javel.",
+  "why": "L’encre de stylo bille est un colorant pris dans une pâte grasse que l’eau ne dissout pas. L’alcool, lui, la dissout, mais il ne fait que rendre l’encre mobile : la tache quitte le vêtement lorsqu’elle migre dans un support absorbant placé dessous. Le papier compte donc autant que le solvant.",
+  "expect": "Attendez-vous à devoir passer très souvent à une zone de papier propre. Les encres de stylo plume et les encres lavables partent, elles, à l’eau et à la lessive ; le marqueur indélébile disparaît rarement tout à fait.",
+  "check": [
+   "De l’alcool ménager (isopropylique) ou du gel hydroalcoolique",
+   "Une pile d’essuie-tout blanc",
+   "Des cotons-tiges ou un linge blanc",
+   "La fibre à vérifier : ni acétate ni triacétate"
+  ],
+  "line": [
+   [
+    "Papier",
+    "sous la tache"
+   ],
+   [
+    "Alcool",
+    "tamponner par l’envers"
+   ],
+   [
+    "Déplacer",
+    "souvent vers du papier propre"
+   ],
+   [
+    "Laver",
+    "quand l’encre ne migre plus"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-blood-stain",
+  "answer": "<b>Eau froide uniquement.</b> La chaleur cuit les protéines dans le tissu. Rincez à froid par l’envers, prétraitez aux enzymes (pas sur la laine ni la soie), lavez à froid.",
+  "decision": "Laine et soie : pas de lessive aux enzymes ; manipulation douce à froid ou nettoyage professionnel.",
+  "mistakes": "L’eau chaude, le sèche-linge, l’eau de Javel en premier sur les couleurs.",
+  "why": "Le sang est surtout composé de protéines, et c’est l’hémoglobine qui lui donne sa couleur. L’eau tiède ou chaude fait coaguler ces protéines, qui se lient à la fibre comme un blanc d’œuf qui prend. L’eau froide les garde solubles, et les protéases des lessives aux enzymes les découpent en fragments que le rinçage emporte.",
+  "expect": "Attendez-vous à ce que du sang frais parte presque entièrement sous un robinet d’eau froide. Les taches sèches demandent d’abord un trempage à froid ; sur le blanc lavable, de l’eau oxygénée à 3% élimine ce qui reste.",
+  "check": [
+   "Un robinet d’eau froide",
+   "Une lessive aux enzymes pour le coton et les synthétiques",
+   "De l’eau oxygénée à 3%, pour le blanc uniquement",
+   "Pas d’enzymes sur la laine ni la soie"
+  ],
+  "line": [
+   [
+    "Rincer",
+    "à froid, par l’envers"
+   ],
+   [
+    "Tremper",
+    "à froid, si la tache est sèche"
+   ],
+   [
+    "Traiter",
+    "lessive aux enzymes"
+   ],
+   [
+    "Laver",
+    "à froid, vérifier avant toute chaleur"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-foundation-makeup",
+  "answer": "La plupart des fonds de teint sont à base d’huile : <b>dégraissez comme pour une tache de graisse</b> — absorber, liquide vaisselle ou démaquillant sur un linge, puis laver.",
+  "decision": "Col et poignets blancs : trempage à l’oxygène actif après le dégraissage, si le tissu le permet.",
+  "mistakes": "Commencer par l’eau sur un maquillage à base d’huile ; passer l’eau de Javel avant de dégraisser.",
+  "why": "Le fond de teint liquide est un pigment en suspension dans des huiles ou des silicones, conçu pour résister à l’eau et tenir sur la peau. Sur un tissu, l’huile entraîne le pigment dans le tissage : il faut donc d’abord décomposer l’huile ; une fois celle-ci partie, plus rien ne retient le pigment.",
+  "expect": "Attendez-vous à ce que les produits en poudre ne demandent aucun liquide au départ : secouez ou soufflez pour les faire partir, puis traitez la trace éventuelle. Les formules longue tenue et waterproof demandent souvent de l’eau micellaire ou un démaquillant sans huile avant le liquide vaisselle.",
+  "check": [
+   "Un couteau à bout rond ou une cuillère pour retirer l’excédent",
+   "Un liquide vaisselle incolore ou de l’eau micellaire",
+   "Un linge blanc pour tamponner",
+   "Un blanchissant à l’oxygène actif pour les cols blancs"
+  ],
+  "line": [
+   [
+    "Retirer",
+    "sans étaler"
+   ],
+   [
+    "Dégraisser",
+    "liquide vaisselle"
+   ],
+   [
+    "Tamponner",
+    "le pigment, sur un linge"
+   ],
+   [
+    "Laver",
+    "sécher à l’air et vérifier"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-grass-stain",
+  "answer": "<b>Prétraitement enzymatique à froid, puis lavage.</b> L’herbe, c’est de la chlorophylle et des protéines ; l’eau chaude et le frottement aggravent la tache.",
+  "decision": "Blanc : un trempage à l’oxygène actif aide. Laine et soie : pas d’enzymes.",
+  "mistakes": "Laver d’abord à chaud, utiliser l’eau de Javel sur les couleurs, faire sécher avant d’avoir vérifié.",
+  "why": "Une tache d’herbe est un mélange de chlorophylle et d’autres pigments végétaux avec les protéines de la feuille écrasée, incrusté dans le tissu sous la pression. Les pigments se comportent comme une teinture : la tache a donc besoin d’enzymes pour la partie protéique et de temps pour que la lessive décroche la couleur.",
+  "expect": "Comptez un prétraitement de 15–30 minutes, et parfois un second lavage, pour les genoux d’un pantalon en coton. Le soleil aide à estomper une légère trace verte sur le blanc.",
+  "check": [
+   "Une lessive liquide aux enzymes ou un détachant enzymatique",
+   "Une vieille brosse à dents",
+   "De l’eau fraîche",
+   "Un blanchissant à l’oxygène actif pour le blanc"
+  ],
+  "line": [
+   [
+    "Brosser",
+    "les débris secs"
+   ],
+   [
+    "Prétraiter",
+    "enzymes, 15–30 min"
+   ],
+   [
+    "Laver",
+    "à l’eau fraîche"
+   ],
+   [
+    "Sécher",
+    "à la lumière du jour, puis vérifier"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-sunscreen-stain",
+  "answer": "La crème solaire laisse <b>un résidu gras et parfois une décoloration orange ou jaune</b>. Dégraissez d’abord, puis traitez à l’oxygène actif sur un tissu grand teint.",
+  "decision": "Maillots de bain et lin blancs : rincez après chaque port pour éviter les dépôts ; l’eau de Javel peut aggraver certains jaunissements dus à la crème solaire.",
+  "mistakes": "Commencer par l’eau de Javel, sécher à chaud un résidu gras.",
+  "why": "Deux choses tachent : la base grasse, et l’avobenzone, un filtre UVA courant qui réagit avec le fer d’une eau dure pour former des traces couleur rouille. L’eau de Javel intensifie cette réaction : voilà pourquoi le blanc javellisé ressort parfois avec des cols et des bretelles orange.",
+  "expect": "Attendez-vous à ce que les traces jaune orangé apparaissent après le lavage plutôt qu’avant. Un détachant antirouille ou un acide comme le jus de citron les déloge là où une lessive ordinaire échoue.",
+  "check": [
+   "Du liquide vaisselle pour la partie grasse",
+   "Un blanchissant à l’oxygène actif, jamais de chlore",
+   "Un antirouille ou du jus de citron pour les traces orange",
+   "Une crème solaire minérale (zinc ou titane) si le problème se répète"
+  ],
+  "line": [
+   [
+    "Dégraisser",
+    "liquide vaisselle"
+   ],
+   [
+    "Traces orange",
+    "traiter comme de la rouille"
+   ],
+   [
+    "Tremper",
+    "blanchissant à l’oxygène actif"
+   ],
+   [
+    "Jamais",
+    "d’eau de Javel"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-hem-pants",
+  "answer": "<b>Ourlet de pantalon simple : environ $10–35 US / £10–20 UK.</b> Un jean avec ourlet d’origine ou un pantalon doublé coûtent plus cher. Fourchettes vérifiées en déc. 2026 ; la ville et la confection font varier le devis.",
+  "decision": "Le ruban thermocollant à poser soi-même convient aux pantalons droits non doublés ; pour la plupart des gens, l’ourlet d’origine d’un jean est l’affaire d’un retoucheur.",
+  "mistakes": "Épingler sans les chaussures, laver pour la première fois après l’ourlet, choisir le moins cher pour un vêtement doublé.",
+  "why": "Un ourlet simple, c’est découdre, marquer, couper, repasser et piquer une ligne : quinze à vingt minutes d’atelier. Le prix grimpe lorsque le retoucheur doit aussi s’occuper d’une doublure, refaire un revers ou reposer l’ourlet d’usine d’un jean.",
+  "expect": "Comptez un délai de deux à sept jours, avec un service dans la journée moyennant supplément dans de nombreuses boutiques. Lavez un pantalon neuf une fois avant de faire l’ourlet, afin que le rétrécissement éventuel se produise d’abord.",
+  "check": [
+   "Les chaussures que vous porterez avec",
+   "Un pantalon déjà lavé une fois",
+   "La cassure souhaitée : aucune, légère ou marquée",
+   "Si vous voulez garder le surplus de tissu à l’intérieur"
+  ],
+  "line": [
+   [
+    "Ourlet simple",
+    "$10–35 / £10–20"
+   ],
+   [
+    "Jean",
+    "$15–35 / £12–25"
+   ],
+   [
+    "Ourlet d’origine",
+    "$25–45 / £15–30"
+   ],
+   [
+    "Doublé / revers",
+    "$30–60 / £20–40"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-alter-a-dress",
+  "answer": "<b>Ourlet de robe simple : environ $25–60 US / £15–35 UK.</b> Reprise, bretelles, fermetures, doublure et épaisseurs s’ajoutent chacune au coût — « retoucher une robe » recouvre plusieurs travaux, pas un prix unique.",
+  "decision": "Si les retouches dépassent ~50% de la valeur de la robe et que la coupe ne va fondamentalement pas, la renvoyer ou la revendre peut valoir mieux que la retoucher.",
+  "mistakes": "Un seul devis vague, pas d’essayage final, s’occuper des robes de cérémonie la dernière semaine.",
+  "why": "Les retouches de robe sont facturées à l’opération, et chacune est multipliée par la construction de la robe : une robe doublée oblige à ouvrir et refermer chaque couture deux fois, et chaque épaisseur de jupe supplémentaire est un ourlet à part. Un devis qui donne un seul chiffre ne dit pas quels travaux il comprend.",
+  "expect": "Prévoyez deux essayages pour tout ce qui va au-delà d’un ourlet : un pour épingler, un pour vérifier. Les robes de cérémonie demandent couramment deux à trois semaines pendant la saison des mariages.",
+  "check": [
+   "Les chaussures et les sous-vêtements prévus pour l’événement",
+   "La liste de ce qui vous gêne : longueur, poitrine, taille, bretelles",
+   "Le nombre d’épaisseurs de la jupe, et la présence d’une doublure",
+   "La date de l’événement, moins une semaine de marge"
+  ],
+  "line": [
+   [
+    "Ourlet",
+    "$25–60 / £15–35"
+   ],
+   [
+    "Reprise des côtés",
+    "$30–75 / £20–45"
+   ],
+   [
+    "Bretelles",
+    "$15–40 / £10–25"
+   ],
+   [
+    "Fermeture éclair",
+    "$30–80 / £18–35"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-replace-zipper",
+  "answer": "<b>Fermeture de pantalon ou de jupe : environ $15–45 US / £15–25 UK.</b> Les fermetures de robe et de manteau coûtent plus cher ; réparer le curseur revient moins cher qu’un remplacement complet.",
+  "decision": "Si les dents sont intactes et que le curseur a du jeu, commencez par une réparation. Des dents cassées imposent un remplacement.",
+  "mistakes": "Forcer une fermeture coincée, acheter le mauvais type de fermeture, oublier la main-d’œuvre liée à la doublure.",
+  "why": "La fermeture elle-même ne coûte presque rien ; vous payez le fait de découdre l’ancienne, d’ouvrir la doublure ou la parementure s’il y en a, de poser la nouvelle bien droite et de tout refermer. Les fermetures invisibles et les fermetures de manteau sont les plus longues à poser : c’est pourquoi elles se situent en haut de la fourchette.",
+  "expect": "Attendez-vous à ce que le retoucheur fournisse la fermeture et en assortisse la couleur et la longueur. Une fermeture de manteau peut prendre une semaine, car les grosses fermetures à double curseur sont souvent commandées.",
+  "check": [
+   "Est-ce le curseur ou les dents qui ont lâché ?",
+   "Le type de fermeture : invisible, métallique pour jean, à spirale plastique ou à double curseur",
+   "Un vêtement doublé ou non",
+   "Une photo de la tirette si vous voulez la même"
+  ],
+  "line": [
+   [
+    "Réparation du curseur",
+    "$10–25 / £8–18"
+   ],
+   [
+    "Pantalon ou jupe",
+    "$15–45 / £15–25"
+   ],
+   [
+    "Robe",
+    "$30–80 / £18–35"
+   ],
+   [
+    "Manteau",
+    "$60–100 / £25–50"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-take-in-waist-pants",
+  "answer": "<b>Environ $18–55 US / £15–35 UK</b>, selon qu’il faut reconstruire la ceinture ou reprendre la couture milieu dos, et selon les poches et les passants.",
+  "decision": "Reprendre plus de ~5 cm / 2 in peut déformer les poches et la fourche ; envisagez une autre taille ou une retouche plus complète.",
+  "mistakes": "Se contenter de pincer la couture du dos pour une grosse reprise ; négliger l’ajustement aux hanches.",
+  "why": "La plupart des pantalons ont une réserve de marge de couture au milieu dos, prévue précisément pour ce travail : une petite reprise se résume donc à une couture et à un raccord de ceinture. Les jeans et les pantalons à ceinture continue obligent à couper et à reconstruire la ceinture, et c’est cette main-d’œuvre supplémentaire qui correspond au haut de la fourchette de prix.",
+  "expect": "Comptez une limite d’environ 5 cm (2 in) avant que les poches arrière se rapprochent visiblement l’une de l’autre. Au-delà, le retoucheur peut proposer de reprendre aussi les coutures de côté, moyennant un coût supplémentaire.",
+  "check": [
+   "L’excédent à reprendre, épinglé pendant que vous portez le pantalon",
+   "La marge de couture au milieu dos, visible à l’intérieur",
+   "Le passant de ceinture au milieu dos",
+   "L’ajustement au fessier et aux hanches, pas seulement à la taille"
+  ],
+  "line": [
+   [
+    "Couture milieu dos",
+    "$18–40 / £15–30"
+   ],
+   [
+    "Ceinture reconstruite",
+    "$35–65 / £25–45"
+   ],
+   [
+    "Taille élastiquée",
+    "$15–35 / £12–25"
+   ],
+   [
+    "Limite",
+    "environ 5 cm / 2 in"
+   ]
+  ]
+ },
+ {
+  "slug": "hem-pants-at-home-vs-tailor",
+  "answer": "<b>Ruban thermocollant à poser soi-même : $5–10 au départ, 20–40 minutes. Tailleur : $10–35, finition professionnelle.</b> Faites-le vous-même pour un pantalon droit non doublé, passez par le tailleur pour un jean, un pantalon doublé ou une tenue habillée.",
+  "decision": "Droit et non doublé : faites-le vous-même. Jean avec ourlet d’origine, doublure, revers ou tenue de cérémonie : tailleur.",
+  "mistakes": "Couper avant d’avoir épinglé les deux jambes ; poser du ruban thermocollant sur un denim épais ; ne pas repasser. Première coupe irréversible, jambes inégales, ruban qui lâche au lavage.",
+  "why": "L’économie réalisée en le faisant vous-même correspond au tarif du tailleur, moins votre matériel et votre temps. Elle est réelle sur un pantalon droit non doublé et disparaît dès que le travail exige un savoir-faire ou des machines que vous n’avez pas, comme piquer du denim au point de chaînette ou redoubler un revers.",
+  "expect": "Attendez-vous à ce que le ruban thermocollant soit une solution semi-permanente : il tient bien sur les tissus chaîne et trame légers et a tendance à se décoller sur les étoffes épaisses ou extensibles au fil des lavages. Un ourlet invisible cousu à la main est définitif.",
+  "check": [
+   "Un fer et une pattemouille",
+   "Du ruban thermocollant, ou une aiguille et du fil assorti",
+   "Des épingles et une règle ou une jauge à ourlet",
+   "Les chaussures que vous porterez"
+  ],
+  "line": [
+   [
+    "Ruban thermocollant",
+    "$5–10, 20–40 min"
+   ],
+   [
+    "Couture main",
+    "45–90 min"
+   ],
+   [
+    "Machine",
+    "30–60 min"
+   ],
+   [
+    "Tailleur",
+    "$10–35, 2–7 jours"
+   ]
+  ]
+ },
+ {
+  "slug": "clothing-alteration-price-list",
+  "answer": "<b>Raisonnez en fourchettes, pas en prix uniques.</b> Ourlet simple $10–35 / £10–20 ; ourlet de robe $25–60 / £15–35 ; fermeture éclair $15–80 selon le vêtement. Daté de déc. 2026, méthode ci-dessous.",
+  "decision": "Le résultat du calculateur est une fourchette pour établir un budget, jamais un devis. Le devis détaillé du retoucheur l’emporte.",
+  "mistakes": "Prendre les prix « à partir de » pour des prix courants ; convertir les prix US en prix UK au taux de change.",
+  "why": "Les retoucheurs publient rarement un prix unique, car un même intitulé recouvre des quantités de travail différentes. Une fourchette rend compte de l’écart entre un vêtement grand public non doublé dans une petite ville et une pièce doublée dans une grande ville ; les fourchettes US et UK ont été établies séparément, sans conversion.",
+  "expect": "Comptez le chiffre bas pour une confection simple hors des grandes villes et le chiffre haut pour des vêtements doublés dans les plus grandes. Un service express s’accompagne généralement d’un supplément.",
+  "check": [
+   "Le type de vêtement, et s’il est doublé",
+   "Chaque travail nommé séparément",
+   "La catégorie de votre ville : grande, moyenne ou petite",
+   "Votre échéance, pour savoir si un supplément d’urgence s’applique"
+  ],
+  "line": [
+   [
+    "Ourlet de pantalon",
+    "$10–35 / £10–20"
+   ],
+   [
+    "Ourlet de robe",
+    "$25–60 / £15–35"
+   ],
+   [
+    "Taille",
+    "$18–55 / £15–35"
+   ],
+   [
+    "Manches",
+    "$20–50 / £15–35"
+   ]
+  ]
+ },
+ {
+  "slug": "hat-size-7-1-4-in-cm",
+  "answer": "<b>Taille de chapeau US 7¼ ≈ 58 cm de tour de tête</b>, environ UK 7⅛ et dans la fourchette de la lettre L. La taille de chapeau EU est tout simplement le tour de tête en cm.",
+  "decision": "Le volume des cheveux et le style du chapeau modifient l’ajustement ; les chapeaux structurés exigent le chiffre exact en cm.",
+  "mistakes": "Utiliser sa taille de vêtement en lettres pour un chapeau ; mesurer trop bas sur le front.",
+  "why": "Les tailles de chapeau US correspondent au tour de tête en pouces divisé par pi, autrement dit à son diamètre théorique, et les tailles UK sont inférieures d’un huitième pour une même tête. Le système EU fait l’économie du calcul et indique le tour de tête en centimètres.",
+  "expect": "Attendez-vous à ce que 58 cm se situe dans la moyenne haute des tailles femme, généralement étiquetée L. Un chapeau en feutre ou en paille n’a aucune souplesse, si bien qu’un demi-centimètre compte ; les bonnets en maille se moquent du tableau.",
+  "check": [
+   "Le tour de tête, 1 cm au-dessus des oreilles",
+   "La coiffure que vous porterez dessous",
+   "La présence d’un cordon de serrage intérieur",
+   "Une bande de réduction en mousse pour les tours de tête intermédiaires"
+  ],
+  "line": [
+   [
+    "US 7¼",
+    "58 cm"
+   ],
+   [
+    "UK",
+    "7⅛"
+   ],
+   [
+    "EU",
+    "58"
+   ],
+   [
+    "Lettre",
+    "L"
+   ]
+  ]
+ },
+ {
+  "slug": "womens-glove-size-chart",
+  "answer": "<b>Taille numérique de gant = tour de main en pouces.</b> Les femmes portent le plus souvent du 6–8.5 ; les correspondances en lettres varient, mesurez donc d’abord.",
+  "decision": "Entre deux tailles : le cuir peut se porter ajusté ; les gants en maille pardonnent davantage.",
+  "mistakes": "Se fier uniquement à la taille en lettres ; mesurer la largeur de la paume au lieu du tour de main.",
+  "why": "La taille numérique d’un gant correspond au tour de la main au niveau des articulations, en pouces, une convention héritée des gants en cuir sur mesure. Elle ne dit rien de la longueur des doigts : voilà pourquoi deux mains de taille 7 peuvent avoir besoin de gants différents.",
+  "expect": "Attendez-vous à ce que le cuir se détende de quelques millimètres au porter et à ce que des gants d’hiver doublés paraissent une demi-taille plus petits que des gants non doublés. Des doigts longs peuvent demander la taille au-dessus, même quand le tour de main correspond.",
+  "check": [
+   "Le tour de main au niveau des articulations, sans le pouce",
+   "Votre main dominante, généralement la plus forte",
+   "La longueur du majeur si vous avez les doigts longs",
+   "Un gant doublé ou non"
+  ],
+  "line": [
+   [
+    "6",
+    "15.2 cm"
+   ],
+   [
+    "7",
+    "17.8 cm"
+   ],
+   [
+    "7.5",
+    "19.1 cm"
+   ],
+   [
+    "8",
+    "20.3 cm"
+   ]
+  ]
+ },
+ {
+  "slug": "waterproof-10000mm-meaning",
+  "answer": "<b>10,000mm signifie que le tissu a résisté à une colonne d’eau de 10 mètres en laboratoire</b> — une bonne protection contre la pluie pour un manteau, à condition que les coutures soient étanchées et l’enduction entretenue.",
+  "decision": "Pour un imperméable de ville, 10,000mm avec coutures étanchées vaut mieux que 20,000mm avec coutures non étanchées.",
+  "mistakes": "Lire les mm comme une hauteur de pluie ; négliger les coutures, les fermetures éclair et l’usure du traitement DWR.",
+  "why": "L’indice provient d’un test de colonne d’eau : on applique de l’eau sous pression contre le tissu et on relève la hauteur de la colonne au moment où la troisième goutte traverse. La pluie elle-même exerce peu de pression ; s’agenouiller, s’asseoir ou porter un sac à dos en exerce beaucoup, et c’est là que les indices faibles cèdent.",
+  "expect": "Sur un manteau neuf à 10,000 mm, attendez-vous à voir l’eau perler. Quand le tissu extérieur commence à foncer et à s’imbiber, la membrane tient toujours mais la respirabilité baisse ; raviver le traitement déperlant règle le problème.",
+  "check": [
+   "Coutures : entièrement étanchées, étanchées aux points critiques ou non étanchées",
+   "Indice de respirabilité (g/m²/24h) si vous marchez vite",
+   "Rabat-tempête ou fermeture éclair étanche",
+   "Réimperméabilisant à ajouter au lavage ou en spray"
+  ],
+  "line": [
+   [
+    "3,000 mm",
+    "bruine"
+   ],
+   [
+    "5,000 mm",
+    "trajets quotidiens"
+   ],
+   [
+    "10,000 mm",
+    "pluie forte"
+   ],
+   [
+    "20,000 mm",
+    "toute la journée, en randonnée"
+   ]
+  ],
+  "diagram": {
+   "title": "Échelle d’imperméabilité",
+   "items": [
+    [
+     "3,000 mm",
+     "pluie légère"
+    ],
+    [
+     "5,000 mm",
+     "pluie modérée"
+    ],
+    [
+     "10,000 mm",
+     "pluie forte"
+    ],
+    [
+     "20,000 mm",
+     "usage technique"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "denim-12-oz-meaning",
+  "answer": "<b>Denim 12 oz ≈ 407 gsm</b> : le poids classique du jean porté toute l’année — robuste, avec un temps d’assouplissement modéré, ni aussi léger qu’un denim d’été ni aussi lourd qu’un denim brut.",
+  "decision": "Un 12 oz stretch se porte plus facilement qu’un 12 oz rigide. Été : 8–10 oz. Priorité à la solidité : 12–14 oz.",
+  "mistakes": "Confondre les oz du denim avec le poids total du vêtement ; oublier le stretch.",
+  "why": "Le poids du denim correspond au poids, en onces, d’un yard carré de toile avant la coupe. Un denim plus lourd utilise un fil plus épais : il résiste donc mieux à l’abrasion et garde plus longtemps ses plis et ses délavages, au prix d’une plus grande rigidité et de plus de chaleur.",
+  "expect": "Attendez-vous à ce qu’un jean rigide de 12 oz reste ferme pendant la dizaine de premiers ports, puis épouse votre silhouette. À poids égal avec de l’élasthanne, il s’assouplit presque aussitôt, mais les délavages sont plus doux.",
+  "check": [
+   "Composition : 100% coton ou avec élasthanne",
+   "La saison où vous le porterez le plus",
+   "Sanforisé (prérétréci) ou non sanforisé",
+   "Poids indiqué par yard carré, et non par jean"
+  ],
+  "line": [
+   [
+    "12 oz",
+    "407 gsm"
+   ],
+   [
+    "Plus léger",
+    "8–10 oz pour l’été"
+   ],
+   [
+    "Plus lourd",
+    "14 oz+ pour un usage intensif"
+   ],
+   [
+    "Extensible",
+    "assouplit tous les poids"
+   ]
+  ],
+  "diagram": {
+   "title": "Échelle des poids de denim",
+   "items": [
+    [
+     "8 oz",
+     "été"
+    ],
+    [
+     "10 oz",
+     "léger à moyen"
+    ],
+    [
+     "12 oz",
+     "classique"
+    ],
+    [
+     "14 oz",
+     "lourd"
+    ],
+    [
+     "16 oz",
+     "très lourd"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "laundry-care-symbols-chart",
+  "answer": "Cinq familles de symboles : <b>cuve = lavage, triangle = blanchiment, carré = séchage, fer = repassage, cercle = nettoyage à sec</b>. Les chiffres et les points indiquent la température.",
+  "decision": "Le symbole le plus restrictif l’emporte. Si les symboles contredisent un conseil général, c’est l’étiquette qui prime.",
+  "mistakes": "Se fier à un seul symbole ; ignorer les traits et les points ; confondre les points américains et les chiffres européens.",
+  "why": "Les symboles d’entretien forment un système international de pictogrammes (ISO 3758, géré par le GINETEX) qui apparaissent toujours dans le même ordre : lavage, blanchiment, séchage, repassage, entretien professionnel. Chacun indique le traitement le plus sévère que le vêtement supporte, et non celui qui est recommandé.",
+  "expect": "Attendez-vous à ce que les étiquettes nord-américaines indiquent la température de l’eau par des points, là où les étiquettes européennes affichent des degrés Celsius. Un trait sous la cuve signifie un cycle plus doux ; deux traits, un cycle très doux.",
+  "check": [
+   "Les cinq symboles, lus de gauche à droite",
+   "Les traits sous la cuve",
+   "Les points dans le fer, de un à trois",
+   "Une croix sur un symbole"
+  ],
+  "line": [
+   [
+    "Cuve",
+    "lavage, °C max."
+   ],
+   [
+    "Triangle",
+    "blanchiment"
+   ],
+   [
+    "Carré",
+    "séchage"
+   ],
+   [
+    "Fer et cercle",
+    "chaleur, entretien pro"
+   ]
+  ],
+  "diagram": {
+   "title": "Cinq familles de symboles",
+   "items": [
+    [
+     "Cuve",
+     "lavage"
+    ],
+    [
+     "Triangle",
+     "blanchiment"
+    ],
+    [
+     "Carré",
+     "séchage"
+    ],
+    [
+     "Fer",
+     "repassage"
+    ],
+    [
+     "Cercle",
+     "entretien professionnel"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "womens-belt-size-conversion",
+  "answer": "<b>La taille de ceinture se mesure jusqu’au trou du milieu.</b> En règle générale, taille de ceinture ≈ tour de taille ou de hanches à l’endroit où elle se porte + environ 2 pouces.",
+  "decision": "Ceinture portée à la taille sur une robe : mesurer la taille naturelle. Ceinture de jean : mesurer la ceinture du pantalon, pas votre tour de taille.",
+  "mistakes": "Se fier uniquement à la taille de robe ; mesurer la ceinture de la pointe à l’extrémité de la boucle.",
+  "why": "La taille indiquée d’une ceinture est la distance entre le pli de la boucle et le trou du milieu, et non sa longueur totale. Les deux pouces ajoutés à votre mesure compensent l’épaisseur du tissu et de la ceinture du pantalon qu’elle doit entourer.",
+  "expect": "Prévoyez deux tailles de ceinture si vous en portez à la fois à la taille naturelle et dans les passants d’un jean : la mesure prise plus bas dépasse généralement l’autre de plusieurs pouces.",
+  "check": [
+   "La mesure à l’endroit où la ceinture se portera, par-dessus les vêtements",
+   "Une ceinture que vous avez déjà : du pli de la boucle au trou utilisé",
+   "La largeur de vos passants",
+   "Ceinture à cinq trous : viser le troisième"
+  ],
+  "line": [
+   [
+    "Mesurer",
+    "là où elle se porte"
+   ],
+   [
+    "Ajouter",
+    "environ 2 in"
+   ],
+   [
+    "Fermer",
+    "trou du milieu"
+   ],
+   [
+    "Étiquette",
+    "pouces ou cm"
+   ]
+  ]
+ },
+ {
+  "slug": "petite-size-meaning",
+  "answer": "<b>La taille petite est une question de proportions, pas de poids : elle s'adresse généralement aux femmes de moins de 5'4\" / 163 cm</b>, avec un entrejambe, des manches, un buste et une hauteur de taille plus courts.",
+  "decision": "Si les pantalons standard plissent sur la cheville et que la taille tombe au mauvais endroit, les proportions petite valent mieux qu'un simple ourlet.",
+  "mistakes": "Croire que petite veut dire menue ou mince ; faire un ourlet sur une taille standard en espérant obtenir la coupe d'une taille petite.",
+  "why": "Les patrons petite sont redessinés, pas simplement raccourcis : le genou, le coude, la ligne de taille et la pointe de poitrine remontent tous, pour que la coupe tombe là où une silhouette plus petite se plie. Faire un ourlet à un vêtement standard raccourcit la jambe, mais laisse le genou et la fourche au mauvais endroit.",
+  "expect": "Attendez-vous à ce qu'un 8 petite ait les mêmes tours de poitrine, de taille et de hanches qu'un 8 standard. Les gammes petite existent dans toutes les tailles, y compris les grandes tailles.",
+  "check": [
+   "Votre stature, sans chaussures",
+   "L'entrejambe d'un pantalon qui vous va",
+   "L'endroit où tombe sur vous une couture de taille standard",
+   "La longueur de manche, de l'épaule au poignet"
+  ],
+  "line": [
+   [
+    "Stature",
+    "moins de 5'4\" / 163 cm"
+   ],
+   [
+    "Entrejambe",
+    "26–28 in"
+   ],
+   [
+    "Fourche et buste",
+    "plus courts"
+   ],
+   [
+    "Largeur",
+    "comme en standard"
+   ]
+  ]
+ },
+ {
+  "slug": "plus-size-meaning",
+  "answer": "<b>Les grandes tailles commencent généralement vers US 14-16 / UK 18-20 / EU 46-48</b>, souvent étiquetées 1X, 2X, 3X, avec des proportions adaptées.",
+  "decision": "Entre XL et 1X, comparez les tours de poitrine et de hanches ainsi que la coupe, pas le nom sur l'étiquette.",
+  "mistakes": "Supposer que XL équivaut à 1X ; se laisser tromper par les tailles flatteuses (vanity sizing).",
+  "why": "Les grandes tailles sont gradées à partir d'un patron de base différent de celui des tailles standard : on ajoute de l'aisance à la poitrine, au haut du bras, aux hanches et aux cuisses, dans des proportions que l'agrandissement d'une taille 8 ne donnerait pas. C'est pourquoi XL et 1X se recoupent en chiffres mais ne tombent pas de la même façon.",
+  "expect": "Attendez-vous à ce que le point de départ varie selon la marque : certaines font débuter les grandes tailles à US 14, d'autres à 16 ou 18, et les enseignes britanniques et européennes étiquettent généralement par numéro plutôt qu'en 1X ou 2X.",
+  "check": [
+   "Tours de poitrine, de taille et de hanches en cm",
+   "Tours de bras et de cuisse si vous êtes entre deux gammes",
+   "S'il s'agit de tailles « étendues » ou d'une vraie gradation grande taille",
+   "L'élasticité du tissu"
+  ],
+  "line": [
+   [
+    "1X",
+    "US 14–16"
+   ],
+   [
+    "2X",
+    "US 18–20"
+   ],
+   [
+    "3X",
+    "US 22–24"
+   ],
+   [
+    "Coupe",
+    "regradée, pas agrandie"
+   ]
+  ]
+ },
+ {
+  "slug": "tall-size-meaning",
+  "answer": "<b>Les tailles tall sont généralement conçues pour les femmes de plus de 5'9\" / 175 cm</b>, avec un entrejambe, des manches, un buste et une hauteur de taille plus longs.",
+  "decision": "Si les manches et les ourlets sont trop courts mais que la taille vous va, une coupe tall vaut mieux qu'une taille au-dessus.",
+  "mistakes": "Prendre une taille au-dessus pour gagner en longueur et perdre l'ajustement à la taille.",
+  "why": "Les gammes tall ajoutent de la longueur là où il en faut, soit plusieurs centimètres à la jambe et un peu moins aux manches, au buste et à la fourche, tout en conservant les tours de la taille standard. Prendre une taille au-dessus ajoute au contraire de la largeur partout, et les manches restent trop courtes.",
+  "expect": "Comptez un entrejambe de 34–36 pouces en tall, contre 30–32 en standard. Si seules vos jambes sont longues, associer un pantalon tall à un haut standard est tout à fait courant.",
+  "check": [
+   "L'entrejambe qu'il vous faut, mesuré sur un pantalon qui vous va",
+   "La longueur de manche, de l'épaule au poignet",
+   "Si vos hauts remontent quand vous levez les bras",
+   "Votre stature, sans chaussures"
+  ],
+  "line": [
+   [
+    "Stature",
+    "plus de 5'9\" / 175 cm"
+   ],
+   [
+    "Entrejambe",
+    "34–36 in"
+   ],
+   [
+    "Manches et buste",
+    "plus longs"
+   ],
+   [
+    "Largeur",
+    "comme en standard"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-wool",
+  "answer": "<b>Programme laine ou lavage à la main à 30°C maximum</b>, avec une lessive spéciale laine, un essorage doux et un séchage à plat. La chaleur associée à l'agitation feutre la laine.",
+  "decision": "La laine lavable en machine supporte le programme laine ; les manteaux en laine structurés se confient à un professionnel.",
+  "mistakes": "Eau chaude, lessive aux enzymes, sèche-linge.",
+  "why": "Les fibres de laine sont couvertes d'écailles qui se chevauchent et s'accrochent dans un seul sens quand la fibre est mouillée, chaude et brassée : le tissu se resserre un peu plus à chaque tour de tambour. Sur la laine lavable en machine, ces écailles ont été lissées ou enrobées, ce qui explique que son étiquette autorise le programme laine.",
+  "expect": "Sachez que la laine se lave bien moins souvent que le coton : l'aérer une nuit suffit à éliminer la plupart des odeurs. Un pull en laine mouillé est lourd ; soutenez-le de tout son poids quand vous le sortez.",
+  "check": [
+   "L'étiquette : lavage à la main, programme laine ou nettoyage à sec",
+   "Une lessive spéciale laine au pH neutre",
+   "L'essorage le plus faible de votre machine",
+   "Une surface de séchage à plat, loin des radiateurs"
+  ],
+  "line": [
+   [
+    "Aérez d'abord",
+    "suffit souvent"
+   ],
+   [
+    "Lavez",
+    "programme laine à 30°C"
+   ],
+   [
+    "Essorez",
+    "doucement"
+   ],
+   [
+    "Séchez",
+    "à plat, remis en forme"
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-lyocell",
+  "answer": "<b>Le lyocell est une cellulose régénérée issue de la pâte de bois</b>, douce et fraîche, avec une meilleure résistance à l'état humide que la viscose.",
+  "decision": "Choisissez le lyocell pour les robes et chemises fluides lavées souvent ; la viscose pour un tombé maximal, avec un entretien délicat.",
+  "mistakes": "Confondre le lyocell générique avec les noms de marque déposés ; laver à chaud.",
+  "why": "Le lyocell s'obtient en dissolvant de la pâte de bois dans un solvant organique, puis en l'extrudant sous forme de fibre. Comme le solvant est récupéré et réutilisé en circuit fermé, le procédé rejette bien moins de produits chimiques que la fabrication de la viscose. La fibre a une surface lisse et absorbe bien l'humidité.",
+  "expect": "Attendez-vous à un tombé frais et légèrement lourd, et à un léger duvet en surface (fibrillation) si le lavage est trop brutal. Les noms déposés sur les étiquettes volantes désignent toujours du lyocell ; l'étiquette de composition doit employer le nom générique.",
+  "check": [
+   "Le nom générique de la fibre sur l'étiquette de composition",
+   "Les fibres associées : coton, élasthanne ou lin",
+   "Un cycle délicat sur votre machine",
+   "Un défroisseur vapeur pour la finition"
+  ],
+  "line": [
+   [
+    "Origine",
+    "pâte de bois"
+   ],
+   [
+    "Toucher",
+    "lisse et frais"
+   ],
+   [
+    "Résistance humide",
+    "supérieure à celle de la viscose"
+   ],
+   [
+    "Entretien",
+    "lavage délicat, vapeur"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "fabric-care-chart",
+  "answer": "<b>Lavage froid et délicat pour les matières fragiles, plus chaud pour le coton et le lin, sans enzymes pour la laine et la soie.</b> L'étiquette prime toujours sur ce tableau.",
+  "decision": "Le vêtement le plus fragile de la lessive détermine le cycle.",
+  "mistakes": "Un seul cycle pour tout ; des enzymes sur les fibres protéiques.",
+  "why": "Une lessive mélangée se lave aux conditions de sa pièce la plus fragile : trier par fibre compte donc plus que trier par couleur. Les fibres protéiques (laine, soie, cachemire) déterminent la lessive, la cellulose régénérée (viscose) détermine l'essorage, et le coton et le lin supportent presque tout.",
+  "expect": "Comptez trois lessives pour couvrir la plupart des garde-robes : le délicat à froid, le coton et les synthétiques du quotidien à 30–40°C, et le blanc résistant ou le lin à plus haute température. Tout ce qui porte la mention « nettoyage à sec uniquement » reste en dehors des trois.",
+  "check": [
+   "Les étiquettes d'entretien de chaque pièce de la lessive",
+   "Une pile à part pour la laine, la soie et le cachemire",
+   "Des filets de lavage pour la viscose et les mailles fines",
+   "Une lessive sans enzymes à portée de main"
+  ],
+  "line": [
+   [
+    "Fibres protéiques",
+    "froid, sans enzymes"
+   ],
+   [
+    "Viscose",
+    "essorage doux, séchage à plat"
+   ],
+   [
+    "Coton et lin",
+    "30–40°C"
+   ],
+   [
+    "Denim",
+    "à l'envers, séchage sur fil"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-coffee-stain",
+  "answer": "<b>Rincez à l'eau froide, prétraitez, puis lavez avec un agent blanchissant à l'oxygène si la couleur résiste.</b> La chaleur fixe le pigment du café.",
+  "decision": "Coton blanc : trempage à l'oxygène. Soie ou laine : traitement doux, et professionnel si la pièce a de la valeur.",
+  "mistakes": "Eau chaude, frottement, séchage avant vérification.",
+  "why": "Le café tache par ses tanins et par les composés bruns formés à la torréfaction, solubles dans l'eau tant qu'ils sont frais et qui se fixent en séchant. Le lait ajoute des protéines et du gras : une tache de café au lait est donc une tache mixte, qui demande de la lessive en plus du rinçage.",
+  "expect": "Attendez-vous à ce que le café noir parte presque entièrement du coton s'il est rincé dans les minutes qui suivent. Sur tissu clair, les taches anciennes laissent en général une auréole beige qu'une nuit de trempage à l'oxygène fait disparaître.",
+  "check": [
+   "De l'eau froide courante",
+   "De la lessive liquide pour le café au lait",
+   "Un agent blanchissant à l'oxygène pour l'auréole beige",
+   "Un chiffon blanc pour tamponner"
+  ],
+  "line": [
+   [
+    "Tamponnez",
+    "sans attendre"
+   ],
+   [
+    "Rincez",
+    "à froid, par l'envers"
+   ],
+   [
+    "Du lait ?",
+    "ajoutez de la lessive"
+   ],
+   [
+    "Auréole beige",
+    "trempage à l'oxygène"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-chocolate-stain",
+  "answer": "<b>Grattez l'excès, dégraissez le beurre de cacao, puis traitez le pigment.</b> Toujours à froid d'abord, jamais à chaud.",
+  "decision": "Le chocolat au lait ajoute des protéines : prétraitez aux enzymes sur le coton.",
+  "mistakes": "L'eau chaude, qui fait fondre le gras plus profondément.",
+  "why": "Le chocolat, c'est trois taches en une : du beurre de cacao (gras), de la matière sèche de cacao (pigment tannique) et, dans le chocolat au lait, des protéines laitières. La chaleur fait pénétrer le gras et fixe les protéines ; l'ordre est donc : gratter, rincer à froid, dégraisser, puis s'occuper du brun.",
+  "expect": "Prévoyez de faire durcir d'abord le chocolat mou : quelques minutes au congélateur et il se détache proprement en paillettes. L'ombre brune qui résiste au lavage est du pigment de cacao ; elle cède à un trempage à l'oxygène.",
+  "check": [
+   "Un couteau à bout rond",
+   "Le congélateur ou un glaçon pour le faire durcir",
+   "Du liquide vaisselle ou une lessive aux enzymes",
+   "Un agent blanchissant à l'oxygène pour l'ombre restante"
+  ],
+  "line": [
+   [
+    "Durcissez",
+    "refroidissez, puis grattez"
+   ],
+   [
+    "Rincez",
+    "à froid, par l'envers"
+   ],
+   [
+    "Dégraissez",
+    "liquide vaisselle"
+   ],
+   [
+    "Ombre brune",
+    "trempage à l'oxygène"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-lipstick-stain",
+  "answer": "<b>Grattez l'excès, transférez la tache sur un chiffon avec un solvant ou un dégraissant, puis lavez.</b> Ne frottez pas : vous étaleriez le pigment.",
+  "decision": "Testez la tenue des couleurs ; pour l'acétate et le cuir, faites appel à un professionnel.",
+  "mistakes": "Frotter ; commencer par l'eau sur un pigment cireux.",
+  "why": "Le rouge à lèvres, ce sont des pigments et des colorants liés dans des cires et des huiles pour tenir en place et repousser l'eau. Sur le tissu, il faut dissoudre la cire avant que la couleur puisse partir : voilà pourquoi un solvant ou un démaquillant huileux fonctionne, alors que l'eau seule étale la tache.",
+  "expect": "Attendez-vous à ce que les rouges à lèvres longue tenue et mats liquides soient les plus coriaces : leurs agents filmogènes résistent à l'eau comme à l'huile et peuvent demander plusieurs passages à l'alcool.",
+  "check": [
+   "Un couteau à bout rond pour soulever la couche de surface",
+   "De l'alcool ménager ou un démaquillant à base d'huile",
+   "Plusieurs chiffons blancs",
+   "Du liquide vaisselle pour l'auréole grasse qui reste"
+  ],
+  "line": [
+   [
+    "Grattez",
+    "soulevez la cire"
+   ],
+   [
+    "Tamponnez",
+    "solvant, par l'envers"
+   ],
+   [
+    "Transférez",
+    "sur un chiffon propre"
+   ],
+   [
+    "Terminez",
+    "liquide vaisselle, puis lavage"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-sweat-yellow-stains",
+  "answer": "<b>Un trempage aux enzymes ou à l'oxygène avant le lavage</b> dissout les protéines et les résidus de déodorant ; recommencez avant toute exposition à la chaleur.",
+  "decision": "Le coton blanc réagit le mieux ; pas d'enzymes sur la soie ni la laine.",
+  "mistakes": "L'eau de Javel chlorée, qui jaunit ; le sèche-linge sur des résidus accumulés.",
+  "why": "La transpiration elle-même est presque incolore. Le jaune vient des protéines et du sébum qu'elle contient, qui réagissent avec les composés d'aluminium de l'antitranspirant, puis sont cuits par le sèche-linge. L'eau de Javel chlorée réagit avec ces protéines et donne à la zone un jaune plus foncé.",
+  "expect": "Comptez au moins une heure de trempage, et une nuit pour les taches anciennes. Les cols et les aisselles en coton blanc sont ceux qui récupèrent le mieux ; sur un tissu riche en élasthanne, la même tache peut seulement s'éclaircir.",
+  "check": [
+   "Un agent blanchissant à l'oxygène ou un prétrempage aux enzymes",
+   "Une bassine assez grande pour immerger la zone",
+   "Une brosse souple",
+   "Pas d'eau de Javel chlorée sur ces pièces"
+  ],
+  "line": [
+   [
+    "Trempez",
+    "enzymes ou oxygène, 1 h ou plus"
+   ],
+   [
+    "Brossez",
+    "faites pénétrer doucement"
+   ],
+   [
+    "Lavez",
+    "aussi chaud que l'étiquette le permet"
+   ],
+   [
+    "Séchez",
+    "soleil ou air libre, vérifiez d'abord"
+   ]
+  ]
+ },
+ {
+  "slug": "cotton-vs-polyester",
+  "answer": "<b>Le coton est respirant et offre un toucher naturel ; le polyester sèche vite, résiste aux plis et retient les huiles.</b>",
+  "decision": "Journées chaudes : coton. Voyage ou sport : polyester ou mélange.",
+  "mistakes": "Juger un mélange d'après une seule de ses fibres.",
+  "why": "Le coton est hydrophile : il absorbe la transpiration dans la fibre, ce qui reste confortable jusqu'à saturation, puis il sèche lentement. Le polyester est hydrophobe et attire les corps gras : il fait circuler l'eau à sa surface et sèche vite, mais le sébum s'y accroche et nourrit les odeurs.",
+  "expect": "Attendez-vous à ce qu'un mélange coton-polyester 60/40 se froisse moins et sèche plus vite que le pur coton, tout en gardant l'essentiel de son toucher. Les pièces riches en polyester préfèrent un lavage plus frais, sans adoucissant : celui-ci enrobe la fibre et réduit l'évacuation de l'humidité.",
+  "check": [
+   "Les proportions du mélange sur l'étiquette",
+   "L'activité : bureau, voyage ou sport",
+   "La vitesse à laquelle il doit sécher",
+   "Le réglage du fer, car le polyester fond sous un fer chaud"
+  ],
+  "line": [
+   [
+    "Respire",
+    "le coton"
+   ],
+   [
+    "Sèche vite",
+    "le polyester"
+   ],
+   [
+    "Se froisse",
+    "le coton"
+   ],
+   [
+    "Retient les odeurs",
+    "le polyester"
+   ]
+  ]
+ },
+ {
+  "slug": "wool-vs-acrylic",
+  "answer": "<b>La laine régule la température et résiste aux odeurs ; l'acrylique est moins cher, plus léger et plus facile à laver, mais il bouloche et retient la chaleur.</b>",
+  "decision": "Hiver au quotidien : laine ou mérinos. Petit budget et usage occasionnel : mélange acrylique.",
+  "mistakes": "Prendre la seule douceur pour un gage de qualité.",
+  "why": "La laine absorbe jusqu'à environ un tiers de son poids en vapeur d'eau sans paraître mouillée et la restitue lentement : c'est ce qui régule la température. L'acrylique est une fibre plastique frisée pour imiter le gonflant de la laine ; il isole, mais ne peut pas tamponner l'humidité, d'où une sensation de moiteur dès que vous vous réchauffez.",
+  "expect": "Attendez-vous à ce que l'acrylique bouloche tôt : ses fibres solides retiennent les bouloches en surface au lieu de les laisser se détacher. Un mélange riche en laine, 70% ou plus, conserve l'essentiel du comportement de la laine à moindre prix.",
+  "check": [
+   "Les pourcentages de fibres, pas le nom inscrit sur le devant de l'emballage",
+   "Si les démangeaisons vous inquiètent (essayez le mérinos)",
+   "La routine de lavage que vous suivrez vraiment",
+   "La densité du tricot"
+  ],
+  "line": [
+   [
+    "Respire",
+    "la laine"
+   ],
+   [
+    "Petit budget",
+    "l'acrylique"
+   ],
+   [
+    "Résiste aux odeurs",
+    "la laine"
+   ],
+   [
+    "Lavage en machine",
+    "l'acrylique"
+   ]
+  ]
+ },
+ {
+  "slug": "modal-vs-lyocell",
+  "answer": "<b>Ce sont deux celluloses régénérées : le modal est plus doux, le lyocell est plus résistant mouillé et plus frais.</b>",
+  "decision": "Lavages fréquents : lyocell. Tombé le plus doux : modal.",
+  "mistakes": "Les traiter comme identiques.",
+  "why": "Le modal est fabriqué par le procédé viscose, avec une étape de filage modifiée qui aligne la cellulose et donne une fibre très fine et douce. Le lyocell fait appel à un procédé direct au solvant, qui produit une fibre plus résistante et plus cristalline. Tous deux absorbent davantage d'humidité que le coton.",
+  "expect": "Attendez-vous à trouver le modal dans les sous-vêtements, les t-shirts et le jersey, où la douceur compte, et le lyocell dans les chemises tissées, les robes et les mélanges denim, où la solidité compte. L'un comme l'autre peuvent boulocher s'ils passent au sèche-linge à chaud.",
+  "check": [
+   "Maille (souvent du modal) ou tissé (souvent du lyocell)",
+   "Le mélange avec du coton ou de l'élasthanne",
+   "La fréquence de lavage",
+   "Le symbole du sèche-linge sur l'étiquette"
+  ],
+  "line": [
+   [
+    "Plus doux",
+    "le modal"
+   ],
+   [
+    "Plus résistant mouillé",
+    "le lyocell"
+   ],
+   [
+    "Jersey et sous-vêtements",
+    "le modal"
+   ],
+   [
+    "Chemises et robes",
+    "le lyocell"
+   ]
+  ]
+ },
+ {
+  "slug": "stain-removal-chart",
+  "answer": "<b>Adaptez le premier geste au type de tache : dégraisser pour le gras, eau froide/enzymes pour les protéines, tamponner/rincer/oxyder pour les pigments, solvant pour les colorants.</b> Ne séchez jamais tant que la tache n'a pas disparu.",
+  "decision": "Pièces délicates ou à nettoyer à sec uniquement : d'abord le professionnel.",
+  "mistakes": "Une seule méthode pour toutes les taches ; les mélanges à base d'eau de Javel.",
+  "why": "Les détachants agissent selon l'un de quatre mécanismes : les tensioactifs décollent le gras, les enzymes digèrent les protéines et l'amidon, les oxydants cassent les molécules colorées, et les solvants dissolvent les colorants et les cires. Faire correspondre le mécanisme à la tache, voilà toute la méthode ; le mauvais choix fixe souvent la tache.",
+  "expect": "Attendez-vous à ce que les taches mixtes, comme le chocolat, la sauce tomate ou le maquillage, demandent deux étapes : retirez d'abord la partie grasse, puis traitez la couleur. Pour une tache inconnue, le plus sûr est de la traiter à froid avec de la lessive avant de passer à plus fort.",
+  "check": [
+   "Du liquide vaisselle, pour le gras",
+   "Une lessive aux enzymes, pour les protéines",
+   "Un agent blanchissant à l'oxygène, pour la couleur",
+   "De l'alcool ménager, pour l'encre et les colorants"
+  ],
+  "line": [
+   [
+    "Gras",
+    "absorber, dégraisser"
+   ],
+   [
+    "Protéines",
+    "froid, enzymes"
+   ],
+   [
+    "Pigments",
+    "rincer, oxyder"
+   ],
+   [
+    "Colorants et encre",
+    "transfert au solvant"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-tea-stain",
+  "answer": "<b>Rincez à l'eau froide, prétraitez, puis trempez à l'oxygène actif si les couleurs résistent.</b> La chaleur fixe le pigment tannique.",
+  "decision": "Du lait dans le thé ? Gardez tout à froid et utilisez de la lessive avant tout trempage. Soie ou laine : tamponnez avec du vinaigre blanc dilué et confiez les pièces de valeur à un pressing.",
+  "mistakes": "Verser de l'eau bouillante sur du thé au lait ; utiliser du savon en pain, qui peut fixer le tanin ; passer une auréole pâle au sèche-linge.",
+  "why": "Le thé est riche en tanins, la même famille de composés qui sert à tanner le cuir et à teindre les étoffes : il se comporte donc comme une teinture faible. Le thé noir tache plus que le vert, et le thé au lait ajoute des protéines que l'eau chaude fixera.",
+  "expect": "Attendez-vous à ce qu'une tache fraîche disparaisse complètement avec un rinçage à froid et un lavage normal. L'auréole brune d'une tache ancienne est du tanin oxydé ; il lui faut quelques heures de trempage à l'oxygène actif, pas un frottement plus énergique.",
+  "check": [
+   "De l'eau froide courante",
+   "De la lessive liquide",
+   "Un agent blanchissant à l'oxygène actif pour les auréoles incrustées",
+   "Du vinaigre blanc pour les tissus délicats"
+  ],
+  "line": [
+   [
+    "Rincez",
+    "à froid, par l'envers"
+   ],
+   [
+    "Lessive",
+    "faites pénétrer, 10 min"
+   ],
+   [
+    "Auréole ancienne",
+    "trempage à l'oxygène actif"
+   ],
+   [
+    "Vérifiez",
+    "avant le sèche-linge"
+   ]
+  ],
+  "steps": [
+   "Épongez l'excédent",
+   "Rincez à l'eau froide",
+   "Faites pénétrer de la lessive liquide",
+   "Trempez les taches anciennes dans un bain à l'oxygène actif"
+  ],
+  "faqs": [
+   [
+    "Le thé tache-t-il définitivement ?",
+    "Rarement sur un tissu lavable. Même les vieilles auréoles de tanin partent en général après un long trempage à l'oxygène actif."
+   ],
+   [
+    "Le thé vert part-il plus facilement que le thé noir ?",
+    "Oui. Il contient moins de tanin oxydé foncé : un rinçage à froid et un lavage suffisent normalement."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-tomato-stain",
+  "answer": "<b>Grattez, rincez à l'eau froide par l'envers, appliquez de la lessive de l'extérieur vers l'intérieur.</b> Du pigment et du gras.",
+  "decision": "Les synthétiques retiennent davantage le lycopène que le coton : prévoyez de recommencer. Pièces à nettoyer à sec uniquement : tamponnez, puis déposez-les au pressing en précisant la nature de la tache.",
+  "mistakes": "Faire pénétrer la sauce dans le tissage en frottant ; utiliser de l'eau chaude avant d'avoir éliminé le gras ; abandonner avant d'avoir essayé le soleil.",
+  "why": "La sauce tomate tache à cause du lycopène, un pigment rouge soluble dans l'huile plutôt que dans l'eau, véhiculé par l'huile de cuisson de la sauce. Voilà pourquoi une tache de tomate lavée laisse souvent une ombre orangée : l'huile est partie, une partie du lycopène est restée.",
+  "expect": "Attendez-vous à voir l'ombre orangée s'estomper en plein soleil, car le lycopène se dégrade sous les UV. Quelques heures sur un rebord de fenêtre ou une corde à linge viennent souvent à bout d'une tache que le lavage n'a pas éliminée.",
+  "check": [
+   "Une cuillère ou un couteau à bout rond",
+   "Du liquide vaisselle",
+   "De l'eau froide courante",
+   "Un endroit ensoleillé pour le séchage"
+  ],
+  "line": [
+   [
+    "Grattez",
+    "soulevez, sans étaler"
+   ],
+   [
+    "Rincez",
+    "à froid, par l'envers"
+   ],
+   [
+    "Dégraissez",
+    "liquide vaisselle"
+   ],
+   [
+    "Estompez",
+    "séchage au soleil"
+   ]
+  ],
+  "steps": [
+   "Retirez les résidus à la cuillère",
+   "Rincez à froid par l'envers",
+   "Appliquez le liquide vaisselle du bord vers le centre",
+   "Séchez au soleil pour estomper l'orangé"
+  ],
+  "faqs": [
+   [
+    "Pourquoi la tache est-elle encore orange après le lavage ?",
+    "Il reste du lycopène, un pigment soluble dans l'huile. Du liquide vaisselle et un séchage en plein soleil en viennent généralement à bout."
+   ],
+   [
+    "Le ketchup part-il de la même façon ?",
+    "Oui. Il contient moins d'huile qu'une sauce cuisinée : un rinçage à froid et de la lessive suffisent souvent du premier coup."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-curry-stain",
+  "answer": "<b>Dégraissez d'abord, puis utilisez l'oxygène actif ou le soleil sur les tissus aux couleurs résistantes.</b> Le colorant du curcuma est tenace.",
+  "decision": "Le blanc et les cotons grand teint supportent un trempage à l'oxygène actif ; sur la soie, la laine ou toute pièce à nettoyer à sec uniquement, tamponnez et allez chez un professionnel le jour même.",
+  "mistakes": "Paniquer quand la lessive fait virer la tache au rouge ; utiliser de l'eau de Javel chlorée ; passer au sèche-linge avant que le jaune ait disparu.",
+  "why": "Le jaune du curry vient de la curcumine du curcuma, un colorant naturel puissant, soluble dans l'huile et l'alcool mais à peine dans l'eau. Il change aussi de couleur selon le pH : une lessive alcaline fait virer la tache au brun-rouge, ce qui est impressionnant, mais c'est bien la même tache.",
+  "expect": "Attendez-vous à ce que la tache rougisse au contact de la lessive, puis redevienne jaune au rinçage. Le soleil est la finition la plus efficace, car la curcumine pâlit vite sous les UV.",
+  "check": [
+   "Du liquide vaisselle pour le gras",
+   "De l'alcool ménager ou de la glycérine pour le colorant",
+   "Un agent blanchissant à l'oxygène actif pour le blanc",
+   "Le plein soleil"
+  ],
+  "line": [
+   [
+    "Grattez",
+    "sans frotter"
+   ],
+   [
+    "Dégraissez",
+    "liquide vaisselle"
+   ],
+   [
+    "Colorant",
+    "tamponner à l'alcool ou tremper à l'oxygène actif"
+   ],
+   [
+    "Estompez",
+    "au soleil"
+   ]
+  ],
+  "steps": [
+   "Retirez les résidus sans les étaler",
+   "Dégraissez au liquide vaisselle",
+   "Tamponnez le jaune à l'alcool",
+   "Séchez au soleil et recommencez si nécessaire"
+  ],
+  "faqs": [
+   [
+    "Pourquoi la tache de curry est-elle devenue rouge ?",
+    "La curcumine est un indicateur de pH et rougit dans une lessive alcaline. Elle redevient jaune au rinçage."
+   ],
+   [
+    "Le soleil élimine-t-il vraiment le curcuma ?",
+    "Oui. La curcumine ne résiste pas à la lumière : une journée en plein soleil estompe l'essentiel de la couleur restante."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-berry-stain",
+  "answer": "<b>Rincez à l'eau froide, prétraitez, puis trempez à l'oxygène actif si c'est sans risque.</b> Un pigment de type anthocyane.",
+  "decision": "Couleurs : testez d'abord le vinaigre sur une couture. Soie et laine : eau froide et tamponnement uniquement, puis pressing.",
+  "mistakes": "Le savon en pain, qui peut faire virer la tache au bleu et la fixer ; l'eau chaude ; le repassage sur une trace pâle.",
+  "why": "Les fruits rouges doivent leur couleur aux anthocyanes, des pigments solubles dans l'eau qui passent du rouge au bleu-violet quand le milieu devient alcalin. Le savon et les lessives alcalines peuvent donc bleuir une tache rouge de fruits et l'aider à s'accrocher ; un acide doux la maintient soluble.",
+  "expect": "Attendez-vous à ce que le jus frais parte d'un coton solide sous l'eau froide. Une trace gris-bleu après le lavage signifie qu'il reste du pigment ; du jus de citron ou du vinaigre blanc, suivi d'un trempage à l'oxygène actif, l'élimine.",
+  "check": [
+   "De l'eau froide courante",
+   "Du vinaigre blanc ou du jus de citron",
+   "Un agent blanchissant à l'oxygène actif pour la dernière trace",
+   "Pas de savon en pain"
+  ],
+  "line": [
+   [
+    "Rincez",
+    "à froid, par l'envers"
+   ],
+   [
+    "Acide",
+    "vinaigre ou citron, 5 min"
+   ],
+   [
+    "Trempez",
+    "oxygène actif"
+   ],
+   [
+    "Vérifiez",
+    "trace bleue : recommencez"
+   ]
+  ],
+  "steps": [
+   "Retirez la pulpe de fruit",
+   "Rincez à froid par l'envers",
+   "Appliquez brièvement un acide doux",
+   "Trempez ce qui reste à l'oxygène actif"
+  ],
+  "faqs": [
+   [
+    "Pourquoi la tache de fruits rouges est-elle devenue bleue ?",
+    "Les anthocyanes bleuissent en milieu alcalin, par exemple au contact du savon. Un rinçage acide inverse le phénomène."
+   ],
+   [
+    "Myrtille et framboise demandent-elles un traitement différent ?",
+    "Non. Ce sont deux taches d'anthocyanes ; les fruits plus foncés demandent simplement un trempage plus long."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-rust-stain",
+  "answer": "<b>Utilisez un détachant antirouille ou un traitement à l'acide oxalique selon l'étiquette ; jamais d'eau de Javel chlorée.</b> La Javel peut fixer la rouille.",
+  "decision": "Blanc lavable et tissus grand teint : traitez à la maison. Soie, laine, acétate et toute pièce à nettoyer à sec uniquement : laissez faire un professionnel, car l'acide peut les abîmer.",
+  "mistakes": "L'eau de Javel chlorée, qui fonce la rouille et la rend indélébile ; laisser l'acide sécher dans le tissu ; négliger l'objet rouillé à l'origine de la tache.",
+  "why": "La rouille est de l'oxyde de fer, un dépôt minéral et non une tache organique : lessives, enzymes et oxygène actif n'ont donc rien sur quoi agir. Il faut la dissoudre avec un acide, oxalique ou citrique, qui transforme le fer en un sel soluble que le rinçage emporte.",
+  "expect": "Attendez-vous à voir l'orange pâlir dans les minutes qui suivent l'application d'un traitement acide. Rincez ensuite abondamment : l'acide resté dans le tissu fragilise le coton et le lin avec le temps.",
+  "check": [
+   "Un antirouille du commerce, ou du jus de citron et du sel",
+   "Des gants pour les produits à l'acide oxalique",
+   "Beaucoup d'eau de rinçage",
+   "La source : un cintre, une fermeture éclair ou un tambour de machine rouillés"
+  ],
+  "line": [
+   [
+    "Acide",
+    "citron ou antirouille"
+   ],
+   [
+    "Patientez",
+    "jusqu'à ce que l'orange pâlisse"
+   ],
+   [
+    "Rincez",
+    "abondamment"
+   ],
+   [
+    "Jamais",
+    "d'eau de Javel chlorée"
+   ]
+  ],
+  "steps": [
+   "Trouvez et retirez la source de rouille",
+   "Appliquez le traitement acide",
+   "Rincez jusqu'à éliminer tout le produit",
+   "Lavez selon l'étiquette"
+  ],
+  "faqs": [
+   [
+    "Pourquoi l'eau de Javel aggrave-t-elle les taches de rouille ?",
+    "Le chlore oxyde davantage le fer et fixe dans la fibre une marque brune plus foncée."
+   ],
+   [
+    "Le jus de citron agit-il sur la rouille ?",
+    "Oui, sur les marques légères. L'acide citrique dissout l'oxyde de fer ; le sel et le soleil accélèrent l'action."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-paint-stain",
+  "answer": "<b>Peinture à l'eau : rincez tant qu'elle est encore humide. Peinture à l'huile : appliquez un solvant avant qu'elle sèche.</b> Une peinture sèche peut être indélébile.",
+  "decision": "N'utilisez jamais de solvant sur l'acétate ou le triacétate, et testez-le sur une couture pour les autres tissus. De la peinture sèche sur un vêtement auquel vous tenez, c'est un travail pour le pressing.",
+  "mistakes": "La laisser sécher pour s'en occuper plus tard ; l'essuyer et l'étaler ; mettre au sèche-linge des vêtements traités au solvant.",
+  "why": "La peinture est un pigment retenu dans un liant conçu pour former un film permanent en séchant. Les liants des peintures à l'eau (latex, acrylique) ne restent solubles dans l'eau que tant qu'ils sont humides ; les peintures à l'huile et les laques demandent du white-spirit ou de l'essence de térébenthine. Une fois le film durci, l'enlever revient à le ramollir et à le gratter.",
+  "expect": "Attendez-vous à ce qu'une peinture à l'eau encore humide parte entièrement au rinçage, et à ce qu'une peinture sèche laisse au moins une ombre rigide. Consultez le pot : ses consignes de nettoyage indiquent le bon solvant pour cette peinture.",
+  "check": [
+   "Le pot de peinture, pour ses consignes de nettoyage",
+   "De l'eau tiède et du liquide vaisselle pour la peinture à l'eau",
+   "Du white-spirit pour la peinture à l'huile",
+   "Un couteau à bout rond et une vieille brosse à dents"
+  ],
+  "line": [
+   [
+    "Identifiez",
+    "peinture à l'eau ou à l'huile"
+   ],
+   [
+    "À l'eau, humide",
+    "rincez et savonnez"
+   ],
+   [
+    "À l'huile",
+    "white-spirit, par l'envers"
+   ],
+   [
+    "Sèche",
+    "ramollir, gratter, recommencer"
+   ]
+  ],
+  "steps": [
+   "Lisez le pot pour identifier la peinture",
+   "Grattez, n'essuyez pas",
+   "Choisissez l'eau ou le solvant selon la peinture",
+   "Ne lavez qu'une fois la couleur partie"
+  ],
+  "faqs": [
+   [
+    "Peut-on enlever de la peinture sèche sur un vêtement ?",
+    "Parfois. Une peinture à l'eau sèche peut se ramollir avec de l'alcool ménager et un grattage ; une peinture à l'huile durcie est en général indélébile."
+   ],
+   [
+    "La peinture acrylique de loisirs créatifs est-elle identique à la peinture murale à l'eau ?",
+    "Elle se comporte de la même façon : soluble dans l'eau tant qu'elle est humide, film plastique une fois sèche."
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-hem-a-dress",
+  "answer": "<b>Ourlet de robe simple : $25-60 US / £15-35 UK ; doublée ou à plusieurs couches : plus cher.</b>",
+  "decision": "Ce sont les couches et les perles qui font le plus varier le prix.",
+  "mistakes": "Épingler sans les chaussures.",
+  "why": "Un ourlet de robe se facture selon sa circonférence et son nombre de couches. Une robe droite compte environ un mètre et demi d'ourlet ; une jupe cercle complète en compte plusieurs fois plus, et une robe doublée ou à étages de tulle le répète pour chaque couche. Les ourlets perlés sont décousus et recousus à la main.",
+  "expect": "Attendez-vous à ce que le retoucheur marque l'ourlet pendant que vous vous tenez debout, avec vos chaussures, en tournant lentement. Les jupes en biais et les jupes cercle sont souvent suspendues une journée avant la coupe, car elles se détendent de façon inégale.",
+  "check": [
+   "Les chaussures de l'événement",
+   "Le nombre de couches, comptées à l'ourlet",
+   "Le type d'ourlet : simple, roulotté, à crin ou perlé",
+   "Le temps de laisser pendre une jupe en biais"
+  ],
+  "line": [
+   [
+    "Ourlet simple",
+    "$25–60 / £15–35"
+   ],
+   [
+    "Doublée ou superposée",
+    "$40–90 / £30–60"
+   ],
+   [
+    "Habillée ou perlée",
+    "$60–150 / £40–90"
+   ],
+   [
+    "Facteur clé",
+    "couches et ampleur"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-shorten-sleeves",
+  "answer": "<b>Environ $20-50 US / £15-35 UK</b>, davantage avec des poignets, une doublure ou des boutons.",
+  "decision": "Remonter un poignet coûte plus cher qu'un simple ourlet.",
+  "mistakes": "Ne mesurer qu'une seule manche pour le raccourcissement.",
+  "why": "Une manche simple se raccourcit à l'ourlet, comme une jambe de pantalon. Un poignet de chemise doit être démonté puis remonté avec sa patte de manche, et une manche de veste à boutonnières fonctionnelles ne peut pas du tout être raccourcie par le poignet : on la reprend à l'épaule, un travail bien plus important.",
+  "expect": "Attendez-vous à ce que le retoucheur vérifie les deux bras, qui diffèrent souvent jusqu'à un centimètre. Pour une veste, on vise habituellement environ un centimètre de poignet de chemise apparent.",
+  "check": [
+   "La chemise que vous porterez sous la veste",
+   "Le type de poignet : ourlet simple, poignet boutonné ou fente à boutons",
+   "Boutonnières fonctionnelles ou décoratives",
+   "La doublure"
+  ],
+  "line": [
+   [
+    "Manche simple",
+    "$20–40 / £15–30"
+   ],
+   [
+    "Poignets et boutons",
+    "$35–65 / £25–45"
+   ],
+   [
+    "Veste doublée",
+    "$40–80 / £30–55"
+   ],
+   [
+    "Boutonnières fonctionnelles",
+    "reprise à l'épaule"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-jeans-original-hem",
+  "answer": "<b>Ourlet original sur jean : $25-45 US / £15-30 UK</b> pour conserver l'aspect de l'ourlet d'usine.",
+  "decision": "Il vaut la dépense pour préserver l'allure d'un denim haut de gamme ou brut.",
+  "mistakes": "Couper avant d'avoir décidé.",
+  "why": "Pour un ourlet original, le retoucheur coupe l'ourlet d'usine, raccourcit la jambe et recoud l'ancien ourlet juste au-dessus de sa piqûre, en cachant le raccord dans le pli. Vous conservez la couleur du fil d'usine et le délavage usé en torsade qu'un ourlet neuf met des mois à acquérir.",
+  "expect": "Attendez-vous à un léger bourrelet à l'intérieur, à l'endroit où l'ourlet est raccordé. Sur une jambe très fuselée, l'ourlet retiré peut être plus étroit que la nouvelle ouverture de jambe, ce qui limite la longueur que l'on peut reprendre.",
+  "check": [
+   "Les chaussures que vous portez avec ce jean",
+   "La longueur épinglée sur les deux jambes",
+   "Le caractère plus ou moins marqué du délavage de l'ourlet actuel",
+   "Le fuselage de la jambe à la nouvelle longueur"
+  ],
+  "line": [
+   [
+    "Ourlet standard",
+    "$15–35 / £12–25"
+   ],
+   [
+    "Ourlet original",
+    "$25–45 / £15–30"
+   ],
+   [
+    "Conserve",
+    "piqûre et délavage d'usine"
+   ],
+   [
+    "Laisse",
+    "un petit bourrelet intérieur"
+   ]
+  ]
+ },
+ {
+  "slug": "bridesmaid-dress-alterations-cost",
+  "answer": "<b>Prévoyez $50-150 US / £35-100 UK</b> selon l'ourlet, les côtés, les bretelles et les couches.",
+  "decision": "Réservez 6-8 semaines avant l'événement.",
+  "mistakes": "S'y prendre à la dernière minute.",
+  "why": "Les robes de demoiselle d'honneur se commandent d'après un guide des tailles, en général selon la mensuration la plus forte : la plupart demandent donc au moins un ourlet, et souvent une reprise du corsage. Une jupe en chiffon doublée, ce sont deux ou trois ourlets, ce qui explique que même un simple changement de longueur atteigne le milieu de la fourchette.",
+  "expect": "Comptez un premier essayage environ six à huit semaines avant le mariage, et un dernier une à deux semaines avant. Demandez si le défroissage à la vapeur ou le repassage est compris dans le prix.",
+  "check": [
+   "Les chaussures et le soutien-gorge exacts",
+   "La robe en main avant de réserver",
+   "La date du mariage et les éventuelles dates de voyage",
+   "Qui paie : mettez-vous d'accord tôt avec la mariée"
+  ],
+  "line": [
+   [
+    "Ourlet",
+    "$30–70 / £20–45"
+   ],
+   [
+    "Reprise",
+    "$40–90 / £25–60"
+   ],
+   [
+    "Bretelles",
+    "$20–50 / £15–35"
+   ],
+   [
+    "Réservez",
+    "6–8 semaines avant"
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-chiffon",
+  "answer": "<b>Le chiffon est un tissu à armure toile, transparent et léger</b>, au tombé souple, en soie ou en polyester.",
+  "decision": "Le chiffon de polyester convient aux pièces que vous laverez souvent ; le chiffon de soie a un tombé plus souple, mais demande en général un nettoyage à sec.",
+  "mistakes": "Repasser à chaud directement sur l'endroit ; le laver sans protection avec des fermetures éclair et des agrafes ; couper un ourlet sans arrêter le bord.",
+  "why": "Le chiffon est tissé à partir de fils très tordus, dans une armure toile lâche et équilibrée. La torsion donne un toucher légèrement granuleux, et l'espacement des fils le rend transparent. En soie, il est mat et doux ; en polyester, plus résistant et plus nerveux.",
+  "expect": "Attendez-vous à ce que le chiffon s'effiloche aux bords coupés et s'accroche aux bijoux. Les vêtements sont en général doublés ou superposés, et les ourlets sont d'étroits ourlets roulottés, plus chers à retoucher qu'un ourlet simple.",
+  "check": [
+   "La fibre : soie, polyester ou viscose",
+   "Une doublure ou une superposition pour l'opacité",
+   "La finition des coutures et de l'ourlet : roulottée ou anglaise",
+   "Les bijoux et la bouclerie de sac qui pourraient l'accrocher"
+  ],
+  "line": [
+   [
+    "Armure",
+    "toile aérée"
+   ],
+   [
+    "Fil",
+    "très tordu"
+   ],
+   [
+    "Aspect",
+    "transparent, mat"
+   ],
+   [
+    "Risque",
+    "accrocs et effilochage"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  },
+  "steps": [
+   "Lisez la fibre : soie ou polyester",
+   "Tenez-le à la lumière pour juger de la transparence",
+   "Vérifiez que l'ourlet est roulotté, et non plié",
+   "Lavez en filet, ou confiez la soie au pressing"
+  ],
+  "faqs": [
+   [
+    "Le chiffon est-il une fibre ?",
+    "Non. C'est une armure toile transparente faite de fils tordus ; la fibre est en général de la soie ou du polyester."
+   ],
+   [
+    "Peut-on repasser le chiffon ?",
+    "Au réglage le plus bas, sur l'envers, à travers une pattemouille. La vapeur tenue à quelques centimètres est plus sûre."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-crepe",
+  "answer": "<b>Le crêpe a une surface froissée et mate</b> due à des fils torsadés ; il a un beau tombé et résiste aux plis.",
+  "decision": "Le crêpe de viscose et le crêpe de laine vont au pressing, sauf si l'étiquette autorise clairement le lavage ; le crêpe de polyester supporte un lavage en machine à basse température.",
+  "mistakes": "Laver un crêpe de viscose à l'eau et perdre une taille ; repasser en appuyant fort et écraser la texture.",
+  "why": "Le crêpe doit sa surface grenue à des fils si fortement tordus qu'ils vrillent à l'apprêt de l'étoffe, ou à une armure ou un traitement qui imite cet effet. Cette surface irrégulière diffuse la lumière, masque les plis et donne un tombé nerveux.",
+  "expect": "Attendez-vous à ce qu'un crêpe en fils à forte torsion rétrécisse nettement s'il est lavé alors que l'étiquette indique un nettoyage à sec : l'eau laisse la torsion se relâcher. Le crêpe de polyester est stable et se lave en général en machine.",
+  "check": [
+   "La fibre : laine, soie, viscose ou polyester",
+   "La mention « nettoyage à sec uniquement »",
+   "Le poids : du crêpe de Chine (léger) au crêpe de laine (tailleur)",
+   "Si la texture est tissée ou gaufrée"
+  ],
+  "line": [
+   [
+    "Surface",
+    "grenue, mate"
+   ],
+   [
+    "Origine",
+    "fils à forte torsion"
+   ],
+   [
+    "Tombé",
+    "fluide, nerveux"
+   ],
+   [
+    "Attention",
+    "rétrécit s'il est mouillé"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  },
+  "steps": [
+   "Identifiez la fibre sur l'étiquette",
+   "Cherchez un symbole de nettoyage à sec uniquement",
+   "Défroissez à la vapeur plutôt que de repasser à plat",
+   "Suspendez-le pour laisser les plis se détendre"
+  ],
+  "faqs": [
+   [
+    "Le crêpe est-il une fibre ?",
+    "Non. C'est une texture obtenue par des fils tordus ou une armure spéciale, en soie, laine, viscose ou polyester."
+   ],
+   [
+    "Le crêpe se froisse-t-il ?",
+    "Bien moins que les armures toile. La surface grenue dissimule les plis, et la plupart disparaissent à la vapeur."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-poplin",
+  "answer": "<b>La popeline est une armure toile nette à fines côtes</b>, classique pour les chemises.",
+  "decision": "La popeline pur coton donne le fini le plus net ; un peu de polyester ou d'élasthanne réduit le temps de repassage, au prix d'une respirabilité moindre.",
+  "mistakes": "Passer au sèche-linge jusqu'à séchage complet et cuire les plis ; confondre la popeline avec l'oxford, plus épais.",
+  "why": "La popeline est une armure toile où de nombreux fils de chaîne fins croisent des fils de trame moins nombreux et légèrement plus épais. Ce déséquilibre crée une discrète côte horizontale et une surface lisse, dense et nette, qui prend bien le pli au repassage.",
+  "expect": "Attendez-vous à ce que la popeline de coton se froisse au porté et se repasse facilement. Plus légère et plus fraîche que l'oxford, plus lisse que le sergé, elle est le choix par défaut pour les chemises habillées et les robes-chemises.",
+  "check": [
+   "La fibre : coton, ou coton avec polyester ou élasthanne",
+   "Le nombre de fils ou la mention « double retors » sur les chemises",
+   "L'opacité en blanc",
+   "Le réglage du fer sur l'étiquette"
+  ],
+  "line": [
+   [
+    "Armure",
+    "toile, fine côte"
+   ],
+   [
+    "Toucher",
+    "net et lisse"
+   ],
+   [
+    "Usage classique",
+    "chemises"
+   ],
+   [
+    "Entretien",
+    "se lave et se repasse facilement"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  },
+  "steps": [
+   "Vérifiez qu'il s'agit de coton ou d'un mélange de coton",
+   "Lavez à 30–40°C",
+   "Suspendez-la dès la sortie de la machine",
+   "Repassez-la encore légèrement humide"
+  ],
+  "faqs": [
+   [
+    "La popeline est-elle une fibre ?",
+    "Non. C'est une armure toile à fine côte, le plus souvent en coton."
+   ],
+   [
+    "La popeline convient-elle à l'été ?",
+    "Oui. En coton, elle est légère et respirante, même si les plis se voient."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-twill",
+  "answer": "<b>L'armure sergé crée des côtes diagonales</b> — le denim est un sergé — pour un tissu résistant et au beau tombé.",
+  "decision": "Pour un pantalon résistant, choisissez un sergé de coton de poids moyen à lourd ; pour le tailleur, la gabardine de laine tombe mieux.",
+  "mistakes": "Laver un sergé indigo avec des couleurs claires ; repasser l'endroit jusqu'à le faire briller.",
+  "why": "Dans une armure sergé, chaque fil de trame passe au-dessus d'un fil de chaîne puis sous deux ou plus, et le motif se décale d'un cran à chaque rang. Ces décalages forment la côte diagonale, et les flottés plus longs permettent de tasser davantage de fil, ce qui rend l'étoffe dense, solide et souple.",
+  "expect": "Attendez-vous à ce que le sergé masque mieux les salissures et les plis que les armures toile, et à ce qu'il ait un endroit et un envers bien distincts. Denim, chino, gabardine et chevron sont tous des sergés.",
+  "check": [
+   "La fibre : coton, laine ou mélange",
+   "Le poids adapté au vêtement : chino ou denim",
+   "Le sens de la diagonale sur l'endroit",
+   "La mention de rétrécissement sur les sergés de coton"
+  ],
+  "line": [
+   [
+    "Signe distinctif",
+    "côte diagonale"
+   ],
+   [
+    "Solidité",
+    "élevée"
+   ],
+   [
+    "Famille",
+    "denim, chino, gabardine"
+   ],
+   [
+    "Tombé",
+    "souple pour son poids"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  },
+  "steps": [
+   "Repérez la ligne diagonale sur l'endroit",
+   "Lisez la composition",
+   "Lavez les sergés foncés à l'envers",
+   "Repassez en suivant la diagonale"
+  ],
+  "faqs": [
+   [
+    "Le sergé est-il une fibre ?",
+    "Non. C'est une armure reconnaissable à sa côte diagonale, réalisée en coton, laine, soie ou synthétique."
+   ],
+   [
+    "Le denim est-il un sergé ?",
+    "Oui. Le denim est un sergé de coton à chaîne teinte et à trame écrue."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-ponte",
+  "answer": "<b>Le ponte est un double jersey stable</b>, lisse, extensible et structuré, pour robes et pantalons.",
+  "decision": "Pour les pantalons et les blazers, prenez un ponte plus lourd ; un ponte plus léger convient aux robes, mais laisse davantage deviner ce qu'il y a dessous.",
+  "mistakes": "Sécher au sèche-linge à chaud et dégrader l'élasthanne ; suspendre mouillée une robe en ponte lourd, qui s'allonge alors.",
+  "why": "Le ponte (ponte di Roma) est une maille double : deux épaisseurs de jersey tricotées ensemble sur deux fontures. Le résultat est plus épais et plus ferme qu'un jersey simple, identique sur ses deux faces, ne roulotte pas aux bords coupés et reprend sa forme après étirement.",
+  "expect": "Attendez-vous à ce que le ponte se comporte comme un tissé confortable : il garde le pli d'un pantalon et effleure la silhouette au lieu de la mouler. La qualité varie selon la fibre et le poids ; un ponte plus lourd, avec un peu d'élasthanne, garde sa forme le plus longtemps.",
+  "check": [
+   "Le mélange de fibres : viscose, polyester, polyamide, élasthanne",
+   "Le poids, car un ponte plus lourd tient mieux sa forme",
+   "La reprise : étirez-le et regardez-le revenir",
+   "Le symbole de lavage à basse température"
+  ],
+  "line": [
+   [
+    "Construction",
+    "maille double"
+   ],
+   [
+    "Extensibilité",
+    "modérée, bonne reprise"
+   ],
+   [
+    "Aspect",
+    "lisse, identique des deux côtés"
+   ],
+   [
+    "Usage",
+    "pantalons, robes, blazers"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  },
+  "steps": [
+   "Vérifiez le pourcentage d'élasthanne",
+   "Étirez puis relâchez pour tester la reprise",
+   "Lavez à basse température, à l'envers",
+   "Séchez à plat ou sur cintre, sans la chaleur du sèche-linge"
+  ],
+  "faqs": [
+   [
+    "Le ponte est-il une fibre ?",
+    "Non. C'est une structure de maille double, en général dans des mélanges de viscose, de polyester et d'élasthanne."
+   ],
+   [
+    "Le ponte se détend-il ?",
+    "Un bon ponte reprend bien sa forme. C'est la chaleur qui abîme l'élasthanne : lavez à basse température et évitez le sèche-linge."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-boucle",
+  "answer": "<b>Le bouclé est un tissu texturé à fils bouclés</b>, souvent en mélanges de laine pour les vestes.",
+  "decision": "Une veste doublée en bouclé de laine mélangée a sa place au pressing ; une maille bouclée non doublée se lave souvent à la main, à froid, et sèche à plat.",
+  "mistakes": "Couper une boucle tirée ; suspendre une maille bouclée, qui se déforme alors ; le porter sous des bandoulières de sac rugueuses.",
+  "why": "Le fil bouclé s'obtient en retordant un brin lâche, alimenté en excès, autour d'une âme tendue, de sorte qu'il forme des boucles sur toute sa longueur ; le terme, français, signifie « formé de boucles ». Tissées ou tricotées, ces boucles donnent une surface granuleuse et texturée qui emprisonne l'air.",
+  "expect": "Attendez-vous à ce que les boucles s'accrochent aux bagues, aux fermoirs de sac et aux fermetures auto-agrippantes. Une boucle tirée se repousse en général sur l'envers à l'aide d'une aiguille à bout rond, plutôt que d'être coupée.",
+  "check": [
+   "La fibre : mélanges de laine, de mohair, de coton ou d'acrylique",
+   "La doublure, présente sur la plupart des vestes en bouclé",
+   "Les boucles lâches aux poignets et aux poches",
+   "La mention « nettoyage à sec uniquement »"
+  ],
+  "line": [
+   [
+    "Fil",
+    "bouclé"
+   ],
+   [
+    "Surface",
+    "granuleuse, texturée"
+   ],
+   [
+    "Chaleur",
+    "élevée"
+   ],
+   [
+    "Risque",
+    "boucles accrochées"
+   ]
+  ],
+  "diagram": {
+   "title": "Profil du tissu",
+   "items": [
+    [
+     "Tombé",
+     "sa façon de tomber"
+    ],
+    [
+     "Texture",
+     "toucher en surface"
+    ],
+    [
+     "Entretien",
+     "l'étiquette d'abord"
+    ],
+    [
+     "Usage",
+     "adapté au vêtement"
+    ]
+   ]
+  },
+  "steps": [
+   "Lisez le mélange de fibres sur l'étiquette",
+   "Vérifiez l'absence de fils tirés aux poignets et aux bords de poche",
+   "Brossez légèrement, sans jamais frotter",
+   "Confiez les vestes structurées au pressing"
+  ],
+  "faqs": [
+   [
+    "Le bouclé est-il une fibre ?",
+    "Non. C'est un fil à boucles et le tissu qui en est fait, le plus souvent dans des mélanges de laine."
+   ],
+   [
+    "Comment réparer un accroc sur du bouclé ?",
+    "Repoussez la boucle tirée sur l'envers avec une aiguille à bout rond ; ne la coupez pas."
+   ]
+  ]
+ }
+]

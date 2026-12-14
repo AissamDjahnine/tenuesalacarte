@@ -686,6 +686,7 @@ def sources_section(p):
 def svg_diagram(p):
     slug=p['slug']
     def bars(title,items):
+        p['diagram']=dict(title=title,items=[list(i) for i in items])
     
         rows="".join(f'<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="width:130px;font-weight:700">{a}</div><div style="height:22px;border-radius:999px;background:linear-gradient(90deg,var(--rose),var(--accent));width:{w}%"></div><div style="color:var(--grey)">{b}</div></div>' for a,b,w in items)
         return f'<section><span class="mono" style="color:var(--accent)">Diagram</span><h2>{title}</h2><div class="diagram">{rows}</div></section>'
@@ -810,5 +811,7 @@ for slug,title,sub,body in TRUST:
 urls=["https://tenuesalacarte.com/"]+[f"https://tenuesalacarte.com/{s}/" for s in ["sizes","fabric-care","stains","alteration-costs","tools","about","editorial-standards","affiliate-disclosure","privacy","contact"]]+[f"https://tenuesalacarte.com/{p['slug']}/" for p in P]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://tenuesalacarte.com/sitemap.xml\n')
+# Full English guide data: the source for the FR/DE translations and for build_i18n.py, which mirrors this layout.
+(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over'])) for p in P],ensure_ascii=False,indent=1))
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))
 print(len(P),'guide pages + home + 5 hubs')

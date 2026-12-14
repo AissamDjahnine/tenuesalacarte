@@ -1,0 +1,2821 @@
+[
+ {
+  "slug": "womens-clothing-size-converter",
+  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, das entspricht etwa der Buchstabengröße S. Wenn du zwischen zwei Größen liegst, verlass dich auf deine Maße und nicht allein auf das Etikett.",
+  "decision": "Fallen deine Maße in zwei Zeilen, entscheide nach Kleidungsstück: Kleider nach Brust und Hüfte, Hosen nach Taille und Hüfte; dehnbare Strickware darf eine Nummer kleiner sein.",
+  "mistakes": "FR und EU gleichzusetzen; einer Buchstabengröße ohne Maße zu vertrauen; Schmeichelgrößen (Vanity Sizing) außer Acht zu lassen.",
+  "why": "Die fünf Systeme sind gegeneinander verschobene Skalen und beschreiben keine unterschiedlichen Körper: UK liegt 4 über US, EU 28 über UK, FR 2 über EU und IT 4 über EU. Diese Abstände gelten für die gesamte Tabelle, der Grundschnitt der einzelnen Marke jedoch nicht – deshalb gibt die Spalte mit dem Brustumfang den Ausschlag.",
+  "expect": "Rechne damit, dass die Zeile bei den meisten gängigen Modeketten stimmt und bei einem gelegentlich großzügig geschnittenen Label um eine Größe abweicht. Gibt eine Marke die Maße des Kleidungsstücks an, vergleiche diese lieber mit einem Teil, das du bereits besitzt, als mit dem Etikett.",
+  "check": [
+   "Brust, Taille und Hüfte in cm",
+   "Das auf dem Kleidungsstück angegebene System: EU oder FR?",
+   "Stoff: gewebt oder dehnbar",
+   "Die Größentabelle der Marke, sofern sie eine veröffentlicht"
+  ],
+  "line": [
+   [
+    "Bekannte Größe",
+    "deine Zeile finden"
+   ],
+   [
+    "Abstände",
+    "UK +4, EU +32 gegenüber US"
+   ],
+   [
+    "Spalte Brust",
+    "gibt den Ausschlag"
+   ],
+   [
+    "Stoff",
+    "bei Struktur größer, bei Stretch kleiner"
+   ]
+  ],
+  "diagram": {
+   "title": "In dieser Reihenfolge messen",
+   "items": [
+    [
+     "Brust",
+     "stärkste Stelle"
+    ],
+    [
+     "Taille",
+     "natürliche Taille"
+    ],
+    [
+     "Hüfte",
+     "stärkste Stelle"
+    ],
+    [
+     "Innenbeinlänge",
+     "Schritt bis Knöchel"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "eu-38-clothing-size-in-us",
+  "answer": "<b>EU 38 bei Kleidung = US 6, UK 10, FR 40, IT 42</b> – etwa die Buchstabengröße S. Gemeint ist die Konfektionsgröße für Kleider und Bekleidung, nicht die Schuhgröße.",
+  "decision": "Strukturiertes Kleid: eine Größe größer. Dehnbare Strickware: bei EU 38 bleiben.",
+  "mistakes": "EU 38 bei Kleidung mit EU 38 bei Schuhen zu verwechseln; anzunehmen, FR 38 stehe für dieselbe Körpergröße.",
+  "why": "Eine 38 auf einem deutschen oder niederländischen Etikett und eine 38 auf einem französischen Etikett sind unterschiedliche Kleidungsstücke: Die französische Größenskala liegt eine Stufe höher, eine französische 38 entspricht also eher einer EU 36. Das und die Schuhgröße mit derselben Zahl sind die Ursache der meisten Fehlbestellungen in dieser Größe.",
+  "expect": "Rechne damit, dass eine EU 38 bei einem Brustumfang von etwa 88–93 cm (34.5–36.5 in) passt. Liegt dein Brustumfang in diesem Bereich, deine Hüfte aber in der nächsten Zeile, kaufe bei Webstoffen nach dem größeren Maß.",
+  "check": [
+   "Land auf dem Etikett: DE/NL 38 oder FR 38",
+   "Brustumfang zwischen 34.5 und 36.5 in",
+   "Ein Angebot für Bekleidung, nicht für Schuhe",
+   "Stretchanteil auf dem Materialetikett"
+  ],
+  "line": [
+   [
+    "EU 38",
+    "US 6 · UK 10"
+   ],
+   [
+    "FR-Etikett",
+    "zeigt 40"
+   ],
+   [
+    "IT-Etikett",
+    "zeigt 42"
+   ],
+   [
+    "Buchstabe",
+    "etwa S"
+   ]
+  ],
+  "diagram": {
+   "title": "In dieser Reihenfolge messen",
+   "items": [
+    [
+     "Brust",
+     "stärkste Stelle"
+    ],
+    [
+     "Taille",
+     "natürliche Taille"
+    ],
+    [
+     "Hüfte",
+     "stärkste Stelle"
+    ],
+    [
+     "Innenbeinlänge",
+     "Schritt bis Knöchel"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "what-size-is-a-medium",
+  "answer": "<b>M ≈ US 8–10, UK 12–14, EU 40–42.</b> Buchstabengrößen sind Spannen – deshalb sitzen zwei Teile in M unterschiedlich.",
+  "decision": "Liegst du zwischen S und M, brauchst du bei figurbetonten Teilen meist M; bei Oversize-Schnitten nicht unbedingt.",
+  "mistakes": "Aus Gewohnheit in jedem Land M zu kaufen; zu übersehen, dass M zwei Zahlengrößen umfasst.",
+  "why": "Ein Buchstabe deckt zwei Zahlengrößen ab. Eine Marke kann ihr M also am Ende von US 8 oder am Ende von US 10 ansetzen, und beides ist korrekt. Hinzu kommt die Bequemlichkeitszugabe, also die Weite, die in einen Oversize- oder Slim-Schnitt eingeplant ist – so können sich zwei Teile in M am Brustumfang um mehrere Zentimeter unterscheiden.",
+  "expect": "Rechne damit, bei manchen Marken M und bei anderen S oder L zu tragen, ohne dass sich dein Körper verändert. Ein Brustumfang von 37–39 in liegt in der Mitte der Spanne; an beiden Rändern entscheidet der Schnitt des Kleidungsstücks.",
+  "check": [
+   "Brustumfang im Vergleich zum Bereich 37–39 in",
+   "Ob der Schnitt schmal, normal oder oversize ist",
+   "Die Zahlengröße, die die Marke ihrem M zuordnet",
+   "Das Land, für das die Marke ihre Größen auslegt"
+  ],
+  "line": [
+   [
+    "M",
+    "US 8–10"
+   ],
+   [
+    "UK",
+    "12–14"
+   ],
+   [
+    "EU",
+    "40–42"
+   ],
+   [
+    "Brust",
+    "37–39 in"
+   ]
+  ]
+ },
+ {
+  "slug": "jeans-size-28-waist",
+  "answer": "<b>W26 ≈ US 2 / UK 6 / EU 34; W28 ≈ US 6 / UK 10 / EU 38; W30 ≈ US 10 / UK 14 / EU 42.</b> Diese Angaben stehen für 26, 28 und 30 Zoll (66, 71 und 76 cm); die tatsächliche Passform hängt von Bundhöhe, Dehnbarkeit und Marke ab.",
+  "decision": "Bei festem High-Rise-Denim kann zwischen zwei Größen die größere nötig sein; Stretch-Denim gibt beim Tragen nach.",
+  "mistakes": "Die Bundweite auf dem Etikett mit dem eigenen Taillenumfang zu verwechseln; Bundhöhe und Dehnbarkeit des Stoffs außer Acht zu lassen.",
+  "why": "Die W-Zahl ist die nominelle Bundweite in Zoll. Damenjeans sitzen jedoch irgendwo zwischen Hüfte und natürlicher Taille, sodass derselbe Körper bei niedriger und hoher Bundhöhe ein anderes W braucht. Denim mit Elasthan weitet sich außerdem im Laufe eines Tages um ein bis zwei Zentimeter.",
+  "expect": "Rechne damit, dass W26, W28 und W30 nur ungefähr US 2, 6 und 10 entsprechen. Wenn du den Bund einer gut sitzenden Jeans flach ausgelegt misst und das Ergebnis verdoppelst, erhältst du einen besseren Wert als mit jeder Umrechnung.",
+  "check": [
+   "Bund deiner am besten sitzenden Jeans, flach gemessen und verdoppelt",
+   "Bundhöhe: niedrig, mittel oder hoch",
+   "Elasthananteil",
+   "Innenbeinlänge (die L-Zahl), separat geprüft"
+  ],
+  "line": [
+   [
+    "W26",
+    "66 cm · US 2"
+   ],
+   [
+    "W28",
+    "71 cm · US 6"
+   ],
+   [
+    "W30",
+    "76 cm · US 10"
+   ],
+   [
+    "Bundhöhe",
+    "bestimmt, wo der Bund sitzt"
+   ]
+  ],
+  "diagram": {
+   "title": "Innenbeinlänge nach Körpergröße (ca.)",
+   "items": [
+    [
+     "L28",
+     "Kurzgröße / verkürzt"
+    ],
+    [
+     "L30",
+     "durchschnittlich"
+    ],
+    [
+     "L32",
+     "groß / volle Länge"
+    ],
+    [
+     "L34",
+     "sehr groß"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "eu-39-shoe-size-in-us",
+  "answer": "<b>EU 38–41 entsprechen etwa den US-Damengrößen 7.5–10 und UK 5.5–7.5.</b> EU 39 ist meist US 8–8.5 / UK 6; entscheide anhand der Fußlänge in Zentimetern zwischen den Bereichen der Tabelle.",
+  "decision": "Richte dich zuerst nach dem Zentimeterbereich; zwischen zwei Größen kann bei breitem Fuß oder geschlossener Schuhspitze die größere nötig sein.",
+  "mistakes": "Von der Größenangabe eines anderen Schuhs umzurechnen; morgens zu messen, wenn die Füße am kleinsten sind.",
+  "why": "EU-Schuhgrößen zählen in Pariser Stich zu je zwei Dritteln eines Zentimeters, US- und UK-Größen dagegen in Dritteln eines Zolls und von unterschiedlichen Ausgangspunkten aus. Die Skalen decken sich nie genau – deshalb wird EU 39 sowohl US 8 als auch US 8.5 zugeordnet.",
+  "expect": "Rechne damit, dass die Marken um eine halbe Größe voneinander abweichen. Die Fußlänge in Zentimetern, abends im Stehen gemessen, schafft Klarheit: Etwa 24.5–25.0 cm entsprechen einer EU 39.",
+  "check": [
+   "Länge des längeren Fußes, im Stehen",
+   "Am späten Nachmittag oder Abend gemessen",
+   "Die Socken oder Strumpfhose, die du dazu tragen wirst",
+   "Form der Schuhspitze: Spitze Modelle brauchen mehr Länge"
+  ],
+  "line": [
+   [
+    "EU 38",
+    "24.0–24.5 cm"
+   ],
+   [
+    "EU 39",
+    "24.5–25.0 cm"
+   ],
+   [
+    "EU 40",
+    "25.0–25.7 cm"
+   ],
+   [
+    "EU 41",
+    "25.7–26.4 cm"
+   ]
+  ],
+  "diagram": {
+   "title": "Skala der Fußlängen",
+   "items": [
+    [
+     "EU 38",
+     "24.0–24.5 cm"
+    ],
+    [
+     "EU 39",
+     "24.5–25.0 cm"
+    ],
+    [
+     "EU 40",
+     "25.0–25.7 cm"
+    ],
+    [
+     "EU 41",
+     "25.7–26.4 cm"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "bra-size-34c-sister-sizes",
+  "answer": "<b>Die Schwestergrößen von 34C sind 32D und 36B</b> – gleiches Cup-Volumen, anderes Unterbrustband. 34C ≈ EU 75C, FR 90C.",
+  "decision": "Das Band rutscht hoch: 32D probieren. Das Band schneidet ein: 36B probieren.",
+  "mistakes": "Den Cup-Buchstaben zu ändern, ohne das Band anzupassen; die alte +4-Methode anzuwenden, ohne darauf hinzuweisen.",
+  "why": "Cup-Buchstaben stehen nicht für ein festes Volumen: Ein C-Cup an einem 34er-Band fasst dasselbe Volumen wie ein D an einem 32er und ein B an einem 36er. Wer eine Bandgröße kleiner und einen Cup-Buchstaben größer wählt, behält also den Cup und ändert nur, wie fest das Band sitzt.",
+  "expect": "Erwarte von einer Schwestergröße, dass sie ein Problem mit dem Band löst, nicht eines mit dem Cup. Stehen die Cups bei 34C ab oder quillt die Brust heraus, passiert das auch bei den Schwestergrößen; ändere stattdessen den Cup-Buchstaben bei gleichem Band.",
+  "check": [
+   "Rutscht das Band am Rücken nach oben?",
+   "Stehen die Cups ab oder quillt die Brust heraus?",
+   "Im Neuzustand auf der weitesten Hakenreihe geschlossen",
+   "Unterbrustumfang in cm für EU- und FR-Etiketten"
+  ],
+  "line": [
+   [
+    "32D",
+    "engeres Band"
+   ],
+   [
+    "34C",
+    "deine Referenz"
+   ],
+   [
+    "36B",
+    "weiteres Band"
+   ],
+   [
+    "EU 75C",
+    "gleiche Größe, Angabe in cm"
+   ]
+  ]
+ },
+ {
+  "slug": "ring-size-7-in-mm",
+  "answer": "<b>US-Ringgröße 7 = 17.3 mm Innendurchmesser, 54.4 mm Umfang</b>, das entspricht etwa UK N½ und EU/ISO 54.",
+  "decision": "Miss am Ende des Tages mit warmen Händen. Zwischen zwei Größen wählst du bei breiten Ringschienen die größere.",
+  "mistakes": "Nur am Fingeransatz zu messen und den Knöchel zu vergessen; eine dehnbare Schnur zu verwenden.",
+  "why": "Die Ringsysteme beschreiben dieselbe Öffnung auf unterschiedliche Weise: US-Größen steigen in Schritten von etwa 0.8 mm Innendurchmesser, UK-Größen verwenden Buchstaben, und die ISO/EU-Zahl ist schlicht der Innenumfang in Millimetern. Wer über Millimeter umrechnet, vermeidet doppeltes Runden.",
+  "expect": "Rechne damit, dass dein Finger zwischen einem kalten Morgen und einem warmen Abend um bis zu eine halbe Größe schwankt. Eine Größe 7 sollte mit leichtem Widerstand über den Knöchel gleiten und sitzen, ohne sich zu drehen.",
+  "check": [
+   "Innendurchmesser eines Rings, der an diesem Finger passt",
+   "Der Knöchel ebenso wie der Fingeransatz",
+   "Schienenbreite: Ab 6 mm sitzt der Ring enger",
+   "Mit warmen Händen am Ende des Tages gemessen"
+  ],
+  "line": [
+   [
+    "US 7",
+    "17.3 mm Durchmesser"
+   ],
+   [
+    "Umfang",
+    "54.4 mm"
+   ],
+   [
+    "UK",
+    "N½"
+   ],
+   [
+    "EU / ISO",
+    "54"
+   ]
+  ],
+  "diagram": {
+   "title": "Skala der Ringdurchmesser",
+   "items": [
+    [
+     "US 6",
+     "16.5 mm"
+    ],
+    [
+     "US 7",
+     "17.3 mm"
+    ],
+    [
+     "US 8",
+     "18.1 mm"
+    ],
+    [
+     "US 9",
+     "18.9 mm"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "necklace-length-18-inches",
+  "answer": "<b>18 Zoll (45 cm) fallen bei einem durchschnittlichen Hals meist auf das Schlüsselbein.</b> 16 Zoll liegen am Halsansatz, 20 Zoll knapp unter dem Schlüsselbein.",
+  "decision": "Je +2 Zoll Halsumfang rückt dieselbe Kette etwa eine Position höher.",
+  "mistakes": "Die Länge des Anhängers zu vergessen; anzunehmen, eine Länge sehe an jedem Hals gleich aus.",
+  "why": "Wie tief eine Kette fällt, hängt davon ab, wie viel ihrer Länge der Hals beansprucht. An einem schlanken Hals hängt eine 18-Zoll-Kette knapp unter dem Schlüsselbein; an einem kräftigeren Hals liegt dieselbe Kette darüber, näher an der Halsgrube.",
+  "expect": "Rechne damit, dass ein Anhänger seine eigene Höhe zur Falltiefe hinzufügt und eine schwerere Kette sich zu einem tieferen V zieht. Wenn du Ketten kombinierst, verhindert ein Abstand von 2 Zoll zwischen ihnen, dass sie sich verheddern.",
+  "check": [
+   "Halsumfang am Halsansatz",
+   "Höhe des Anhängers einschließlich Öse",
+   "Der Ausschnitt, zu dem du die Kette tragen wirst",
+   "Eine Verlängerungskette, sofern der Verschluss sie aufnimmt"
+  ],
+  "line": [
+   [
+    "16 Zoll",
+    "Halsansatz"
+   ],
+   [
+    "18 Zoll",
+    "Schlüsselbein"
+   ],
+   [
+    "20 Zoll",
+    "knapp darunter"
+   ],
+   [
+    "24 Zoll",
+    "auf der Brust"
+   ]
+  ],
+  "diagram": {
+   "title": "Wo jede Länge fällt",
+   "items": [
+    [
+     "14 Zoll",
+     "Choker"
+    ],
+    [
+     "16 Zoll",
+     "Halsansatz"
+    ],
+    [
+     "18 Zoll",
+     "Schlüsselbein"
+    ],
+    [
+     "20 Zoll",
+     "unter dem Schlüsselbein"
+    ],
+    [
+     "24 Zoll",
+     "auf der Brust"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "how-to-measure-bust-waist-hips",
+  "answer": "Verwende ein <b>weiches Maßband, waagerecht und anliegend, aber nicht stramm</b>: Brust an der stärksten Stelle, Taille an der natürlichen Taille, Hüfte an der stärksten Stelle.",
+  "decision": "Miss zweimal. Weichen die Werte um mehr als 1 cm voneinander ab, miss ein drittes Mal.",
+  "mistakes": "Über dicker Kleidung zu messen; das Maßband stramm zu ziehen; die Taille standardmäßig am Nabel zu messen.",
+  "why": "Größentabellen gehen von drei waagerechten Umfängen aus, die an festen Körperpunkten gemessen werden. Ein Maßband, das am Rücken absackt, verfälscht den Brustumfang um mehrere Zentimeter; eine Taille, die am Nabel statt an der schmalsten Stelle gemessen wird, kann um eine ganze Größe danebenliegen. Einheitliches Vorgehen ist wichtiger als das Maßband.",
+  "expect": "Plane für alle Maße zusammen etwa drei Minuten ein. Notiere die Werte mit Datum: Brust, Taille und Hüfte verändern sich, und eine Tabelle ist nur so gut wie deine letzte Messung.",
+  "check": [
+   "Weiches Schneidermaßband, kein Metallmaßband",
+   "Ein Spiegel, um zu prüfen, ob das Maßband waagerecht liegt",
+   "Ungepolsterter BH oder ein dünnes Oberteil",
+   "Etwas zum Notieren von cm und Zoll"
+  ],
+  "line": [
+   [
+    "Brust",
+    "stärkste Stelle"
+   ],
+   [
+    "Taille",
+    "schmalste Stelle"
+   ],
+   [
+    "Hüfte",
+    "stärkste Stelle"
+   ],
+   [
+    "Innenbeinlänge",
+    "Schritt bis Knöchel"
+   ]
+  ],
+  "diagram": {
+   "title": "In dieser Reihenfolge messen",
+   "items": [
+    [
+     "Brust",
+     "stärkste Stelle"
+    ],
+    [
+     "Taille",
+     "natürliche Taille"
+    ],
+    [
+     "Hüfte",
+     "stärkste Stelle"
+    ],
+    [
+     "Innenbeinlänge",
+     "Schritt bis Knöchel"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "how-to-wash-cashmere",
+  "answer": "<b>Kalte Handwäsche oder Wollprogramm bei maximal 30°C</b>, enzymfreies Waschmittel, flach auf einem Handtuch trocknen. Niemals auswringen oder nass aufhängen.",
+  "decision": "Auf dem Etikett steht „nur chemische Reinigung“? Halte dich bei strukturierten Teilen daran; einfache Strickteile lassen sich meist gut von Hand waschen.",
+  "mistakes": "Heißes Wasser, enzymhaltiges Waschmittel, nasses Aufhängen, Waschen nach jedem Tragen.",
+  "why": "Kaschmir ist eine feine Proteinfaser, die von winzigen Schuppen bedeckt ist. Warmes Wasser und Bewegung lassen die Schuppen ineinandergreifen – das ist Verfilzen, und es lässt sich nicht rückgängig machen. Enzymhaltige Waschmittel enthalten Proteasen, die Eiweiß abbauen und die Faser daher nach und nach dünner machen.",
+  "expect": "Rechne damit, dass ein richtig gewaschener Pullover weicher ist als zuvor und liegend etwa einen Tag zum Trocknen braucht. Leichtes Pilling bei den ersten Malen Tragen sind kurze Fasern, die sich lösen, kein Schaden; entferne die Knötchen mit einem Kaschmirkamm.",
+  "check": [
+   "Woll- oder Kaschmirwaschmittel, enzymfrei",
+   "Waschbecken oder Wollprogramm bei höchstens 30°C",
+   "Zwei saubere Handtücher zum Ausdrücken und Trocknen",
+   "Kaschmirkamm gegen Knötchen"
+  ],
+  "line": [
+   [
+    "Waschen",
+    "maximal 30°C"
+   ],
+   [
+    "Waschmittel",
+    "enzymfrei"
+   ],
+   [
+    "Wasser entfernen",
+    "ausdrücken, nie wringen"
+   ],
+   [
+    "Trocknen",
+    "flach auf einem Handtuch"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-silk",
+  "answer": "<b>Kalte Handwäsche mit Seiden- oder Feinwaschmittel</b>, wenn das Etikett es erlaubt; andernfalls chemische Reinigung. Im Schatten trocknen, kühl und auf links bügeln.",
+  "decision": "Seide, die nur chemisch gereinigt werden darf, sowie gefütterte oder verzierte Teile gehören in professionelle Hände.",
+  "mistakes": "Bleichmittel, Enzyme, heißes Bügeleisen, Trocknen in der Sonne, Parfüm direkt auf der Seide.",
+  "why": "Seide verliert im nassen Zustand einen spürbaren Teil ihrer Festigkeit, und ihre Farbstoffe sind oft nicht wasserecht. Einweichen und Reiben führen deshalb sowohl zu Rissen als auch zum Ausbluten der Farbe. Alkalische Waschmittel und Enzyme rauen die Faser auf und machen ihren Glanz stumpf.",
+  "expect": "Rechne damit, dass Wasserflecken nur verschwinden, wenn das ganze Kleidungsstück gleichmäßig befeuchtet wird. Gewaschene Seide trocknet in wenigen Stunden und kann sich etwas steif anfühlen, bis sie von links gebügelt ist.",
+  "check": [
+   "Farbtest an einer verdeckten Naht mit einem feuchten weißen Tuch",
+   "Seiden- oder Feinwaschmittel",
+   "Sauberes Handtuch, um das Wasser herauszurollen",
+   "Gepolsterter Bügel, fern von Sonnenlicht"
+  ],
+  "line": [
+   [
+    "Testen",
+    "Farbe an einer Naht"
+   ],
+   [
+    "Waschen",
+    "kalt, wenige Minuten"
+   ],
+   [
+    "Wasser entfernen",
+    "in ein Handtuch rollen"
+   ],
+   [
+    "Bügeln",
+    "kühl, auf links"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-linen",
+  "answer": "<b>Schonwaschgang bei 30–40°C</b>, feucht in Form ziehen und für ein glattes, frisches Ergebnis heiß bügeln, solange der Stoff noch leicht feucht ist.",
+  "decision": "Feines oder besticktes Leinen: Feinwaschgang. Robuste Hemden und Hosen vertragen einen normalen Schonwaschgang.",
+  "mistakes": "Zu stark zu trocknen und dann gegen die Falten zu kämpfen; zu erwarten, dass Leinen knitterfrei bleibt.",
+  "why": "Leinen besteht aus der Zellulose des Flachses: Es ist nass fester als trocken und verträgt Hitze, sodass ihm das Waschen selten schadet. Seine Schwäche ist die geringe Elastizität. Die Faser knittert scharf, und wiederholtes Falten an derselben Linie lässt sie irgendwann brechen.",
+  "expect": "Rechne bei der ersten Wäsche von nicht vorgewaschenem Leinen mit einigen Prozent Einlaufen – und damit, dass der Stoff danach mit jeder Wäsche weicher wird.",
+  "check": [
+   "Halb gefüllte Trommel, damit sich der Stoff bewegen kann",
+   "Flüssigwaschmittel, das auf dunklem Leinen keine Pulverspuren hinterlässt",
+   "Bügel oder Leine bereit, sobald das Programm endet",
+   "Heißes Bügeleisen oder Dampfglätter, solange der Stoff noch feucht ist"
+  ],
+  "line": [
+   [
+    "Waschen",
+    "30–40°C"
+   ],
+   [
+    "Beladung",
+    "halbe Trommel"
+   ],
+   [
+    "Trocknen",
+    "auf der Leine, glatt gezogen"
+   ],
+   [
+    "Bügeln",
+    "heiß, noch feucht"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-viscose-rayon",
+  "answer": "<b>Kalter Schonwaschgang im Wäschenetz</b>, niedrige Schleuderzahl, in Form ziehen und flach trocknen. Viskose ist im nassen Zustand empfindlich und kann einlaufen oder sich ausdehnen.",
+  "decision": "Viskose, die nur chemisch gereinigt werden darf, ist häufig; Wasser kann sie verformen. Im Zweifel in die professionelle Reinigung geben.",
+  "mistakes": "Heiße Wäsche, Trockner, schwere nasse Viskose aufzuhängen.",
+  "why": "Viskose kann im nassen Zustand etwa die Hälfte ihrer Festigkeit verlieren und quillt bei der Wasseraufnahme auf. Dadurch verschieben sich die Garne, und das Kleidungsstück läuft beim Trocknen ein oder wird größer. Die meisten Schäden entstehen durch Verdrehen, Schleudern und Aufhängen, solange es schwer vom Wasser ist.",
+  "expect": "Rechne damit, dass sich der Stoff nass steif und kleiner anfühlt; das ist normal und gibt sich beim Trocknen. Wenn du ihn behutsam auf seine Maße zurückziehst und dämpfst, kehrt der fließende Fall zurück.",
+  "check": [
+   "Maße des Kleidungsstücks vor dem Waschen notiert",
+   "Wäschenetz",
+   "Niedrigste Schleuderstufe",
+   "Liegetrockner und ein Dampfglätter"
+  ],
+  "line": [
+   [
+    "Vorher",
+    "Länge notieren"
+   ],
+   [
+    "Waschen",
+    "30°C, im Wäschenetz"
+   ],
+   [
+    "Schleudern",
+    "niedrigste Stufe"
+   ],
+   [
+    "Trocknen",
+    "flach, auf Maß gezogen"
+   ]
+  ]
+ },
+ {
+  "slug": "cashmere-vs-merino-wool",
+  "answer": "<b>Kaschmir ist weicher und im Verhältnis zum Gewicht wärmer; Merino ist strapazierfähiger und pflegeleichter.</b> Wähle Kaschmir für Luxus und Merino für den Alltag.",
+  "decision": "Winterpullover für jeden Tag: Merino. Luxusteil für gelegentliche Anlässe: Kaschmir.",
+  "mistakes": "Nur nach der Weichheit zu urteilen; Fadenzahl, Strickdichte und Faserlänge außer Acht zu lassen.",
+  "why": "Beide sind Proteinfasern, doch Kaschmir stammt aus dem Unterfell der Ziege und misst etwa 14–19 Mikrometer, während die Wolle des Merinoschafs bei etwa 17–24 liegt. Die feinere, kürzere Kaschmirfaser schließt mehr Luft ein und fühlt sich weicher an – aus demselben Grund scheuert sie sich schneller ab und bildet früher Knötchen.",
+  "expect": "Rechne damit, dass ein Merinopullover wöchentliches Tragen und eine Wäsche im Wollprogramm verträgt, während ein Kaschmirpullover Ruhetage, Handwäsche und den Kaschmirkamm braucht. Zweifädiges Garn hält bei beiden Fasern deutlich länger als einfädiges.",
+  "check": [
+   "Faseranteil auf dem Etikett",
+   "Garn: einfädig oder zweifädig",
+   "Strickdichte, gegen das Licht beurteilt",
+   "Wie oft du das Teil realistisch tragen wirst"
+  ],
+  "line": [
+   [
+    "Am weichsten",
+    "Kaschmir"
+   ],
+   [
+    "Am robustesten",
+    "Merino"
+   ],
+   [
+    "Wärme pro Gramm",
+    "Kaschmir"
+   ],
+   [
+    "Pflegeleicht",
+    "Merino"
+   ]
+  ]
+ },
+ {
+  "slug": "silk-vs-satin",
+  "answer": "<b>Seide ist eine Faser, Satin ist eine Webart.</b> Satin kann aus Seide, Polyester oder anderen Fasern bestehen – prüfe das Materialetikett.",
+  "decision": "Du möchtest Atmungsaktivität und eine Naturfaser: Seide. Du möchtest Glanz für wenig Geld: Polyestersatin, mit Abstrichen bei Wärme und Schweiß.",
+  "mistakes": "Anzunehmen, Satin bedeute Seide; Polyestersatin wie Seide zu waschen oder umgekehrt.",
+  "why": "Satin beschreibt, wie sich die Fäden kreuzen: Jeder Kettfaden liegt über vier oder mehr Schussfäden frei auf, sodass lange, glatte Flottierungen entstehen, die das Licht reflektieren. Jede Filamentfaser lässt sich so verweben. Das Wort „Satin“ auf einem Etikett sagt also etwas über den Glanz aus und nichts über die Faser.",
+  "expect": "Rechne damit, dass sich Seidensatin auf der Haut erst kühl anfühlt und dann schnell warm wird, während Polyestersatin glatt bleibt und sich statisch auflädt. Seide, die als Crêpe oder Köper gewebt ist, bleibt Seide – nur mit deutlich weniger Glanz.",
+  "check": [
+   "Materialetikett: Seide, Polyester, Acetat oder Viskose",
+   "Pflegesymbole",
+   "Die Rückseite, die bei Satin matt ist",
+   "Der Preis im Verhältnis zur angegebenen Faser"
+  ],
+  "line": [
+   [
+    "Seide",
+    "eine Faser"
+   ],
+   [
+    "Satin",
+    "eine Webart"
+   ],
+   [
+    "Glanz",
+    "durch lange Flottierungen"
+   ],
+   [
+    "Pflege",
+    "richtet sich nach der Faser"
+   ]
+  ]
+ },
+ {
+  "slug": "linen-vs-cotton",
+  "answer": "<b>Leinen ist kühler und trocknet schneller; Baumwolle ist weicher, glatter und leichter zu bügeln.</b> Beide sind atmungsaktiv; Leinen knittert stärker.",
+  "decision": "Heiße, schwüle Tage: Leinen. Glattes Hemd für den Alltag: Baumwollpopeline.",
+  "mistakes": "Zu erwarten, dass sich Leinen wie Baumwolle verhält; Leinen mit Weichspüler übermäßig weich zu machen.",
+  "why": "Flachsfasern sind länger und steifer als Baumwollfasern und leiten Wärme besser, und Leinen gibt aufgenommene Feuchtigkeit schneller wieder ab. Daher rühren sowohl der kühle, trockene Griff als auch das Knittern. Baumwollfasern sind feiner und in sich gedreht, was für Weichheit und ein glatteres Gewebe sorgt.",
+  "expect": "Rechne damit, dass sich Leinen neu fest und griffig anfühlt und im Laufe einer Saison weicher wird, während sich Baumwolle vom ersten Tragen an gleich anfühlt. Eine Baumwoll-Leinen-Mischung knittert spürbar weniger als reines Leinen.",
+  "check": [
+   "Das Klima, in dem du das Teil tragen wirst",
+   "Wie sehr dich sichtbare Falten stören",
+   "Stoffgewicht: Hemden- oder Hosenqualität",
+   "Mischungsverhältnis in Prozent"
+  ],
+  "line": [
+   [
+    "Heißes Wetter",
+    "Leinen"
+   ],
+   [
+    "Glatte Optik",
+    "Baumwolle"
+   ],
+   [
+    "Trocknet am schnellsten",
+    "Leinen"
+   ],
+   [
+    "Am leichtesten zu bügeln",
+    "Baumwolle"
+   ]
+  ]
+ },
+ {
+  "slug": "viscose-vs-modal-vs-lyocell",
+  "answer": "Alle drei sind regenerierte Zellulose. <b>Lyocell ist nass am festesten, Modal ist weich und formstabil, Viskose fällt fließend, ist nass aber am schwächsten.</b>",
+  "decision": "Häufiges Waschen: Modal oder Lyocell. Maximal fließender Fall: Viskose, bei schonender Pflege.",
+  "mistakes": "Alle drei gleich zu behandeln; Viskose heiß zu waschen.",
+  "why": "Bei allen dreien wird Holzzellulose aufgelöst und neu versponnen; der Unterschied liegt im Verfahren. Viskose entsteht auf einem chemischen Weg, der eine schwächere Faser hinterlässt, Modal ist eine modifizierte Viskose, die für höhere Nassfestigkeit verstreckt wird, und Lyocell wird direkt aus einem Lösungsmittel gesponnen, das größtenteils zurückgewonnen und wiederverwendet wird.",
+  "expect": "Rechne damit, dass die Etiketten diese Fasern mit Baumwolle oder Elasthan mischen. In einer Mischung bestimmt die Faser, die nass am schwächsten ist, die Waschregel – ein Gemisch mit hohem Viskoseanteil braucht also weiterhin den Feinwaschgang.",
+  "check": [
+   "Genaue Faserbezeichnungen auf dem Materialetikett",
+   "Mischungsverhältnis in Prozent",
+   "Wie oft das Teil gewaschen wird",
+   "Gewicht des Kleidungsstücks: Schwere Viskose dehnt sich beim Hängen aus"
+  ],
+  "line": [
+   [
+    "Viskose",
+    "fließendster Fall, nass am schwächsten"
+   ],
+   [
+    "Modal",
+    "am weichsten"
+   ],
+   [
+    "Lyocell",
+    "nass am festesten"
+   ],
+   [
+    "Pflege",
+    "das Etikett entscheidet"
+   ]
+  ]
+ },
+ {
+  "slug": "what-does-200-gsm-mean",
+  "answer": "<b>200 g/m² = 200 Gramm pro Quadratmeter</b> (etwa 5.9 oz/yd²): ein mittelschwerer Stoff – kräftig für ein T-Shirt, leicht bis mittelschwer für ein Kleid.",
+  "decision": "Baumwoll-T-Shirt mit 200 g/m²: blickdicht und formstabil. Viskosekleid mit 200 g/m²: fließend, fühlt sich nicht dick an. Es kommt auf die Faser an.",
+  "mistakes": "Das Flächengewicht als Qualitätsnote zu verwenden; über verschiedene Fasern und Webarten hinweg zu vergleichen.",
+  "why": "Die Angabe g/m² (englisch GSM) ist Masse pro Flächeneinheit: Wiege einen Quadratmeter des Stoffs, und du hast den Wert. Er steigt mit dickerem Garn und dichterem Stricken oder Weben. Blickdichte und Wärme lassen sich damit recht gut vorhersagen, nicht aber Weichheit oder Haltbarkeit – die hängen von der Faser- und Garnqualität ab.",
+  "expect": "Rechne damit, dass die Zahl nur innerhalb einer Kleidungsart aussagekräftig ist. Ein T-Shirt mit 200 g/m² ist eher schwer; ein Sweatshirt mit 200 g/m² wäre ungewöhnlich leicht.",
+  "check": [
+   "Die Kleidungsart, innerhalb der du vergleichst",
+   "Faser: Baumwolle, Viskose oder Polyester",
+   "Gestrickt oder gewebt",
+   "Blickdichte, gegen das Tageslicht gehalten"
+  ],
+  "line": [
+   [
+    "200 g/m²",
+    "5.9 oz/yd²"
+   ],
+   [
+    "Als T-Shirt",
+    "schwer, blickdicht"
+   ],
+   [
+    "Als Kleid",
+    "leicht bis mittelschwer"
+   ],
+   [
+    "Als Kapuzenpullover",
+    "zu leicht"
+   ]
+  ],
+  "diagram": {
+   "title": "Skala der Stoffgewichte",
+   "items": [
+    [
+     "120 g/m²",
+     "leichtes T-Shirt"
+    ],
+    [
+     "160 g/m²",
+     "klassisches T-Shirt"
+    ],
+    [
+     "200 g/m²",
+     "mittelschwer"
+    ],
+    [
+     "280 g/m²",
+     "Kapuzenpullover"
+    ],
+    [
+     "400 g/m²",
+     "Mantel / Canvas"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "silk-19-momme-meaning",
+  "answer": "<b>Seide mit 19 Momme ≈ 82 g/m²</b> (1 Momme ≈ 4.34 g/m²): eine vielseitige, mittelschwere Seide für Blusen, Kleider und Kissenbezüge. Momme gibt das Gewicht an, nicht die Qualitätsstufe.",
+  "decision": "Bluse oder Kleid für den Alltag: 19 Momme sind ein idealer Mittelwert. Haltbare Kissenbezüge: 22–25.",
+  "mistakes": "Momme mit Millimetern zu verwechseln; anzunehmen, schwerer sei immer besser.",
+  "why": "Momme ist eine japanische Gewichtseinheit für Seide: das Gewicht in Pfund eines Stücks von 45 Zoll Breite und 100 Yards Länge. Mehr Momme bedeutet mehr Seide pro Quadratmeter – der Stoff ist blickdichter und hält länger, fällt aber auch weniger fließend.",
+  "expect": "Rechne damit, dass Charmeuse mit 19 Momme in dunklen Farben blickdicht und in Weiß oder Elfenbein leicht durchscheinend ist. Dieselbe Momme-Zahl fühlt sich in Satinbindung dünner an als bei einem Crêpe de Chine.",
+  "check": [
+   "Webart: Charmeuse, Crêpe de Chine oder Habotai",
+   "Farbe, denn helle Töne scheinen stärker durch",
+   "Verwendung: Kleidung oder Bettwäsche",
+   "Momme-Angabe für den Stoff, nicht für das fertige Produkt"
+  ],
+  "line": [
+   [
+    "1 Momme",
+    "4.34 g/m²"
+   ],
+   [
+    "19 Momme",
+    "82 g/m²"
+   ],
+   [
+    "Blusen & Kleider",
+    "16–19"
+   ],
+   [
+    "Kissenbezüge",
+    "19–25"
+   ]
+  ],
+  "diagram": {
+   "title": "Skala der Seidengewichte",
+   "items": [
+    [
+     "12 Momme",
+     "Schal"
+    ],
+    [
+     "16 Momme",
+     "leichte Bluse"
+    ],
+    [
+     "19 Momme",
+     "Kleid / Bluse"
+    ],
+    [
+     "22 Momme",
+     "hochwertig"
+    ],
+    [
+     "25 Momme",
+     "schwere Seide"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "how-to-remove-grease-stain",
+  "answer": "<b>Erst aufsaugen, dann entfetten, zuletzt waschen.</b> Wasser als erster Schritt verteilt das Fett. Talkum oder Speisestärke, dann Spülmittel, dann waschen und an der Luft getrocknet prüfen.",
+  "decision": "Seide, Kaschmir und Teile, die nur chemisch gereinigt werden dürfen: aufhören und in die professionelle Reinigung geben; Pulver und Spülmittel können auf empfindlichen Stoffen Spuren hinterlassen.",
+  "mistakes": "Zuerst nass zu machen, zu reiben, vor der Kontrolle in den Trockner zu geben, über das Fett zu bügeln.",
+  "why": "Speiseöl und Butter sind unpolar, deshalb kann klares Wasser sie nicht lösen und verteilt den Fleck nur im Gewebe. Ein saugfähiges Pulver zieht flüssiges Öl durch Kapillarwirkung heraus; ein Tensid wie Spülmittel umschließt anschließend den Rest, sodass die Wäsche ihn fortspülen kann.",
+  "expect": "Rechne damit, dass ein Fettfleck verschwunden wirkt, solange der Stoff nass ist, und nach dem Trocknen als dunklere Stelle wieder auftaucht. Deshalb ist die Kontrolle nach dem Lufttrocknen so wichtig: Eine zweite Runde Spülmittel erledigt ihn meist.",
+  "check": [
+   "Speisestärke, Talkum oder Natron",
+   "Klares Spülmittel, denn gefärbtes kann helle Stoffe tönen",
+   "Weiche Zahnbürste",
+   "Ein Platz zum Lufttrocknen, bevor du entscheidest"
+  ],
+  "line": [
+   [
+    "Aufsaugen",
+    "Pulver, 30 Min. oder länger"
+   ],
+   [
+    "Entfetten",
+    "Spülmittel"
+   ],
+   [
+    "Waschen",
+    "so warm, wie das Etikett erlaubt"
+   ],
+   [
+    "Prüfen",
+    "erst lufttrocknen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-red-wine-stain",
+  "answer": "<b>Tupfen, nicht reiben. Kaltes Wasser von der Rückseite, dann bei farbechten Stoffen eine Behandlung auf Sauerstoffbasis.</b> Handle, bevor der Fleck trocknet.",
+  "decision": "Weiße Baumwolle und weißes Leinen vertragen Sauerstoffbleiche; farbige Stoffe und Seide brauchen einen Farbechtheitstest oder professionelle Pflege.",
+  "mistakes": "Heißes Wasser, Reiben, Salzmythen, die die eigentliche Behandlung verzögern, Bleichmittel auf Buntem.",
+  "why": "Die Farbe des Rotweins stammt von Anthocyanen und Tanninen – Pflanzenpigmenten, die sich an die Fasern binden, während der Fleck trocknet und oxidiert. Das Ausspülen von der Rückseite drückt sie auf dem Weg hinaus, auf dem sie hineingekommen sind; Sauerstoffbleiche zerlegt dann die verbliebenen Farbmoleküle, ohne die meisten Textilfarben anzugreifen.",
+  "expect": "Rechne damit, dass ein frischer Fleck auf Baumwolle vollständig herausgeht und ein eingetrockneter mehrere Stunden einweichen muss. Ein schwacher graublauer Schatten nach dem Waschen ist restliches Tannin und spricht auf ein zweites Sauerstoffbad an.",
+  "check": [
+   "Weiße Tücher oder Küchenpapier",
+   "Kaltes fließendes Wasser",
+   "Sauerstoffbleiche (Natriumpercarbonat)",
+   "Farbechtheitstest an einer Innennaht"
+  ],
+  "line": [
+   [
+    "Tupfen",
+    "aufnehmen, nicht reiben"
+   ],
+   [
+    "Ausspülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Einweichen",
+    "Sauerstoffbleiche"
+   ],
+   [
+    "Prüfen",
+    "vor jeder Hitze"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-deodorant-stains",
+  "answer": "Frische weiße Spuren lassen sich trocken abbürsten. <b>Ablagerungen brauchen Säure (weißen Essig) oder eine Sauerstoffbehandlung; gelbe Schweißflecken brauchen ein Enzym- oder Sauerstoffbad.</b>",
+  "decision": "Seide und Wolle: keine Enzyme, kein Essig auf bedruckter Seide; wertvolle Stücke zuerst in professionelle Hände geben.",
+  "mistakes": "Bleichmittel auf farbigen Achselpartien, Ablagerungen in den Trockner zu geben, Weichspüler, der Rückstände festsetzt.",
+  "why": "Weiße Spuren sind Salze und Wachse des Antitranspirants, die auf der Oberfläche liegen. Die steife oder gelbe Stelle, die sich über Monate bildet, besteht aus Aluminiumsalzen, die sich mit Schweißproteinen und Hautfetten verbunden und in der Faser festgesetzt haben – deshalb bekommt eine normale Wäsche sie nicht heraus.",
+  "expect": "Rechne mit mehreren Behandlungen bei Ablagerungen, die schon viele Male im Trockner waren. Wenn du das Antitranspirant vor dem Anziehen trocknen lässt und Hemden nach jedem Tragen wäschst, kommen sie nicht wieder.",
+  "check": [
+   "Trockenes Tuch oder sauberer Nylonstrumpf für frische Spuren",
+   "Weißer Essig",
+   "Sauerstoffbleiche oder Enzym-Vorbehandlungsmittel",
+   "Weiche Bürste"
+  ],
+  "line": [
+   [
+    "Weiße Spuren",
+    "trocken abreiben"
+   ],
+   [
+    "Steife Ablagerungen",
+    "in Essig einweichen"
+   ],
+   [
+    "Vergilbung",
+    "Enzym- oder Sauerstoffbad"
+   ],
+   [
+    "Danach",
+    "waschen, ohne Weichspüler"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-ink-from-clothes",
+  "answer": "<b>Lösungsmittel auf Alkoholbasis von der Rückseite auftupfen</b>, sodass die Tinte in saugfähiges Papier übergeht, dann waschen. Prüfe zuerst die Farbechtheit; Gel- und Permanenttinte ist hartnäckiger.",
+  "decision": "Acetat, Leder und manche Ausrüstungen können durch Alkohol Schaden nehmen – in professionelle Hände geben oder den Fleck lassen, wie er ist.",
+  "mistakes": "Die Tinte durch Reiben zu verteilen, heißes Wasser, Bleichmittel als erster Schritt.",
+  "why": "Kugelschreibertinte ist Farbstoff in einer öligen Paste, die Wasser nicht löst. Alkohol löst sie, macht die Tinte aber nur beweglich: Der Fleck verlässt das Kleidungsstück erst, wenn er in etwas Saugfähiges darunter übergeht – das Papier ist also ebenso wichtig wie das Lösungsmittel.",
+  "expect": "Rechne damit, viele Male zu einer sauberen Stelle des Papiers wechseln zu müssen. Füllhaltertinte und auswaschbare Tinten sprechen stattdessen auf Wasser und Waschmittel an; Permanentmarker geht selten vollständig heraus.",
+  "check": [
+   "Reinigungsalkohol (Isopropanol) oder alkoholhaltiges Handgel",
+   "Ein Stapel weißes Küchenpapier",
+   "Wattestäbchen oder ein weißes Tuch",
+   "Faserprüfung: kein Acetat oder Triacetat"
+  ],
+  "line": [
+   [
+    "Papier",
+    "unter den Fleck"
+   ],
+   [
+    "Alkohol",
+    "von der Rückseite auftupfen"
+   ],
+   [
+    "Wechseln",
+    "oft zu sauberem Papier"
+   ],
+   [
+    "Waschen",
+    "sobald keine Tinte mehr übergeht"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-blood-stain",
+  "answer": "<b>Nur kaltes Wasser.</b> Hitze lässt das Eiweiß im Stoff gerinnen. Kalt von der Rückseite ausspülen, mit Enzymen vorbehandeln (nicht bei Wolle oder Seide), kalt waschen.",
+  "decision": "Wolle und Seide: kein enzymhaltiges Waschmittel; kalt und schonend behandeln oder professionell reinigen lassen.",
+  "mistakes": "Heißes Wasser, Trockner, Bleichmittel als erster Schritt auf Buntem.",
+  "why": "Blut besteht überwiegend aus Eiweiß, das Hämoglobin gibt ihm die Farbe. Warmes oder heißes Wasser lässt die Proteine gerinnen und sich an die Faser binden, so wie Eiklar stockt. Kaltes Wasser hält sie löslich, und die Proteasen in enzymhaltigem Waschmittel zerlegen sie in Bruchstücke, die sich ausspülen lassen.",
+  "expect": "Rechne damit, dass sich frisches Blut unter kaltem Leitungswasser fast vollständig ausspülen lässt. Eingetrocknete Flecken müssen zuerst kalt einweichen; bei waschbarer weißer Wäsche entfernt 3%iges Wasserstoffperoxid, was übrig bleibt.",
+  "check": [
+   "Kaltes Leitungswasser",
+   "Enzymhaltiges Waschmittel für Baumwolle und Synthetik",
+   "3%iges Wasserstoffperoxid, nur für Weißes",
+   "Keine Enzyme bei Wolle oder Seide"
+  ],
+  "line": [
+   [
+    "Ausspülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Einweichen",
+    "kalt, falls eingetrocknet"
+   ],
+   [
+    "Behandeln",
+    "enzymhaltiges Waschmittel"
+   ],
+   [
+    "Waschen",
+    "kalt, vor Hitze prüfen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-foundation-makeup",
+  "answer": "Die meisten Foundations sind ölbasiert: <b>wie einen Fettfleck entfetten</b> – aufsaugen, Spülmittel oder Make-up-Entferner auf einem Tuch, dann waschen.",
+  "decision": "Weiße Kragen und Manschetten: nach dem Entfetten ein Sauerstoffbad, wenn der Stoff es erlaubt.",
+  "mistakes": "Bei ölbasiertem Make-up zuerst Wasser zu verwenden; vor dem Entfetten zu bleichen.",
+  "why": "Flüssige Foundation besteht aus Pigmenten in Ölen oder Silikonen und ist darauf ausgelegt, Wasser abzuweisen und auf der Haut zu bleiben. Auf Stoff trägt das Öl das Pigment ins Gewebe, deshalb muss zuerst das Öl gelöst werden; ist es einmal fort, hält das Pigment nichts mehr.",
+  "expect": "Rechne damit, dass Puderprodukte zunächst keine Flüssigkeit brauchen: Schüttle oder puste sie ab und behandle dann verbliebene Spuren. Langhaftende und wasserfeste Formulierungen brauchen vor dem Spülmittel oft Mizellenwasser oder einen ölfreien Make-up-Entferner.",
+  "check": [
+   "Stumpfes Messer oder Löffel, um den Überschuss abzuheben",
+   "Klares Spülmittel oder Mizellenwasser",
+   "Weißes Tuch zum Abtupfen",
+   "Sauerstoffbleiche für weiße Kragen"
+  ],
+  "line": [
+   [
+    "Abheben",
+    "nicht verschmieren"
+   ],
+   [
+    "Entfetten",
+    "Spülmittel"
+   ],
+   [
+    "Abtupfen",
+    "Pigment auf ein Tuch"
+   ],
+   [
+    "Waschen",
+    "lufttrocknen und prüfen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-grass-stain",
+  "answer": "<b>Kalt mit Enzymen vorbehandeln, dann waschen.</b> Gras ist Chlorophyll plus Eiweiß; heißes Wasser und Reiben machen es schlimmer.",
+  "decision": "Weißes: Ein Sauerstoffbad hilft. Wolle und Seide: keine Enzyme.",
+  "mistakes": "Zuerst heiß zu waschen, Bleichmittel auf Buntem, vor der Kontrolle zu trocknen.",
+  "why": "Ein Grasfleck besteht aus Chlorophyll und anderen Pflanzenpigmenten, vermischt mit Proteinen aus dem zerdrückten Halm und unter Druck in den Stoff gerieben. Die Pigmente verhalten sich wie ein Farbstoff. Der Fleck braucht deshalb Enzyme für den Eiweißanteil und Zeit, damit das Waschmittel die Farbe lösen kann.",
+  "expect": "Rechne damit, dass die Knie von Baumwollhosen 15–30 Minuten Vorbehandlung und manchmal eine zweite Wäsche brauchen. Sonnenlicht hilft, eine schwache grüne Spur auf Weißem auszubleichen.",
+  "check": [
+   "Enzymhaltiges Flüssigwaschmittel oder Enzym-Fleckenentferner",
+   "Alte Zahnbürste",
+   "Kühles Wasser",
+   "Sauerstoffbleiche für Weißes"
+  ],
+  "line": [
+   [
+    "Abbürsten",
+    "trockene Reste entfernen"
+   ],
+   [
+    "Vorbehandeln",
+    "Enzym, 15–30 Min."
+   ],
+   [
+    "Waschen",
+    "kühl"
+   ],
+   [
+    "Trocknen",
+    "im Tageslicht, dann prüfen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-sunscreen-stain",
+  "answer": "Sonnencreme hinterlässt <b>ölige Rückstände und manchmal orangefarbene oder gelbe Verfärbungen</b>. Zuerst entfetten, dann bei farbechtem Stoff eine Sauerstoffbehandlung.",
+  "decision": "Weiße Bademode und weißes Leinen: nach dem Tragen ausspülen, um Ablagerungen vorzubeugen; Chlorbleiche kann manche Vergilbung durch Sonnencreme verschlimmern.",
+  "mistakes": "Chlorbleiche als erster Schritt, ölige Rückstände heiß zu trocknen.",
+  "why": "Zweierlei verursacht Flecken: die ölige Basis und Avobenzon, ein verbreiteter UVA-Filter, der mit dem Eisen in hartem Wasser reagiert und rostfarbene Flecken bildet. Chlorbleiche verstärkt diese Reaktion – deshalb kommt gebleichte weiße Wäsche manchmal mit orangefarbenen Kragen und Trägern aus der Maschine.",
+  "expect": "Rechne damit, dass gelb-orange Flecken eher nach dem Waschen als davor erscheinen. Ein Rostfleckenentferner oder eine Säure wie Zitronensaft löst sie dort, wo normales Waschmittel versagt.",
+  "check": [
+   "Spülmittel für den öligen Anteil",
+   "Sauerstoffbleiche, niemals Chlor",
+   "Rostentferner oder Zitronensaft für orangefarbene Flecken",
+   "Eine mineralische Sonnencreme (Zink oder Titan), falls es immer wieder passiert"
+  ],
+  "line": [
+   [
+    "Entfetten",
+    "Spülmittel"
+   ],
+   [
+    "Orange Flecken",
+    "wie Rost behandeln"
+   ],
+   [
+    "Einweichen",
+    "Sauerstoffbleiche"
+   ],
+   [
+    "Niemals",
+    "Chlorbleiche"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-hem-pants",
+  "answer": "<b>Einfacher Hosensaum: etwa $10–35 US / £10–20 UK.</b> Jeans mit Originalsaum und gefütterte Hosen kosten mehr. Preisspannen geprüft im Dez. 2026; Stadt und Verarbeitung beeinflussen das Angebot.",
+  "decision": "Saumband zum Selbermachen eignet sich für gerade, ungefütterte Hosen; der Originalsaum bei Jeans ist für die meisten ein Fall für die Schneiderei.",
+  "mistakes": "Ohne Schuhe abzustecken, die Hose erst nach dem Säumen zum ersten Mal zu waschen, bei gefütterten Teilen das billigste Angebot zu wählen.",
+  "why": "Ein einfacher Saum bedeutet auftrennen, anzeichnen, zuschneiden, bügeln und eine Nahtlinie: fünfzehn bis zwanzig Minuten reine Arbeitszeit. Der Preis steigt, wenn die Schneiderin oder der Schneider zusätzlich ein Futter bearbeiten, einen Aufschlag neu aufbauen oder einen werkseitigen Jeanssaum wieder ansetzen muss.",
+  "expect": "Rechne mit einer Bearbeitungszeit von zwei bis sieben Tagen; viele Werkstätten bieten gegen Aufpreis einen Service am selben Tag an. Wasche neue Hosen vor dem Säumen einmal, damit ein mögliches Einlaufen vorher passiert.",
+  "check": [
+   "Die Schuhe, die du dazu tragen wirst",
+   "Hose bereits einmal gewaschen",
+   "Deine Wahl beim Hosenknick: keiner, leicht oder voll",
+   "Ob der überschüssige Stoff innen erhalten bleiben soll"
+  ],
+  "line": [
+   [
+    "Einfacher Saum",
+    "$10–35 / £10–20"
+   ],
+   [
+    "Jeans",
+    "$15–35 / £12–25"
+   ],
+   [
+    "Originalsaum",
+    "$25–45 / £15–30"
+   ],
+   [
+    "Gefüttert / Aufschlag",
+    "$30–60 / £20–40"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-alter-a-dress",
+  "answer": "<b>Einfacher Kleidsaum: etwa $25–60 US / £15–35 UK.</b> Enger nähen, Träger, Reißverschlüsse, Futter und Lagen kosten jeweils extra – „ein Kleid ändern“ sind mehrere Arbeiten, nicht ein Preis.",
+  "decision": "Übersteigen die Änderungen ~50% des Kleiderwerts und stimmt die Passform grundsätzlich nicht, kann Zurückgeben oder Weiterverkaufen sinnvoller sein als Ändern.",
+  "mistakes": "Ein einziges vages Angebot, keine letzte Anprobe, festliche Kleider bis zur letzten Woche aufzuschieben.",
+  "why": "Kleideränderungen werden pro Arbeitsschritt berechnet, und jeder Schritt vervielfacht sich mit der Verarbeitung des Kleids: Bei einem gefütterten Kleid wird jede Naht zweimal geöffnet und geschlossen, und jede zusätzliche Rocklage ist ein eigener Saum. Ein Angebot mit nur einer Summe verschweigt, welche Arbeiten darin enthalten sind.",
+  "expect": "Rechne bei allem, was über einen Saum hinausgeht, mit zwei Anproben: eine zum Abstecken, eine zur Kontrolle. Festliche Kleider brauchen in der Hochzeitssaison üblicherweise zwei bis drei Wochen.",
+  "check": [
+   "Schuhe und Unterwäsche für den Anlass",
+   "Eine Liste dessen, was dich stört: Länge, Brust, Taille, Träger",
+   "Anzahl der Rocklagen und ob das Kleid gefüttert ist",
+   "Das Datum des Anlasses, abzüglich einer Woche Puffer"
+  ],
+  "line": [
+   [
+    "Saum",
+    "$25–60 / £15–35"
+   ],
+   [
+    "Seiten enger nähen",
+    "$30–75 / £20–45"
+   ],
+   [
+    "Träger",
+    "$15–40 / £10–25"
+   ],
+   [
+    "Reißverschluss",
+    "$30–80 / £18–35"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-replace-zipper",
+  "answer": "<b>Reißverschluss an Hose oder Rock: etwa $15–45 US / £15–25 UK.</b> Reißverschlüsse an Kleidern und Mänteln kosten mehr; die Reparatur des Schiebers ist günstiger als ein kompletter Austausch.",
+  "decision": "Sind die Zähne intakt und der Schieber locker, zuerst reparieren lassen. Gebrochene Zähne bedeuten Austausch.",
+  "mistakes": "Einen klemmenden Reißverschluss mit Gewalt zu ziehen, den falschen Reißverschlusstyp zu kaufen, den Arbeitsaufwand für das Futter zu übersehen.",
+  "why": "Der Reißverschluss selbst kostet sehr wenig; du bezahlst dafür, dass der alte herausgetrennt, Futter oder Beleg geöffnet, der neue gerade eingesetzt und alles wieder geschlossen wird. Nahtverdeckte Reißverschlüsse und Mantelreißverschlüsse dauern am längsten und liegen deshalb am oberen Ende der Spanne.",
+  "expect": "Rechne damit, dass die Schneiderei den Reißverschluss stellt und Farbe und Länge passend auswählt. Ein Mantelreißverschluss kann eine Woche dauern, weil schwere Zwei-Wege-Reißverschlüsse oft bestellt werden müssen.",
+  "check": [
+   "Ist der Schieber oder sind die Zähne defekt?",
+   "Reißverschlusstyp: nahtverdeckt, Metall für Jeans, Kunststoffspirale oder Zwei-Wege",
+   "Gefüttertes oder ungefüttertes Kleidungsstück",
+   "Ein Foto des Zippers, wenn er passend ersetzt werden soll"
+  ],
+  "line": [
+   [
+    "Schieber reparieren",
+    "$10–25 / £8–18"
+   ],
+   [
+    "Hose oder Rock",
+    "$15–45 / £15–25"
+   ],
+   [
+    "Kleid",
+    "$30–80 / £18–35"
+   ],
+   [
+    "Mantel",
+    "$60–100 / £25–50"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-take-in-waist-pants",
+  "answer": "<b>Etwa $18–55 US / £15–35 UK</b>, je nachdem, ob der Bund neu aufgebaut oder nur die hintere Mittelnaht enger genäht wird, und abhängig von Taschen und Gürtelschlaufen.",
+  "decision": "Mehr als ~5 cm / 2 in enger zu nähen kann Taschen und Leibhöhe verziehen; ziehe eine andere Größe oder eine umfassendere Änderung in Betracht.",
+  "mistakes": "Bei großen Änderungen nur die hintere Naht einzuhalten; den Sitz an der Hüfte außer Acht zu lassen.",
+  "why": "Die meisten Hosen haben an der hinteren Mitte genau für diese Arbeit zusätzliche Nahtzugabe, sodass eine kleine Änderung nur eine Naht und eine Bundverbindung bedeutet. Bei Jeans und Hosen mit durchgehendem Bund muss der Bund aufgeschnitten und neu aufgebaut werden – dieser Mehraufwand erklärt die obere Preisspanne.",
+  "expect": "Rechne mit einer Grenze von etwa 5 cm (2 in), bevor die Gesäßtaschen sichtbar aufeinander zurücken. Darüber hinaus schlägt die Schneiderei möglicherweise vor, zusätzlich die Seitennähte enger zu nähen, gegen Aufpreis.",
+  "check": [
+   "Wie viel Überschuss, abgesteckt, während du die Hose trägst",
+   "Nahtzugabe an der hinteren Mitte, innen sichtbar",
+   "Gürtelschlaufe an der hinteren Mitte",
+   "Wie Gesäß und Hüfte sitzen, nicht nur die Taille"
+  ],
+  "line": [
+   [
+    "Hintere Mittelnaht",
+    "$18–40 / £15–30"
+   ],
+   [
+    "Bund erneuern",
+    "$35–65 / £25–45"
+   ],
+   [
+    "Elastischer Bund",
+    "$15–35 / £12–25"
+   ],
+   [
+    "Grenze",
+    "etwa 5 cm / 2 in"
+   ]
+  ]
+ },
+ {
+  "slug": "hem-pants-at-home-vs-tailor",
+  "answer": "<b>Saumband zum Selbermachen: $5–10 Anschaffung, 20–40 Minuten. Schneiderei: $10–35, professionelles Ergebnis.</b> Mach es bei geraden, ungefütterten Hosen selbst und geh mit Jeans, gefütterten und festlichen Teilen in die Schneiderei.",
+  "decision": "Gerade und ungefüttert: selbst machen. Jeans mit Originalsaum, Futter, Aufschläge oder Kleidung für einen Anlass: Schneiderei.",
+  "mistakes": "Zu schneiden, bevor beide Beine abgesteckt sind; Saumband auf schwerem Denim; nicht zu bügeln. Die Folgen: ein unumkehrbarer erster Schnitt, ungleich lange Beine, Saumband, das sich in der Wäsche löst.",
+  "why": "Die Ersparnis beim Selbermachen ist der Preis der Schneiderei abzüglich deines Materials und deiner Zeit. Bei einer geraden, ungefütterten Hose ist sie echt – und sie verschwindet, sobald die Arbeit Fertigkeiten oder Maschinen verlangt, die du nicht hast, etwa den Kettenstich bei Denim oder das Neufüttern eines Aufschlags.",
+  "expect": "Rechne damit, dass aufbügelbares Saumband eine halbdauerhafte Lösung ist: Es hält gut auf leichten Webstoffen und löst sich auf schwerem oder dehnbarem Stoff nach mehrmaligem Waschen eher ab. Ein von Hand genähter Blindsaum ist dauerhaft.",
+  "check": [
+   "Bügeleisen und Bügeltuch",
+   "Saumband oder Nadel und farblich passender Faden",
+   "Stecknadeln und ein Lineal oder Saummaß",
+   "Die Schuhe, die du dazu tragen wirst"
+  ],
+  "line": [
+   [
+    "Saumband",
+    "$5–10, 20–40 Min."
+   ],
+   [
+    "Handstich",
+    "45–90 Min."
+   ],
+   [
+    "Maschine",
+    "30–60 Min."
+   ],
+   [
+    "Schneiderei",
+    "$10–35, 2–7 Tage"
+   ]
+  ]
+ },
+ {
+  "slug": "clothing-alteration-price-list",
+  "answer": "<b>Arbeite mit Preisspannen, nicht mit Einzelpreisen.</b> Einfacher Saum $10–35 / £10–20; Kleidsaum $25–60 / £15–35; Reißverschluss $15–80 je nach Kleidungsstück. Stand Dez. 2026, Methode siehe unten.",
+  "decision": "Das Ergebnis des Rechners ist eine Spanne für die Budgetplanung, niemals ein Angebot. Maßgeblich ist das aufgeschlüsselte Angebot der Schneiderei.",
+  "mistakes": "„Ab“-Preise für typisch zu halten; US-Preise per Wechselkurs in UK-Preise umzurechnen.",
+  "why": "Schneidereien veröffentlichen selten einen Einzelpreis, weil dieselbe Bezeichnung unterschiedlich viel Arbeit umfasst. Eine Spanne bildet den Abstand zwischen einem ungefütterten Teil von der Stange in einer Kleinstadt und einem gefütterten Stück in einer Großstadt ab; die Spannen für US und UK wurden getrennt erhoben, nicht umgerechnet.",
+  "expect": "Rechne mit dem unteren Wert bei einfacher Verarbeitung außerhalb der Großstädte und mit dem oberen Wert bei gefütterten Teilen in den größten Städten. Für Eilaufträge fällt in der Regel ein Zuschlag an.",
+  "check": [
+   "Art des Kleidungsstücks und ob es gefüttert ist",
+   "Jede Arbeit einzeln benannt",
+   "Deine Stadtkategorie: Großstadt, mittelgroße Stadt oder Kleinstadt",
+   "Dein Termin, um zu sehen, ob ein Eilzuschlag anfällt"
+  ],
+  "line": [
+   [
+    "Hosensaum",
+    "$10–35 / £10–20"
+   ],
+   [
+    "Kleidsaum",
+    "$25–60 / £15–35"
+   ],
+   [
+    "Taille",
+    "$18–55 / £15–35"
+   ],
+   [
+    "Ärmel",
+    "$20–50 / £15–35"
+   ]
+  ]
+ },
+ {
+  "slug": "hat-size-7-1-4-in-cm",
+  "answer": "<b>US-Hutgröße 7¼ ≈ 58 cm Kopfumfang</b>, etwa UK 7⅛ und im Bereich der Buchstabengröße L. Die EU-Hutgröße ist schlicht der Kopfumfang in cm.",
+  "decision": "Haarvolumen und Hutform verändern den Sitz; formfeste Hüte brauchen den genauen Wert in cm.",
+  "mistakes": "Die Buchstabengröße der Kleidung auf Hüte zu übertragen; zu tief an der Stirn zu messen.",
+  "why": "US-Hutgrößen sind der Kopfumfang in Zoll geteilt durch Pi, mit anderen Worten der rechnerische Durchmesser, und UK-Größen fallen für denselben Kopf um ein Achtel kleiner aus. Das EU-System spart sich die Rechnung und gibt den Umfang in Zentimetern an.",
+  "expect": "Rechne damit, dass 58 cm im oberen Mittelfeld der Damengrößen liegen und meist als L ausgezeichnet sind. Ein Filz- oder Strohhut gibt nicht nach, daher zählt jeder halbe Zentimeter; für Strickmützen spielt die Tabelle keine Rolle.",
+  "check": [
+   "Kopfumfang 1 cm über den Ohren",
+   "Die Frisur, die du darunter tragen wirst",
+   "Ob der Hut ein innenliegendes Zugband hat",
+   "Schaumstoff-Einlageband zum Verkleinern für Zwischengrößen"
+  ],
+  "line": [
+   [
+    "US 7¼",
+    "58 cm"
+   ],
+   [
+    "UK",
+    "7⅛"
+   ],
+   [
+    "EU",
+    "58"
+   ],
+   [
+    "Buchstabe",
+    "L"
+   ]
+  ]
+ },
+ {
+  "slug": "womens-glove-size-chart",
+  "answer": "<b>Handschuhgröße als Zahl = Handumfang in Zoll.</b> Frauen tragen üblicherweise 6–8.5; die Zuordnung zu Buchstabengrößen ist uneinheitlich, miss also zuerst.",
+  "decision": "Zwischen zwei Größen: Leder darf eng sitzen; Strickhandschuhe verzeihen mehr.",
+  "mistakes": "Sich allein auf die Buchstabengröße zu verlassen; die Breite der Handfläche statt des Umfangs zu messen.",
+  "why": "Die Handschuhgröße als Zahl ist der Umfang der Hand um die Knöchel in Zoll – eine Konvention aus der Zeit maßgefertigter Lederhandschuhe. Über die Fingerlänge sagt sie nichts aus, weshalb zwei Hände der Größe 7 unterschiedliche Handschuhe brauchen können.",
+  "expect": "Rechne damit, dass Leder beim Tragen um einige Millimeter nachgibt und gefütterte Winterhandschuhe sich eine halbe Größe kleiner anfühlen als ungefütterte. Lange Finger brauchen unter Umständen die nächstgrößere Größe, auch wenn der Umfang passt.",
+  "check": [
+   "Umfang um die Knöchel, ohne Daumen",
+   "Deine dominante Hand, meist die größere",
+   "Länge des Mittelfingers, falls du lange Finger hast",
+   "Gefütterter oder ungefütterter Handschuh"
+  ],
+  "line": [
+   [
+    "6",
+    "15.2 cm"
+   ],
+   [
+    "7",
+    "17.8 cm"
+   ],
+   [
+    "7.5",
+    "19.1 cm"
+   ],
+   [
+    "8",
+    "20.3 cm"
+   ]
+  ]
+ },
+ {
+  "slug": "waterproof-10000mm-meaning",
+  "answer": "<b>10,000mm bedeutet: Der Stoff hat im Labortest einer 10 Meter hohen Wassersäule standgehalten</b> – solider Regenschutz für Mäntel, sofern die Nähte versiegelt sind und die Beschichtung gepflegt wird.",
+  "decision": "Beim Regenmantel für die Stadt schlagen 10,000mm mit versiegelten Nähten 20,000mm mit offenen Nähten.",
+  "mistakes": "Die mm-Angabe als Niederschlagsmenge lesen; Nähte, Reißverschlüsse und die Abnutzung der DWR-Imprägnierung außer Acht lassen.",
+  "why": "Der Wert stammt aus einer Wassersäulenprüfung: Wasser wird gegen den Stoff gedrückt, und die Höhe der Säule wird notiert, sobald der dritte Tropfen durchdringt. Regen selbst übt kaum Druck aus; Knien, Sitzen und Rucksackgurte dagegen sehr viel – genau dort versagen niedrige Werte.",
+  "expect": "Rechne damit, dass Wasser an einem neuen Mantel mit 10,000 mm abperlt. Wenn der Oberstoff dunkler wird und sich vollsaugt, hält die Membran zwar weiterhin dicht, doch die Atmungsaktivität lässt nach; eine erneuerte wasserabweisende Imprägnierung behebt das.",
+  "check": [
+   "Nähte: vollständig versiegelt, nur an kritischen Stellen versiegelt oder unversiegelt",
+   "Atmungsaktivität (g/m²/24h), wenn du zügig gehst",
+   "Abdeckleiste oder wasserdichter Reißverschluss",
+   "Imprägniermittel zum Einwaschen oder Aufsprühen"
+  ],
+  "line": [
+   [
+    "3,000 mm",
+    "Nieselregen"
+   ],
+   [
+    "5,000 mm",
+    "der Arbeitsweg"
+   ],
+   [
+    "10,000 mm",
+    "starker Regen"
+   ],
+   [
+    "20,000 mm",
+    "ganztägig, in den Bergen"
+   ]
+  ],
+  "diagram": {
+   "title": "Skala der Wasserdichtigkeit",
+   "items": [
+    [
+     "3,000 mm",
+     "leichter Regen"
+    ],
+    [
+     "5,000 mm",
+     "mäßig"
+    ],
+    [
+     "10,000 mm",
+     "starker Regen"
+    ],
+    [
+     "20,000 mm",
+     "technisch"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "denim-12-oz-meaning",
+  "answer": "<b>12 oz Denim ≈ 407 gsm</b>: das klassische Jeansgewicht für das ganze Jahr – robust, mit mäßiger Eintragezeit, weder sommerlich leicht noch so schwer wie Raw Denim.",
+  "decision": "12 oz mit Stretch trägt sich angenehmer als starrer 12-oz-Denim. Sommer: 8–10 oz. Wenn Haltbarkeit zählt: 12–14 oz.",
+  "mistakes": "Die oz-Angabe des Denims mit dem Gesamtgewicht des Kleidungsstücks verwechseln; den Stretchanteil außer Acht lassen.",
+  "why": "Das Denimgewicht gibt an, wie viele Unzen ein Quadratyard des Stoffs vor dem Zuschnitt wiegt. Schwererer Denim besteht aus dickerem Garn: Er ist abriebfester und behält Falten und Ausbleichungen länger, ist dafür aber steifer und wärmer.",
+  "expect": "Rechne damit, dass sich eine starre 12-oz-Jeans die ersten rund zehn Male fest anfühlt und sich dann deinem Körper anpasst. Bei gleichem Gewicht mit Elasthan ist sie fast sofort eingetragen, die Ausbleichungen fallen aber weicher aus.",
+  "check": [
+   "Zusammensetzung: 100% Baumwolle oder mit Elasthan",
+   "Die Jahreszeit, in der du die Jeans am häufigsten trägst",
+   "Sanforisiert (vorgeschrumpft) oder unsanforisiert",
+   "Gewichtsangabe pro Quadratyard, nicht pro Hose"
+  ],
+  "line": [
+   [
+    "12 oz",
+    "407 gsm"
+   ],
+   [
+    "Leichter",
+    "8–10 oz für den Sommer"
+   ],
+   [
+    "Schwerer",
+    "14 oz+ für starke Beanspruchung"
+   ],
+   [
+    "Stretchanteil",
+    "macht jedes Gewicht weicher"
+   ]
+  ],
+  "diagram": {
+   "title": "Skala der Denimgewichte",
+   "items": [
+    [
+     "8 oz",
+     "Sommer"
+    ],
+    [
+     "10 oz",
+     "leicht bis mittelschwer"
+    ],
+    [
+     "12 oz",
+     "klassisch"
+    ],
+    [
+     "14 oz",
+     "schwer"
+    ],
+    [
+     "16 oz",
+     "sehr schwer"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "laundry-care-symbols-chart",
+  "answer": "Fünf Symbolgruppen: <b>Waschbottich = Waschen, Dreieck = Bleichen, Quadrat = Trocknen, Bügeleisen = Bügeln, Kreis = chemische Reinigung</b>. Zahlen bzw. Punkte geben die Temperatur an.",
+  "decision": "Das strengste Symbol gibt den Ausschlag. Widersprechen die Symbole allgemeinen Ratschlägen, gilt das Etikett.",
+  "mistakes": "Von einem einzigen Symbol auf den Rest schließen; Striche und Punkte übersehen; US-Punkte mit EU-Zahlen verwechseln.",
+  "why": "Pflegesymbole sind ein internationales Piktogrammsystem (ISO 3758, verwaltet von GINETEX), das immer in derselben Reihenfolge erscheint: Waschen, Bleichen, Trocknen, Bügeln, professionelle Pflege. Jedes Symbol nennt die härteste Behandlung, die das Kleidungsstück verträgt, nicht die empfohlene.",
+  "expect": "Rechne damit, dass nordamerikanische Etiketten die Wassertemperatur mit Punkten angeben, wo europäische Etiketten Grad Celsius nennen. Ein Strich unter dem Waschbottich steht für einen schonenderen Waschgang, zwei Striche für einen sehr schonenden.",
+  "check": [
+   "Alle fünf Symbole, von links nach rechts gelesen",
+   "Striche unter dem Waschbottich",
+   "Punkte im Bügeleisen, einer bis drei",
+   "Ein durchgestrichenes Symbol"
+  ],
+  "line": [
+   [
+    "Waschbottich",
+    "Waschen, max. °C"
+   ],
+   [
+    "Dreieck",
+    "Bleichen"
+   ],
+   [
+    "Quadrat",
+    "Trocknen"
+   ],
+   [
+    "Bügeleisen & Kreis",
+    "Hitze, Profipflege"
+   ]
+  ],
+  "diagram": {
+   "title": "Fünf Symbolgruppen",
+   "items": [
+    [
+     "Waschbottich",
+     "Waschen"
+    ],
+    [
+     "Dreieck",
+     "Bleichen"
+    ],
+    [
+     "Quadrat",
+     "Trocknen"
+    ],
+    [
+     "Bügeleisen",
+     "Bügeln"
+    ],
+    [
+     "Kreis",
+     "professionelle Pflege"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "womens-belt-size-conversion",
+  "answer": "<b>Die Gürtelgröße wird bis zum mittleren Loch gemessen.</b> Als Faustregel gilt: Gürtelgröße ≈ Taillen- bzw. Hüftumfang an der Stelle, an der der Gürtel sitzt, + etwa 2 Zoll.",
+  "decision": "Taillengürtel über dem Kleid: an der natürlichen Taille messen. Jeansgürtel: am Hosenbund messen, nicht an der Körpertaille.",
+  "mistakes": "Sich allein an der Konfektionsgröße orientieren; von der Gürtelspitze bis zum Schnallenende messen.",
+  "why": "Die angegebene Gürtelgröße ist der Abstand von der Umschlagkante an der Schnalle bis zum mittleren Loch, nicht die Gesamtlänge. Die zwei zusätzlichen Zoll gegenüber deinem Körpermaß gleichen die Dicke von Stoff und Bund aus, um die der Gürtel herumreichen muss.",
+  "expect": "Rechne damit, zwei Gürtelgrößen zu brauchen, wenn du Gürtel sowohl in der natürlichen Taille als auch in den Schlaufen deiner Jeans trägst: Das tiefer genommene Maß ist in der Regel mehrere Zoll größer.",
+  "check": [
+   "Umfang an der Stelle, an der der Gürtel sitzen soll, über der Kleidung gemessen",
+   "Ein vorhandener Gürtel: von der Umschlagkante an der Schnalle bis zum Loch, das du benutzt",
+   "Breite deiner Gürtelschlaufen",
+   "Gürtel mit fünf Löchern: Ziel ist das dritte Loch"
+  ],
+  "line": [
+   [
+    "Messen",
+    "dort, wo er sitzt"
+   ],
+   [
+    "Addieren",
+    "etwa 2 Zoll"
+   ],
+   [
+    "Schließen",
+    "mittleres Loch"
+   ],
+   [
+    "Etikett",
+    "Zoll oder cm"
+   ]
+  ]
+ },
+ {
+  "slug": "petite-size-meaning",
+  "answer": "<b>Bei Petite geht es um Proportionen, nicht ums Gewicht: meist für Körpergrößen unter 5'4\" / 163 cm</b>, mit kürzerer Innenbeinlänge, kürzeren Ärmeln, kürzerem Oberkörper und geringerer Leibhöhe.",
+  "decision": "Wenn sich normale Hosen am Knöchel stauen und der Bund an der falschen Stelle sitzt, bringen Petite-Proportionen mehr als bloßes Kürzen.",
+  "mistakes": "Glauben, Petite bedeute klein oder schlank; eine Normalgröße kürzen und Petite-Passform erwarten.",
+  "why": "Petite-Schnitte werden neu konstruiert, nicht einfach gekürzt: Knie, Ellbogen, Taillenlinie und Brustpunkt wandern nach oben, damit die Formgebung dort sitzt, wo sich ein kleinerer Körper beugt. Wer ein Teil in Normalgröße kürzt, verkürzt zwar das Bein, lässt Knie und Leibhöhe aber an der falschen Stelle.",
+  "expect": "Rechne damit, dass eine Petite 8 denselben Brust-, Taillen- und Hüftumfang hat wie eine normale 8. Petite-Linien gibt es in jeder Größe, auch in Plus-Size.",
+  "check": [
+   "Körpergröße ohne Schuhe",
+   "Innenbeinlänge einer gut sitzenden Hose",
+   "Wo eine normale Taillennaht bei dir sitzt",
+   "Ärmellänge von der Schulter bis zum Handgelenk"
+  ],
+  "line": [
+   [
+    "Körpergröße",
+    "unter 5'4\" / 163 cm"
+   ],
+   [
+    "Innenbeinlänge",
+    "26–28 in"
+   ],
+   [
+    "Leibhöhe & Oberkörper",
+    "kürzer"
+   ],
+   [
+    "Weite",
+    "wie Normalgröße"
+   ]
+  ]
+ },
+ {
+  "slug": "plus-size-meaning",
+  "answer": "<b>Plus-Size beginnt meist etwa bei US 14-16 / UK 18-20 / EU 46-48</b>, häufig mit 1X, 2X, 3X ausgezeichnet und mit angepassten Proportionen.",
+  "decision": "Zwischen XL und 1X vergleichst du Brust- und Hüftmaße sowie den Schnitt, nicht die Bezeichnung auf dem Etikett.",
+  "mistakes": "Annehmen, XL sei dasselbe wie 1X; sich von Schmeichelgrößen verwirren lassen.",
+  "why": "Plus-Größen werden von einem anderen Grundschnitt aus gradiert als reguläre Größen: An Brust, Oberarm, Hüfte und Oberschenkel kommt Weite in Proportionen hinzu, die eine bloß vergrößerte Größe 8 nicht ergäbe. Deshalb überschneiden sich XL und 1X zwar in den Zahlen, sitzen aber unterschiedlich.",
+  "expect": "Rechne damit, dass der Einstieg je nach Marke wandert: Manche beginnen mit Plus bei US 14, andere bei 16 oder 18, und Händler in UK und EU zeichnen meist mit Zahlen statt mit 1X oder 2X aus.",
+  "check": [
+   "Brust, Taille und Hüfte in cm",
+   "Oberarm und Oberschenkel, wenn du zwischen zwei Größenbereichen liegst",
+   "Ob es sich um „erweiterte“ Größen oder um echte Plus-Gradierung handelt",
+   "Dehnbarkeit des Stoffs"
+  ],
+  "line": [
+   [
+    "1X",
+    "US 14–16"
+   ],
+   [
+    "2X",
+    "US 18–20"
+   ],
+   [
+    "3X",
+    "US 22–24"
+   ],
+   [
+    "Schnitt",
+    "neu gradiert, nicht nur vergrößert"
+   ]
+  ]
+ },
+ {
+  "slug": "tall-size-meaning",
+  "answer": "<b>Tall-Größen sind meist für Körpergrößen über 5'9\" / 175 cm gedacht</b>, mit längerer Innenbeinlänge, längeren Ärmeln, längerem Oberkörper und höherer Leibhöhe.",
+  "decision": "Wenn Ärmel und Säume zu kurz sind, die Taille aber passt, ist ein Tall-Schnitt besser, als eine Nummer größer zu nehmen.",
+  "mistakes": "Wegen der Länge eine Nummer größer nehmen und dabei die Passform in der Taille verlieren.",
+  "why": "Tall-Linien geben Länge dort zu, wo sie gebraucht wird – mehrere Zentimeter am Bein, etwas weniger an Ärmel, Oberkörper und Leibhöhe – und behalten die Umfänge der Normalgröße bei. Eine Nummer größer bringt dagegen überall mehr Weite, und die Ärmel bleiben trotzdem zu kurz.",
+  "expect": "Rechne bei Tall mit Innenbeinlängen von 34–36 Zoll gegenüber 30–32 bei Normalgrößen. Sind nur deine Beine lang, ist eine Tall-Hose zu einem Oberteil in Normalgröße eine ganz übliche Kombination.",
+  "check": [
+   "Die Innenbeinlänge, die du brauchst, an einer gut sitzenden Hose gemessen",
+   "Ärmellänge von der Schulter bis zum Handgelenk",
+   "Ob Oberteile hochrutschen, wenn du die Arme hebst",
+   "Körpergröße ohne Schuhe"
+  ],
+  "line": [
+   [
+    "Körpergröße",
+    "über 5'9\" / 175 cm"
+   ],
+   [
+    "Innenbeinlänge",
+    "34–36 in"
+   ],
+   [
+    "Ärmel & Oberkörper",
+    "länger"
+   ],
+   [
+    "Weite",
+    "wie Normalgröße"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-wash-wool",
+  "answer": "<b>Wollwaschgang oder Handwäsche bei höchstens 30°C</b> mit Wollwaschmittel, niedriger Schleuderzahl und liegend trocknen. Hitze plus Bewegung lässt Wolle verfilzen.",
+  "decision": "Maschinenwaschbare Wolle darf in den Wollwaschgang; strukturierte Wollmäntel gehören in die professionelle Reinigung.",
+  "mistakes": "Heißes Wasser, enzymhaltiges Waschmittel, Trocknen im Wäschetrockner.",
+  "why": "Wollfasern haben überlappende Schuppen, die sich in eine Richtung ineinander verhaken, sobald die Faser nass und warm ist und bewegt wird – mit jeder Trommelumdrehung zieht sich das Gewebe enger zusammen. Bei maschinenwaschbarer Wolle wurden diese Schuppen geglättet oder beschichtet; deshalb erlaubt ihr Etikett den Wollwaschgang.",
+  "expect": "Rechne damit, dass Wolle weit seltener gewaschen werden muss als Baumwolle: Über Nacht auslüften beseitigt die meisten Gerüche. Ein nasser Wollpullover ist schwer – stütze daher sein ganzes Gewicht, wenn du ihn heraushebst.",
+  "check": [
+   "Etikett: Handwäsche, Wollwaschgang oder chemische Reinigung",
+   "Wollwaschmittel mit neutralem pH-Wert",
+   "Die niedrigste Schleuderzahl, die deine Maschine bietet",
+   "Ebene Fläche zum Trocknen, nicht in Heizungsnähe"
+  ],
+  "line": [
+   [
+    "Erst lüften",
+    "reicht oft"
+   ],
+   [
+    "Waschen",
+    "Wollwaschgang bei 30°C"
+   ],
+   [
+    "Schleudern",
+    "niedrig"
+   ],
+   [
+    "Trocknen",
+    "liegend, in Form gezogen"
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-lyocell",
+  "answer": "<b>Lyocell ist Regeneratcellulose aus Holzzellstoff</b>, glatt und kühl und mit besserer Nassfestigkeit als Viskose.",
+  "decision": "Wähle Lyocell für fließende Kleider und Hemden, die oft gewaschen werden; Viskose für maximalen Fall bei schonender Pflege.",
+  "mistakes": "Die Gattungsbezeichnung Lyocell mit Markennamen verwechseln; heiß waschen.",
+  "why": "Für Lyocell wird Holzzellstoff in einem organischen Lösemittel gelöst und zu Fasern ausgesponnen. Weil das Lösemittel in einem geschlossenen Kreislauf zurückgewonnen und wiederverwendet wird, setzt das Verfahren weit weniger Chemikalien frei als die Viskoseherstellung. Die Faser hat eine glatte Oberfläche und nimmt Feuchtigkeit gut auf.",
+  "expect": "Rechne mit einem kühlen, leicht schweren Fall und mit etwas Flaum auf der Oberfläche (Fibrillierung), wenn der Stoff grob gewaschen wird. Auch hinter Markennamen auf Hängeetiketten steckt Lyocell; auf dem Materialetikett muss die Gattungsbezeichnung stehen.",
+  "check": [
+   "Gattungsbezeichnung der Faser auf dem Materialetikett",
+   "Mischungspartner: Baumwolle, Elasthan oder Leinen",
+   "Ein Schonwaschgang an deiner Maschine",
+   "Dampfglätter für das Finish"
+  ],
+  "line": [
+   [
+    "Herkunft",
+    "Holzzellstoff"
+   ],
+   [
+    "Griff",
+    "glatt und kühl"
+   ],
+   [
+    "Nassfestigkeit",
+    "höher als bei Viskose"
+   ],
+   [
+    "Pflege",
+    "schonend waschen, dämpfen"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "fabric-care-chart",
+  "answer": "<b>Feines kalt und schonend, Baumwolle und Leinen wärmer, Wolle und Seide ohne Enzyme.</b> Das Etikett hat immer Vorrang vor dieser Tabelle.",
+  "decision": "Das empfindlichste Teil einer Ladung bestimmt den Waschgang.",
+  "mistakes": "Ein Waschgang für alles; Enzyme auf Proteinfasern.",
+  "why": "Eine gemischte Ladung wird unter den Bedingungen ihres empfindlichsten Teils gewaschen; nach Faser zu sortieren ist deshalb wichtiger als nach Farbe. Proteinfasern (Wolle, Seide, Kaschmir) bestimmen das Waschmittel, Regeneratcellulose (Viskose) bestimmt die Schleuderzahl, und Baumwolle und Leinen vertragen fast alles.",
+  "expect": "Rechne damit, dass drei Ladungen für die meisten Kleiderschränke ausreichen: Feines kalt, Alltagsbaumwolle und Synthetik bei 30–40°C sowie robuste Weißwäsche oder Leinen wärmer. Alles, was nur chemisch gereinigt werden darf, bleibt aus allen dreien heraus.",
+  "check": [
+   "Pflegeetiketten aller Teile der Ladung",
+   "Ein eigener Stapel für Wolle, Seide und Kaschmir",
+   "Wäschenetze für Viskose und Feinstrick",
+   "Enzymfreies Waschmittel griffbereit"
+  ],
+  "line": [
+   [
+    "Proteinfasern",
+    "kalt, ohne Enzyme"
+   ],
+   [
+    "Viskose",
+    "niedrig schleudern, liegend trocknen"
+   ],
+   [
+    "Baumwolle & Leinen",
+    "bei 30–40°C"
+   ],
+   [
+    "Jeans",
+    "auf links, auf der Leine trocknen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-coffee-stain",
+  "answer": "<b>Kalt ausspülen, vorbehandeln, bei farbechten Stoffen mit Sauerstoffbleiche waschen.</b> Kaffeepigment setzt sich durch Hitze fest.",
+  "decision": "Weiße Baumwolle: Sauerstoffbad. Seide und Wolle: schonend behandeln, wertvolle Stücke zum Profi geben.",
+  "mistakes": "Heißes Wasser, Reiben, Trocknen ohne vorherige Kontrolle.",
+  "why": "Kaffee färbt mit Gerbstoffen und den braunen Verbindungen, die beim Rösten entstehen; frisch sind sie wasserlöslich, beim Trocknen binden sie sich an die Faser. Milch bringt Eiweiß und Fett mit – ein Latte-Fleck ist also ein Mischfleck und braucht neben dem Ausspülen auch Waschmittel.",
+  "expect": "Rechne damit, dass sich schwarzer Kaffee fast vollständig aus Baumwolle spülen lässt, wenn du innerhalb weniger Minuten handelst. Alte Flecken auf hellem Stoff hinterlassen meist einen hellbraunen Rand, den ein Sauerstoffbad über Nacht entfernt.",
+  "check": [
+   "Kaltes fließendes Wasser",
+   "Flüssigwaschmittel bei Milchkaffee",
+   "Sauerstoffbleiche für den hellbraunen Rand",
+   "Weißes Tuch zum Abtupfen"
+  ],
+  "line": [
+   [
+    "Abtupfen",
+    "sofort"
+   ],
+   [
+    "Ausspülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Mit Milch?",
+    "Waschmittel dazugeben"
+   ],
+   [
+    "Brauner Rand",
+    "Sauerstoffbad"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-chocolate-stain",
+  "answer": "<b>Abkratzen, die Kakaobutter entfetten, dann das Pigment behandeln.</b> Zuerst kalt, niemals heiß.",
+  "decision": "Milchschokolade bringt zusätzlich Eiweiß mit: auf Baumwolle mit Enzymen vorbehandeln.",
+  "mistakes": "Heißes Wasser, das das Fett tiefer in den Stoff schmilzt.",
+  "why": "Schokolade ist drei Flecken in einem: Kakaobutter (Fett), Kakaotrockenmasse (Gerbstoffpigment) und, bei Milchschokolade, Milcheiweiß. Hitze schmilzt das Fett tiefer ein und fixiert das Eiweiß – daher die Reihenfolge: abkratzen, kalt spülen, entfetten, dann das Braun angehen.",
+  "expect": "Rechne damit, weiche Schokolade zuerst härten zu müssen: Nach ein paar Minuten im Gefrierfach lässt sie sich sauber abheben. Der braune Schatten, der die Wäsche übersteht, ist Kakaopigment und weicht einem Sauerstoffbad.",
+  "check": [
+   "Stumpfes Messer",
+   "Gefrierfach oder ein Eiswürfel zum Härten",
+   "Spülmittel oder enzymhaltiges Waschmittel",
+   "Sauerstoffbleiche für den verbleibenden Schatten"
+  ],
+  "line": [
+   [
+    "Härten",
+    "kühlen, dann abkratzen"
+   ],
+   [
+    "Spülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Entfetten",
+    "Spülmittel"
+   ],
+   [
+    "Schatten",
+    "Sauerstoffbad"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-lipstick-stain",
+  "answer": "<b>Abkratzen, mit Lösemittel oder Fettlöser auf ein Tuch übertragen, dann waschen.</b> Das Pigment nicht durch Reiben verteilen.",
+  "decision": "Farbechtheit prüfen; Acetat und Leder zum Profi geben.",
+  "mistakes": "Reiben; wachshaltiges Pigment zuerst mit Wasser behandeln.",
+  "why": "Lippenstift besteht aus Pigment und Farbstoff, gebunden in Wachsen und Ölen, damit er haftet und Wasser abweist. Auf Stoff muss erst das Wachs gelöst werden, bevor sich die Farbe bewegen lässt – deshalb wirkt ein Lösemittel oder ein ölhaltiger Make-up-Entferner, während Wasser allein den Fleck nur verschmiert.",
+  "expect": "Rechne damit, dass langhaftende und flüssige matte Lippenstifte am hartnäckigsten sind: Die filmbildenden Inhaltsstoffe widerstehen Wasser wie Öl und brauchen unter Umständen mehrere Durchgänge mit Alkohol.",
+  "check": [
+   "Stumpfes Messer, um die oberste Schicht abzuheben",
+   "Reinigungsalkohol oder Make-up-Entferner auf Ölbasis",
+   "Mehrere weiße Tücher",
+   "Spülmittel für den zurückbleibenden Fettrand"
+  ],
+  "line": [
+   [
+    "Abkratzen",
+    "Wachs abheben"
+   ],
+   [
+    "Betupfen",
+    "Lösemittel, von der Rückseite"
+   ],
+   [
+    "Abtupfen",
+    "auf ein sauberes Tuch"
+   ],
+   [
+    "Abschluss",
+    "Spülmittel, dann waschen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-sweat-yellow-stains",
+  "answer": "<b>Ein Enzym- oder Sauerstoffbad vor dem Waschen</b> löst Eiweiß und Deodorant-Ablagerungen; wiederholen, bevor Hitze ins Spiel kommt.",
+  "decision": "Weiße Baumwolle spricht am besten an; bei Seide und Wolle keine Enzyme.",
+  "mistakes": "Chlorbleiche, die vergilbt; Ablagerungen im Trockner einbrennen.",
+  "why": "Schweiß selbst ist nahezu farblos. Das Gelb entsteht, wenn Eiweiße und Hautfette im Schweiß mit den Aluminiumverbindungen im Antitranspirant reagieren und anschließend im Trockner eingebrannt werden. Chlorbleiche reagiert mit diesen Eiweißen und färbt die Stelle noch dunkler gelb.",
+  "expect": "Plane mindestens eine Stunde Einweichzeit ein, bei alten Flecken eine ganze Nacht. Kragen und Achselpartien aus weißer Baumwolle erholen sich am besten; derselbe Fleck auf Stoff mit hohem Elasthananteil wird womöglich nur heller.",
+  "check": [
+   "Sauerstoffbleiche oder ein Enzym-Einweichmittel",
+   "Eine Schüssel, groß genug, um die Stelle ganz einzutauchen",
+   "Weiche Bürste",
+   "Keine Chlorbleiche bei diesen Teilen"
+  ],
+  "line": [
+   [
+    "Einweichen",
+    "Enzym oder Sauerstoff, 1 h oder länger"
+   ],
+   [
+    "Bürsten",
+    "sanft einarbeiten"
+   ],
+   [
+    "Waschen",
+    "so warm, wie das Etikett erlaubt"
+   ],
+   [
+    "Trocknen",
+    "Sonne oder Luft, vorher prüfen"
+   ]
+  ]
+ },
+ {
+  "slug": "cotton-vs-polyester",
+  "answer": "<b>Baumwolle atmet und fühlt sich natürlich an; Polyester trocknet schnell, knittert kaum und hält Fette fest.</b>",
+  "decision": "An heißen Tagen Baumwolle; für Reise und Sport Polyester oder ein Mischgewebe.",
+  "mistakes": "Mischgewebe nur nach einer der Fasern beurteilen.",
+  "why": "Baumwolle ist hydrophil und nimmt Schweiß in die Faser auf, was sich angenehm anfühlt, bis sie gesättigt ist – dann trocknet sie langsam. Polyester ist hydrophob und zieht Öl an: Es leitet Wasser an seiner Oberfläche entlang und trocknet schnell, doch Körperfette bleiben daran haften und fördern Gerüche.",
+  "expect": "Rechne damit, dass ein Baumwoll-Polyester-Mischgewebe im Verhältnis 60/40 weniger knittert und schneller trocknet als reine Baumwolle und dabei den Griff weitgehend behält. Teilen mit hohem Polyesteranteil bekommt eine kühlere Wäsche ohne Weichspüler besser, denn dieser legt sich um die Faser und mindert den Feuchtigkeitstransport.",
+  "check": [
+   "Mischungsverhältnis auf dem Etikett",
+   "Einsatz: Schreibtisch, Reise oder Sport",
+   "Wie schnell das Teil trocknen muss",
+   "Bügelstufe, denn Polyester schmilzt unter einem heißen Bügeleisen"
+  ],
+  "line": [
+   [
+    "Atmet",
+    "Baumwolle"
+   ],
+   [
+    "Trocknet schnell",
+    "Polyester"
+   ],
+   [
+    "Knittert",
+    "Baumwolle"
+   ],
+   [
+    "Hält Gerüche",
+    "Polyester"
+   ]
+  ]
+ },
+ {
+  "slug": "wool-vs-acrylic",
+  "answer": "<b>Wolle reguliert die Temperatur und nimmt kaum Gerüche an; Acryl ist günstiger, leichter und einfacher zu waschen, neigt aber zu Pilling und staut Wärme.</b>",
+  "decision": "Täglich im Winter: Wolle oder Merino. Kleines Budget, gelegentliches Tragen: Acrylmischung.",
+  "mistakes": "Weichheit allein als Qualitätsmerkmal werten.",
+  "why": "Wolle nimmt bis zu etwa einem Drittel ihres Gewichts an Wasserdampf auf, ohne sich nass anzufühlen, und gibt ihn langsam wieder ab – das reguliert die Temperatur. Acryl ist eine Kunststofffaser, die gekräuselt wird, um die Bauschigkeit von Wolle nachzuahmen; sie isoliert, kann Feuchtigkeit aber nicht puffern und fühlt sich deshalb klamm an, sobald dir warm wird.",
+  "expect": "Rechne damit, dass Acryl früh Knötchen bildet, weil seine festen Fasern die Knötchen an der Oberfläche festhalten, statt sie abbrechen zu lassen. Eine Mischung mit hohem Wollanteil, 70% oder mehr, bewahrt die meisten Eigenschaften von Wolle zu einem niedrigeren Preis.",
+  "check": [
+   "Faseranteile in Prozent, nicht die Bezeichnung vorn auf der Verpackung",
+   "Ob Kratzen ein Thema ist (Merino probieren)",
+   "Die Waschroutine, die du tatsächlich einhalten wirst",
+   "Strickdichte"
+  ],
+  "line": [
+   [
+    "Atmet",
+    "Wolle"
+   ],
+   [
+    "Günstig",
+    "Acryl"
+   ],
+   [
+    "Geruchsresistent",
+    "Wolle"
+   ],
+   [
+    "Maschinenwäsche",
+    "Acryl"
+   ]
+  ]
+ },
+ {
+  "slug": "modal-vs-lyocell",
+  "answer": "<b>Beides ist Regeneratcellulose: Modal ist weicher, Lyocell nass fester und kühler.</b>",
+  "decision": "Häufiges Waschen: Lyocell; weichster Fall: Modal.",
+  "mistakes": "Beide als identisch behandeln.",
+  "why": "Modal entsteht nach dem Viskoseverfahren mit einem abgewandelten Spinnschritt, der die Cellulose ausrichtet und eine sehr feine, weiche Faser ergibt. Lyocell wird im Direktlöseverfahren hergestellt, das eine festere, stärker kristalline Faser liefert. Beide nehmen mehr Feuchtigkeit auf als Baumwolle.",
+  "expect": "Erwarte Modal in Unterwäsche, T-Shirts und Jersey, wo es auf Weichheit ankommt, und Lyocell in gewebten Hemden, Kleidern und Denim-Mischungen, wo Festigkeit zählt. Beide können Knötchen bilden, wenn sie heiß im Trockner getrocknet werden.",
+  "check": [
+   "Gestrickt (oft Modal) oder gewebt (oft Lyocell)",
+   "Mischung mit Baumwolle oder Elasthan",
+   "Waschhäufigkeit",
+   "Trockner-Symbol auf dem Etikett"
+  ],
+  "line": [
+   [
+    "Weicher",
+    "Modal"
+   ],
+   [
+    "Nass fester",
+    "Lyocell"
+   ],
+   [
+    "Jersey & Unterwäsche",
+    "Modal"
+   ],
+   [
+    "Hemden & Kleider",
+    "Lyocell"
+   ]
+  ]
+ },
+ {
+  "slug": "stain-removal-chart",
+  "answer": "<b>Der erste Schritt richtet sich nach der Fleckengruppe: Öl entfetten, Eiweiß kalt und mit Enzymen, Pigment abtupfen, ausspülen und oxidieren, Farbstoff mit Lösemittel.</b> Niemals trocknen, bevor der Fleck weg ist.",
+  "decision": "Feines und alles, was nur chemisch gereinigt werden darf: zuerst zum Profi.",
+  "mistakes": "Eine Methode für alle Flecken; Bleichmittel mischen.",
+  "why": "Fleckenentferner wirken nach einem von vier Prinzipien: Tenside lösen Öl, Enzyme bauen Eiweiß und Stärke ab, Oxidationsmittel zerlegen Farbmoleküle, und Lösemittel lösen Farbstoffe und Wachse. Das Prinzip auf den Fleck abzustimmen ist die ganze Methode; das falsche fixiert den Fleck oft erst recht.",
+  "expect": "Rechne damit, dass Mischflecken wie Schokolade, Tomatensauce und Make-up zwei Schritte brauchen: zuerst den fettigen Anteil entfernen, dann die Farbe behandeln. Einen unbekannten Fleck behandelst du am sichersten kalt mit Waschmittel, bevor du zu Stärkerem greifst.",
+  "check": [
+   "Spülmittel, gegen Öl",
+   "Enzymhaltiges Waschmittel, gegen Eiweiß",
+   "Sauerstoffbleiche, gegen Farbe",
+   "Reinigungsalkohol, gegen Tinte und Farbstoff"
+  ],
+  "line": [
+   [
+    "Öl",
+    "aufsaugen, entfetten"
+   ],
+   [
+    "Eiweiß",
+    "kalt, Enzyme"
+   ],
+   [
+    "Farbpigment",
+    "ausspülen, oxidieren"
+   ],
+   [
+    "Farbstoff & Tinte",
+    "mit Lösemittel übertragen"
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-tea-stain",
+  "answer": "<b>Kalt ausspülen, vorbehandeln, bei farbechten Stoffen ein Sauerstoffbad.</b> Gerbstoffpigment setzt sich durch Hitze fest.",
+  "decision": "Milch im Tee? Dann alles kalt halten und vor jedem Einweichen Waschmittel verwenden. Seide oder Wolle: mit verdünntem weißem Essig betupfen und wertvolle Stücke in die Reinigung bringen.",
+  "mistakes": "Kochendes Wasser durch einen Fleck von Tee mit Milch gießen; Kernseife verwenden, die Gerbstoffe fixieren kann; einen schwachen Rand im Trockner trocknen.",
+  "why": "Tee ist reich an Tanninen – derselben Stofffamilie, mit der Leder gegerbt und Stoff gefärbt wird – und verhält sich daher wie ein schwacher Farbstoff. Schwarzer Tee färbt stärker als grüner, und Tee mit Milch bringt Eiweiß mit, das heißes Wasser fixiert.",
+  "expect": "Rechne damit, dass frisch Verschüttetes nach kaltem Ausspülen und einer normalen Wäsche spurlos verschwindet. Der braune Rand eines alten Flecks ist oxidiertes Tannin; er braucht ein Sauerstoffbad von einigen Stunden, kein kräftigeres Schrubben.",
+  "check": [
+   "Kaltes fließendes Wasser",
+   "Flüssigwaschmittel",
+   "Sauerstoffbleiche für eingetrocknete Ränder",
+   "Weißer Essig für empfindliche Stoffe"
+  ],
+  "line": [
+   [
+    "Ausspülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Waschmittel",
+    "einarbeiten, 10 Min."
+   ],
+   [
+    "Alter Rand",
+    "Sauerstoffbad"
+   ],
+   [
+    "Prüfen",
+    "vor dem Trockner"
+   ]
+  ],
+  "steps": [
+   "Überschuss abtupfen",
+   "Mit kaltem Wasser ausspülen",
+   "Flüssigwaschmittel einarbeiten",
+   "Alte Flecken in Sauerstoffbleiche einweichen"
+  ],
+  "faqs": [
+   [
+    "Bleiben Teeflecken für immer?",
+    "Auf waschbaren Stoffen selten. Selbst alte Tanninränder lösen sich meist in einem langen Bad mit Sauerstoffbleiche."
+   ],
+   [
+    "Lässt sich grüner Tee leichter entfernen als schwarzer?",
+    "Ja. Er enthält weniger dunkles, oxidiertes Tannin, sodass kaltes Ausspülen und eine Wäsche in der Regel genügen."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-tomato-stain",
+  "answer": "<b>Abschaben, von der Rückseite kalt ausspülen, Waschmittel von außen nach innen einarbeiten.</b> Pigment plus Öl.",
+  "decision": "Synthetik hält Lycopin stärker fest als Baumwolle – rechne also mit Wiederholungen. Teile, die nur chemisch gereinigt werden dürfen: abtupfen, dann in die Reinigung bringen und den Fleck benennen.",
+  "mistakes": "Sauce ins Gewebe reiben; heißes Wasser, bevor das Öl heraus ist; aufgeben, ohne es mit Sonnenlicht versucht zu haben.",
+  "why": "Tomatensauce färbt mit Lycopin, einem roten Pigment, das sich in Öl statt in Wasser löst und vom Bratöl der Sauce mitgetragen wird. Deshalb bleibt nach dem Waschen oft ein orangefarbener Schatten zurück: Das Öl ist weg, ein Teil des Lycopins ist geblieben.",
+  "expect": "Rechne damit, dass der orangefarbene Schatten in direktem Sonnenlicht verblasst, weil UV-Licht Lycopin abbaut. Ein paar Stunden auf der Fensterbank oder an der Wäscheleine erledigen oft einen Fleck, den die Wäsche nicht geschafft hat.",
+  "check": [
+   "Löffel oder stumpfes Messer",
+   "Spülmittel",
+   "Kaltes fließendes Wasser",
+   "Ein sonniger Platz zum Trocknen"
+  ],
+  "line": [
+   [
+    "Abschaben",
+    "abheben, nicht verteilen"
+   ],
+   [
+    "Ausspülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Entfetten",
+    "Spülmittel"
+   ],
+   [
+    "Ausbleichen",
+    "in der Sonne trocknen"
+   ]
+  ],
+  "steps": [
+   "Feste Reste mit einem Löffel abheben",
+   "Von der Rückseite kalt ausspülen",
+   "Spülmittel vom Rand zur Mitte einarbeiten",
+   "In der Sonne trocknen, damit das Orange verblasst"
+  ],
+  "faqs": [
+   [
+    "Warum ist der Fleck nach dem Waschen noch orange?",
+    "Das fettlösliche Pigment Lycopin ist zurückgeblieben. Spülmittel und Trocknen in direkter Sonne beseitigen es meist."
+   ],
+   [
+    "Geht Ketchup auf dieselbe Weise heraus?",
+    "Ja. Er enthält weniger Öl als gekochte Sauce, daher reichen kaltes Ausspülen und Waschmittel oft schon beim ersten Mal."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-curry-stain",
+  "answer": "<b>Zuerst entfetten, dann Sauerstoff bzw. Sonne bei farbechtem Stoff.</b> Der Kurkumafarbstoff ist hartnäckig.",
+  "decision": "Weißes und farbechte Baumwolle vertragen ein Sauerstoffbad; bei Seide, Wolle oder allem, was nur chemisch gereinigt werden darf: abtupfen und noch am selben Tag zum Profi.",
+  "mistakes": "In Panik geraten, wenn Waschmittel den Fleck rot färbt; Chlorbleiche; im Trockner trocknen, bevor das Gelb verschwunden ist.",
+  "why": "Das Gelb im Curry ist Curcumin aus Kurkuma, ein kräftiger natürlicher Farbstoff, der sich in Öl und Alkohol löst, in Wasser aber kaum. Außerdem ändert er mit dem pH-Wert die Farbe: Alkalisches Waschmittel färbt den Fleck rotbraun – das sieht beunruhigend aus, ist aber derselbe Fleck.",
+  "expect": "Rechne damit, dass der Fleck rötlich wird, sobald Waschmittel darauf kommt, und beim Ausspülen wieder gelb. Sonnenlicht ist der wirksamste Abschluss, denn Curcumin verblasst unter UV-Licht schnell.",
+  "check": [
+   "Spülmittel gegen das Öl",
+   "Reinigungsalkohol oder Glycerin gegen den Farbstoff",
+   "Sauerstoffbleiche für Weißes",
+   "Direktes Sonnenlicht"
+  ],
+  "line": [
+   [
+    "Abschaben",
+    "nicht reiben"
+   ],
+   [
+    "Entfetten",
+    "Spülmittel"
+   ],
+   [
+    "Farbstoff",
+    "mit Alkohol betupfen oder Sauerstoffbad"
+   ],
+   [
+    "Ausbleichen",
+    "Sonnenlicht"
+   ]
+  ],
+  "steps": [
+   "Reste abheben, ohne sie zu verteilen",
+   "Mit Spülmittel entfetten",
+   "Das Gelb mit Alkohol betupfen",
+   "In der Sonne trocknen und bei Bedarf wiederholen"
+  ],
+  "faqs": [
+   [
+    "Warum ist der Curryfleck rot geworden?",
+    "Curcumin ist ein pH-Indikator und färbt sich in alkalischem Waschmittel rot. Beim Ausspülen wird es wieder gelb."
+   ],
+   [
+    "Entfernt Sonnenlicht Kurkuma wirklich?",
+    "Ja. Curcumin ist nicht lichtecht, sodass ein Tag in direkter Sonne den Großteil der restlichen Farbe ausbleicht."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-berry-stain",
+  "answer": "<b>Kalt ausspülen, vorbehandeln, Sauerstoffbad, wenn der Stoff es verträgt.</b> Anthocyan-Pigment.",
+  "decision": "Buntes: Essig zuerst an einer Naht testen. Seide und Wolle: nur kaltes Wasser und Abtupfen, dann in die Reinigung.",
+  "mistakes": "Kernseife, die den Fleck blau färben und fixieren kann; heißes Wasser; über einen schwachen Fleck bügeln.",
+  "why": "Beeren verdanken ihre Farbe Anthocyanen – wasserlöslichen Pigmenten, die von Rot nach Blauviolett umschlagen, sobald die Umgebung alkalisch wird. Seife und alkalische Waschmittel können einen roten Beerenfleck deshalb blau färben und ihm Halt geben; eine milde Säure hält ihn löslich.",
+  "expect": "Rechne damit, dass sich frischer Saft unter kaltem Wasser aus robuster Baumwolle spülen lässt. Eine blaugraue Spur nach dem Waschen bedeutet, dass noch Pigment vorhanden ist; Zitronensaft oder weißer Essig und danach ein Sauerstoffbad beseitigen sie.",
+  "check": [
+   "Kaltes fließendes Wasser",
+   "Weißer Essig oder Zitronensaft",
+   "Sauerstoffbleiche für die letzte Spur",
+   "Keine Kernseife"
+  ],
+  "line": [
+   [
+    "Ausspülen",
+    "kalt, von der Rückseite"
+   ],
+   [
+    "Säure",
+    "Essig oder Zitrone, 5 Min."
+   ],
+   [
+    "Einweichen",
+    "Sauerstoffbleiche"
+   ],
+   [
+    "Prüfen",
+    "blaue Spur heißt: wiederholen"
+   ]
+  ],
+  "steps": [
+   "Fruchtfleisch entfernen",
+   "Von der Rückseite kalt ausspülen",
+   "Kurz eine milde Säure auftragen",
+   "Den Rest im Sauerstoffbad einweichen"
+  ],
+  "faqs": [
+   [
+    "Warum ist der Beerenfleck blau geworden?",
+    "Anthocyan-Pigmente werden in alkalischer Umgebung, etwa durch Seife, blau. Eine saure Spülung macht das rückgängig."
+   ],
+   [
+    "Müssen Heidelbeeren und Himbeeren unterschiedlich behandelt werden?",
+    "Nein. Beides sind Anthocyanflecken; dunklere Beeren brauchen lediglich ein längeres Bad."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-rust-stain",
+  "answer": "<b>Rostentferner bzw. Oxalsäurebehandlung laut Etikett; niemals Chlorbleiche.</b> Bleiche kann Rost fixieren.",
+  "decision": "Waschbares Weißes und farbechte Stoffe: zu Hause behandeln. Seide, Wolle, Acetat und alles, was nur chemisch gereinigt werden darf: dem Profi überlassen, denn die Säure kann diese Stoffe schädigen.",
+  "mistakes": "Chlorbleiche, die Rost dunkler und dauerhaft macht; Säure im Stoff eintrocknen lassen; den rostigen Gegenstand übersehen, der den Fleck verursacht hat.",
+  "why": "Rost ist Eisenoxid – eine mineralische Ablagerung, kein organischer Fleck; Waschmittel, Enzyme und Sauerstoffbleiche finden daher nichts, woran sie ansetzen könnten. Er muss von einer Säure, Oxal- oder Zitronensäure, gelöst werden, die das Eisen in ein lösliches Salz umwandelt, das sich ausspülen lässt.",
+  "expect": "Rechne damit, dass das Orange innerhalb von Minuten nach dem Auftragen einer Säurebehandlung verblasst. Spüle anschließend gründlich: Im Stoff verbliebene Säure schwächt Baumwolle und Leinen mit der Zeit.",
+  "check": [
+   "Handelsüblicher Rostentferner oder Zitronensaft und Salz",
+   "Handschuhe bei Produkten mit Oxalsäure",
+   "Reichlich Wasser zum Ausspülen",
+   "Die Ursache: ein rostiger Bügel, Reißverschluss oder eine rostige Waschtrommel"
+  ],
+  "line": [
+   [
+    "Säure",
+    "Zitrone oder Rostentferner"
+   ],
+   [
+    "Warten",
+    "bis das Orange verblasst"
+   ],
+   [
+    "Ausspülen",
+    "gründlich"
+   ],
+   [
+    "Niemals",
+    "Chlorbleiche"
+   ]
+  ],
+  "steps": [
+   "Rostquelle finden und beseitigen",
+   "Säurebehandlung auftragen",
+   "Ausspülen, bis kein Mittel mehr im Stoff ist",
+   "Nach Etikett waschen"
+  ],
+  "faqs": [
+   [
+    "Warum macht Bleiche Rostflecken schlimmer?",
+    "Chlor oxidiert das Eisen weiter und fixiert einen dunkleren braunen Fleck in der Faser."
+   ],
+   [
+    "Hilft Zitronensaft gegen Rost?",
+    "Ja, bei leichten Flecken. Zitronensäure löst Eisenoxid; Salz und Sonnenlicht beschleunigen den Vorgang."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-remove-paint-stain",
+  "answer": "<b>Wasserbasierte Farbe: nass ausspülen. Ölfarbe: Lösemittel, bevor sie trocknet.</b> Getrocknete Farbe kann dauerhaft bleiben.",
+  "decision": "Verwende niemals Lösemittel auf Acetat oder Triacetat, und teste es bei anderen Stoffen an einer Naht. Getrocknete Farbe auf einem Kleidungsstück, das dir wichtig ist, ist ein Fall für die chemische Reinigung.",
+  "mistakes": "Die Farbe trocknen lassen, um sich später darum zu kümmern; wischen und sie dabei verteilen; mit Lösemittel behandelte Kleidung in den Trockner geben.",
+  "why": "Farbe ist Pigment in einem Bindemittel, das beim Trocknen einen dauerhaften Film bilden soll. Die Bindemittel von Dispersionsfarben (Latex, Acryl) bleiben nur wasserlöslich, solange sie nass sind; Farben auf Ölbasis und Glanzlacke brauchen Terpentinersatz oder Terpentin. Ist der Film einmal ausgehärtet, lässt er sich nur noch aufweichen und abkratzen.",
+  "expect": "Rechne damit, dass sich nasse wasserbasierte Farbe vollständig ausspülen lässt und getrocknete Farbe mindestens einen steifen Schatten hinterlässt. Sieh auf der Dose nach: Die Reinigungshinweise nennen das richtige Lösemittel für diese Farbe.",
+  "check": [
+   "Die Farbdose mit ihren Reinigungshinweisen",
+   "Warmes Wasser und Spülmittel bei Dispersionsfarbe",
+   "Terpentinersatz bei Farbe auf Ölbasis",
+   "Stumpfes Messer und eine alte Zahnbürste"
+  ],
+  "line": [
+   [
+    "Bestimmen",
+    "auf Wasser- oder Ölbasis"
+   ],
+   [
+    "Nasse Dispersionsfarbe",
+    "ausspülen und einseifen"
+   ],
+   [
+    "Ölfarbe",
+    "Terpentinersatz, von der Rückseite"
+   ],
+   [
+    "Getrocknet",
+    "aufweichen, abkratzen, wiederholen"
+   ]
+  ],
+  "steps": [
+   "Auf der Dose nachlesen, um welche Farbe es sich handelt",
+   "Abkratzen, nicht wischen",
+   "Wasser oder Lösemittel passend zur Farbe wählen",
+   "Erst waschen, wenn die Farbe heraus ist"
+  ],
+  "faqs": [
+   [
+    "Lässt sich getrocknete Farbe aus Kleidung entfernen?",
+    "Manchmal. Getrocknete Dispersionsfarbe lässt sich mit Reinigungsalkohol und Abkratzen unter Umständen aufweichen; ausgehärtete Ölfarbe bleibt meist dauerhaft."
+   ],
+   [
+    "Ist Acryl-Bastelfarbe dasselbe wie Dispersionsfarbe für die Wand?",
+    "Beide verhalten sich gleich: wasserlöslich, solange sie nass sind, und ein Kunststofffilm, sobald sie trocken sind."
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-hem-a-dress",
+  "answer": "<b>Einfacher Kleidsaum $25-60 US / £15-35 UK; gefüttert oder mehrlagig kostet mehr.</b>",
+  "decision": "Lagen und Perlenstickerei beeinflussen den Preis am stärksten.",
+  "mistakes": "Ohne Schuhe abstecken.",
+  "why": "Ein Kleidsaum wird nach seinem Umfang und der Zahl seiner Lagen berechnet. Ein gerades Etuikleid hat etwa anderthalb Meter Saum, ein voller Tellerrock ein Mehrfaches davon, und bei einem gefütterten oder mit Tüll unterlegten Kleid fällt diese Länge für jede Lage erneut an. Perlenbestickte Säume werden von Hand aufgetrennt und neu genäht.",
+  "expect": "Rechne damit, dass die Schneiderin den Saum markiert, während du in deinen Schuhen stehst und dich langsam drehst. Schräg geschnittene Röcke und Tellerröcke hängen vor dem Zuschnitt oft einen Tag aus, weil sie sich ungleichmäßig längen.",
+  "check": [
+   "Schuhe für den Anlass",
+   "Anzahl der Lagen, am Saum gezählt",
+   "Saumart: einfach, Rollsaum, mit Rosshaarband oder perlenbestickt",
+   "Zeit, damit ein schräg geschnittener Rock aushängen kann"
+  ],
+  "line": [
+   [
+    "Einfach",
+    "$25–60 / £15–35"
+   ],
+   [
+    "Gefüttert oder mehrlagig",
+    "$40–90 / £30–60"
+   ],
+   [
+    "Festlich oder perlenbestickt",
+    "$60–150 / £40–90"
+   ],
+   [
+    "Preistreiber",
+    "Lagen und Saumweite"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-to-shorten-sleeves",
+  "answer": "<b>Etwa $20-50 US / £15-35 UK</b>, mehr bei Manschetten, Futter und Knöpfen.",
+  "decision": "Die Manschette nach oben zu versetzen kostet mehr als ein einfacher Saum.",
+  "mistakes": "Nur an einem Ärmel Maß nehmen.",
+  "why": "Ein schlichter Ärmel wird am Saum gekürzt wie ein Hosenbein. Eine Hemdmanschette muss abgetrennt und samt Ärmelschlitz neu angesetzt werden, und ein Sakkoärmel mit funktionsfähigen Knopflöchern lässt sich von der Manschette aus gar nicht kürzen: Er wird von der Schulter her gekürzt, was weit aufwendiger ist.",
+  "expect": "Rechne damit, dass die Schneiderin beide Arme prüft, denn sie unterscheiden sich oft um bis zu einen Zentimeter. Bei Sakkos gilt etwa ein Zentimeter sichtbare Hemdmanschette als üblicher Richtwert.",
+  "check": [
+   "Das Hemd, das du unter dem Sakko tragen wirst",
+   "Abschluss: einfacher Saum, Knopfmanschette oder Schlitz mit Knöpfen",
+   "Funktionsfähige oder dekorative Knopflöcher",
+   "Futter"
+  ],
+  "line": [
+   [
+    "Einfach",
+    "$20–40 / £15–30"
+   ],
+   [
+    "Manschetten & Knöpfe",
+    "$35–65 / £25–45"
+   ],
+   [
+    "Gefütterte Jacke",
+    "$40–80 / £30–55"
+   ],
+   [
+    "Echte Knopflöcher",
+    "Kürzen an der Schulter"
+   ]
+  ]
+ },
+ {
+  "slug": "cost-jeans-original-hem",
+  "answer": "<b>Jeans mit Originalsaum $25-45 US / £15-30 UK</b>, damit die Optik des Fabriksaums erhalten bleibt.",
+  "decision": "Lohnt sich für die Optik von Premium- und Raw-Denim.",
+  "mistakes": "Abschneiden, bevor die Entscheidung gefallen ist.",
+  "why": "Für einen Originalsaum trennt die Schneiderei den Fabriksaum ab, kürzt das Bein und näht den alten Saum knapp oberhalb seiner Steppnaht wieder an, sodass die Ansatznaht im Umschlag verschwindet. So behältst du die Garnfarbe ab Werk und die getragene, wulstige Ausbleichung, für die ein neuer Saum Monate braucht.",
+  "expect": "Rechne mit einem leichten Wulst auf der Innenseite, wo der Saum wieder angesetzt wurde. Bei einem stark verjüngten Bein kann der abgetrennte Saum enger sein als die neue Beinöffnung, was begrenzt, wie viel sich kürzen lässt.",
+  "check": [
+   "Die Schuhe, die du zu dieser Jeans trägst",
+   "Länge an beiden Beinen abgesteckt",
+   "Wie markant die Ausbleichung am vorhandenen Saum ist",
+   "Beinverjüngung auf der neuen Länge"
+  ],
+  "line": [
+   [
+    "Standardsaum",
+    "$15–35 / £12–25"
+   ],
+   [
+    "Originalsaum",
+    "$25–45 / £15–30"
+   ],
+   [
+    "Bleibt erhalten",
+    "Fabriknaht und Ausbleichung"
+   ],
+   [
+    "Bleibt zurück",
+    "ein kleiner Wulst innen"
+   ]
+  ]
+ },
+ {
+  "slug": "bridesmaid-dress-alterations-cost",
+  "answer": "<b>Plane $50-150 US / £35-100 UK ein</b>, je nach Saum, Seitennähten, Trägern und Lagen.",
+  "decision": "6-8 Wochen vor dem Anlass buchen.",
+  "mistakes": "Hektik in letzter Minute.",
+  "why": "Brautjungfernkleider werden nach einer Größentabelle bestellt, meist nach dem größten Maß; die meisten brauchen daher mindestens einen neuen Saum, und oft muss auch das Oberteil enger genäht werden. Ein Chiffonrock mit Futter bedeutet zwei oder drei Säume – deshalb landet selbst eine einfache Längenänderung im mittleren Bereich der Preisspanne.",
+  "expect": "Rechne mit der ersten Anprobe etwa sechs bis acht Wochen vor der Hochzeit und mit einer letzten ein bis zwei Wochen davor. Frage, ob Dämpfen oder Bügeln im Preis enthalten ist.",
+  "check": [
+   "Genau die Schuhe und den BH, die du tragen wirst",
+   "Das Kleid in der Hand, bevor du buchst",
+   "Hochzeitstermin und eventuelle Reisedaten",
+   "Wer zahlt: früh mit der Braut klären"
+  ],
+  "line": [
+   [
+    "Saum",
+    "$30–70 / £20–45"
+   ],
+   [
+    "Enger nähen",
+    "$40–90 / £25–60"
+   ],
+   [
+    "Träger",
+    "$20–50 / £15–35"
+   ],
+   [
+    "Buchen",
+    "6–8 Wochen vorher"
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-chiffon",
+  "answer": "<b>Chiffon ist ein durchscheinender, leichter Stoff in Leinwandbindung</b> mit weichem Fall, aus Seide oder Polyester.",
+  "decision": "Polyesterchiffon eignet sich für Teile, die du oft wäschst; Seidenchiffon fällt weicher, muss aber meist chemisch gereinigt werden.",
+  "mistakes": "Heiß direkt auf der rechten Stoffseite bügeln; ihn lose zusammen mit Reißverschlüssen und Haken waschen; einen Saum abschneiden, ohne die Kante zu versäubern.",
+  "why": "Chiffon wird aus stark gedrehten Garnen in einer lockeren, ausgewogenen Leinwandbindung gewebt. Die Drehung sorgt für einen leicht körnigen Griff, die offenen Abstände machen ihn durchscheinend. Aus Seide ist er matt und weich, aus Polyester haltbarer und sprungkräftiger.",
+  "expect": "Rechne damit, dass Chiffon an Schnittkanten ausfranst und an Schmuck hängen bleibt. Kleidungsstücke sind meist gefüttert oder mehrlagig, und die Säume sind schmale Rollsäume, deren Änderung mehr kostet als die eines einfachen Saums.",
+  "check": [
+   "Faser: Seide, Polyester oder Viskose",
+   "Futter oder mehrere Lagen für Blickdichte",
+   "Naht- und Saumverarbeitung: Rollsaum oder französische Naht",
+   "Schmuck und Taschenbeschläge, an denen der Stoff hängen bleiben könnte"
+  ],
+  "line": [
+   [
+    "Bindung",
+    "offene Leinwandbindung"
+   ],
+   [
+    "Garn",
+    "stark gedreht"
+   ],
+   [
+    "Optik",
+    "durchscheinend, matt"
+   ],
+   [
+    "Risiko",
+    "Fädenziehen und Ausfransen"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  },
+  "steps": [
+   "Faser ablesen: Seide oder Polyester",
+   "Gegen das Licht halten, um die Transparenz zu beurteilen",
+   "Prüfen, ob der Saum gerollt und nicht umgeschlagen ist",
+   "Im Wäschenetz waschen, Seide chemisch reinigen lassen"
+  ],
+  "faqs": [
+   [
+    "Ist Chiffon eine Faser?",
+    "Nein. Es ist ein durchscheinendes Gewebe in Leinwandbindung aus gedrehten Garnen; die Faser ist meist Seide oder Polyester."
+   ],
+   [
+    "Kann man Chiffon bügeln?",
+    "Auf niedrigster Stufe, auf links und durch ein Bügeltuch. Dampf aus einigen Zentimetern Abstand ist sicherer."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-crepe",
+  "answer": "<b>Crêpe hat eine gekräuselte, matte Oberfläche</b>, die von gedrehten Garnen stammt; er fällt schön und knittert kaum.",
+  "decision": "Viskose- und Wollcrêpe gehören in die chemische Reinigung, sofern das Etikett das Waschen nicht ausdrücklich erlaubt; Polyestercrêpe verträgt eine kühle Maschinenwäsche.",
+  "mistakes": "Viskosecrêpe in Wasser waschen und eine ganze Größe verlieren; fest aufdrücken und die Struktur platt bügeln.",
+  "why": "Crêpe erhält seine körnige Oberfläche durch Garne, die so stark gedreht sind, dass sie sich bei der Ausrüstung des Stoffs kringeln, oder durch eine Bindung oder Behandlung, die diesen Effekt nachahmt. Die unregelmäßige Oberfläche streut das Licht, kaschiert Knitterfalten und sorgt für einen federnden Fall.",
+  "expect": "Rechne damit, dass Crêpe aus hochgedrehten Garnen merklich einläuft, wenn er gewaschen wird, obwohl das Etikett chemische Reinigung vorschreibt: Wasser lässt die Drehung nachgeben. Polyestercrêpe ist formstabil und in der Regel maschinenwaschbar.",
+  "check": [
+   "Faser: Wolle, Seide, Viskose oder Polyester",
+   "Hinweis „Nur chemisch reinigen“",
+   "Gewicht: von Crêpe de Chine (leicht) bis Wollcrêpe (Anzugstoff)",
+   "Ob die Struktur eingewebt oder geprägt ist"
+  ],
+  "line": [
+   [
+    "Oberfläche",
+    "körnig, matt"
+   ],
+   [
+    "Ursache",
+    "hochgedrehte Garne"
+   ],
+   [
+    "Fall",
+    "fließend, federnd"
+   ],
+   [
+    "Achtung",
+    "läuft bei Nässe ein"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  },
+  "steps": [
+   "Faser auf dem Etikett bestimmen",
+   "Auf ein Symbol „Nur chemisch reinigen“ achten",
+   "Dämpfen statt flach bügeln",
+   "Aufhängen, damit sich Knitterfalten aushängen"
+  ],
+  "faqs": [
+   [
+    "Ist Crêpe eine Faser?",
+    "Nein. Es ist eine Struktur, die durch gedrehte Garne oder eine besondere Bindung entsteht – in Seide, Wolle, Viskose oder Polyester."
+   ],
+   [
+    "Knittert Crêpe?",
+    "Deutlich weniger als Stoffe in Leinwandbindung. Die körnige Oberfläche kaschiert Falten, und die meisten verschwinden mit Dampf."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-poplin",
+  "answer": "<b>Popeline ist ein fester, glatter Stoff in Leinwandbindung mit feinen Rippen</b>, ein Klassiker für Hemden.",
+  "decision": "Reine Baumwollpopeline ergibt das glatteste, festeste Bild; ein wenig Polyester oder Elasthan verkürzt die Bügelzeit, kostet aber etwas Atmungsaktivität.",
+  "mistakes": "Im Trockner knochentrocken trocknen und die Falten einbrennen; Popeline mit dem dickeren Oxfordstoff verwechseln.",
+  "why": "Popeline ist eine Leinwandbindung mit vielen feinen Kettfäden über weniger, etwas dickeren Schussfäden. Dieses Ungleichgewicht erzeugt eine zarte Querrippe und eine glatte, dichte, feste Oberfläche, die sich scharf bügeln lässt.",
+  "expect": "Rechne damit, dass Baumwollpopeline beim Tragen knittert und sich leicht wieder glatt bügeln lässt. Popeline ist leichter und kühler als Oxfordstoff und glatter als Twill – deshalb ist sie der Standard für Businesshemden und Hemdblusenkleider.",
+  "check": [
+   "Faser: Baumwolle oder Baumwolle mit Polyester oder Elasthan",
+   "Fadendichte oder die Angabe „Two-Ply“ bei Hemden",
+   "Blickdichte bei Weiß",
+   "Bügelstufe auf dem Etikett"
+  ],
+  "line": [
+   [
+    "Bindung",
+    "Leinwand, feine Rippe"
+   ],
+   [
+    "Griff",
+    "fest und glatt"
+   ],
+   [
+    "Klassischer Einsatz",
+    "Hemden"
+   ],
+   [
+    "Pflege",
+    "leicht zu waschen und zu bügeln"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  },
+  "steps": [
+   "Prüfen, ob es Baumwolle oder eine Baumwollmischung ist",
+   "Bei 30–40°C waschen",
+   "Direkt aus der Maschine aufhängen",
+   "Leicht feucht bügeln"
+  ],
+  "faqs": [
+   [
+    "Ist Popeline eine Faser?",
+    "Nein. Es ist eine Leinwandbindung mit feiner Rippe, meist aus Baumwolle."
+   ],
+   [
+    "Eignet sich Popeline für den Sommer?",
+    "Ja. Aus Baumwolle ist sie leicht und atmungsaktiv, zeigt allerdings Knitterfalten."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-twill",
+  "answer": "<b>Die Köperbindung erzeugt diagonale Rippen</b> – Denim ist ein Twill –, robust und mit schönem Fall.",
+  "decision": "Für strapazierfähige Hosen wählst du einen mittelschweren bis schweren Baumwolltwill; für Schneiderware fällt Wollgabardine besser.",
+  "mistakes": "Indigogefärbten Twill mit hellen Farben waschen; die rechte Seite bügeln, bis sie glänzt.",
+  "why": "In einer Köperbindung läuft jeder Schussfaden über einen Kettfaden und unter zwei oder mehr hindurch, und das Muster versetzt sich in jeder Reihe seitlich. Diese Stufen bilden den diagonalen Grat, und dank der längeren Flottierungen lässt sich mehr Garn dicht einarbeiten – das macht den Stoff dicht, fest und geschmeidig.",
+  "expect": "Rechne damit, dass Twill Schmutz und Knitterfalten besser verbirgt als Stoffe in Leinwandbindung und eine deutlich unterscheidbare Vorder- und Rückseite hat. Denim, Chino, Gabardine und Fischgrat sind allesamt Twills.",
+  "check": [
+   "Faser: Baumwolle, Wolle oder eine Mischung",
+   "Zum Kleidungsstück passendes Gewicht: Chino oder Denim",
+   "Richtung der Diagonale auf der rechten Seite",
+   "Hinweis zum Einlaufen bei Baumwolltwill"
+  ],
+  "line": [
+   [
+    "Merkmal",
+    "diagonaler Grat"
+   ],
+   [
+    "Festigkeit",
+    "hoch"
+   ],
+   [
+    "Familie",
+    "Denim, Chino, Gabardine"
+   ],
+   [
+    "Fall",
+    "geschmeidig für sein Gewicht"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  },
+  "steps": [
+   "Die diagonale Linie auf der rechten Seite suchen",
+   "Faserzusammensetzung lesen",
+   "Dunklen Twill auf links waschen",
+   "Entlang der Diagonale bügeln"
+  ],
+  "faqs": [
+   [
+    "Ist Twill eine Faser?",
+    "Nein. Es ist eine Bindung, erkennbar an ihrem diagonalen Grat, aus Baumwolle, Wolle, Seide oder Synthetik."
+   ],
+   [
+    "Ist Denim ein Twill?",
+    "Ja. Denim ist ein Baumwolltwill mit gefärbter Kette und ungefärbtem Schuss."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-ponte",
+  "answer": "<b>Ponte ist ein formstabiler Doppelstrick</b>, glatt, dehnbar und mit Stand für Kleider und Hosen.",
+  "decision": "Für Hosen und Blazer nimmst du einen schwereren Ponte; ein leichterer eignet sich für Kleider, zeichnet aber stärker ab, was darunter ist.",
+  "mistakes": "Heiß im Trockner trocknen und das Elasthan zerstören; ein schweres Ponte-Kleid nass aufhängen, sodass es länger wird.",
+  "why": "Ponte (Ponte di Roma) ist ein Doppelstrick: zwei Lagen Jersey, auf zwei Nadelbetten miteinander verstrickt. Das Ergebnis ist dicker und fester als Single-Jersey, sieht auf beiden Seiten gleich aus, rollt sich an Schnittkanten nicht ein und kehrt nach dem Dehnen in seine Form zurück.",
+  "expect": "Rechne damit, dass sich Ponte wie ein bequemer Webstoff verhält: Er hält eine Bügelfalte und umspielt den Körper, statt anzuliegen. Die Qualität schwankt je nach Faser und Gewicht; ein schwererer Ponte mit etwas Elasthan bleibt am längsten in Form.",
+  "check": [
+   "Fasermischung: Viskose, Polyester, Nylon, Elasthan",
+   "Gewicht, denn schwererer Stoff bleibt besser in Form",
+   "Rücksprung: dehnen und beobachten, wie er zurückgeht",
+   "Symbol für kühle Wäsche"
+  ],
+  "line": [
+   [
+    "Aufbau",
+    "Doppelstrick"
+   ],
+   [
+    "Dehnbarkeit",
+    "mittel, guter Rücksprung"
+   ],
+   [
+    "Optik",
+    "glatt, beidseitig gleich"
+   ],
+   [
+    "Einsatz",
+    "Hosen, Kleider, Blazer"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  },
+  "steps": [
+   "Elasthananteil in Prozent prüfen",
+   "Dehnen und loslassen, um den Rücksprung zu testen",
+   "Kühl und auf links waschen",
+   "Liegend oder auf dem Bügel trocknen, ohne Trocknerhitze"
+  ],
+  "faqs": [
+   [
+    "Ist Ponte eine Faser?",
+    "Nein. Es ist eine Doppelstrick-Konstruktion, meist aus Mischungen von Viskose, Polyester und Elasthan."
+   ],
+   [
+    "Leiert Ponte aus?",
+    "Guter Ponte springt gut in Form zurück. Hitze ist es, die dem Elasthan schadet – also kühl waschen und den Trockner meiden."
+   ]
+  ]
+ },
+ {
+  "slug": "what-is-boucle",
+  "answer": "<b>Bouclé ist ein strukturierter Stoff aus Schlingengarn</b>, oft aus Wollmischungen für Jacken.",
+  "decision": "Eine gefütterte Bouclé-Jacke aus Wollmischung gehört in die chemische Reinigung; ungefütterter Strick-Bouclé lässt sich oft kalt von Hand waschen und liegend trocknen.",
+  "mistakes": "Eine gezogene Schlinge abschneiden; Strick-Bouclé aufhängen, sodass er sich längt; ihn unter rauen Taschenriemen tragen.",
+  "why": "Bouclé-Garn entsteht, indem ein lockerer, mit Überlänge zugeführter Faden um einen straffen Kernfaden gezwirnt wird, sodass er auf ganzer Länge Schlingen bildet; das Wort ist französisch und bedeutet „gelockt“. Ob gewebt oder gestrickt – diese Schlingen ergeben eine noppige, strukturierte Oberfläche, die Luft einschließt.",
+  "expect": "Rechne damit, dass die Schlingen an Ringen, Taschenverschlüssen und Klettverschlüssen hängen bleiben. Eine gezogene Schlinge lässt sich meist mit einer stumpfen Nadel auf die Rückseite durchziehen, statt sie abzuschneiden.",
+  "check": [
+   "Faser: Mischungen mit Wolle, Mohair, Baumwolle oder Acryl",
+   "Futter, das die meisten Bouclé-Jacken haben",
+   "Lose Schlingen an Ärmelsäumen und Taschen",
+   "Hinweis „Nur chemisch reinigen“"
+  ],
+  "line": [
+   [
+    "Garn",
+    "mit Schlingen"
+   ],
+   [
+    "Oberfläche",
+    "noppig, strukturiert"
+   ],
+   [
+    "Wärme",
+    "hoch"
+   ],
+   [
+    "Risiko",
+    "gezogene Schlingen"
+   ]
+  ],
+  "diagram": {
+   "title": "Stoffprofil",
+   "items": [
+    [
+     "Fall",
+     "wie der Stoff fällt"
+    ],
+    [
+     "Textur",
+     "wie sich die Oberfläche anfühlt"
+    ],
+    [
+     "Pflege",
+     "zuerst das Etikett"
+    ],
+    [
+     "Einsatz",
+     "passend zum Kleidungsstück"
+    ]
+   ]
+  },
+  "steps": [
+   "Fasermischung auf dem Etikett lesen",
+   "Ärmelsäume und Taschenkanten auf gezogene Fäden prüfen",
+   "Leicht bürsten, niemals schrubben",
+   "Strukturierte Jacken chemisch reinigen lassen"
+  ],
+  "faqs": [
+   [
+    "Ist Bouclé eine Faser?",
+    "Nein. Es ist ein Schlingengarn und der daraus hergestellte Stoff, häufig aus Wollmischungen."
+   ],
+   [
+    "Wie repariert man einen gezogenen Faden im Bouclé?",
+    "Schiebe die gezogene Schlinge mit einer stumpfen Nadel auf die linke Seite durch; schneide sie nicht ab."
+   ]
+  ]
+ }
+]
