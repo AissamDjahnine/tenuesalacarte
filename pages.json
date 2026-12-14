@@ -10,23 +10,18 @@
     "cluster": "Sizes"
   },
   {
-    "slug": "uk-12-in-us-size",
-    "title": "UK 12 in US Size",
-    "cluster": "Sizes"
-  },
-  {
     "slug": "what-size-is-a-medium",
     "title": "What Size Is a Medium? US, UK & EU Letter Sizes",
     "cluster": "Sizes"
   },
   {
     "slug": "jeans-size-28-waist",
-    "title": "Jeans Size 28 Waist: US, UK, EU & cm",
+    "title": "Jeans Waist Sizes W26\u2013W30: US, UK, EU & cm",
     "cluster": "Sizes"
   },
   {
     "slug": "eu-39-shoe-size-in-us",
-    "title": "Women's EU 39 Shoe Size in US & UK",
+    "title": "Women's EU Shoe Sizes 38\u201341: US, UK & cm Chart",
     "cluster": "Sizes"
   },
   {
@@ -248,51 +243,6 @@
     "slug": "how-to-remove-sweat-yellow-stains",
     "title": "How to Remove Sweat & Yellow Armpit Stains",
     "cluster": "Stains"
-  },
-  {
-    "slug": "eu-36-clothing-size-in-us",
-    "title": "EU 36 Clothing Size in US & UK",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "eu-40-clothing-size-in-us",
-    "title": "EU 40 Clothing Size in US & UK",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "eu-42-clothing-size-in-us",
-    "title": "EU 42 Clothing Size in US & UK",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "uk-10-in-us-size",
-    "title": "UK 10 in US Size",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "uk-14-in-us-size",
-    "title": "UK 14 in US Size",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "jeans-size-26-waist",
-    "title": "Jeans Size 26 Waist: US, UK, EU & cm",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "jeans-size-30-waist",
-    "title": "Jeans Size 30 Waist: US, UK, EU & cm",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "eu-38-shoe-size-in-us",
-    "title": "Women's EU 38 Shoe Size in US & UK",
-    "cluster": "Sizes"
-  },
-  {
-    "slug": "eu-40-shoe-size-in-us",
-    "title": "Women's EU 40 Shoe Size in US & UK",
-    "cluster": "Sizes"
   },
   {
     "slug": "cotton-vs-polyester",

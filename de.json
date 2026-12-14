@@ -42,27 +42,6 @@
     ]
   },
   {
-    "slug": "uk-12-in-us-size",
-    "title": "UK 12 in US-Größe",
-    "quick": "UK 12 = US 8 = EU 40 = FR 42 = IT 44, etwa Buchstabe M.",
-    "steps": [
-      "Starte bei UK 12",
-      "Ziehe 4 für US ab",
-      "Addiere 28 für EU",
-      "Mit Maßen prüfen"
-    ],
-    "faqs": [
-      [
-        "Ist UK 12 ein M?",
-        "Meist ja, M-Bereich US 8–10."
-      ],
-      [
-        "UK 12 in EU?",
-        "EU 40 in den meisten Tabellen."
-      ]
-    ]
-  },
-  {
     "slug": "what-size-is-a-medium",
     "title": "Welche Größe ist M? US-, UK- & EU-Buchstabengrößen",
     "quick": "M ≈ US 8–10, UK 12–14, EU 40–42.",
@@ -85,29 +64,29 @@
   },
   {
     "slug": "jeans-size-28-waist",
-    "title": "Jeansgröße 28 Taille: US, UK, EU & cm",
-    "quick": "W28 Jeans ≈ US 6, UK 10, EU 38, beschriftet 28 in / 71 cm Taille.",
+    "title": "Jeansgrößen W26 bis W30: US, UK, EU und cm",
+    "quick": "W26 ≈ US 2 / UK 6 / EU 34; W28 ≈ US 6 / UK 10 / EU 38; W30 ≈ US 10 / UK 14 / EU 42. Das Etikett nennt Zoll; Sitz und Dehnung hängen auch von Bundhöhe und Stoff ab.",
     "steps": [
-      "W als Taillen-Zoll lesen",
-      "L als Innenbein-Zoll lesen",
-      "Passende Hose messen",
-      "Bundhöhe und Stretch anpassen"
+      "W bezeichnet die angegebene Bundweite in Zoll",
+      "Mit einer gut sitzenden Jeans vergleichen",
+      "Bundhöhe und Dehnung berücksichtigen",
+      "Größentabelle des Kleidungsstücks prüfen"
     ],
     "faqs": [
       [
-        "Was bedeutet W28 L30?",
-        "28 Zoll Taille, 30 Zoll Innenbeinlänge."
+        "Was bedeuten W26, W28 und W30?",
+        "Die angegebene Bundweite beträgt 26, 28 oder 30 Zoll, also etwa 66, 71 oder 76 cm."
       ],
       [
-        "Ist W28 Größe 6?",
-        "Ungefähr, in US-Damengrößen."
+        "Entspricht W28 einer US-Größe 6?",
+        "Bei Damengrößen ungefähr; Maße mit der Größentabelle des Kleidungsstücks vergleichen."
       ]
     ]
   },
   {
     "slug": "eu-39-shoe-size-in-us",
-    "title": "Damen EU 39 Schuhgröße in US & UK",
-    "quick": "EU 39 ≈ US 8–8,5, UK 6, für einen Fuß von etwa 24,5–25,0 cm.",
+    "title": "Damen Schuhgrößen EU 38 bis 41: US, UK und cm",
+    "quick": "EU 38 bis 41 entsprechen ungefähr US Damen 7,5 bis 10 und UK 5,5 bis 7,5. EU 39 ist meist US 8–8,5 / UK 6; die Fußlänge hilft bei der Auswahl.",
     "steps": [
       "Fuß Ferse bis Zehen messen",
       "0,5 cm Tragezugabe addieren",
@@ -116,12 +95,12 @@
     ],
     "faqs": [
       [
-        "Ist EU 39 US 8 oder 8,5?",
-        "Beides kommt in Tabellen vor; Fußlänge entscheidet."
+        "Welche US-Damenschuhgröße ist EU 39?",
+        "Meist US 8–8,5; bei etwa 24,5–25 cm Fußlänge entscheidet der genaue Messwert."
       ],
       [
-        "EU 39 in UK?",
-        "Meist UK 6."
+        "Welche EU-Größen enthält die Tabelle?",
+        "EU 38, 39, 40 und 41 mit US-, UK- und Fußlängenangaben."
       ]
     ]
   },
@@ -1046,195 +1025,6 @@
       [
         "Vorbeugen?",
         "Deodorant trocknen lassen, zeitnah waschen, Weichspüler-Ablagerungen vermeiden."
-      ]
-    ]
-  },
-  {
-    "slug": "eu-36-clothing-size-in-us",
-    "title": "EU 36 Kleidung in US & UK",
-    "quick": "EU 36 Kleidung = US 4, UK 8, FR 38, etwa Buchstabe XS-S.",
-    "steps": [
-      "Kleidung, nicht Schuhe, bestätigen",
-      "Brust/Taille/Hüfte prüfen",
-      "Zwischen Größen nach Stoff wählen",
-      "Markentabelle prüfen"
-    ],
-    "faqs": [
-      [
-        "Ist EU 36 ein M?",
-        "Siehe Buchstabenbereich oben; Maße entscheiden."
-      ],
-      [
-        "EU 36 in FR?",
-        "FR 38."
-      ]
-    ]
-  },
-  {
-    "slug": "eu-40-clothing-size-in-us",
-    "title": "EU 40 Kleidung in US & UK",
-    "quick": "EU 40 Kleidung = US 8, UK 12, FR 42, etwa Buchstabe M.",
-    "steps": [
-      "Kleidung, nicht Schuhe, bestätigen",
-      "Brust/Taille/Hüfte prüfen",
-      "Zwischen Größen nach Stoff wählen",
-      "Markentabelle prüfen"
-    ],
-    "faqs": [
-      [
-        "Ist EU 40 ein M?",
-        "Siehe Buchstabenbereich oben; Maße entscheiden."
-      ],
-      [
-        "EU 40 in FR?",
-        "FR 42."
-      ]
-    ]
-  },
-  {
-    "slug": "eu-42-clothing-size-in-us",
-    "title": "EU 42 Kleidung in US & UK",
-    "quick": "EU 42 Kleidung = US 10, UK 14, FR 44, etwa Buchstabe M-L.",
-    "steps": [
-      "Kleidung, nicht Schuhe, bestätigen",
-      "Brust/Taille/Hüfte prüfen",
-      "Zwischen Größen nach Stoff wählen",
-      "Markentabelle prüfen"
-    ],
-    "faqs": [
-      [
-        "Ist EU 42 ein M?",
-        "Siehe Buchstabenbereich oben; Maße entscheiden."
-      ],
-      [
-        "EU 42 in FR?",
-        "FR 44."
-      ]
-    ]
-  },
-  {
-    "slug": "uk-10-in-us-size",
-    "title": "UK 10 in US-Größe",
-    "quick": "UK 10 = US 6 = EU 38 = FR 40.",
-    "steps": [
-      "4 für US abziehen",
-      "28 für EU addieren",
-      "Maße prüfen",
-      "Schnitt des Kleidungsstücks prüfen"
-    ],
-    "faqs": [
-      [
-        "UK 10 in EU?",
-        "EU 38."
-      ],
-      [
-        "Buchstabengröße?",
-        "Siehe Umrechnertabelle."
-      ]
-    ]
-  },
-  {
-    "slug": "uk-14-in-us-size",
-    "title": "UK 14 in US-Größe",
-    "quick": "UK 14 = US 10 = EU 42 = FR 44.",
-    "steps": [
-      "4 für US abziehen",
-      "28 für EU addieren",
-      "Maße prüfen",
-      "Schnitt des Kleidungsstücks prüfen"
-    ],
-    "faqs": [
-      [
-        "UK 14 in EU?",
-        "EU 42."
-      ],
-      [
-        "Buchstabengröße?",
-        "Siehe Umrechnertabelle."
-      ]
-    ]
-  },
-  {
-    "slug": "jeans-size-26-waist",
-    "title": "Jeansgröße 26 Taille: US, UK, EU & cm",
-    "quick": "W26 Jeans ≈ US 2, UK 6, EU 34, beschriftet 26 in / 66 cm Taille.",
-    "steps": [
-      "W und L lesen",
-      "Passendes Paar messen",
-      "Bundhöhe/Stretch anpassen",
-      "Hüfte prüfen"
-    ],
-    "faqs": [
-      [
-        "Bedeutung W26 L30?",
-        "26-Zoll-Taille, 30-Zoll-Innenbein."
-      ],
-      [
-        "Ist W26 US 2?",
-        "Ungefähr."
-      ]
-    ]
-  },
-  {
-    "slug": "jeans-size-30-waist",
-    "title": "Jeansgröße 30 Taille: US, UK, EU & cm",
-    "quick": "W30 Jeans ≈ US 10, UK 14, EU 42, beschriftet 30 in / 76 cm Taille.",
-    "steps": [
-      "W und L lesen",
-      "Passendes Paar messen",
-      "Bundhöhe/Stretch anpassen",
-      "Hüfte prüfen"
-    ],
-    "faqs": [
-      [
-        "Bedeutung W30 L30?",
-        "30-Zoll-Taille, 30-Zoll-Innenbein."
-      ],
-      [
-        "Ist W30 US 10?",
-        "Ungefähr."
-      ]
-    ]
-  },
-  {
-    "slug": "eu-38-shoe-size-in-us",
-    "title": "Damen EU 38 Schuhgröße in US & UK",
-    "quick": "EU 38 ≈ US 7,5, UK 5,5, Fuß etwa 24,0-24,5 cm.",
-    "steps": [
-      "Fuß in cm messen",
-      "Tragezugabe addieren",
-      "cm abgleichen",
-      "Breiter Fuß: größer wählen"
-    ],
-    "faqs": [
-      [
-        "EU 38 in UK?",
-        "UK 5,5."
-      ],
-      [
-        "Fußlänge?",
-        "24,0-24,5 cm"
-      ]
-    ]
-  },
-  {
-    "slug": "eu-40-shoe-size-in-us",
-    "title": "Damen EU 40 Schuhgröße in US & UK",
-    "quick": "EU 40 ≈ US 9, UK 6,5-7, Fuß etwa 25,0-25,7 cm.",
-    "steps": [
-      "Fuß in cm messen",
-      "Tragezugabe addieren",
-      "cm abgleichen",
-      "Breiter Fuß: größer wählen"
-    ],
-    "faqs": [
-      [
-        "EU 40 in UK?",
-        "UK 6,5-7."
-      ],
-      [
-        "Fußlänge?",
-        "25,0-25,7 cm"
       ]
     ]
   },

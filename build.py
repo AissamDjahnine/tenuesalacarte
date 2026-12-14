@@ -3,28 +3,32 @@ import html, json, pathlib, shutil
 import pathlib as _pathlib
 ROOT=pathlib.Path(__file__).parent
 CSS="""
-:root{--ink:#1d1430;--paper:#ffffff;--white:#fff;--accent:#ff5d8f;--rose:#ffd166;--grey:#6f6880;--line:#eee7f5;--sand:#f4efff}
+:root{--ink:#1d1430;--paper:#ffffff;--white:#fff;--accent:#6c3df5;--rose:#ffd166;--grey:#6f6880;--line:#eee7f5;--sand:#f4efff}
 *{box-sizing:border-box}body{margin:0;background:#ffffff;color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.65}
 a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
 .mono{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:18px 34px}
-.logo{font-family:Georgia,serif;font-size:25px}.logo em{color:var(--accent)}nav{display:flex;gap:8px;font-size:14px}nav a{padding:8px 14px;border-radius:999px}nav a:hover{background:var(--sand)}@media(max-width:820px){nav{display:none}}
+.top{position:sticky;top:0;z-index:20;height:80px;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 34px}
+.logo{display:flex;align-items:center;gap:10px;min-height:44px;flex:none;color:var(--ink);font-family:Georgia,serif;font-size:21px;font-weight:700;white-space:nowrap}.logo-mark{width:38px;height:38px;flex:none}.logo-text{color:var(--ink)}
+.primary-nav{display:flex;align-items:center;gap:2px;min-width:0;font-size:13px}.primary-nav a,.language-switcher a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border-radius:999px;white-space:nowrap;transition:background .15s,color .15s}.primary-nav a:hover,.language-switcher a:hover{background:var(--sand);color:#4d27c5}.primary-nav a[aria-current="page"]{background:var(--sand);color:#4d27c5;font-weight:700}
+.header-controls{display:flex;align-items:center;gap:8px;flex:none}.language-switcher{display:flex;align-items:center;gap:2px;font:700 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em}.language-switcher a{min-width:44px;padding:0 9px}.language-switcher a[aria-current="page"]{background:#6c3df5;color:#fff}.mobile-menu{display:none;position:relative}.mobile-menu summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;list-style:none;border-radius:50%;cursor:pointer}.mobile-menu summary::-webkit-details-marker{display:none}.menu-icon,.menu-icon:before,.menu-icon:after{display:block;position:relative;width:18px;height:2px;background:var(--ink);border-radius:2px}.menu-icon:before,.menu-icon:after{content:"";position:absolute;left:0}.menu-icon:before{top:-6px}.menu-icon:after{top:6px}.mobile-panel{position:absolute;top:calc(100% + 10px);right:0;display:grid;gap:4px;width:min(320px,calc(100vw - 32px));padding:10px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 40px rgba(29,20,48,.14)}.mobile-panel a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px}.mobile-panel a:hover,.mobile-panel a[aria-current="page"]{background:var(--sand);color:#4d27c5}.top a:focus-visible,.mobile-menu summary:focus-visible{outline:3px solid #6c3df5;outline-offset:3px}
+@media(max-width:960px){.top{padding:0 20px;gap:12px}.primary-nav{display:none}.mobile-menu{display:block}}
+@media(max-width:600px){.top{height:72px;padding:0 16px}.logo-text{display:none}}
 .hero{display:grid;grid-template-columns:1.02fr .98fr;gap:22px;padding:26px;max-width:1420px;margin:auto;align-items:start}@media(max-width:900px){.hero{grid-template-columns:1fr;padding:16px}}
-.copy{padding:48px 44px;background:#6c3df5;color:#fff;border-radius:38px}.copy .crumb{color:#ddd2ff;font-size:13px;margin-bottom:24px}.copy .mono{color:#ffd166!important}
+.copy{padding:48px 44px;background:#6c3df5;color:#fff;border-radius:38px}.copy .crumb{color:#fff;font-size:13px;margin-bottom:24px}.copy .mono{color:#fff!important}
 h1{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(42px,5.6vw,78px);line-height:.98;letter-spacing:-.03em;margin:14px 0}
 .quick{font-size:21px;line-height:1.45}.quick b{color:#ffd166}
 .answer{background:#ffd166;color:#1d1430;padding:26px 28px;border-radius:26px;margin:26px 0;font-size:20px}.answer b{color:#6c3df5}
 .heroimg{aspect-ratio:4/3.4;max-height:620px;position:relative;border-radius:38px;overflow:hidden}.heroimg label{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);padding:10px 16px;border-radius:999px;font-size:14px}
 .wrap{max-width:1120px;margin:auto;padding:0 28px}section{padding:54px 0}
 h2{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(34px,4.5vw,56px);line-height:1.02;letter-spacing:-.02em;margin:8px 0 22px}
-table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}th,td{padding:15px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--sand)}tr.hot td{background:#ffe9f1;font-weight:700}
+.table-wrap{width:100%;overflow-x:auto;border-radius:22px;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}th,td{padding:15px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--sand)}tr.hot td{background:#ffe9f1;font-weight:700}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
 .step{background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;min-height:215px;box-shadow:0 14px 34px rgba(80,40,160,.08)}.step .n{font-family:Georgia,serif;font-size:54px;color:var(--accent);line-height:1}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
 .card{background:#fff;border:1px solid var(--line);border-radius:32px;overflow:hidden;box-shadow:0 18px 40px rgba(80,40,160,.10);transition:transform .2s}.card:hover{transform:translateY(-4px)}.card .ph{aspect-ratio:4/3}.card .body{padding:22px}.card h3{font-family:Georgia,serif;font-weight:400;font-size:27px;line-height:1.1;margin:6px 0}
 .faq{background:#fff;border:1px solid var(--line);border-radius:28px;padding:8px 26px}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{font-weight:700;cursor:pointer}
 .kit{background:linear-gradient(140deg,#f4efff,#ffe9f1);border-radius:32px;padding:32px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-block;background:#ff5d8f;color:white;border-radius:999px;padding:13px 20px;font-weight:700}
+.btn{display:inline-block;background:#ff5d8f;color:#1d1430;border-radius:999px;padding:13px 20px;font-weight:700}
 .diagram{background:#fff;border:1px solid var(--line);border-radius:32px;padding:30px;box-shadow:0 14px 34px rgba(80,40,160,.08)}
 footer{background:#1d1430;color:#fff;padding:44px 34px;margin-top:60px;border-radius:38px 38px 0 0}
 select,input{padding:13px;border:1px solid var(--line);border-radius:999px;background:white;font-size:16px;margin:6px 8px 6px 0}
@@ -40,8 +44,8 @@ add("womens-clothing-size-converter","Women's Clothing Size Converter: US, UK, E
 add("eu-38-clothing-size-in-us","EU 38 Clothing Size in US & UK","Sizes","dresses.webp","<b>EU 38 clothing = US 6, UK 10, FR 40, IT 42</b> — about a letter S. This is dress/clothing sizing, not shoes.",["System","Size","Notes"],["US|6|Women's misses","UK|10|AU 10 as well","EU|38|DE/NL convention","FR|40|French labels run +2","IT|42|Italian labels run +4","Letter|S|Range, not exact"],["Confirm it is clothing, not shoes","Compare bust 34.5–36.5 in","Check waist and hips","Between sizes? Choose by fabric"],"Structured dress: size up. Stretch knit: stay with EU 38.","Confusing EU 38 clothing with EU 38 shoes; assuming FR 38 is the same body size.",[("Is EU 38 small or medium?","Usually small (S), sometimes S/M depending on brand."),("EU 38 shoes instead?","See the shoe guide — EU 39 shoes are about US 8–8.5.")])
 add("uk-12-in-us-size","UK 12 in US Size","Sizes","shirt.webp","<b>UK 12 = US 8 = EU 40 = FR 42 = IT 44</b>, about a letter M.",["System","Size"],["UK|12","US|8","EU|40","FR|42","IT|44","Letter|M (range)"],["Start from UK 12","Subtract 4 for US","Add 28 for EU","Verify with measurements"],"UK sizes are even numbers; if a label says UK 11, it is probably a different system.","Adding 4 instead of subtracting; treating M as one exact size.",[("Is UK 12 a medium?","Usually yes, M range US 8–10."),("UK 12 in EU?","EU 40 in most charts.")])
 add("what-size-is-a-medium","What Size Is a Medium? US, UK & EU Letter Sizes","Sizes","shirt.webp","<b>Medium ≈ US 8–10, UK 12–14, EU 40–42.</b> Letter sizes are ranges, which is why two mediums fit differently.",["Letter","US","UK","EU","Bust"],["XS|0–2|4–6|32–34|31.5–34 in","S|4–6|8–10|36–38|34.5–36.5 in","M|8–10|12–14|40–42|37–39 in","L|12–14|16–18|44–46|39.5–42 in","XL|16–18|20–22|48–50|42.5–45.5 in"],["Measure bust, waist, hips","Find your row","Check garment type","Read the brand chart last"],"If you are between S and M, fitted garments usually need M; oversized cuts may not.","Buying M by habit across countries; ignoring that M spans two numeric sizes.",[("Is medium EU 38 or 40?","Usually 40–42; EU 38 is normally S."),("Why do mediums differ?","No legal standard defines letter sizes.")])
-add("jeans-size-28-waist","Jeans Size 28 Waist: US, UK, EU & cm","Sizes","jeans.webp","<b>W28 jeans ≈ US 6, UK 10, EU 38</b>, labelled 28 in / 71 cm waist. The body waist they fit is often 71–74 cm depending on rise and stretch.",["Label","Meaning"],["W28|28 in labelled waist","L30|30 in inseam","L32|32 in inseam","US|6 approx.","UK|10 approx.","EU|38 approx."],["Read W as waist inches","Read L as inseam inches","Measure a pair that fits","Adjust for rise and stretch"],"High-rise rigid denim: consider W29 if between. Stretch denim usually relaxes half a size.","Confusing label waist with body waist; ignoring rise; choosing inseam by height alone.",[("What does W28 L30 mean?","28-inch waist, 30-inch inside leg."),("Is W28 a size 6?","Approximately, in US women's sizing.")])
-add("eu-39-shoe-size-in-us","Women's EU 39 Shoe Size in US & UK","Sizes","heels.webp","<b>EU 39 ≈ US 8–8.5, UK 6</b>, for a foot about 24.5–25.0 cm. Centimetres decide which side you land on.",["EU","US women","UK","Foot length"],["38|7.5|5.5|24.0–24.5 cm","39|8–8.5|6|24.5–25.0 cm","40|9|6.5–7|25.0–25.7 cm","41|10|7.5|25.7–26.4 cm"],["Measure foot heel to toe","Add 0.5 cm wearing room","Match cm, not label","Wide foot? Size up or wide fit"],"24.5 cm and narrow: US 8. 25.0 cm, wide, or closed toe: US 8.5.","Converting from another shoe label; measuring in the morning when feet are smallest.",[("Is EU 39 a US 8 or 8.5?","Both appear in charts; foot length decides."),("EU 39 in UK?","Usually UK 6.")])
+add("jeans-size-28-waist","Jeans Waist Sizes W26–W30: US, UK, EU & cm","Sizes","jeans.webp","<b>W26 ≈ US 2 / UK 6 / EU 34; W28 ≈ US 6 / UK 10 / EU 38; W30 ≈ US 10 / UK 14 / EU 42.</b> These labels indicate 26, 28 and 30 inches (66, 71 and 76 cm); actual fit varies with rise, stretch and brand.",["W label","Inches","cm","US","UK","EU"],["W26|26 in|66 cm|2 approx.|6 approx.|34 approx.","W28|28 in|71 cm|6 approx.|10 approx.|38 approx.","W30|30 in|76 cm|10 approx.|14 approx.|42 approx."],["Read W as labelled waist inches","Measure a pair that fits","Check rise and stretch","Use the size chart for the garment"],"Rigid high-rise denim may need one size up when between sizes; stretch denim can relax with wear.","Confusing the label waist with body waist; ignoring rise and fabric stretch.",[("What do W26, W28 and W30 mean?","They refer to a labelled waist of 26, 28 and 30 inches (about 66, 71 and 76 cm)."),("Is W28 a US size 6?","Approximately, in women's sizing; compare body measurements with the garment chart.")])
+add("eu-39-shoe-size-in-us","Women's EU Shoe Sizes 38–41: US, UK & cm Chart","Sizes","heels.webp","<b>EU 38–41 run from about US women's 7.5–10 and UK 5.5–7.5.</b> EU 39 is usually US 8–8.5 / UK 6; use foot length in centimetres to choose between chart ranges.",["EU","US women","UK","Foot length"],["38|7.5|5.5|24.0–24.5 cm","39|8–8.5|6|24.5–25.0 cm","40|9|6.5–7|25.0–25.7 cm","41|10|7.5|25.7–26.4 cm"],["Measure foot heel to toe","Add 0.5 cm wearing room","Match cm, not label","Wide foot? Size up or wide fit"],"Use the centimetre range first; between sizes, a wider foot or closed toe may need the larger size.","Converting from another shoe label; measuring in the morning when feet are smallest.",[("What is EU 39 in US women's shoes?","Usually US 8–8.5; foot length around 24.5–25.0 cm decides."),("What EU shoe sizes are in this chart?","EU 38, 39, 40 and 41, with US, UK and foot-length ranges.")])
 add("bra-size-34c-sister-sizes","Bra Size 34C Sister Sizes & Conversions","Sizes","shirt.webp","<b>34C sister sizes are 32D and 36B</b> — same cup volume, different band. 34C ≈ EU 75C, FR 90C.",["Size","Band","Cup volume"],["32D|Tighter|Same as 34C","34C|Reference|Reference","36B|Looser|Same as 34C"],["Check band snugness","Check cup spillage/gaping","Move one band, opposite cup","Retest on loosest hook"],"Band rides up: try 32D. Band digs in: try 36B.","Changing cup letter without band; using the old +4 method without noting it.",[("What is 34C in EU?","About EU 75C, FR 90C."),("Is 36B bigger than 34C?","Same cup volume, longer band.")])
 add("ring-size-7-in-mm","Ring Size 7 in mm","Sizes","necklace.webp","<b>US ring size 7 = 17.3 mm inside diameter, 54.4 mm circumference</b>, about UK N½ and EU/ISO 54.",["US","Diameter","Circumference","UK","EU"],["6|16.5 mm|51.9 mm|L½|52","7|17.3 mm|54.4 mm|N½|54","8|18.1 mm|57.0 mm|P½|57"],["Measure an existing ring","Or wrap string at finger base","Measure over the knuckle","Wide band? Go up half a size"],"Measure at day's end, warm hands. Between sizes, choose larger for wide bands.","Measuring only the finger base and forgetting the knuckle; using a stretchy string.",[("What is EU ring size?","Inside circumference in mm."),("Average women's ring size?","Often around US 6–7, but measure — don't guess for gifts.")])
 add("necklace-length-18-inches","Necklace Length 18 Inches: Where It Falls","Sizes","necklace.webp","<b>18 inches (45 cm) usually falls on the collarbones</b> on an average neck. 16 in sits at the base of the neck; 20 in just below the collarbones.",["Length","cm","Typical position"],["14 in|35 cm|Choker / high neck","16 in|40 cm|Base of neck","18 in|45 cm|Collarbones","20 in|50 cm|Below collarbones","24 in|60 cm|On the chest"],["Measure neck circumference","Add drop for pendant","Check against a chain you own","Longer neck? Add 2 inches"],"Every +2 in of neck circumference shifts the same chain about one position higher.","Forgetting pendant length; assuming one length looks identical on every neck.",[("Is 18 inches a standard necklace?","Yes, the most common women's length."),("18 inches in cm?","45.7 cm, usually sold as 45 cm.")])
@@ -138,6 +142,31 @@ for slug,name,ans,props in [
 ("what-is-boucle","Boucl\u00e9","<b>Boucl\u00e9 is a looped-yarn textured fabric</b>, often wool blends for jackets.",["Texture|Looped","Warmth|High","Care|Gentle, snag care"])]:
     add(slug,f"What Is {name}? Fabric Guide","Fabric care","silk.webp",ans,["Property","Detail"],[x.replace("|","|",1) for x in props],["Read composition","Feel drape/texture","Check care label","Match garment use"],"Fibre content decides care more than fabric name.","Confusing weave name with fibre.",[(f"Is {name.lower()} a fibre?","Usually weave/knit structure; check composition."),("How to wash?","Follow fibre and label.")])
 
+CONSOLIDATED_REDIRECTS={
+    "eu-36-clothing-size-in-us":"womens-clothing-size-converter",
+    "eu-40-clothing-size-in-us":"womens-clothing-size-converter",
+    "eu-42-clothing-size-in-us":"womens-clothing-size-converter",
+    "uk-10-in-us-size":"womens-clothing-size-converter",
+    "uk-12-in-us-size":"womens-clothing-size-converter",
+    "uk-14-in-us-size":"womens-clothing-size-converter",
+    "jeans-size-26-waist":"jeans-size-28-waist",
+    "jeans-size-30-waist":"jeans-size-28-waist",
+    "eu-38-shoe-size-in-us":"eu-39-shoe-size-in-us",
+    "eu-40-shoe-size-in-us":"eu-39-shoe-size-in-us",
+}
+P[:]=[p for p in P if p['slug'] not in CONSOLIDATED_REDIRECTS]
+for _prefix in ('','fr','de'):
+    for _old in CONSOLIDATED_REDIRECTS:
+        _retired=ROOT/_prefix/_old if _prefix else ROOT/_old
+        if _retired.exists():shutil.rmtree(_retired)
+_redirect_rules=[]
+for _prefix in ('','fr/','de/'):
+    for _old,_target in CONSOLIDATED_REDIRECTS.items():
+        _source='/' + _prefix + _old
+        _destination='/' + _prefix + _target + '/'
+        _redirect_rules.extend((f'{_source} {_destination} 301',f'{_source}/ {_destination} 301'))
+(ROOT/'_redirects').write_text('\n'.join(_redirect_rules)+'\n')
+
 IMG_OVERRIDE={
 "how-to-remove-red-wine-stain":"wine.webp","how-to-remove-foundation-makeup":"makeup.webp",
 "how-to-remove-grass-stain":"grass.webp","how-to-remove-sunscreen-stain":"sunscreen.webp",
@@ -164,6 +193,23 @@ for _p in P:
 
 CLUSTERS=["Sizes","Fabric care","Stains","Alteration costs"]
 def esc(s): return html.escape(str(s))
+def meta_description(s,limit=155):
+    text=html.unescape(re.sub(r'<[^>]+>','',str(s)))
+    text=re.sub(r'\s+',' ',text).strip()
+    if len(text)<=limit:return text
+    sentence=re.search(r'^(.+?[.!?])(?:\s|$)',text)
+    if sentence and len(sentence.group(1))<=limit:return sentence.group(1)
+    return text[:limit].rsplit(' ',1)[0].rstrip(' ,;:-')+'…'
+NAV_LABELS={"sizes":"Sizes","fabric-care":"Fabric care","stains":"Stains","alteration-costs":"Alteration costs"}
+def alternate_links(slug=""):
+    slug=slug.strip("/")
+    paths={"en":"/"+(slug+"/" if slug else ""),"fr":"/fr/"+(slug+"/" if slug else ""),"de":"/de/"+(slug+"/" if slug else ""),"x-default":"/"+(slug+"/" if slug else "")}
+    return "".join(f'<link rel="alternate" hreflang="{locale}" href="https://tenuesalacarte.com{path}">' for locale,path in paths.items())
+def header_html(slug="",active="",lang="en",labels=NAV_LABELS):
+    slug=slug.strip("/")
+    nav="".join('<a href="/{}/"{}>{}</a>'.format(path,' aria-current="page"' if active==path else "",label) for path,label in labels.items())
+    languages="".join('<a href="/{}{}" lang="{}"{}>{}</a>'.format((locale+"/") if locale else "",(slug+"/") if slug else "",locale or "en",' aria-current="page"' if lang==(locale or "en") else "",(locale or "en").upper()) for locale in ("", "fr", "de"))
+    return f'''<header class="top"><a class="logo" href="/" aria-label="Tenues à la Carte home"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><nav class="primary-nav" aria-label="Main navigation">{nav}</nav><div class="header-controls"><nav class="language-switcher" aria-label="Choose language">{languages}</nav><details class="mobile-menu"><summary aria-label="Open navigation menu"><span class="menu-icon"></span></summary><nav class="mobile-panel" aria-label="Mobile navigation">{nav}</nav></details></div></header>'''
 def related(p):
     same=[x for x in P if x['cluster']==p['cluster'] and x['slug']!=p['slug']][:3]
     return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in same)
@@ -212,18 +258,18 @@ def diagram_section(p):
 def sources_section(p):
     c=p['cluster']
     if c=="Sizes":
-        src=[("ISO 8653 — ring sizes defined as inner circumference in millimetres","https://convertsizes.com/methodology/"),
-             ("ISO 9407 Mondopoint & ISO 19407 — shoe sizing by foot length","https://convertsizes.com/methodology/"),
+        src=[("ISO 8653:2016 — ring-size measurement and designation","https://www.iso.org/standard/65408.html"),
+             ("ISO 9407:2019 — Mondopoint footwear sizing","https://www.iso.org/standard/71594.html"),
              ("Size conversion methodology — measured base, rounding and brand variance","https://mysizecharts.com/methodology")]
         deep="Clothing has no single enforced international size standard, which is why EU, FR, IT, UK and US labels for the same body differ and why brands using the same label fit differently. Shoes and rings are better anchored: Mondopoint labels foot length directly, and ISO ring size is inner circumference in millimetres. Our method is therefore measurement-first: centimetres and millimetres are the source of truth, labels are translations, and ranges are shown wherever conventions disagree. Vanity sizing, stretch, rise, width and garment cut can each move the right choice by a full size, so the decision rule on this page matters as much as the conversion itself."
     elif c=="Fabric care":
         src=[("GINETEX — care symbols under ISO 3758:2023","https://www.ginetex.net/share/article/4201/care-symbols"),
              ("US FTC Care Labeling Rule, 16 CFR Part 423 (official text)","https://www.govinfo.gov/content/pkg/CFR-2023-title16-vol1/pdf/CFR-2023-title16-vol1-part423.pdf"),
-             ("American Cleaning Institute — laundry basics","https://www.cleaninginstitute.org/cleaning-tips/clothes/laundry-basics?utm_source=chatgpt.com")]
+             ("American Cleaning Institute — laundry basics","https://www.cleaninginstitute.org/cleaning-tips/clothes/laundry-basics")]
         deep="Fibre chemistry explains most care rules. Wool and silk are protein fibres: alkali, enzymes, heat and agitation can damage them, felt them or strip their surface. Cotton and linen are cellulose: stronger wet, tolerant of higher temperatures, but prone to creasing and gradual colour loss. Viscose is regenerated cellulose that loses strength when wet, so handling matters more than detergent choice. Synthetic fibres tolerate washing but attract oils and can be damaged by high heat. Temperature, cycle, detergent and drying in this guide are set for the fibre first and the garment construction second; lining, embellishment, prints and dry-clean-only labels always overrule generic settings."
     elif c=="Stains":
         src=[("American Cleaning Institute — stain removal guide","https://www.cleaninginstitute.org/cleaning-tips/clothes/stain-removal-guide"),
-             ("American Cleaning Institute — laundry basics and pre-treatment","https://www.cleaninginstitute.org/cleaning-tips/clothes/laundry-basics?utm_source=chatgpt.com"),
+             ("American Cleaning Institute — laundry basics and pre-treatment","https://www.cleaninginstitute.org/cleaning-tips/clothes/laundry-basics"),
              ("US FTC Care Labeling Rule, 16 CFR Part 423 (official text)","https://www.govinfo.gov/content/pkg/CFR-2023-title16-vol1/pdf/CFR-2023-title16-vol1-part423.pdf")]
         deep="Stain removal works when treatment matches stain chemistry. Oils need absorption and degreasing before water spreads them; protein stains such as blood and grass respond to cold water and enzymes and are set by heat; tannin and pigment stains such as wine need blotting, flushing and oxidation on colourfast fabrics; dye and ink often need solvent transfer rather than washing. Fabric changes the safe version of every step: cotton tolerates oxygen bleach and warmer water, polyester holds oils tightly, wool and silk forbid enzyme detergents, and dry-clean-only construction can be ruined by water alone. Safety rules are absolute: never mix chlorine bleach with vinegar, ammonia or alcohol, ventilate solvents, and never tumble-dry a garment until the stain is fully gone."
     else:
@@ -294,24 +340,27 @@ function findSize(){const b=+document.getElementById("fb").value||0,w=+document.
 
     elif p['slug'] in ("eu-39-shoe-size-in-us","ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning","clothing-alteration-price-list","cost-to-hem-pants"):
         calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="39" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){o.textContent="EU "+x+" \u2248 US "+(x-31)+"\u2013"+(x-30.5)+", UK "+(x-33);n.textContent="Foot centimetres decide half sizes."}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}else{o.textContent="Budget range: see table above";n.textContent="Enter garment complexity in the price list; ranges, never single prices."}}v.oninput=f;f();</script>'
+    description=meta_description(p['answer'])
+    article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":"2026-12-14","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(p['title'])} | Tenues à la Carte</title><meta name="description" content="{esc(re.sub('<[^>]+>','',p['answer']))[:155]}">
+<title>{esc(p['title'])} | Tenues à la Carte</title><meta name="description" content="{esc(description)}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://tenuesalacarte.com/{p['slug']}/">
 <link rel="alternate" hreflang="en" href="https://tenuesalacarte.com/{p['slug']}/">
 <link rel="alternate" hreflang="fr" href="https://tenuesalacarte.com/fr/{p['slug']}/">
-<link rel="alternate" hreflang="de" href="https://tenuesalacarte.com/de/{p['slug']}/"><style>{CSS}</style>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":{json.dumps(p['title'])},"dateModified":"2026-12-13","author":{{"@type":"Organization","name":"Tenues à la Carte"}}}}</script>
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{{"@type":"Question","name":{json.dumps(p['title'])},"acceptedAnswer":{{"@type":"Answer","text":{json.dumps(re.sub('<[^>]+>','',p['answer']))}}}}}]}}</script></head><body>
-<header class="top"><a class="logo" href="../">Tenues <em>à la Carte</em></a><nav><a href="../sizes/">Sizes</a><a href="../fabric-care/">Fabric care</a><a href="../stains/">Stains</a><a href="../alteration-costs/">Alteration costs</a></nav><div class="mono"><a href="../{p['slug']}/">EN</a> · <a href="../fr/{p['slug']}/">FR</a> · <a href="../de/{p['slug']}/">DE</a></div></header>
+<link rel="alternate" hreflang="de" href="https://tenuesalacarte.com/de/{p['slug']}/">
+<link rel="alternate" hreflang="x-default" href="https://tenuesalacarte.com/{p['slug']}/"><style>{CSS}</style>
+<script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script></head><body>
+{header_html(p['slug'],{'Sizes':'sizes','Fabric care':'fabric-care','Stains':'stains','Alteration costs':'alteration-costs'}.get(p['cluster'],''))}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(p['cluster'])} / {esc(p['title'])}</div>
-<span class="mono" style="color:var(--accent)">{esc(p['cluster'])} · Updated 13 Dec 2026</span><h1>{esc(p['title'])}</h1>
+<span class="mono" style="color:var(--accent)">{esc(p['cluster'])} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
 <p class="quick"><b>Quick answer:</b> {esc(re.sub('<[^>]+>','',p['answer']).split('. ')[0].rstrip('.'))}.</p>
 <div class="answer">{p['answer']}</div><p>Visual answer first, then the table, method, decision rule and mistakes — so you can act in under a minute and understand why it works.</p></div>
 <div class="heroimg"><img src="../assets/{p['img']}" alt="{esc(p['title'])}"><label>{esc(p['cluster'])} guide</label></div></div>
 {calc}
 <div class="wrap">
 <section><span class="mono" style="color:var(--accent)">The visual table</span><h2>At a glance</h2>
-<table><tr>{''.join(f'<th>{esc(c)}</th>' for c in p['cols'])}</tr>{rows}</table>
+<div class="table-wrap"><table><tr>{''.join(f'<th>{esc(c)}</th>' for c in p['cols'])}</tr>{rows}</table></div>
 <p style="color:var(--grey)">Ranges are honest ranges: brands, conventions and garment construction vary. The highlighted row is the reference point for this guide.</p></section>
 <section><span class="mono" style="color:var(--accent)">Method</span><h2>Do it in four moves</h2><div class="steps">{steps}</div></section>
 <section><span class="mono" style="color:var(--accent)">Decision rule</span><h2>Between two choices?</h2><p style="font-size:20px;max-width:820px">{esc(p['decision'])}</p>
@@ -331,8 +380,9 @@ for p in P:
 def listing(slug,title,cluster,img,intro,items):
     cards="".join(f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>' for x in items)
     prefix="../" if slug else ""
-    html_doc=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(intro)}"><style>{CSS}</style></head><body>
-<header class="top"><a class="logo" href="{prefix}">Tenues <em>à la Carte</em></a><nav><a href="{prefix}sizes/">Sizes</a><a href="{prefix}fabric-care/">Fabric care</a><a href="{prefix}stains/">Stains</a><a href="{prefix}alteration-costs/">Alteration costs</a></nav><div class="mono"><a href="{prefix}">EN</a> · <a href="{prefix}fr/">FR</a> · <a href="{prefix}de/">DE</a></div></header>
+    canonical=f"https://tenuesalacarte.com/{slug+'/' if slug else ''}"
+    html_doc=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
+{header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
 <main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">Convert my size ↗</a></p></div>
 <div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(items)} visual guides</label></div></div>
 <div class="wrap"><section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section></div></main>
@@ -354,13 +404,13 @@ TRUST=[
 ]
 for slug,title,sub,body in TRUST:
     d=ROOT/slug; d.mkdir(exist_ok=True)
-    (d/'index.html').write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Tenues à la Carte</title><meta name="description" content="{sub}"><style>{CSS}</style></head><body>
-<header class="top"><a class="logo" href="../">Tenues <em>à la Carte</em></a><nav><a href="../sizes/">Sizes</a><a href="../fabric-care/">Fabric care</a><a href="../stains/">Stains</a><a href="../alteration-costs/">Alteration costs</a></nav><div class="mono">EN · US / UK / EU</div></header>
+    (d/'index.html').write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Tenues à la Carte</title><meta name="description" content="{sub}"><link rel="canonical" href="https://tenuesalacarte.com/{slug}/">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
+{header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
 <main><div class="wrap"><section><span class="mono" style="color:var(--accent)">Trust</span><h1 style="font-size:clamp(40px,6vw,72px)">{title}</h1><p style="font-size:21px">{sub}</p><p style="font-size:18px;max-width:860px">{body}</p><p style="color:var(--grey)">Last updated 13 Dec 2026.</p></section></div></main>
 <footer><p style="color:#aaa59a">Size · Fabric · Care · Repair</p><p><a href="../about/">About</a> · <a href="../editorial-standards/">Editorial standards</a> · <a href="../affiliate-disclosure/">Affiliate disclosure</a> · <a href="../privacy/">Privacy</a> · <a href="../contact/">Contact</a></p></footer></body></html>""")
 
 urls=["https://tenuesalacarte.com/"]+[f"https://tenuesalacarte.com/{s}/" for s in ["sizes","fabric-care","stains","alteration-costs","tools","about","editorial-standards","affiliate-disclosure","privacy","contact"]]+[f"https://tenuesalacarte.com/{p['slug']}/" for p in P]
-(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc><lastmod>2026-12-13</lastmod></url>' for u in urls)+'\n</urlset>\n')
+(ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://tenuesalacarte.com/sitemap.xml\n')
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))
 print(len(P),'guide pages + home + 5 hubs')
