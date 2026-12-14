@@ -167,6 +167,428 @@ for _prefix in ('','fr/','de/'):
         _redirect_rules.extend((f'{_source} {_destination} 301',f'{_source}/ {_destination} 301'))
 (ROOT/'_redirects').write_text('\n'.join(_redirect_rules)+'\n')
 
+# PER-PAGE DETAIL: every guide carries its own explanation, expectations, checklist and
+# one-line summary. Nothing here is shared between pages; the build stops if a guide has no entry.
+# detail(slug, why, expect, "check|check|check|check", "Label:text|Label:text|Label:text|Label:text", **overrides)
+# Overrides (rows, steps, decision, mistakes, faqs) replace the generic values of loop-generated guides.
+DETAIL={}
+def detail(slug,why,expect,check,line,**over):
+    DETAIL[slug]=dict(why=why,expect=expect,check=check.split('|'),line=[tuple(x.split(':',1)) for x in line.split('|')],over=over)
+
+# -- Sizes
+detail("womens-clothing-size-converter",
+ "The five systems are offsets of one another, not different bodies: UK runs 4 above US, EU 28 above UK, FR 2 above EU and IT 4 above EU. The offsets hold down the whole chart, but each brand's cutting block does not, so the bust column is the tie-breaker.",
+ "Expect the row to be right for most high-street brands and one size out for the occasional label that cuts generously. If a brand lists garment measurements, compare them with a piece you already own rather than with the label.",
+ "Bust, waist and hips in cm|The system printed on the garment: EU or FR?|Fabric: woven or stretch|The brand's own chart, if it publishes one",
+ "Known size:find your row|Offsets:UK +4, EU +32 from US|Bust column:the tie-breaker|Fabric:structure up, stretch down")
+detail("eu-38-clothing-size-in-us",
+ "A 38 on a German or Dutch label and a 38 on a French label are different garments: French sizing sits one step higher, so a French 38 is closer to an EU 36. That, and the shoe size with the same number, causes most wrong orders for this size.",
+ "Expect an EU 38 to fit a bust of roughly 88–93 cm (34.5–36.5 in). If your bust is in that band but your hips sit in the next row, buy for the larger measurement in woven fabrics.",
+ "Country on the label: DE/NL 38 or FR 38|Bust between 34.5 and 36.5 in|A clothing listing, not footwear|Stretch content on the composition tag",
+ "EU 38:US 6 · UK 10|FR label:reads 40|IT label:reads 42|Letter:about S")
+detail("what-size-is-a-medium",
+ "A letter covers two numeric sizes, so a brand can cut its M at the US 8 end or the US 10 end and both are honest. Add ease, the room designed into an oversized or slim style, and two mediums can differ by several centimetres at the bust.",
+ "Expect to be an M in some brands and an S or L in others without your body changing. A 37–39 in bust is the centre of the range; at either edge the cut of the garment decides.",
+ "Bust measurement against the 37–39 in band|Whether the cut is slim, regular or oversized|The numeric size the brand maps to M|Country the brand sizes for",
+ "M:US 8–10|UK:12–14|EU:40–42|Bust:37–39 in")
+detail("jeans-size-28-waist",
+ "A W number is the nominal waistband in inches, but women's jeans sit anywhere from the hip to the natural waist, so the same body needs a different W in low-rise and high-rise cuts. Denim with elastane also relaxes by a centimetre or two over a day's wear.",
+ "Expect W26, W28 and W30 to track US 2, 6 and 10 only loosely. Measuring the waistband of a pair that fits, laid flat and doubled, gives a better number than any conversion.",
+ "Waistband of your best-fitting jeans, laid flat and doubled|Rise: low, mid or high|Elastane percentage|Inseam (the L number), checked separately",
+ "W26:66 cm · US 2|W28:71 cm · US 6|W30:76 cm · US 10|Rise:changes where it sits")
+detail("eu-39-shoe-size-in-us",
+ "EU shoe sizes count in Paris points of two-thirds of a centimetre, while US and UK sizes count in thirds of an inch from different starting points. The scales never line up exactly, which is why EU 39 maps to both US 8 and US 8.5.",
+ "Expect half-size disagreement between brands. Foot length in centimetres, measured standing in the evening, settles it: about 24.5–25.0 cm is an EU 39.",
+ "Length of the longer foot, standing|Measured late in the day|The sock or tights you will wear|Toe shape: pointed styles need more length",
+ "EU 38:24.0–24.5 cm|EU 39:24.5–25.0 cm|EU 40:25.0–25.7 cm|EU 41:25.7–26.4 cm")
+detail("bra-size-34c-sister-sizes",
+ "Cup letters are not fixed volumes: a C cup on a 34 band holds the same volume as a D on a 32 and a B on a 36. Moving one band size down and one cup letter up therefore keeps the cup and changes only how firmly the band grips.",
+ "Expect a sister size to fix a band problem, not a cup problem. If the cups gape or spill on a 34C, the sister sizes will do the same; change the cup letter on the same band instead.",
+ "Does the band ride up at the back?|Do the cups gape or spill?|Fastened on the loosest hook when new|Underbust in cm for EU and FR labels",
+ "32D:tighter band|34C:your reference|36B:looser band|EU 75C:same size, cm label")
+detail("ring-size-7-in-mm",
+ "Ring systems describe the same hole in different ways: US sizes step by about 0.8 mm of inside diameter, UK sizes use letters, and the ISO/EU number is simply the inside circumference in millimetres. Converting through millimetres avoids rounding twice.",
+ "Expect your finger to vary by up to half a size between a cold morning and a warm evening. A size 7 should pass the knuckle with slight resistance and sit without spinning.",
+ "Inside diameter of a ring that fits that finger|The knuckle as well as the finger base|Band width: 6 mm and wider fits tighter|Measured warm, at the end of the day",
+ "US 7:17.3 mm across|Circumference:54.4 mm|UK:N½|EU / ISO:54")
+detail("necklace-length-18-inches",
+ "A chain's drop depends on how much of its length the neck uses up. On a slim neck an 18-inch chain hangs just below the collarbones; on a fuller neck the same chain sits above them, closer to the base of the throat.",
+ "Expect a pendant to add its own height to the drop and a heavier chain to pull into a deeper V. If you layer, a 2-inch gap between chains keeps them from tangling.",
+ "Neck circumference at the base|Pendant height, bail included|The neckline you will wear it with|An extender chain, if the clasp takes one",
+ "16 in:base of neck|18 in:collarbones|20 in:just below|24 in:on the chest")
+detail("how-to-measure-bust-waist-hips",
+ "Size charts assume three horizontal circumferences taken at fixed landmarks. A tape that dips at the back adds centimetres to the bust; a waist taken at the navel instead of the narrowest point can be out by a full size. Consistency matters more than the tape.",
+ "Expect the whole set to take about three minutes. Write the numbers down with the date: bust, waist and hips drift, and a chart is only as good as your last measurement.",
+ "Soft tailor's tape, not a metal one|A mirror, to check the tape is level|Unpadded bra or a thin top|Somewhere to note cm and inches",
+ "Bust:fullest point|Waist:narrowest point|Hips:fullest point|Inseam:crotch to ankle")
+detail("hat-size-7-1-4-in-cm",
+ "US hat sizes are the head's circumference in inches divided by pi, in other words its notional diameter, and UK sizes run one-eighth smaller for the same head. EU sizing skips the arithmetic and prints the circumference in centimetres.",
+ "Expect 58 cm to be the upper middle of women's sizing, usually labelled L. A felt or straw hat has no give, so half a centimetre matters; knitted beanies ignore the chart.",
+ "Head circumference 1 cm above the ears|The hairstyle you will wear under it|Whether the hat has an inner drawstring|Foam size-reducer tape for in-between heads",
+ "US 7¼:58 cm|UK:7⅛|EU:58|Letter:L")
+detail("womens-glove-size-chart",
+ "The numeric glove size is the circumference of the hand around the knuckles in inches, a convention that dates from tailored leather gloves. It says nothing about finger length, which is why two size 7 hands can need different gloves.",
+ "Expect leather to ease by a few millimetres with wear and lined winter gloves to feel half a size smaller than unlined ones. Long fingers may need the next size up even when the circumference matches.",
+ "Circumference around the knuckles, thumb excluded|Your dominant hand, usually the larger|Middle-finger length if your fingers are long|Lined or unlined glove",
+ "6:15.2 cm|7:17.8 cm|7.5:19.1 cm|8:20.3 cm")
+detail("womens-belt-size-conversion",
+ "A belt's stated size is the distance from the buckle's fold to the middle hole, not its total length. The extra two inches over your body measurement account for the thickness of the fabric and waistband it has to wrap around.",
+ "Expect to need two belt sizes if you wear belts both at the natural waist and through jeans loops: the lower measurement is typically several inches larger.",
+ "Measurement where the belt will sit, over clothing|An existing belt: buckle fold to the hole you use|Width of your belt loops|Five-hole belt: aim for the third hole",
+ "Measure:where it sits|Add:about 2 in|Fasten:middle hole|Label:inches or cm")
+detail("petite-size-meaning",
+ "Petite patterns are redrafted, not just shortened: the knee, elbow, waistline and bust point all move up so the shaping lands where a shorter frame bends. Hemming a regular garment shortens the leg but leaves the knee and rise in the wrong place.",
+ "Expect a petite 8 to have the same bust, waist and hip circumferences as a regular 8. Petite ranges exist in every size, including plus.",
+ "Height without shoes|Inseam of trousers that fit|Where a regular waist seam lands on you|Sleeve length from shoulder to wrist",
+ "Height:under 5'4\" / 163 cm|Inseam:26–28 in|Rise & torso:shorter|Width:same as regular")
+detail("plus-size-meaning",
+ "Plus sizes are graded from a different base pattern than straight sizes: room is added at the bust, upper arm, hip and thigh in proportions that scaling up a size 8 would not give. That is why XL and 1X overlap in number but fit differently.",
+ "Expect the starting point to move by brand: some begin plus at US 14, others at 16 or 18, and UK and EU retailers usually label by number rather than 1X or 2X.",
+ "Bust, waist and hips in cm|Upper arm and thigh if you fit between ranges|Whether the range is 'extended' sizing or true plus grading|Fabric stretch",
+ "1X:US 14–16|2X:US 18–20|3X:US 22–24|Cut:regraded, not scaled")
+detail("tall-size-meaning",
+ "Tall ranges add length where it is needed, several centimetres in the leg and smaller amounts in the sleeve, torso and rise, while keeping the circumferences of the regular size. Sizing up instead adds width everywhere and still leaves the sleeves short.",
+ "Expect tall inseams of 34–36 inches against 30–32 for regular. If only your legs are long, a tall trouser with a regular top is a normal combination.",
+ "The inseam you need, measured on trousers that fit|Sleeve length from shoulder to wrist|Whether tops ride up when you raise your arms|Height without shoes",
+ "Height:over 5'9\" / 175 cm|Inseam:34–36 in|Sleeves & torso:longer|Width:same as regular")
+
+# -- Fabric care
+detail("how-to-wash-cashmere",
+ "Cashmere is a fine protein fibre covered in tiny scales. Warm water and agitation make the scales lock together, which is felting, and it cannot be reversed. Biological detergents contain protease enzymes that digest protein, so they slowly thin the fibre.",
+ "Expect a correctly washed sweater to come out softer than before and to take about a day to dry flat. Light pilling in the first wears is short fibres working loose, not damage; lift it off with a cashmere comb.",
+ "Wool or cashmere detergent, enzyme-free|Basin or wool programme at 30°C or below|Two clean towels for pressing and drying|Cashmere comb for pills",
+ "Wash:30°C max|Detergent:enzyme-free|Water out:press, never wring|Dry:flat on a towel")
+detail("how-to-wash-silk",
+ "Silk loses a noticeable part of its strength when wet, and its dyes are often not fast to water, so soaking and rubbing cause both tears and colour bleed. Alkaline detergents and enzymes roughen the fibre and dull its sheen.",
+ "Expect water spots to disappear only if the whole garment is wetted evenly. Washed silk dries in a couple of hours and may feel slightly crisp until it is pressed on the reverse.",
+ "Hidden-seam colour test with a damp white cloth|Silk or delicates detergent|Clean towel to roll the water out|Padded hanger away from sunlight",
+ "Test:colour on a seam|Wash:cold, a few minutes|Water out:roll in a towel|Press:cool, inside out")
+detail("how-to-wash-linen",
+ "Linen is flax cellulose: it is stronger wet than dry and tolerates heat, so washing rarely harms it. Its weakness is low elasticity. The fibre creases sharply, and repeated folding on the same line eventually cracks it.",
+ "Expect a few per cent of shrinkage on the first wash of linen that was not pre-washed, and expect the cloth to soften with every wash after that.",
+ "Half-full drum so the cloth can move|Liquid detergent, which leaves no powder marks on dark linen|Hanger or line ready when the cycle ends|Hot iron or steamer while it is still damp",
+ "Wash:30–40°C|Load:half a drum|Dry:on a line, pulled flat|Iron:hot, still damp")
+detail("how-to-wash-viscose-rayon",
+ "Viscose can lose around half its strength when wet and swells as it absorbs water, so the yarns shift and the garment shrinks or grows as it dries. Most damage comes from twisting, spinning and hanging it while it is heavy with water.",
+ "Expect the fabric to feel stiff and smaller when wet; that is normal and relaxes as it dries. Easing it gently back to its measurements and steaming restores the drape.",
+ "Garment measurements noted before washing|Mesh bag|Lowest spin setting|Flat rack and a steamer",
+ "Before:note the length|Wash:30°C, bagged|Spin:lowest|Dry:flat, eased to size")
+detail("cashmere-vs-merino-wool",
+ "Both are protein fibres, but cashmere comes from goat undercoat at roughly 14–19 microns while merino sheep's wool runs about 17–24. The finer, shorter cashmere fibre traps more air and feels softer, and for the same reason it abrades and pills sooner.",
+ "Expect a merino sweater to tolerate weekly wear and a wool-cycle wash, and a cashmere one to need rest days, hand washing and combing. Two-ply yarn in either fibre lasts markedly longer than single-ply.",
+ "Fibre percentage on the label|Ply: single or two-ply|Knit density, judged against the light|How often you will realistically wear it",
+ "Softest:cashmere|Toughest:merino|Warmth per gram:cashmere|Easy care:merino")
+detail("silk-vs-satin",
+ "Satin describes how threads interlace: each warp thread floats over four or more weft threads, leaving long smooth floats that reflect light. Any filament fibre can be woven this way, so the word 'satin' on a label tells you about shine and nothing about fibre.",
+ "Expect silk satin to feel cool and then warm quickly against the skin, and polyester satin to stay slick and build static. Silk woven as crepe or twill is still silk, with far less shine.",
+ "Composition tag: silk, polyester, acetate or viscose|Care symbols|The reverse side, which is dull on a satin|Price against the claimed fibre",
+ "Silk:a fibre|Satin:a weave|Shine:from long floats|Care:follows the fibre")
+detail("linen-vs-cotton",
+ "Flax fibres are longer, stiffer and conduct heat better than cotton, and linen releases absorbed moisture faster. That is the source of both its cool, dry hand and its creasing. Cotton fibres are finer and twisted, which gives softness and a smoother weave.",
+ "Expect linen to feel crisp when new and soften over a season, and cotton to feel the same from the first wear. A cotton-linen blend creases noticeably less than pure linen.",
+ "The climate you will wear it in|Your tolerance for visible creases|Fabric weight: shirting or trouser weight|Blend percentage",
+ "Hot weather:linen|Smooth finish:cotton|Dries fastest:linen|Easiest ironing:cotton")
+detail("viscose-vs-modal-vs-lyocell",
+ "All three dissolve wood cellulose and re-spin it; the process differs. Viscose uses a chemical route that leaves a weaker fibre, modal is a modified viscose drawn for higher wet strength, and lyocell is spun directly from a solvent that is largely recovered and reused.",
+ "Expect labels to mix them with cotton or elastane. In a blend the fibre that is weakest wet sets the washing rule, so a viscose-rich mix still needs the delicate cycle.",
+ "Exact fibre names on the composition tag|Blend percentages|How often the piece will be washed|Garment weight: heavy viscose stretches when hung",
+ "Viscose:most drape, weakest wet|Modal:softest|Lyocell:strongest wet|Care:the label decides")
+detail("what-does-200-gsm-mean",
+ "GSM is mass per unit area: weigh one square metre of the cloth and that is the figure. It rises with thicker yarn and tighter knitting or weaving, so it predicts opacity and warmth reasonably well, but not softness or durability, which depend on fibre and yarn quality.",
+ "Expect the number to be useful only within one garment type. A 200 gsm tee is on the heavy side; a 200 gsm sweatshirt would be unusually light.",
+ "The garment type you are comparing within|Fibre: cotton, viscose or polyester|Knit or woven|Opacity, held against daylight",
+ "200 gsm:5.9 oz/yd²|As a tee:heavy, opaque|As a dress:light-medium|As a hoodie:too light")
+detail("silk-19-momme-meaning",
+ "Momme is a Japanese weight unit applied to silk: the weight in pounds of a piece 45 inches wide and 100 yards long. More momme means more silk per square metre, so the cloth is more opaque and wears longer, but it also drapes less freely.",
+ "Expect 19 momme charmeuse to be opaque in dark colours and slightly sheer in white or ivory. The same momme feels thinner in a satin weave than in a crepe de chine.",
+ "Weave: charmeuse, crepe de chine or habotai|Colour, since pale shades show through more|Use: garment or bedding|Momme stated for the fabric, not the finished item",
+ "1 momme:4.34 g/m²|19 momme:82 g/m²|Blouses & dresses:16–19|Pillowcases:19–25")
+detail("waterproof-10000mm-meaning",
+ "The rating comes from a hydrostatic head test: water is pressed against the fabric and the height of the column is recorded when the third drop comes through. Rain itself exerts little pressure; kneeling, sitting and rucksack straps exert a lot, which is where low ratings fail.",
+ "Expect a new 10,000 mm coat to bead water. When the face fabric starts to darken and soak, the membrane still holds but breathability drops; reproofing the water-repellent finish fixes it.",
+ "Seams: fully taped, critically taped or untaped|Breathability rating (g/m²/24h) if you walk fast|Storm flap or waterproof zip|Wash-in or spray-on reproofer",
+ "3,000 mm:drizzle|5,000 mm:the commute|10,000 mm:heavy rain|20,000 mm:all day, in the hills")
+detail("denim-12-oz-meaning",
+ "Denim weight is the weight in ounces of one square yard of the cloth before it is cut. Heavier denim uses thicker yarn, so it resists abrasion and holds creases and fades longer, at the cost of stiffness and warmth.",
+ "Expect rigid 12 oz jeans to feel firm for the first ten or so wears and then mould to you. In the same weight with elastane, break-in is almost immediate but the fades are softer.",
+ "Composition: 100% cotton or with elastane|The season you will wear them most|Sanforized (pre-shrunk) or unsanforized|Weight quoted per square yard, not per pair",
+ "12 oz:407 gsm|Lighter:8–10 oz for summer|Heavier:14 oz+ for hard wear|Stretch:softens any weight")
+detail("laundry-care-symbols-chart",
+ "Care symbols are an international pictogram system (ISO 3758, managed by GINETEX) that always appears in the same order: wash, bleach, dry, iron, professional care. Each states the most severe treatment the garment tolerates, not the recommended one.",
+ "Expect North American labels to use dots for water temperature where European labels print degrees Celsius. One bar under the tub means a gentler cycle; two bars mean very gentle.",
+ "All five symbols, read left to right|Bars under the tub|Dots in the iron, one to three|A cross through any symbol",
+ "Tub:wash, max °C|Triangle:bleach|Square:drying|Iron & circle:heat, pro care")
+detail("how-to-wash-wool",
+ "Wool fibres have overlapping scales that ratchet in one direction when the fibre is wet, warm and moved, pulling the fabric tighter with every turn of the drum. Machine-washable wool has had those scales smoothed or coated, which is why its label permits a wool cycle.",
+ "Expect wool to need washing far less often than cotton: airing it overnight removes most odour. A wet wool sweater is heavy, so support its full weight when you lift it out.",
+ "Label: hand wash, wool cycle or dry clean|Wool detergent with a neutral pH|The lowest spin your machine offers|Flat drying surface away from radiators",
+ "Air first:often enough|Wash:30°C wool cycle|Spin:low|Dry:flat, reshaped")
+detail("what-is-lyocell",
+ "Lyocell is made by dissolving wood pulp in an organic solvent and extruding it into fibre. Because the solvent is recovered and reused in a closed loop, the process releases far fewer chemicals than viscose production. The fibre is smooth-surfaced and absorbs moisture well.",
+ "Expect a cool, slightly weighty drape, and some surface fuzzing (fibrillation) if it is washed roughly. Trademarked names on swing tags are still lyocell; the composition label has to use the generic name.",
+ "Generic fibre name on the composition label|Blend partners: cotton, elastane or linen|A gentle cycle on your machine|Steamer for finishing",
+ "Source:wood pulp|Feel:smooth and cool|Wet strength:higher than viscose|Care:gentle wash, steam")
+detail("fabric-care-chart",
+ "A mixed load is washed at the conditions of its most fragile item, so sorting by fibre matters more than sorting by colour. Protein fibres (wool, silk, cashmere) set the detergent, regenerated cellulose (viscose) sets the spin, and cotton and linen tolerate almost anything.",
+ "Expect three loads to cover most wardrobes: delicates cold, everyday cotton and synthetics at 30–40°C, and sturdy whites or linens warmer. Anything labelled dry clean only stays out of all three.",
+ "Care labels of every item in the load|A separate pile for wool, silk and cashmere|Mesh bags for viscose and fine knits|Enzyme-free detergent to hand",
+ "Protein fibres:cold, no enzymes|Viscose:low spin, dry flat|Cotton & linen:30–40°C|Denim:inside out, line dry")
+detail("cotton-vs-polyester",
+ "Cotton is hydrophilic: it absorbs sweat into the fibre, which feels comfortable until it is saturated and then dries slowly. Polyester is hydrophobic and attracts oil: it moves water along its surface and dries fast, but body oils cling to it and feed odour.",
+ "Expect a 60/40 cotton-polyester blend to crease less and dry faster than pure cotton while keeping most of the feel. Polyester-rich items do better with a cooler wash and no fabric softener, which coats the fibre and reduces wicking.",
+ "Blend ratio on the label|Activity: desk, travel or sport|How quickly it must dry|Iron setting, since polyester melts under a hot iron",
+ "Breathes:cotton|Dries fast:polyester|Creases:cotton|Holds odour:polyester")
+detail("wool-vs-acrylic",
+ "Wool absorbs up to about a third of its weight in moisture vapour without feeling wet and releases it slowly, which is what regulates temperature. Acrylic is a plastic fibre crimped to imitate wool's loft; it insulates but cannot buffer moisture, so it feels clammy once you warm up.",
+ "Expect acrylic to pill early, because its strong fibres hold the pills on the surface instead of letting them break off. A wool-rich blend, 70% or more, keeps most of wool's behaviour at a lower price.",
+ "Fibre percentages, not the name on the front of the pack|Whether itch is a concern (try merino)|The washing routine you will actually follow|Knit tightness",
+ "Breathes:wool|Budget:acrylic|Odour-resistant:wool|Machine wash:acrylic")
+detail("modal-vs-lyocell",
+ "Modal is made by the viscose route with a modified spinning step that aligns the cellulose, giving a very fine, soft fibre. Lyocell uses a direct solvent process that produces a stronger, more crystalline fibre. Both absorb more moisture than cotton.",
+ "Expect modal in underwear, tees and jersey where softness matters, and lyocell in woven shirts, dresses and denim blends where strength matters. Either can pill if it is tumble dried hot.",
+ "Knit (often modal) or woven (often lyocell)|Blend with cotton or elastane|Wash frequency|Tumble-dry symbol on the label",
+ "Softer:modal|Stronger wet:lyocell|Jersey & underwear:modal|Shirts & dresses:lyocell")
+detail("what-is-chiffon",
+ "Chiffon is woven from tightly twisted yarns in a loose, balanced plain weave. The twist gives a faintly grainy hand and the open spacing makes it sheer. In silk it is matte and soft; in polyester it is more durable and springier.",
+ "Expect chiffon to fray at cut edges and to snag on jewellery. Garments are usually lined or layered, and hems are narrow rolled hems that cost more to alter than a plain one.",
+ "Fibre: silk, polyester or viscose|Lining or layering for opacity|Seam and hem finish: rolled or French|Jewellery and bag hardware that could snag",
+ "Weave:open plain weave|Yarn:tightly twisted|Look:sheer, matte|Risk:snags and fraying",
+ steps=["Read the fibre: silk or polyester","Hold it to the light to judge sheerness","Check the hem is rolled, not folded","Wash bagged, or dry clean silk"],
+ decision="Polyester chiffon suits pieces you will wash often; silk chiffon drapes more softly but usually needs dry cleaning.",
+ mistakes="Ironing hot directly on the face; washing it loose with zips and hooks; cutting a hem without sealing the edge.",
+ faqs=[("Is chiffon a fibre?","No. It is a sheer plain weave made from twisted yarns; the fibre is usually silk or polyester."),("Can you iron chiffon?","On the lowest setting, inside out, through a pressing cloth. Steam held a few centimetres away is safer.")])
+detail("what-is-crepe",
+ "Crepe gets its pebbled surface from yarns twisted so hard that they kink when the cloth is finished, or from a weave or treatment that imitates the effect. The irregular surface scatters light, hides creases and gives a springy drape.",
+ "Expect crepe made with high-twist yarns to shrink noticeably if it is washed when the label says dry clean: water lets the twist relax. Polyester crepe is stable and usually machine washable.",
+ "Fibre: wool, silk, viscose or polyester|Dry-clean-only wording|Weight: crepe de chine (light) to wool crepe (suiting)|Whether the texture is woven in or embossed",
+ "Surface:pebbled, matte|Cause:high-twist yarns|Drape:fluid, springy|Watch:shrinks if wetted",
+ steps=["Identify the fibre on the label","Look for a dry-clean-only symbol","Steam rather than press flat","Hang it to let creases drop"],
+ decision="Viscose and wool crepe go to the dry cleaner unless the label clearly allows washing; polyester crepe can take a cool machine wash.",
+ mistakes="Washing viscose crepe in water and losing a size; pressing hard and flattening the texture.",
+ faqs=[("Is crepe a fibre?","No. It is a texture produced by twisted yarns or a special weave, in silk, wool, viscose or polyester."),("Does crepe wrinkle?","Much less than plain weaves. The pebbled surface disguises creases, and most drop out with steam.")])
+detail("what-is-poplin",
+ "Poplin is a plain weave with many fine warp threads over fewer, slightly thicker weft threads. That imbalance creates a faint horizontal rib and a smooth, dense, crisp surface that takes a sharp press.",
+ "Expect cotton poplin to crease during wear and iron back easily. It is lighter and cooler than oxford cloth and smoother than twill, which is why it is the default for dress shirts and shirt dresses.",
+ "Fibre: cotton, or cotton with polyester or elastane|Thread count or 'two-ply' wording on shirts|Opacity in white|Iron setting on the label",
+ "Weave:plain, fine rib|Feel:crisp and smooth|Classic use:shirts|Care:washes and irons easily",
+ steps=["Check it is cotton or a cotton blend","Wash at 30–40°C","Hang it straight from the machine","Iron while slightly damp"],
+ decision="Pure cotton poplin gives the crispest finish; a little polyester or elastane cuts ironing time at some cost in breathability.",
+ mistakes="Tumble drying until bone dry and baking in the creases; confusing poplin with thicker oxford cloth.",
+ faqs=[("Is poplin a fibre?","No. It is a plain weave with a fine rib, most often in cotton."),("Is poplin good for summer?","Yes. In cotton it is lightweight and breathable, though it shows creases.")])
+detail("what-is-twill",
+ "In a twill weave each weft thread passes over one warp thread and under two or more, and the pattern steps sideways on every row. The steps form the diagonal rib, and the longer floats let more yarn be packed in, making the cloth dense, strong and supple.",
+ "Expect twill to hide soil and creases better than plain weaves and to have a distinct face and back. Denim, chino, gabardine and herringbone are all twills.",
+ "Fibre: cotton, wool or a blend|Weight for the garment: chino or denim|Direction of the diagonal on the face|Shrinkage note on cotton twills",
+ "Mark:diagonal rib|Strength:high|Family:denim, chino, gabardine|Drape:supple for its weight",
+ steps=["Look for the diagonal line on the face","Read the fibre content","Wash dark twills inside out","Press along the diagonal"],
+ decision="For hard-wearing trousers choose a mid- to heavyweight cotton twill; for tailoring, wool gabardine drapes better.",
+ mistakes="Washing indigo twill with light colours; ironing the face until it turns shiny.",
+ faqs=[("Is twill a fibre?","No. It is a weave recognisable by its diagonal rib, made in cotton, wool, silk or synthetics."),("Is denim a twill?","Yes. Denim is a cotton twill with a dyed warp and an undyed weft.")])
+detail("what-is-ponte",
+ "Ponte (ponte di Roma) is a double knit: two layers of jersey knitted together on two needle beds. The result is thicker and firmer than single jersey, looks the same on both sides, does not curl at cut edges and recovers its shape after stretching.",
+ "Expect ponte to behave like a comfortable woven: it holds a trouser crease and skims rather than clings. Quality varies with fibre and weight; a heavier ponte with a little elastane keeps its shape longest.",
+ "Fibre mix: viscose, polyester, nylon, elastane|Weight, since heavier holds its shape better|Recovery: stretch it and watch it return|Wash-cool symbol",
+ "Structure:double knit|Stretch:moderate, good recovery|Look:smooth, same both sides|Use:trousers, dresses, blazers",
+ steps=["Check the elastane percentage","Stretch and release to test recovery","Wash cool, inside out","Dry flat or on a hanger, without tumble heat"],
+ decision="For trousers and blazers pick a heavier ponte; a lighter one suits dresses but shows more of what is underneath.",
+ mistakes="Tumble drying hot and breaking down the elastane; hanging a heavy ponte dress wet so that it lengthens.",
+ faqs=[("Is ponte a fibre?","No. It is a double-knit structure, usually in viscose, polyester and elastane blends."),("Does ponte stretch out?","Good ponte recovers well. Heat is what damages the elastane, so wash cool and avoid the dryer.")])
+detail("what-is-boucle",
+ "Bouclé yarn is made by plying a loose, overfed strand around a tight core so that it forms loops along its length; the word is French for curled. Woven or knitted, those loops give a nubby, textured surface that traps air.",
+ "Expect the loops to catch on rings, bag clasps and hook-and-loop fastenings. A pulled loop can usually be eased through to the reverse with a blunt needle rather than cut.",
+ "Fibre: wool, mohair, cotton or acrylic blends|Lining, which most bouclé jackets have|Loose loops at cuffs and pockets|Dry-clean-only wording",
+ "Yarn:looped|Surface:nubby, textured|Warmth:high|Risk:snagged loops",
+ steps=["Read the fibre mix on the label","Check cuffs and pocket edges for pulls","Brush lightly, never scrub","Dry clean structured jackets"],
+ decision="A lined wool-blend bouclé jacket belongs at the dry cleaner; an unlined knit bouclé can often be hand washed cold and dried flat.",
+ mistakes="Cutting a pulled loop; hanging knit bouclé so that it stretches; wearing it under rough bag straps.",
+ faqs=[("Is bouclé a fibre?","No. It is a looped yarn and the fabric made from it, commonly in wool blends."),("How do you fix a snag in bouclé?","Push the pulled loop through to the wrong side with a blunt needle; do not cut it.")])
+
+# -- Stains
+detail("how-to-remove-grease-stain",
+ "Cooking oil and butter are non-polar, so plain water cannot dissolve them and only spreads the mark through the weave. An absorbent powder draws liquid oil out by capillary action; a surfactant such as dish soap then surrounds what remains so the wash can carry it away.",
+ "Expect a grease mark to look gone while the fabric is wet and to reappear as a darker patch when dry. That is why the air-dry check matters: a second round of dish soap usually finishes it.",
+ "Cornflour, talc or baking soda|Clear dish soap, since coloured ones can tint pale fabric|Soft toothbrush|Somewhere to air-dry before you decide",
+ "Absorb:powder, 30 min or more|Degrease:dish soap|Wash:warmest the label allows|Check:air-dry first")
+detail("how-to-remove-red-wine-stain",
+ "Red wine's colour comes from anthocyanins and tannins, plant pigments that bond to fibres as the stain dries and oxidises. Flushing from the back pushes them out the way they came in; oxygen bleach then breaks the remaining colour molecules without stripping most dyes.",
+ "Expect a fresh spill on cotton to come out fully and a dried one to need a soak of several hours. A faint grey-blue shadow after washing is residual tannin and responds to a second oxygen soak.",
+ "White cloths or kitchen paper|Cold running water|Oxygen bleach (sodium percarbonate)|Colourfast test on an inside seam",
+ "Blot:lift, don't rub|Flush:cold, from the back|Soak:oxygen bleach|Check:before any heat")
+detail("how-to-remove-deodorant-stains",
+ "White marks are antiperspirant salts and waxes sitting on the surface. The stiff or yellow patch that builds up over months is aluminium salts combined with sweat proteins and skin oils, bonded into the fibre, which is why ordinary washing does not shift it.",
+ "Expect several treatments for build-up that has been tumble dried many times. Letting antiperspirant dry before you dress, and washing shirts after each wear, stops it returning.",
+ "Dry cloth or clean nylon stocking for fresh marks|White vinegar|Oxygen bleach or enzyme pre-treater|Soft brush",
+ "White marks:rub off dry|Stiff build-up:vinegar soak|Yellowing:enzyme or oxygen soak|Then:wash, no softener")
+detail("how-to-remove-ink-from-clothes",
+ "Ballpoint ink is dye in an oily paste that water does not dissolve. Alcohol does, but it only makes the ink mobile: the stain leaves the garment when it wicks into something absorbent underneath, so the paper matters as much as the solvent.",
+ "Expect to move to a clean patch of paper many times. Fountain-pen and washable inks respond to water and detergent instead; permanent marker rarely comes out completely.",
+ "Rubbing alcohol (isopropyl) or alcohol hand gel|A stack of white kitchen paper|Cotton buds or a white cloth|Fibre check: no acetate or triacetate",
+ "Paper:under the stain|Alcohol:dab from the back|Shift:to clean paper often|Wash:once the ink stops moving")
+detail("how-to-remove-blood-stain",
+ "Blood is mostly protein, with haemoglobin giving the colour. Warm or hot water makes the proteins coagulate and bind to the fibre, like egg white setting. Cold water keeps them soluble, and protease enzymes in biological detergent cut them into pieces that rinse away.",
+ "Expect fresh blood to rinse out almost completely under a cold tap. Dried stains need a cold soak first; on washable whites, 3% hydrogen peroxide lifts what is left.",
+ "Cold tap|Biological (enzyme) detergent for cotton and synthetics|3% hydrogen peroxide, for whites only|No enzymes on wool or silk",
+ "Rinse:cold, from the back|Soak:cold, if dried|Treat:enzyme detergent|Wash:cold, check before heat")
+detail("how-to-remove-foundation-makeup",
+ "Liquid foundation is pigment suspended in oils or silicones, designed to resist water and stay on skin. On fabric the oil carries the pigment into the weave, so the oil has to be broken down first; once it has gone, the pigment has nothing holding it.",
+ "Expect powder products to need no liquid at first: shake or blow them off, then treat any trace. Long-wear and waterproof formulas often need micellar water or an oil-free makeup remover before dish soap.",
+ "Blunt knife or spoon to lift the excess|Clear dish soap or micellar water|White cloth for blotting|Oxygen bleach for white collars",
+ "Lift:don't smear|Degrease:dish soap|Blot:pigment onto a cloth|Wash:air-dry and check")
+detail("how-to-remove-grass-stain",
+ "A grass stain is chlorophyll and other plant pigments mixed with proteins from the crushed leaf, ground into the fabric under pressure. The pigments behave like a dye, so the stain needs enzymes for the protein part and time for the detergent to loosen the colour.",
+ "Expect the knees of cotton trousers to need a 15–30 minute pre-treat and sometimes a second wash. Sunlight helps fade a faint green trace on whites.",
+ "Biological liquid detergent or enzyme stain remover|Old toothbrush|Cool water|Oxygen bleach for whites",
+ "Brush:off dry debris|Pre-treat:enzyme, 15–30 min|Wash:cool|Dry:in daylight, then check")
+detail("how-to-remove-sunscreen-stain",
+ "Two things stain: the oily base, and avobenzone, a common UVA filter that reacts with iron in hard water to form rust-coloured marks. Chlorine bleach intensifies that reaction, which is why bleached whites sometimes come out with orange collars and straps.",
+ "Expect yellow-orange marks to appear after washing rather than before. A rust-stain remover or an acid such as lemon juice shifts them where ordinary detergent does not.",
+ "Dish soap for the oily part|Oxygen bleach, never chlorine|Rust remover or lemon juice for orange marks|A mineral (zinc or titanium) sunscreen if it keeps happening",
+ "Degrease:dish soap|Orange marks:treat as rust|Soak:oxygen bleach|Never:chlorine bleach")
+detail("how-to-remove-coffee-stain",
+ "Coffee stains with tannins and the brown compounds formed during roasting, which are water-soluble when fresh and bind as they dry. Milk adds protein and fat, so a latte stain is a combination stain and needs detergent as well as flushing.",
+ "Expect black coffee to rinse out of cotton almost entirely if it is flushed within minutes. Old stains on pale fabric usually leave a tan ring that an overnight oxygen soak removes.",
+ "Cold running water|Liquid detergent for milky coffee|Oxygen bleach for the tan ring|White cloth for blotting",
+ "Blot:straight away|Flush:cold, from the back|Milk in it?:add detergent|Tan ring:oxygen soak")
+detail("how-to-remove-chocolate-stain",
+ "Chocolate is three stains in one: cocoa butter (fat), cocoa solids (tannin pigment) and, in milk chocolate, dairy protein. Heat melts the fat deeper and sets the protein, so the order is scrape, cold, degrease, then deal with the brown.",
+ "Expect to harden soft chocolate first: a few minutes in the freezer lets it flake off cleanly. The brown shadow that survives washing is cocoa pigment and yields to an oxygen soak.",
+ "Blunt knife|Freezer or an ice cube to harden it|Dish soap or biological detergent|Oxygen bleach for the remaining shadow",
+ "Harden:chill, then scrape|Rinse:cold, from the back|Degrease:dish soap|Shadow:oxygen soak")
+detail("how-to-remove-lipstick-stain",
+ "Lipstick is pigment and dye bound in waxes and oils so that it stays put and repels water. On fabric the wax has to be dissolved before the colour can move, which is why a solvent or an oily makeup remover works and water alone smears it.",
+ "Expect long-wear and liquid matte lipsticks to be the hardest: their film-forming ingredients resist both water and oil and may need several rounds of alcohol.",
+ "Blunt knife to lift the surface layer|Rubbing alcohol or oil-based makeup remover|Several white cloths|Dish soap for the oily ring left behind",
+ "Scrape:lift the wax|Dab:solvent, from the back|Blot:onto a clean cloth|Finish:dish soap, then wash")
+detail("how-to-remove-sweat-yellow-stains",
+ "Sweat itself is nearly colourless. The yellow comes from proteins and skin oils in sweat reacting with the aluminium compounds in antiperspirant, then being baked in by the dryer. Chlorine bleach reacts with those proteins and turns the patch a darker yellow.",
+ "Expect to soak for at least an hour, and overnight for old stains. Collars and underarms on white cotton recover best; the same stain on elastane-rich fabric may only lighten.",
+ "Oxygen bleach or an enzyme pre-soak|A bowl large enough to submerge the area|Soft brush|No chlorine bleach on these items",
+ "Soak:enzyme or oxygen, 1 h or more|Brush:work it in gently|Wash:warmest the label allows|Dry:sun or air, check first")
+detail("stain-removal-chart",
+ "Stain removers work by one of four mechanisms: surfactants lift oil, enzymes digest protein and starch, oxidisers break colour molecules, and solvents dissolve dyes and waxes. Matching the mechanism to the stain is the whole method; the wrong one often fixes the stain in place.",
+ "Expect combination stains such as chocolate, tomato sauce and makeup to need two steps: remove the oily part first, then treat the colour. An unknown stain is safest treated cold with detergent before anything stronger.",
+ "Dish soap, for oil|Biological detergent, for protein|Oxygen bleach, for colour|Rubbing alcohol, for ink and dye",
+ "Oil:absorb, degrease|Protein:cold, enzymes|Pigment:flush, oxidise|Dye & ink:solvent transfer")
+detail("how-to-remove-tea-stain",
+ "Tea is rich in tannins, the same family of compounds used to tan leather and dye cloth, so it behaves like a weak dye. Black tea stains more than green, and tea with milk adds protein that hot water will set.",
+ "Expect a fresh spill to fade to nothing with a cold flush and a normal wash. The brown ring in an old stain is oxidised tannin; it needs an oxygen soak of a few hours, not harder scrubbing.",
+ "Cold running water|Liquid detergent|Oxygen bleach for set-in rings|White vinegar for delicate fabrics",
+ "Flush:cold, from the back|Detergent:work in, 10 min|Old ring:oxygen soak|Check:before the dryer",
+ rows=["1|Cold flush from the back","2|Liquid detergent, 10 min","3|Oxygen soak if a ring remains","4|Wash, air-dry and inspect"],
+ steps=["Blot up the excess","Flush with cold water","Work in liquid detergent","Soak old stains in oxygen bleach"],
+ decision="Milk in the tea? Keep everything cold and use detergent before any soak. Silk or wool: dab with diluted white vinegar and take valuable pieces to a cleaner.",
+ mistakes="Pouring boiling water through milky tea; using bar soap, which can set tannin; tumble drying a faint ring.",
+ faqs=[("Does tea stain permanently?","Rarely on washable fabric. Even old tannin rings usually lift with a long oxygen-bleach soak."),("Is green tea easier to remove than black?","Yes. It contains less of the dark oxidised tannin, so a cold flush and a wash are normally enough.")])
+detail("how-to-remove-tomato-stain",
+ "Tomato sauce stains with lycopene, a red pigment that dissolves in oil rather than water, carried by the cooking oil in the sauce. That is why a washed tomato stain often leaves an orange shadow: the oil went, some lycopene stayed.",
+ "Expect the orange shadow to fade in direct sunlight, because lycopene breaks down under UV. A few hours on a windowsill or washing line often finishes a stain the wash could not.",
+ "Spoon or blunt knife|Dish soap|Cold running water|A sunny spot for drying",
+ "Scrape:lift, don't spread|Flush:cold, from the back|Degrease:dish soap|Fade:dry in sunlight",
+ rows=["1|Scrape off the sauce","2|Cold flush from the back","3|Dish soap, outside in","4|Wash, then dry in sunlight"],
+ steps=["Lift solids with a spoon","Flush cold from the reverse","Work dish soap from the edge inward","Sun-dry to fade the orange"],
+ decision="Synthetics hold lycopene more than cotton, so expect to repeat. Dry-clean-only pieces: blot, then take them in and name the stain.",
+ mistakes="Rubbing sauce into the weave; hot water before the oil is out; giving up before trying sunlight.",
+ faqs=[("Why is the stain still orange after washing?","The oil-soluble pigment lycopene remains. Dish soap and drying in direct sun usually clear it."),("Does ketchup come out the same way?","Yes. It has less oil than cooked sauce, so a cold flush and detergent often work first time.")])
+detail("how-to-remove-curry-stain",
+ "The yellow in curry is curcumin from turmeric, a strong natural dye that dissolves in oil and alcohol but barely in water. It also changes colour with pH: alkaline detergent turns the stain red-brown, which looks alarming but is the same stain.",
+ "Expect the mark to turn reddish when detergent touches it and back to yellow when rinsed. Sunlight is the most effective finisher, since curcumin fades quickly under UV.",
+ "Dish soap for the oil|Rubbing alcohol or glycerine for the dye|Oxygen bleach for whites|Direct sunlight",
+ "Scrape:no rubbing|Degrease:dish soap|Dye:alcohol dab or oxygen soak|Fade:sunlight",
+ rows=["1|Scrape, then dish soap","2|Dab alcohol on the yellow","3|Oxygen soak if colourfast","4|Wash, dry in direct sun"],
+ steps=["Lift residue without spreading it","Degrease with dish soap","Dab the yellow with alcohol","Sun-dry, and repeat if needed"],
+ decision="Whites and colourfast cottons can take an oxygen soak; on silk, wool or anything dry-clean-only, blot and go to a professional the same day.",
+ mistakes="Panicking when detergent turns it red; chlorine bleach; tumble drying before the yellow has gone.",
+ faqs=[("Why did the curry stain turn red?","Curcumin is a pH indicator and reddens in alkaline detergent. It returns to yellow when rinsed."),("Does sunlight really remove turmeric?","Yes. Curcumin is not light-fast, so a day in direct sun fades most of the remaining colour.")])
+detail("how-to-remove-berry-stain",
+ "Berries are coloured by anthocyanins, water-soluble pigments that shift from red towards blue-purple as conditions turn alkaline. Soap and alkaline detergents can therefore turn a red berry mark blue and help it grip; a mild acid keeps it soluble.",
+ "Expect fresh juice to flush out of sturdy cotton under cold water. A blue-grey trace after washing means pigment is still there; lemon juice or white vinegar followed by an oxygen soak clears it.",
+ "Cold running water|White vinegar or lemon juice|Oxygen bleach for the last trace|No bar soap",
+ "Flush:cold, from the back|Acid:vinegar or lemon, 5 min|Soak:oxygen bleach|Check:blue trace means repeat",
+ rows=["1|Cold rinse from the back","2|White vinegar or lemon juice","3|Oxygen soak if colourfast","4|Wash, air-dry and inspect"],
+ steps=["Remove any fruit pulp","Flush cold from the reverse","Apply a mild acid briefly","Oxygen-soak what remains"],
+ decision="Colours: test vinegar on a seam first. Silk and wool: cold water and blotting only, then a cleaner.",
+ mistakes="Bar soap, which can turn the stain blue and set it; hot water; ironing over a faint mark.",
+ faqs=[("Why did the berry stain turn blue?","Anthocyanin pigments turn blue in alkaline conditions such as soap. An acid rinse reverses it."),("Do blueberry and raspberry need different treatment?","No. Both are anthocyanin stains; darker berries simply need a longer soak.")])
+detail("how-to-remove-rust-stain",
+ "Rust is iron oxide, a mineral deposit rather than an organic stain, so detergents, enzymes and oxygen bleach have nothing to act on. It has to be dissolved by an acid, oxalic or citric, that converts the iron into a soluble salt you can rinse away.",
+ "Expect the orange to fade within minutes of applying an acid treatment. Rinse thoroughly afterwards: acid left in the cloth weakens cotton and linen over time.",
+ "Commercial rust remover, or lemon juice and salt|Gloves for oxalic-acid products|Plenty of rinse water|The source: a rusty hanger, zip or machine drum",
+ "Acid:lemon or rust remover|Wait:until the orange fades|Rinse:thoroughly|Never:chlorine bleach",
+ rows=["1|Lemon juice and salt, or rust remover","2|Leave until the mark fades","3|Rinse very thoroughly","4|Wash, air-dry and inspect"],
+ steps=["Find and remove the rust source","Apply the acid treatment","Rinse until no product remains","Wash as the label allows"],
+ decision="Washable whites and colourfast fabrics: treat at home. Silk, wool, acetate and anything dry-clean-only: leave it to a professional, because the acid can damage them.",
+ mistakes="Chlorine bleach, which turns rust darker and permanent; leaving acid to dry in the fabric; ignoring the rusty object that caused it.",
+ faqs=[("Why does bleach make rust stains worse?","Chlorine oxidises the iron further and fixes a darker brown mark in the fibre."),("Does lemon juice work on rust?","Yes, on light marks. Citric acid dissolves iron oxide; salt and sunlight speed it up.")])
+detail("how-to-remove-paint-stain",
+ "Paint is pigment held in a binder designed to form a permanent film as it dries. Emulsion (latex, acrylic) binders stay water-soluble only while wet; oil-based and gloss paints need white spirit or turpentine. Once the film has cured, removal means softening and scraping it.",
+ "Expect wet water-based paint to rinse out fully and dried paint to leave at least a stiff shadow. Check the tin: its clean-up instructions name the right solvent for that paint.",
+ "The paint tin, for its clean-up instructions|Warm water and dish soap for emulsion|White spirit for oil-based paint|Blunt knife and an old toothbrush",
+ "Identify:water- or oil-based|Wet emulsion:rinse and soap|Oil paint:white spirit, from the back|Dried:soften, scrape, repeat",
+ rows=["1|Scrape off the wet excess","2|Emulsion: rinse with warm water and dish soap","3|Oil-based: dab white spirit from the back","4|Wash, air-dry and inspect"],
+ steps=["Read the tin to identify the paint","Scrape, don't wipe","Match water or solvent to the paint","Wash only once the colour is out"],
+ decision="Never use solvent on acetate or triacetate, and test it on a seam elsewhere. Dried paint on a garment you value is a job for a dry cleaner.",
+ mistakes="Letting it dry to deal with later; wiping and spreading it; putting solvent-treated clothes in the dryer.",
+ faqs=[("Can dried paint be removed from clothes?","Sometimes. Dried emulsion may soften with rubbing alcohol and scraping; cured oil paint is usually permanent."),("Is acrylic craft paint the same as wall emulsion?","It behaves the same way: water-soluble while wet, a plastic film once dry.")])
+
+# -- Alteration costs
+detail("cost-to-hem-pants",
+ "A plain hem is unpicking, marking, cutting, pressing and one line of stitching: fifteen to twenty minutes of bench time. The price climbs when the tailor must also handle a lining, rebuild a cuff or reattach a factory jeans hem.",
+ "Expect a two-to-seven-day turnaround, with same-day service at a surcharge in many shops. Wash new trousers once before hemming so that any shrinkage happens first.",
+ "The shoes you will wear with them|Trousers already washed once|Your choice of break: none, slight or full|Whether you want the spare fabric kept inside",
+ "Plain hem:$10–35 / £10–20|Jeans:$15–35 / £12–25|Original hem:$25–45 / £15–30|Lined or cuffed:$30–60 / £20–40")
+detail("cost-to-alter-a-dress",
+ "Dress alterations are priced per operation, and each one is multiplied by the dress's construction: a lined dress means every seam is opened and closed twice, and each extra skirt layer is a separate hem. A quote that gives one figure hides which jobs are in it.",
+ "Expect two fittings for anything beyond a hem: one to pin, one to check. Formal dresses commonly take two to three weeks in wedding season.",
+ "Shoes and underwear for the event|A list of what bothers you: length, bust, waist, straps|Number of skirt layers, and whether it is lined|The event date, less a week's margin",
+ "Hem:$25–60 / £15–35|Take in sides:$30–75 / £20–45|Straps:$15–40 / £10–25|Zip:$30–80 / £18–35")
+detail("cost-to-replace-zipper",
+ "The zip itself costs very little; you are paying for unpicking the old one, opening any lining or facing, setting the new zip straight and closing everything again. Invisible zips and coat zips take longest, which is why they sit at the top of the range.",
+ "Expect the tailor to supply the zip and match its colour and length. A coat zip can take a week because heavy two-way zips are often ordered in.",
+ "Is it the slider or the teeth that failed?|Zip type: invisible, metal jeans, plastic coil or two-way|Lined or unlined garment|A photo of the zip pull if you want it matched",
+ "Slider repair:$10–25 / £8–18|Pants or skirt:$15–45 / £15–25|Dress:$30–80 / £18–35|Coat:$60–100 / £25–50")
+detail("cost-to-take-in-waist-pants",
+ "Most trousers carry spare seam allowance at the centre back for exactly this job, so a small reduction is one seam and a waistband join. Jeans and trousers with a continuous waistband need the band cut and rebuilt, and that extra labour is the upper price band.",
+ "Expect a limit of about 5 cm (2 in) before the back pockets visibly move towards each other. Above that, a tailor may suggest taking in the side seams as well, at added cost.",
+ "How much excess, pinned while you wear them|Centre-back seam allowance, visible inside|Belt loop at the centre back|How the seat and hips fit, not just the waist",
+ "Centre-back seam:$18–40 / £15–30|Waistband rebuild:$35–65 / £25–45|Elastic waist:$15–35 / £12–25|Limit:about 5 cm / 2 in")
+detail("hem-pants-at-home-vs-tailor",
+ "The saving from doing it yourself is the tailor's fee minus your materials and time. It is real on a straight, unlined trouser and disappears once the job needs skills or machinery you do not have, such as chain-stitching denim or re-lining a cuff.",
+ "Expect iron-on hem tape to be a semi-permanent fix: it holds well on light woven fabrics and tends to peel on heavy or stretchy cloth after repeated washing. A hand-sewn blind hem is permanent.",
+ "Iron and pressing cloth|Hem tape, or a needle and matching thread|Pins and a ruler or hem gauge|The shoes you will wear",
+ "Hem tape:$5–10, 20–40 min|Hand stitch:45–90 min|Machine:30–60 min|Tailor:$10–35, 2–7 days")
+detail("clothing-alteration-price-list",
+ "Tailors rarely publish a single price because the same job name covers different amounts of work. A range captures the spread between an unlined high-street garment in a small town and a lined piece in a big city; the US and UK ranges were compiled separately, not converted.",
+ "Expect the lower figure for simple construction outside major cities and the upper figure for lined garments in the largest ones. Rush service typically adds a surcharge.",
+ "Garment type, and whether it is lined|Each job named separately|Your city tier: major, mid-size or small|Your deadline, to see whether a rush fee applies",
+ "Pants hem:$10–35 / £10–20|Dress hem:$25–60 / £15–35|Waist:$18–55 / £15–35|Sleeves:$20–50 / £15–35")
+detail("cost-to-hem-a-dress",
+ "A dress hem is priced by its circumference and its layers. A straight shift has about a metre and a half of hem; a full circle skirt has several times that, and a lined or tulle-layered dress repeats it for each layer. Beaded hems are unpicked and re-sewn by hand.",
+ "Expect the tailor to mark the hem while you stand in your shoes and turn slowly. Bias-cut and circle skirts are often hung for a day before cutting, because they drop unevenly.",
+ "Event shoes|Number of layers, counted at the hem|Hem type: plain, rolled, horsehair or beaded|Time to let a bias skirt hang",
+ "Simple:$25–60 / £15–35|Lined or layered:$40–90 / £30–60|Formal or beaded:$60–150 / £40–90|Driver:layers and sweep")
+detail("cost-to-shorten-sleeves",
+ "A plain sleeve is shortened at the hem like a trouser leg. A shirt cuff has to be removed and reset with its placket, and a jacket sleeve with working buttonholes cannot be shortened from the cuff at all: it is taken up from the shoulder, a far bigger job.",
+ "Expect a tailor to check both arms, since they often differ by up to a centimetre. For jackets, about a centimetre of shirt cuff showing is the usual target.",
+ "The shirt you will wear under a jacket|Cuff type: plain hem, buttoned cuff, or vent with buttons|Working or decorative buttonholes|Lining",
+ "Plain:$20–40 / £15–30|Cuffs & buttons:$35–65 / £25–45|Lined jacket:$40–80 / £30–55|Working buttonholes:shoulder job")
+detail("cost-jeans-original-hem",
+ "For an original hem the tailor cuts off the factory hem, shortens the leg and sews the old hem back on just above its stitching, hiding the join in the fold. You keep the factory thread colour and the worn, roped fading that a new hem takes months to develop.",
+ "Expect a faint ridge on the inside where the hem is rejoined. On a strongly tapered leg the removed hem may be narrower than the new leg opening, which limits how much can be taken up.",
+ "The shoes you wear with these jeans|Length pinned on both legs|How distinctive the existing hem fading is|Leg taper at the new length",
+ "Standard hem:$15–35 / £12–25|Original hem:$25–45 / £15–30|Keeps:factory stitch and fade|Leaves:a small inside ridge")
+detail("bridesmaid-dress-alterations-cost",
+ "Bridesmaid dresses are ordered from a size chart, usually by the largest measurement, so most need at least a hem and often the bodice taken in. A chiffon skirt with a lining means two or three hems, which is why even a simple length change reaches the middle of the range.",
+ "Expect the first fitting about six to eight weeks before the wedding and a final one a week or two before. Ask whether steaming or pressing is included in the price.",
+ "The exact shoes and bra|The dress in hand before you book|Wedding date and any travel dates|Who pays: confirm with the bride early",
+ "Hem:$30–70 / £20–45|Take in:$40–90 / £25–60|Straps:$20–50 / £15–35|Book:6–8 weeks ahead")
+
+_missing=[p['slug'] for p in P if p['slug'] not in DETAIL]
+_unknown=[s for s in DETAIL if s not in {p['slug'] for p in P}]
+if _missing or _unknown:
+    raise SystemExit(f"DETAIL out of step with the guide list. Missing: {_missing}. Unknown: {_unknown}.")
+for _p in P:
+    _p.update(DETAIL[_p['slug']]['over'])
+
 IMG_OVERRIDE={
 "how-to-remove-red-wine-stain":"wine.webp","how-to-remove-foundation-makeup":"makeup.webp",
 "how-to-remove-grass-stain":"grass.webp","how-to-remove-sunscreen-stain":"sunscreen.webp",
@@ -215,23 +637,7 @@ def related(p):
     return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in same)
 
 def extra_sections(p):
-    title=p['title']; cluster=p['cluster']
-    if cluster=="Sizes":
-        why="Size labels are conventions, not measurements. Brands cut to their own blocks, countries disagree on conversions, and letter sizes span two numeric sizes. That is why this guide anchors everything on centimetres and inches first, then gives you the label equivalents as ranges. If two charts disagree, the one matching your body measurements is the one to trust."
-        expect="Expect the first conversion to take a minute with a tape measure, and every later one to take seconds. Once you know your bust, waist, hip and foot measurements in centimetres, you can read any US, UK, EU, FR or IT chart without guessing. Between sizes, garment type decides: structure needs room, stretch forgives."
-        check=["Soft tape measure (not a metal ruler)","Your measurements in cm and inches","The garment type: fitted, stretch, structured or oversized","Returns policy, if ordering between sizes"]
-    elif cluster=="Fabric care":
-        why="Fabric care is chemistry plus mechanics: water temperature, detergent enzymes, agitation and heat each act on the fibre differently. Protein fibres like wool and silk are damaged by enzymes and alkali; cellulose fibres like cotton, linen and viscose behave differently again, and viscose is notably weaker when wet. The settings in this guide are chosen to clean without shortening the garment's life."
-        expect="Expect the safest method to feel slower than a normal wash — colder, gentler, air-dried. That is the trade that keeps colour, shape and surface intact for years instead of months. Always let the care label overrule generic advice: a lined, embellished or dry-clean-only piece is a different problem from a plain knit."
-        check=["Care label checked first","Mesh wash bag for delicates","Enzyme-free detergent for wool/silk","Flat surface or padded hanger for drying","No bleach unless the label allows it"]
-    elif cluster=="Stains":
-        why="Every stain belongs to a family — oil, protein, pigment/tannin, dye or a mixture — and the family decides the treatment order. Water first helps some stains and spreads others; heat sets protein and pigment; rubbing pushes stain deeper and damages fibres. This guide follows the order that works for this stain family, with the fabric branch that keeps delicates safe."
-        expect="Expect fresh stains to respond far better than dried or heat-set ones, and expect to repeat a gentle treatment rather than escalate to a harsh one. Always air-dry and inspect before any tumble drying or ironing: heat is the point of no return. Silk, cashmere, lace and dry-clean-only garments should go to a professional before home chemistry."
-        check=["White cloths (no dye transfer)","Blot, never rub","Hidden-seam colourfast test","Air-dry and inspect before heat","Never mix bleach with vinegar, ammonia or alcohol"]
-    else:
-        why="Alteration prices are labour prices: minutes of skilled work, plus lining, layers, beading, zip type and city rent. That is why honest guides publish dated ranges instead of one fake-precise number, and why the same job can cost double on a lined, layered garment. Use the range to budget, then get an itemised quote before work starts."
-        expect="Expect a good tailor to pin the garment on you, explain the method, and give a turnaround before quoting. Simple hems are often a few days; formal or layered work takes longer and may need a second fitting. If alterations approach half the garment's value and the fit is fundamentally wrong, returning or reselling can be the smarter money decision."
-        check=["Correct shoes and underwear for the fitting","Every job listed separately","Lining/layer charges confirmed","Turnaround and rush fee agreed","Final fitting before the event"]
+    d=DETAIL[p['slug']]; why=d['why']; expect=d['expect']; check=d['check']
     items="".join(f"<li>{esc(c)}</li>" for c in check)
     return f"""<section><span class="mono" style="color:var(--accent)">The full explanation</span><h2>Why this works</h2>
 <p style="font-size:18px;max-width:860px">{esc(why)}</p>
@@ -242,15 +648,7 @@ def extra_sections(p):
 
 
 def diagram_section(p):
-    c=p['cluster']
-    if c=="Sizes":
-        items=[("Measure","cm first"),("Convert","US·UK·EU·FR"),("Decide","between sizes"),("Order","with confidence")]
-    elif c=="Fabric care":
-        items=[("Label","read first"),("Temperature","cold & gentle"),("Dry","flat / shade"),("Finish","steam, don't scorch")]
-    elif c=="Stains":
-        items=[("Blot","never rub"),("Treat","by stain family"),("Wash","per label"),("Inspect","before heat")]
-    else:
-        items=[("Pin","on your body"),("Quote","itemised"),("Alter","method agreed"),("Fit","final check")]
+    items=[(esc(a),esc(b)) for a,b in DETAIL[p['slug']]['line']]
     cells="".join(f'<div style="flex:1;text-align:center;padding:18px 8px"><div style="width:64px;height:64px;margin:auto;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;color:var(--accent)">{i+1}</div><div style="font-weight:700;margin-top:10px">{a}</div><div style="color:var(--grey);font-size:14px">{b}</div></div>' for i,(a,b) in enumerate(items))
     return f'<section><span class="mono" style="color:var(--accent)">Visual summary</span><h2>The whole guide in one line</h2><div class="diagram"><div style="display:flex;flex-wrap:wrap;align-items:flex-start">{cells}</div></div></section>'
 
@@ -355,7 +753,7 @@ function findSize(){const b=+document.getElementById("fb").value||0,w=+document.
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(p['cluster'])} / {esc(p['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(p['cluster'])} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
 <p class="quick"><b>Quick answer:</b> {esc(re.sub('<[^>]+>','',p['answer']).split('. ')[0].rstrip('.'))}.</p>
-<div class="answer">{p['answer']}</div><p>Visual answer first, then the table, method, decision rule and mistakes — so you can act in under a minute and understand why it works.</p></div>
+<div class="answer">{p['answer']}</div></div>
 <div class="heroimg"><img src="../assets/{p['img']}" alt="{esc(p['title'])}"><label>{esc(p['cluster'])} guide</label></div></div>
 {calc}
 <div class="wrap">
