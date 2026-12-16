@@ -1134,7 +1134,7 @@
  },
  {
   "slug": "cost-to-hem-pants",
-  "answer": "<b>Ourlet de pantalon simple : environ $10–35 US / £10–20 UK.</b> Un jean avec ourlet d’origine ou un pantalon doublé coûtent plus cher. Fourchettes vérifiées en déc. 2026 ; la ville et la confection font varier le devis.",
+  "answer": "<b>Ourlet de pantalon simple : environ 10–13 €.</b> Un jean avec ourlet d’origine ou un pantalon doublé coûtent plus cher. Fourchettes vérifiées en déc. 2026 ; la ville et la confection font varier le devis.",
   "decision": "Le ruban thermocollant à poser soi-même convient aux pantalons droits non doublés ; pour la plupart des gens, l’ourlet d’origine d’un jean est l’affaire d’un retoucheur.",
   "mistakes": "Épingler sans les chaussures, laver pour la première fois après l’ourlet, choisir le moins cher pour un vêtement doublé.",
   "why": "Un ourlet simple, c’est découdre, marquer, couper, repasser et piquer une ligne : quinze à vingt minutes d’atelier. Le prix grimpe lorsque le retoucheur doit aussi s’occuper d’une doublure, refaire un revers ou reposer l’ourlet d’usine d’un jean.",
@@ -1148,25 +1148,25 @@
   "line": [
    [
     "Ourlet simple",
-    "$10–35 / £10–20"
+    "10–13 €"
    ],
    [
     "Jean",
-    "$15–35 / £12–25"
+    "9–13 €"
    ],
    [
     "Ourlet d’origine",
-    "$25–45 / £15–30"
+    "15–20 €"
    ],
    [
     "Doublé / revers",
-    "$30–60 / £20–40"
+    "13–20 €"
    ]
   ]
  },
  {
   "slug": "cost-to-alter-a-dress",
-  "answer": "<b>Ourlet de robe simple : environ $25–60 US / £15–35 UK.</b> Reprise, bretelles, fermetures, doublure et épaisseurs s’ajoutent chacune au coût — « retoucher une robe » recouvre plusieurs travaux, pas un prix unique.",
+  "answer": "<b>Ourlet de robe simple : environ 12–16 €.</b> Reprise, bretelles, fermetures, doublure et épaisseurs s’ajoutent chacune au coût — « retoucher une robe » recouvre plusieurs travaux, pas un prix unique.",
   "decision": "Si les retouches dépassent ~50% de la valeur de la robe et que la coupe ne va fondamentalement pas, la renvoyer ou la revendre peut valoir mieux que la retoucher.",
   "mistakes": "Un seul devis vague, pas d’essayage final, s’occuper des robes de cérémonie la dernière semaine.",
   "why": "Les retouches de robe sont facturées à l’opération, et chacune est multipliée par la construction de la robe : une robe doublée oblige à ouvrir et refermer chaque couture deux fois, et chaque épaisseur de jupe supplémentaire est un ourlet à part. Un devis qui donne un seul chiffre ne dit pas quels travaux il comprend.",
@@ -1180,25 +1180,25 @@
   "line": [
    [
     "Ourlet",
-    "$25–60 / £15–35"
+    "12–16 €"
    ],
    [
     "Reprise des côtés",
-    "$30–75 / £20–45"
+    "15–24 €"
    ],
    [
     "Bretelles",
-    "$15–40 / £10–25"
+    "10–16 €"
    ],
    [
     "Fermeture éclair",
-    "$30–80 / £18–35"
+    "17–24 €"
    ]
   ]
  },
  {
   "slug": "cost-to-replace-zipper",
-  "answer": "<b>Fermeture de pantalon ou de jupe : environ $15–45 US / £15–25 UK.</b> Les fermetures de robe et de manteau coûtent plus cher ; réparer le curseur revient moins cher qu’un remplacement complet.",
+  "answer": "<b>Fermeture de pantalon ou de jupe : environ 15–20 €.</b> Les fermetures de robe et de manteau coûtent plus cher ; réparer le curseur revient moins cher qu’un remplacement complet.",
   "decision": "Si les dents sont intactes et que le curseur a du jeu, commencez par une réparation. Des dents cassées imposent un remplacement.",
   "mistakes": "Forcer une fermeture coincée, acheter le mauvais type de fermeture, oublier la main-d’œuvre liée à la doublure.",
   "why": "La fermeture elle-même ne coûte presque rien ; vous payez le fait de découdre l’ancienne, d’ouvrir la doublure ou la parementure s’il y en a, de poser la nouvelle bien droite et de tout refermer. Les fermetures invisibles et les fermetures de manteau sont les plus longues à poser : c’est pourquoi elles se situent en haut de la fourchette.",
@@ -1212,25 +1212,25 @@
   "line": [
    [
     "Réparation du curseur",
-    "$10–25 / £8–18"
+    "9–10 €"
    ],
    [
     "Pantalon ou jupe",
-    "$15–45 / £15–25"
+    "15–20 €"
    ],
    [
     "Robe",
-    "$30–80 / £18–35"
+    "17–24 €"
    ],
    [
     "Manteau",
-    "$60–100 / £25–50"
+    "28–50 €"
    ]
   ]
  },
  {
   "slug": "cost-to-take-in-waist-pants",
-  "answer": "<b>Environ $18–55 US / £15–35 UK</b>, selon qu’il faut reconstruire la ceinture ou reprendre la couture milieu dos, et selon les poches et les passants.",
+  "answer": "<b>Environ 15–25 €</b>, selon qu’il faut reconstruire la ceinture ou reprendre la couture milieu dos, et selon les poches et les passants.",
   "decision": "Reprendre plus de ~5 cm / 2 in peut déformer les poches et la fourche ; envisagez une autre taille ou une retouche plus complète.",
   "mistakes": "Se contenter de pincer la couture du dos pour une grosse reprise ; négliger l’ajustement aux hanches.",
   "why": "La plupart des pantalons ont une réserve de marge de couture au milieu dos, prévue précisément pour ce travail : une petite reprise se résume donc à une couture et à un raccord de ceinture. Les jeans et les pantalons à ceinture continue obligent à couper et à reconstruire la ceinture, et c’est cette main-d’œuvre supplémentaire qui correspond au haut de la fourchette de prix.",
@@ -1244,15 +1244,15 @@
   "line": [
    [
     "Couture milieu dos",
-    "$18–40 / £15–30"
+    "15–25 €"
    ],
    [
     "Ceinture reconstruite",
-    "$35–65 / £25–45"
+    "17–20 €"
    ],
    [
     "Taille élastiquée",
-    "$15–35 / £12–25"
+    "10–16 €"
    ],
    [
     "Limite",
@@ -1262,7 +1262,7 @@
  },
  {
   "slug": "hem-pants-at-home-vs-tailor",
-  "answer": "<b>Ruban thermocollant à poser soi-même : $5–10 au départ, 20–40 minutes. Tailleur : $10–35, finition professionnelle.</b> Faites-le vous-même pour un pantalon droit non doublé, passez par le tailleur pour un jean, un pantalon doublé ou une tenue habillée.",
+  "answer": "<b>Ruban thermocollant à poser soi-même : quelques euros au départ, 20–40 minutes. Tailleur : 10–13 €, finition professionnelle.</b> Faites-le vous-même pour un pantalon droit non doublé, passez par le tailleur pour un jean, un pantalon doublé ou une tenue habillée.",
   "decision": "Droit et non doublé : faites-le vous-même. Jean avec ourlet d’origine, doublure, revers ou tenue de cérémonie : tailleur.",
   "mistakes": "Couper avant d’avoir épinglé les deux jambes ; poser du ruban thermocollant sur un denim épais ; ne pas repasser. Première coupe irréversible, jambes inégales, ruban qui lâche au lavage.",
   "why": "L’économie réalisée en le faisant vous-même correspond au tarif du tailleur, moins votre matériel et votre temps. Elle est réelle sur un pantalon droit non doublé et disparaît dès que le travail exige un savoir-faire ou des machines que vous n’avez pas, comme piquer du denim au point de chaînette ou redoubler un revers.",
@@ -1276,7 +1276,7 @@
   "line": [
    [
     "Ruban thermocollant",
-    "$5–10, 20–40 min"
+    "quelques euros, 20–40 min"
    ],
    [
     "Couture main",
@@ -1288,13 +1288,13 @@
    ],
    [
     "Tailleur",
-    "$10–35, 2–7 jours"
+    "10–13 €, 2–7 jours"
    ]
   ]
  },
  {
   "slug": "clothing-alteration-price-list",
-  "answer": "<b>Raisonnez en fourchettes, pas en prix uniques.</b> Ourlet simple $10–35 / £10–20 ; ourlet de robe $25–60 / £15–35 ; fermeture éclair $15–80 selon le vêtement. Daté de déc. 2026, méthode ci-dessous.",
+  "answer": "<b>Raisonnez en fourchettes, pas en prix uniques.</b> Ourlet simple 10–13 € ; ourlet de robe 12–16 € ; fermeture éclair 15–50 € selon le vêtement. Daté de déc. 2026, méthode ci-dessous.",
   "decision": "Le résultat du calculateur est une fourchette pour établir un budget, jamais un devis. Le devis détaillé du retoucheur l’emporte.",
   "mistakes": "Prendre les prix « à partir de » pour des prix courants ; convertir les prix US en prix UK au taux de change.",
   "why": "Les retoucheurs publient rarement un prix unique, car un même intitulé recouvre des quantités de travail différentes. Une fourchette rend compte de l’écart entre un vêtement grand public non doublé dans une petite ville et une pièce doublée dans une grande ville ; les fourchettes US et UK ont été établies séparément, sans conversion.",
@@ -1308,19 +1308,19 @@
   "line": [
    [
     "Ourlet de pantalon",
-    "$10–35 / £10–20"
+    "10–13 €"
    ],
    [
     "Ourlet de robe",
-    "$25–60 / £15–35"
+    "12–16 €"
    ],
    [
     "Taille",
-    "$18–55 / £15–35"
+    "15–25 €"
    ],
    [
     "Manches",
-    "$20–50 / £15–35"
+    "12–30 €"
    ]
   ]
  },
@@ -2470,7 +2470,7 @@
  },
  {
   "slug": "cost-to-hem-a-dress",
-  "answer": "<b>Ourlet de robe simple : $25-60 US / £15-35 UK ; doublée ou à plusieurs couches : plus cher.</b>",
+  "answer": "<b>Ourlet de robe simple : 12–16 € ; doublée ou à plusieurs couches : plus cher.</b>",
   "decision": "Ce sont les couches et les perles qui font le plus varier le prix.",
   "mistakes": "Épingler sans les chaussures.",
   "why": "Un ourlet de robe se facture selon sa circonférence et son nombre de couches. Une robe droite compte environ un mètre et demi d'ourlet ; une jupe cercle complète en compte plusieurs fois plus, et une robe doublée ou à étages de tulle le répète pour chaque couche. Les ourlets perlés sont décousus et recousus à la main.",
@@ -2484,15 +2484,15 @@
   "line": [
    [
     "Ourlet simple",
-    "$25–60 / £15–35"
+    "12–16 €"
    ],
    [
     "Doublée ou superposée",
-    "$40–90 / £30–60"
+    "18–26 €"
    ],
    [
     "Habillée ou perlée",
-    "$60–150 / £40–90"
+    "28–30 €"
    ],
    [
     "Facteur clé",
@@ -2502,7 +2502,7 @@
  },
  {
   "slug": "cost-to-shorten-sleeves",
-  "answer": "<b>Environ $20-50 US / £15-35 UK</b>, davantage avec des poignets, une doublure ou des boutons.",
+  "answer": "<b>Environ 12–30 €</b>, davantage avec des poignets, une doublure ou des boutons.",
   "decision": "Remonter un poignet coûte plus cher qu'un simple ourlet.",
   "mistakes": "Ne mesurer qu'une seule manche pour le raccourcissement.",
   "why": "Une manche simple se raccourcit à l'ourlet, comme une jambe de pantalon. Un poignet de chemise doit être démonté puis remonté avec sa patte de manche, et une manche de veste à boutonnières fonctionnelles ne peut pas du tout être raccourcie par le poignet : on la reprend à l'épaule, un travail bien plus important.",
@@ -2516,15 +2516,15 @@
   "line": [
    [
     "Manche simple",
-    "$20–40 / £15–30"
+    "12–20 €"
    ],
    [
     "Poignets et boutons",
-    "$35–65 / £25–45"
+    "18–29 €"
    ],
    [
     "Veste doublée",
-    "$40–80 / £30–55"
+    "24–30 €"
    ],
    [
     "Boutonnières fonctionnelles",
@@ -2534,7 +2534,7 @@
  },
  {
   "slug": "cost-jeans-original-hem",
-  "answer": "<b>Ourlet original sur jean : $25-45 US / £15-30 UK</b> pour conserver l'aspect de l'ourlet d'usine.",
+  "answer": "<b>Ourlet original sur jean : 15–20 €</b> pour conserver l'aspect de l'ourlet d'usine.",
   "decision": "Il vaut la dépense pour préserver l'allure d'un denim haut de gamme ou brut.",
   "mistakes": "Couper avant d'avoir décidé.",
   "why": "Pour un ourlet original, le retoucheur coupe l'ourlet d'usine, raccourcit la jambe et recoud l'ancien ourlet juste au-dessus de sa piqûre, en cachant le raccord dans le pli. Vous conservez la couleur du fil d'usine et le délavage usé en torsade qu'un ourlet neuf met des mois à acquérir.",
@@ -2548,11 +2548,11 @@
   "line": [
    [
     "Ourlet standard",
-    "$15–35 / £12–25"
+    "9–13 €"
    ],
    [
     "Ourlet original",
-    "$25–45 / £15–30"
+    "15–20 €"
    ],
    [
     "Conserve",
@@ -2566,7 +2566,7 @@
  },
  {
   "slug": "bridesmaid-dress-alterations-cost",
-  "answer": "<b>Prévoyez $50-150 US / £35-100 UK</b> selon l'ourlet, les côtés, les bretelles et les couches.",
+  "answer": "<b>Comptez 28–30 € pour l’ourlet simple d’une robe de soirée ; la reprise, les bretelles et le forfait complet se chiffrent sur devis.</b>",
   "decision": "Réservez 6-8 semaines avant l'événement.",
   "mistakes": "S'y prendre à la dernière minute.",
   "why": "Les robes de demoiselle d'honneur se commandent d'après un guide des tailles, en général selon la mensuration la plus forte : la plupart demandent donc au moins un ourlet, et souvent une reprise du corsage. Une jupe en mousseline doublée, ce sont deux ou trois ourlets, ce qui explique que même un simple changement de longueur atteigne le milieu de la fourchette.",
@@ -2580,15 +2580,15 @@
   "line": [
    [
     "Ourlet",
-    "$30–70 / £20–45"
+    "28–30 €"
    ],
    [
     "Reprise",
-    "$40–90 / £25–60"
+    "sur devis"
    ],
    [
     "Bretelles",
-    "$20–50 / £15–35"
+    "sur devis"
    ],
    [
     "Réservez",

@@ -569,7 +569,7 @@
   {
     "slug": "cost-to-hem-pants",
     "title": "Combien coûte un ourlet de pantalon ?",
-    "quick": "Ourlet de pantalon simple : environ $10–35 US / £10–20 UK.",
+    "quick": "Ourlet de pantalon simple : environ 10–13 €.",
     "steps": [
       "Épingler avec les chaussures",
       "Demander ourlet simple ou ourlet d’origine",
@@ -590,7 +590,7 @@
   {
     "slug": "cost-to-alter-a-dress",
     "title": "Combien coûte la retouche d’une robe ?",
-    "quick": "Ourlet de robe simple : environ $25–60 US / £15–35 UK.",
+    "quick": "Ourlet de robe simple : environ 12–16 €.",
     "steps": [
       "Essayer avec les bonnes chaussures/sous-vêtements",
       "Lister chaque travail séparément",
@@ -611,7 +611,7 @@
   {
     "slug": "cost-to-replace-zipper",
     "title": "Combien coûte le remplacement d’une fermeture éclair ?",
-    "quick": "Fermeture de pantalon/jupe : environ $15–45 US / £15–25 UK.",
+    "quick": "Fermeture de pantalon/jupe : environ 15–20 €.",
     "steps": [
       "Vérifier curseur ou dents",
       "Assortir type/longueur de fermeture",
@@ -632,7 +632,7 @@
   {
     "slug": "cost-to-take-in-waist-pants",
     "title": "Combien coûte de reprendre la taille d’un pantalon ?",
-    "quick": "Environ $18–55 US / £15–35 UK, selon reconstruction de la ceinture ou couture milieu dos et poches/passants.",
+    "quick": "Environ 15–25 €, selon reconstruction de la ceinture ou couture milieu dos et poches/passants.",
     "steps": [
       "Épingler l’excédent exact",
       "Demander la méthode utilisée",
@@ -653,7 +653,7 @@
   {
     "slug": "hem-pants-at-home-vs-tailor",
     "title": "Ourlet de pantalon à la maison ou chez le tailleur : coût, temps et résultat",
-    "quick": "Ruban thermocollant DIY : $5–10 au départ, 20–40 minutes.",
+    "quick": "Ruban thermocollant DIY : quelques euros au départ, 20–40 minutes.",
     "steps": [
       "Épingler avec les chaussures",
       "Marquer les deux jambes",
@@ -1241,7 +1241,7 @@
   {
     "slug": "cost-to-hem-a-dress",
     "title": "Combien coûte l'ourlet d'une robe ?",
-    "quick": "Ourlet de robe simple : $25-60 US / £15-35 UK ; doublée/à plusieurs couches : plus cher.",
+    "quick": "Ourlet de robe simple : 12–16 € ; doublée/à plusieurs couches : plus cher.",
     "steps": [
       "Épinglez avec les chaussures",
       "Comptez les couches",
@@ -1262,7 +1262,7 @@
   {
     "slug": "cost-to-shorten-sleeves",
     "title": "Combien coûte le raccourcissement des manches ?",
-    "quick": "Environ $20-50 US / £15-35 UK, plus avec poignets, doublure et boutons.",
+    "quick": "Environ 12–30 €, plus avec poignets, doublure et boutons.",
     "steps": [
       "Épinglez les deux manches",
       "Vérifiez les détails du poignet",
@@ -1283,7 +1283,7 @@
   {
     "slug": "cost-jeans-original-hem",
     "title": "Prix d'un ourlet original sur jean",
-    "quick": "Ourlet original sur jean : $25-45 US / £15-30 UK pour conserver l'aspect de l'ourlet d'usine.",
+    "quick": "Ourlet original sur jean : 15–20 € pour conserver l'aspect de l'ourlet d'usine.",
     "steps": [
       "Épinglez avec les chaussures",
       "Demandez l'ourlet original",
@@ -1304,7 +1304,7 @@
   {
     "slug": "bridesmaid-dress-alterations-cost",
     "title": "Prix des retouches d'une robe de demoiselle d'honneur",
-    "quick": "Prévoyez $50-150 US / £35-100 UK selon l'ourlet, les côtés, les bretelles et les couches.",
+    "quick": "Comptez 28–30 € pour l’ourlet simple d’une robe de soirée ; la reprise, les bretelles et le forfait complet se chiffrent sur devis.",
     "steps": [
       "Réservez tôt",
       "Portez les bonnes chaussures/sous-vêtements",

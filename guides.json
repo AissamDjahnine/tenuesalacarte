@@ -75,7 +75,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "eu-38-clothing-size-in-us",
+   "what-size-is-a-medium",
+   "jeans-size-28-waist"
+  ],
+  "cross": [
+   "cost-to-alter-a-dress",
+   "clothing-alteration-price-list",
+   "fabric-care-chart"
+  ]
  },
  {
   "slug": "eu-38-clothing-size-in-us",
@@ -153,7 +163,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-size-is-a-medium",
+   "jeans-size-28-waist",
+   "eu-39-shoe-size-in-us"
+  ],
+  "cross": [
+   "cost-to-alter-a-dress",
+   "clothing-alteration-price-list",
+   "what-does-200-gsm-mean"
+  ]
  },
  {
   "slug": "what-size-is-a-medium",
@@ -207,7 +227,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "jeans-size-28-waist",
+   "eu-39-shoe-size-in-us",
+   "bra-size-34c-sister-sizes"
+  ],
+  "cross": [
+   "cost-to-take-in-waist-pants",
+   "cost-to-alter-a-dress",
+   "what-does-200-gsm-mean"
+  ]
  },
  {
   "slug": "jeans-size-28-waist",
@@ -285,7 +315,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "eu-39-shoe-size-in-us",
+   "bra-size-34c-sister-sizes",
+   "ring-size-7-in-mm"
+  ],
+  "cross": [
+   "cost-to-hem-pants",
+   "cost-to-take-in-waist-pants",
+   "denim-12-oz-meaning"
+  ]
  },
  {
   "slug": "eu-39-shoe-size-in-us",
@@ -363,7 +403,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "bra-size-34c-sister-sizes",
+   "ring-size-7-in-mm",
+   "necklace-length-18-inches"
+  ],
+  "cross": [
+   "how-to-remove-grass-stain",
+   "waterproof-10000mm-meaning",
+   "how-to-remove-grease-stain"
+  ]
  },
  {
   "slug": "bra-size-34c-sister-sizes",
@@ -417,7 +467,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "ring-size-7-in-mm",
+   "necklace-length-18-inches",
+   "how-to-measure-bust-waist-hips"
+  ],
+  "cross": [
+   "how-to-remove-deodorant-stains",
+   "how-to-remove-sweat-yellow-stains",
+   "laundry-care-symbols-chart"
+  ]
  },
  {
   "slug": "ring-size-7-in-mm",
@@ -495,7 +555,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "necklace-length-18-inches",
+   "how-to-measure-bust-waist-hips",
+   "hat-size-7-1-4-in-cm"
+  ],
+  "cross": [
+   "how-to-remove-rust-stain",
+   "what-is-boucle",
+   "how-to-remove-sunscreen-stain"
+  ]
  },
  {
   "slug": "necklace-length-18-inches",
@@ -578,7 +648,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-measure-bust-waist-hips",
+   "hat-size-7-1-4-in-cm",
+   "womens-glove-size-chart"
+  ],
+  "cross": [
+   "what-is-chiffon",
+   "how-to-remove-foundation-makeup",
+   "how-to-remove-rust-stain"
+  ]
  },
  {
   "slug": "how-to-measure-bust-waist-hips",
@@ -656,7 +736,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "hat-size-7-1-4-in-cm",
+   "womens-glove-size-chart",
+   "womens-belt-size-conversion"
+  ],
+  "cross": [
+   "cost-to-alter-a-dress",
+   "cost-to-take-in-waist-pants",
+   "bridesmaid-dress-alterations-cost"
+  ]
  },
  {
   "slug": "how-to-wash-cashmere",
@@ -710,7 +800,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-wash-silk",
+   "how-to-wash-linen",
+   "how-to-wash-viscose-rayon"
+  ],
+  "cross": [
+   "how-to-remove-grease-stain",
+   "how-to-remove-red-wine-stain",
+   "womens-glove-size-chart"
+  ]
  },
  {
   "slug": "how-to-wash-silk",
@@ -764,7 +864,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-wash-linen",
+   "how-to-wash-viscose-rayon",
+   "cashmere-vs-merino-wool"
+  ],
+  "cross": [
+   "how-to-remove-grease-stain",
+   "how-to-remove-foundation-makeup",
+   "cost-to-alter-a-dress"
+  ]
  },
  {
   "slug": "how-to-wash-linen",
@@ -818,7 +928,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-wash-viscose-rayon",
+   "cashmere-vs-merino-wool",
+   "silk-vs-satin"
+  ],
+  "cross": [
+   "how-to-remove-red-wine-stain",
+   "how-to-remove-berry-stain",
+   "cost-to-hem-pants"
+  ]
  },
  {
   "slug": "how-to-wash-viscose-rayon",
@@ -872,7 +992,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cashmere-vs-merino-wool",
+   "silk-vs-satin",
+   "linen-vs-cotton"
+  ],
+  "cross": [
+   "how-to-remove-deodorant-stains",
+   "how-to-remove-sunscreen-stain",
+   "cost-to-hem-a-dress"
+  ]
  },
  {
   "slug": "cashmere-vs-merino-wool",
@@ -926,7 +1056,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "silk-vs-satin",
+   "linen-vs-cotton",
+   "viscose-vs-modal-vs-lyocell"
+  ],
+  "cross": [
+   "how-to-remove-grease-stain",
+   "cost-to-shorten-sleeves",
+   "womens-glove-size-chart"
+  ]
  },
  {
   "slug": "silk-vs-satin",
@@ -980,7 +1120,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "linen-vs-cotton",
+   "viscose-vs-modal-vs-lyocell",
+   "what-does-200-gsm-mean"
+  ],
+  "cross": [
+   "how-to-remove-lipstick-stain",
+   "how-to-remove-red-wine-stain",
+   "bridesmaid-dress-alterations-cost"
+  ]
  },
  {
   "slug": "linen-vs-cotton",
@@ -1034,7 +1184,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "viscose-vs-modal-vs-lyocell",
+   "what-does-200-gsm-mean",
+   "silk-19-momme-meaning"
+  ],
+  "cross": [
+   "how-to-remove-sweat-yellow-stains",
+   "how-to-remove-berry-stain",
+   "cost-to-hem-pants"
+  ]
  },
  {
   "slug": "viscose-vs-modal-vs-lyocell",
@@ -1088,7 +1248,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-does-200-gsm-mean",
+   "silk-19-momme-meaning",
+   "waterproof-10000mm-meaning"
+  ],
+  "cross": [
+   "how-to-remove-deodorant-stains",
+   "cost-to-hem-a-dress",
+   "eu-38-clothing-size-in-us"
+  ]
  },
  {
   "slug": "what-does-200-gsm-mean",
@@ -1187,7 +1357,17 @@
    ]
   },
   "custom": [],
-  "extra": true
+  "extra": true,
+  "related": [
+   "silk-19-momme-meaning",
+   "waterproof-10000mm-meaning",
+   "denim-12-oz-meaning"
+  ],
+  "cross": [
+   "what-size-is-a-medium",
+   "how-to-remove-sweat-yellow-stains",
+   "how-to-remove-grease-stain"
+  ]
  },
  {
   "slug": "silk-19-momme-meaning",
@@ -1270,7 +1450,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "waterproof-10000mm-meaning",
+   "denim-12-oz-meaning",
+   "laundry-care-symbols-chart"
+  ],
+  "cross": [
+   "how-to-remove-foundation-makeup",
+   "how-to-remove-lipstick-stain",
+   "cost-to-alter-a-dress"
+  ]
  },
  {
   "slug": "how-to-remove-grease-stain",
@@ -1324,7 +1514,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-red-wine-stain",
+   "how-to-remove-deodorant-stains",
+   "how-to-remove-ink-from-clothes"
+  ],
+  "cross": [
+   "how-to-wash-silk",
+   "how-to-wash-cashmere",
+   "cotton-vs-polyester"
+  ]
  },
  {
   "slug": "how-to-remove-red-wine-stain",
@@ -1378,7 +1578,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-deodorant-stains",
+   "how-to-remove-ink-from-clothes",
+   "how-to-remove-blood-stain"
+  ],
+  "cross": [
+   "how-to-wash-linen",
+   "how-to-wash-wool",
+   "how-to-wash-silk"
+  ]
  },
  {
   "slug": "how-to-remove-deodorant-stains",
@@ -1432,7 +1642,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-ink-from-clothes",
+   "how-to-remove-blood-stain",
+   "how-to-remove-foundation-makeup"
+  ],
+  "cross": [
+   "how-to-wash-viscose-rayon",
+   "cotton-vs-polyester",
+   "bra-size-34c-sister-sizes"
+  ]
  },
  {
   "slug": "how-to-remove-ink-from-clothes",
@@ -1486,7 +1706,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-blood-stain",
+   "how-to-remove-foundation-makeup",
+   "how-to-remove-grass-stain"
+  ],
+  "cross": [
+   "what-is-poplin",
+   "cotton-vs-polyester",
+   "laundry-care-symbols-chart"
+  ]
  },
  {
   "slug": "how-to-remove-blood-stain",
@@ -1540,7 +1770,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-foundation-makeup",
+   "how-to-remove-grass-stain",
+   "how-to-remove-sunscreen-stain"
+  ],
+  "cross": [
+   "how-to-wash-silk",
+   "how-to-wash-wool",
+   "laundry-care-symbols-chart"
+  ]
  },
  {
   "slug": "how-to-remove-foundation-makeup",
@@ -1594,7 +1834,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-grass-stain",
+   "how-to-remove-sunscreen-stain",
+   "how-to-remove-coffee-stain"
+  ],
+  "cross": [
+   "how-to-wash-silk",
+   "silk-vs-satin",
+   "what-is-chiffon"
+  ]
  },
  {
   "slug": "how-to-remove-grass-stain",
@@ -1648,7 +1898,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-sunscreen-stain",
+   "how-to-remove-coffee-stain",
+   "how-to-remove-chocolate-stain"
+  ],
+  "cross": [
+   "denim-12-oz-meaning",
+   "what-is-twill",
+   "cotton-vs-polyester"
+  ]
  },
  {
   "slug": "how-to-remove-sunscreen-stain",
@@ -1702,7 +1962,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-coffee-stain",
+   "how-to-remove-chocolate-stain",
+   "how-to-remove-lipstick-stain"
+  ],
+  "cross": [
+   "how-to-wash-viscose-rayon",
+   "cotton-vs-polyester",
+   "what-is-lyocell"
+  ]
  },
  {
   "slug": "cost-to-hem-pants",
@@ -1756,7 +2026,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-to-alter-a-dress",
+   "cost-to-replace-zipper",
+   "cost-to-take-in-waist-pants"
+  ],
+  "cross": [
+   "petite-size-meaning",
+   "jeans-size-28-waist",
+   "what-is-twill"
+  ]
  },
  {
   "slug": "cost-to-alter-a-dress",
@@ -1810,7 +2090,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-to-replace-zipper",
+   "cost-to-take-in-waist-pants",
+   "hem-pants-at-home-vs-tailor"
+  ],
+  "cross": [
+   "how-to-measure-bust-waist-hips",
+   "womens-clothing-size-converter",
+   "what-is-crepe"
+  ]
  },
  {
   "slug": "cost-to-replace-zipper",
@@ -1864,7 +2154,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-to-take-in-waist-pants",
+   "hem-pants-at-home-vs-tailor",
+   "clothing-alteration-price-list"
+  ],
+  "cross": [
+   "denim-12-oz-meaning",
+   "waterproof-10000mm-meaning",
+   "jeans-size-28-waist"
+  ]
  },
  {
   "slug": "cost-to-take-in-waist-pants",
@@ -1918,7 +2218,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "hem-pants-at-home-vs-tailor",
+   "clothing-alteration-price-list",
+   "cost-to-hem-a-dress"
+  ],
+  "cross": [
+   "jeans-size-28-waist",
+   "how-to-measure-bust-waist-hips",
+   "womens-belt-size-conversion"
+  ]
  },
  {
   "slug": "hem-pants-at-home-vs-tailor",
@@ -1972,7 +2282,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "clothing-alteration-price-list",
+   "cost-to-hem-a-dress",
+   "cost-to-shorten-sleeves"
+  ],
+  "cross": [
+   "petite-size-meaning",
+   "jeans-size-28-waist",
+   "what-is-twill"
+  ]
  },
  {
   "slug": "clothing-alteration-price-list",
@@ -2026,7 +2346,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-to-hem-a-dress",
+   "cost-to-shorten-sleeves",
+   "cost-jeans-original-hem"
+  ],
+  "cross": [
+   "womens-clothing-size-converter",
+   "fabric-care-chart",
+   "stain-removal-chart"
+  ]
  },
  {
   "slug": "hat-size-7-1-4-in-cm",
@@ -2080,7 +2410,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "womens-glove-size-chart",
+   "womens-belt-size-conversion",
+   "petite-size-meaning"
+  ],
+  "cross": [
+   "how-to-wash-wool",
+   "how-to-remove-sweat-yellow-stains",
+   "how-to-remove-foundation-makeup"
+  ]
  },
  {
   "slug": "womens-glove-size-chart",
@@ -2134,7 +2474,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "womens-belt-size-conversion",
+   "petite-size-meaning",
+   "plus-size-meaning"
+  ],
+  "cross": [
+   "how-to-wash-wool",
+   "how-to-wash-cashmere",
+   "cashmere-vs-merino-wool"
+  ]
  },
  {
   "slug": "waterproof-10000mm-meaning",
@@ -2212,7 +2562,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "denim-12-oz-meaning",
+   "laundry-care-symbols-chart",
+   "how-to-wash-wool"
+  ],
+  "cross": [
+   "how-to-remove-grass-stain",
+   "cost-to-replace-zipper",
+   "how-to-remove-paint-stain"
+  ]
  },
  {
   "slug": "denim-12-oz-meaning",
@@ -2311,7 +2671,17 @@
    ]
   },
   "custom": [],
-  "extra": true
+  "extra": true,
+  "related": [
+   "laundry-care-symbols-chart",
+   "how-to-wash-wool",
+   "what-is-lyocell"
+  ],
+  "cross": [
+   "jeans-size-28-waist",
+   "cost-jeans-original-hem",
+   "how-to-remove-grass-stain"
+  ]
  },
  {
   "slug": "laundry-care-symbols-chart",
@@ -2394,7 +2764,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-wash-wool",
+   "what-is-lyocell",
+   "fabric-care-chart"
+  ],
+  "cross": [
+   "stain-removal-chart",
+   "clothing-alteration-price-list",
+   "womens-clothing-size-converter"
+  ]
  },
  {
   "slug": "womens-belt-size-conversion",
@@ -2448,7 +2828,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "petite-size-meaning",
+   "plus-size-meaning",
+   "tall-size-meaning"
+  ],
+  "cross": [
+   "cost-to-take-in-waist-pants",
+   "denim-12-oz-meaning",
+   "cost-to-hem-pants"
+  ]
  },
  {
   "slug": "petite-size-meaning",
@@ -2502,7 +2892,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "plus-size-meaning",
+   "tall-size-meaning",
+   "womens-clothing-size-converter"
+  ],
+  "cross": [
+   "cost-to-hem-pants",
+   "cost-to-shorten-sleeves",
+   "hem-pants-at-home-vs-tailor"
+  ]
  },
  {
   "slug": "plus-size-meaning",
@@ -2556,7 +2956,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "tall-size-meaning",
+   "womens-clothing-size-converter",
+   "eu-38-clothing-size-in-us"
+  ],
+  "cross": [
+   "cost-to-take-in-waist-pants",
+   "cost-to-alter-a-dress",
+   "what-is-ponte"
+  ]
  },
  {
   "slug": "tall-size-meaning",
@@ -2626,7 +3036,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": true
+  "extra": true,
+  "related": [
+   "womens-clothing-size-converter",
+   "eu-38-clothing-size-in-us",
+   "what-size-is-a-medium"
+  ],
+  "cross": [
+   "cost-to-hem-pants",
+   "cost-to-shorten-sleeves",
+   "denim-12-oz-meaning"
+  ]
  },
  {
   "slug": "how-to-wash-wool",
@@ -2680,7 +3100,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-lyocell",
+   "fabric-care-chart",
+   "cotton-vs-polyester"
+  ],
+  "cross": [
+   "how-to-remove-coffee-stain",
+   "how-to-remove-red-wine-stain",
+   "cost-to-shorten-sleeves"
+  ]
  },
  {
   "slug": "what-is-lyocell",
@@ -2758,7 +3188,17 @@
    ]
   },
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "fabric-care-chart",
+   "cotton-vs-polyester",
+   "wool-vs-acrylic"
+  ],
+  "cross": [
+   "how-to-remove-deodorant-stains",
+   "cost-to-hem-pants",
+   "what-size-is-a-medium"
+  ]
  },
  {
   "slug": "fabric-care-chart",
@@ -2812,7 +3252,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cotton-vs-polyester",
+   "wool-vs-acrylic",
+   "modal-vs-lyocell"
+  ],
+  "cross": [
+   "stain-removal-chart",
+   "clothing-alteration-price-list",
+   "womens-clothing-size-converter"
+  ]
  },
  {
   "slug": "how-to-remove-coffee-stain",
@@ -2866,7 +3316,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-chocolate-stain",
+   "how-to-remove-lipstick-stain",
+   "how-to-remove-sweat-yellow-stains"
+  ],
+  "cross": [
+   "how-to-wash-wool",
+   "how-to-wash-silk",
+   "cotton-vs-polyester"
+  ]
  },
  {
   "slug": "how-to-remove-chocolate-stain",
@@ -2920,7 +3380,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-lipstick-stain",
+   "how-to-remove-sweat-yellow-stains",
+   "stain-removal-chart"
+  ],
+  "cross": [
+   "how-to-wash-wool",
+   "how-to-wash-cashmere",
+   "fabric-care-chart"
+  ]
  },
  {
   "slug": "how-to-remove-lipstick-stain",
@@ -2974,7 +3444,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-sweat-yellow-stains",
+   "stain-removal-chart",
+   "how-to-remove-tea-stain"
+  ],
+  "cross": [
+   "how-to-wash-silk",
+   "silk-vs-satin",
+   "what-is-crepe"
+  ]
  },
  {
   "slug": "how-to-remove-sweat-yellow-stains",
@@ -3028,7 +3508,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "stain-removal-chart",
+   "how-to-remove-tea-stain",
+   "how-to-remove-tomato-stain"
+  ],
+  "cross": [
+   "cotton-vs-polyester",
+   "linen-vs-cotton",
+   "bra-size-34c-sister-sizes"
+  ]
  },
  {
   "slug": "cotton-vs-polyester",
@@ -3082,7 +3572,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "wool-vs-acrylic",
+   "modal-vs-lyocell",
+   "what-is-chiffon"
+  ],
+  "cross": [
+   "how-to-remove-sweat-yellow-stains",
+   "how-to-remove-grease-stain",
+   "what-size-is-a-medium"
+  ]
  },
  {
   "slug": "wool-vs-acrylic",
@@ -3136,7 +3636,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "modal-vs-lyocell",
+   "what-is-chiffon",
+   "what-is-crepe"
+  ],
+  "cross": [
+   "how-to-remove-coffee-stain",
+   "womens-glove-size-chart",
+   "cost-to-shorten-sleeves"
+  ]
  },
  {
   "slug": "modal-vs-lyocell",
@@ -3190,7 +3700,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-chiffon",
+   "what-is-crepe",
+   "what-is-poplin"
+  ],
+  "cross": [
+   "how-to-remove-deodorant-stains",
+   "how-to-remove-sunscreen-stain",
+   "what-size-is-a-medium"
+  ]
  },
  {
   "slug": "stain-removal-chart",
@@ -3244,7 +3764,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-tea-stain",
+   "how-to-remove-tomato-stain",
+   "how-to-remove-curry-stain"
+  ],
+  "cross": [
+   "fabric-care-chart",
+   "laundry-care-symbols-chart",
+   "clothing-alteration-price-list"
+  ]
  },
  {
   "slug": "how-to-remove-tea-stain",
@@ -3304,7 +3834,17 @@
    "rows",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-tomato-stain",
+   "how-to-remove-curry-stain",
+   "how-to-remove-berry-stain"
+  ],
+  "cross": [
+   "how-to-wash-linen",
+   "how-to-wash-silk",
+   "fabric-care-chart"
+  ]
  },
  {
   "slug": "how-to-remove-tomato-stain",
@@ -3364,7 +3904,17 @@
    "rows",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-curry-stain",
+   "how-to-remove-berry-stain",
+   "how-to-remove-rust-stain"
+  ],
+  "cross": [
+   "cotton-vs-polyester",
+   "how-to-wash-linen",
+   "fabric-care-chart"
+  ]
  },
  {
   "slug": "how-to-remove-curry-stain",
@@ -3424,7 +3974,17 @@
    "rows",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-berry-stain",
+   "how-to-remove-rust-stain",
+   "how-to-remove-paint-stain"
+  ],
+  "cross": [
+   "cotton-vs-polyester",
+   "how-to-wash-linen",
+   "fabric-care-chart"
+  ]
  },
  {
   "slug": "how-to-remove-berry-stain",
@@ -3484,7 +4044,17 @@
    "rows",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-rust-stain",
+   "how-to-remove-paint-stain",
+   "how-to-remove-grease-stain"
+  ],
+  "cross": [
+   "how-to-wash-linen",
+   "fabric-care-chart",
+   "laundry-care-symbols-chart"
+  ]
  },
  {
   "slug": "how-to-remove-rust-stain",
@@ -3544,7 +4114,17 @@
    "rows",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-paint-stain",
+   "how-to-remove-grease-stain",
+   "how-to-remove-red-wine-stain"
+  ],
+  "cross": [
+   "how-to-wash-linen",
+   "laundry-care-symbols-chart",
+   "cost-to-replace-zipper"
+  ]
  },
  {
   "slug": "how-to-remove-paint-stain",
@@ -3604,7 +4184,17 @@
    "rows",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-remove-grease-stain",
+   "how-to-remove-red-wine-stain",
+   "how-to-remove-deodorant-stains"
+  ],
+  "cross": [
+   "denim-12-oz-meaning",
+   "cotton-vs-polyester",
+   "laundry-care-symbols-chart"
+  ]
  },
  {
   "slug": "cost-to-hem-a-dress",
@@ -3658,7 +4248,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-to-shorten-sleeves",
+   "cost-jeans-original-hem",
+   "bridesmaid-dress-alterations-cost"
+  ],
+  "cross": [
+   "petite-size-meaning",
+   "what-is-chiffon",
+   "what-is-crepe"
+  ]
  },
  {
   "slug": "cost-to-shorten-sleeves",
@@ -3712,7 +4312,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-jeans-original-hem",
+   "bridesmaid-dress-alterations-cost",
+   "cost-to-hem-pants"
+  ],
+  "cross": [
+   "petite-size-meaning",
+   "how-to-measure-bust-waist-hips",
+   "what-is-poplin"
+  ]
  },
  {
   "slug": "cost-jeans-original-hem",
@@ -3766,7 +4376,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "bridesmaid-dress-alterations-cost",
+   "cost-to-hem-pants",
+   "cost-to-alter-a-dress"
+  ],
+  "cross": [
+   "jeans-size-28-waist",
+   "denim-12-oz-meaning",
+   "petite-size-meaning"
+  ]
  },
  {
   "slug": "bridesmaid-dress-alterations-cost",
@@ -3820,7 +4440,17 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false
+  "extra": false,
+  "related": [
+   "cost-to-hem-pants",
+   "cost-to-alter-a-dress",
+   "cost-to-replace-zipper"
+  ],
+  "cross": [
+   "how-to-measure-bust-waist-hips",
+   "what-is-chiffon",
+   "silk-vs-satin"
+  ]
  },
  {
   "slug": "what-is-chiffon",
@@ -3903,7 +4533,17 @@
    "mistakes",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-crepe",
+   "what-is-poplin",
+   "what-is-twill"
+  ],
+  "cross": [
+   "bridesmaid-dress-alterations-cost",
+   "cost-to-hem-a-dress",
+   "how-to-remove-foundation-makeup"
+  ]
  },
  {
   "slug": "what-is-crepe",
@@ -3986,7 +4626,17 @@
    "mistakes",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-poplin",
+   "what-is-twill",
+   "what-is-ponte"
+  ],
+  "cross": [
+   "cost-to-hem-a-dress",
+   "cost-to-alter-a-dress",
+   "how-to-remove-lipstick-stain"
+  ]
  },
  {
   "slug": "what-is-poplin",
@@ -4069,7 +4719,17 @@
    "mistakes",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-twill",
+   "what-is-ponte",
+   "what-is-boucle"
+  ],
+  "cross": [
+   "cost-to-shorten-sleeves",
+   "how-to-remove-ink-from-clothes",
+   "how-to-remove-sweat-yellow-stains"
+  ]
  },
  {
   "slug": "what-is-twill",
@@ -4152,7 +4812,17 @@
    "mistakes",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-ponte",
+   "what-is-boucle",
+   "how-to-wash-cashmere"
+  ],
+  "cross": [
+   "cost-to-hem-pants",
+   "jeans-size-28-waist",
+   "how-to-remove-grass-stain"
+  ]
  },
  {
   "slug": "what-is-ponte",
@@ -4235,7 +4905,17 @@
    "mistakes",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "what-is-boucle",
+   "how-to-wash-cashmere",
+   "how-to-wash-silk"
+  ],
+  "cross": [
+   "plus-size-meaning",
+   "cost-to-take-in-waist-pants",
+   "how-to-remove-ink-from-clothes"
+  ]
  },
  {
   "slug": "what-is-boucle",
@@ -4318,6 +4998,16 @@
    "mistakes",
    "steps"
   ],
-  "extra": false
+  "extra": false,
+  "related": [
+   "how-to-wash-cashmere",
+   "how-to-wash-silk",
+   "how-to-wash-linen"
+  ],
+  "cross": [
+   "cost-to-shorten-sleeves",
+   "how-to-remove-coffee-stain",
+   "cost-to-replace-zipper"
+  ]
  }
 ]

@@ -646,9 +646,22 @@ def header_html(slug="",active="",lang="en",labels=NAV_LABELS):
     nav="".join('<a href="/{}/"{}>{}</a>'.format(path,' aria-current="page"' if active==path else "",label) for path,label in labels.items())
     languages="".join('<a href="/{}{}" lang="{}"{}>{}</a>'.format((locale+"/") if locale else "",(slug+"/") if slug else "",locale or "en",' aria-current="page"' if lang==(locale or "en") else "",(locale or "en").upper()) for locale in ("", "fr", "de"))
     return f'''<header class="top"><a class="logo" href="/" aria-label="Tenues à la Carte home"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><nav class="primary-nav" aria-label="Main navigation">{nav}</nav><div class="header-controls"><nav class="language-switcher" aria-label="Choose language">{languages}</nav><details class="mobile-menu"><summary aria-label="Open navigation menu"><span class="menu-icon"></span></summary><nav class="mobile-panel" aria-label="Mobile navigation">{nav}</nav></details></div></header>'''
-def related(p):
-    same=[x for x in P if x['cluster']==p['cluster'] and x['slug']!=p['slug']][:3]
-    return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in same)
+# Same-section links rotate through the section (the next three guides), so every guide is linked from
+# its neighbours instead of all guides pointing at the same three. related.json adds three hand-picked
+# guides from other sections.
+CROSS=json.loads((ROOT/'related.json').read_text())
+_slugs={p['slug']:p for p in P}
+_bad=[s for s in _slugs if s not in CROSS]+[f"{s}->{t}" for s,ts in CROSS.items() for t in ts if s not in _slugs or t not in _slugs or _slugs[t]['cluster']==_slugs[s]['cluster'] or len(ts)!=3]
+if _bad: raise SystemExit(f"related.json out of step with the guide list: {_bad}")
+def same_section(p):
+    sec=[x for x in P if x['cluster']==p['cluster']]
+    i=[x['slug'] for x in sec].index(p['slug'])
+    return [sec[(i+k)%len(sec)] for k in (1,2,3)]
+def cross_section(p): return [_slugs[s] for s in CROSS[p['slug']]]
+def _cards(items):
+    return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in items)
+def related(p): return _cards(same_section(p))
+def related_cross(p): return _cards(cross_section(p))
 
 def extra_sections(p):
     d=DETAIL[p['slug']]; why=d['why']; expect=d['expect']; check=d['check']
@@ -785,6 +798,7 @@ function findSize(){const b=+document.getElementById("fb").value||0,w=+document.
 {sources_section(p)}
 <section><span class="mono" style="color:var(--accent)">FAQ</span><h2>Quick answers</h2><div class="faq">{faqs}</div></section>
 <section><span class="mono" style="color:var(--accent)">Next guides</span><h2>Keep going</h2><div class="grid">{related(p)}</div></section>
+<section><span class="mono" style="color:var(--accent)">Related</span><h2>From other sections</h2><div class="grid">{related_cross(p)}</div></section>
 </div></main><footer><p style="color:#aaa59a">Size · Fabric · Care · Repair — visual answers, honest ranges, verified 13 Dec 2026.</p><p><a href="../about/">About</a> · <a href="../editorial-standards/">Editorial standards</a> · <a href="../affiliate-disclosure/">Affiliate disclosure</a> · <a href="../privacy/">Privacy</a> · <a href="../contact/">Contact</a></p></footer></body></html>"""
 import re
 for p in P:
@@ -826,6 +840,6 @@ urls=["https://tenuesalacarte.com/"]+[f"https://tenuesalacarte.com/{s}/" for s i
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://tenuesalacarte.com/sitemap.xml\n')
 # Full English guide data: the source for the FR/DE translations and for build_i18n.py, which mirrors this layout.
-(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over']),extra=p['slug'] in EXTRA) for p in P],ensure_ascii=False,indent=1))
+(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over']),extra=p['slug'] in EXTRA,related=[x['slug'] for x in same_section(p)],cross=CROSS[p['slug']]) for p in P],ensure_ascii=False,indent=1))
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))
 print(len(P),'guide pages + home + 5 hubs')

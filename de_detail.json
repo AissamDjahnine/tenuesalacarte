@@ -1134,7 +1134,7 @@
  },
  {
   "slug": "cost-to-hem-pants",
-  "answer": "<b>Einfacher Hosensaum: etwa $10–35 US / £10–20 UK.</b> Jeans mit Originalsaum und gefütterte Hosen kosten mehr. Preisspannen geprüft im Dez. 2026; Stadt und Verarbeitung beeinflussen das Angebot.",
+  "answer": "<b>Einfacher Hosensaum: etwa 8–15 €.</b> Jeans mit Originalsaum und gefütterte Hosen kosten mehr. Preisspannen geprüft im Dez. 2026; Stadt und Verarbeitung beeinflussen das Angebot.",
   "decision": "Saumband zum Selbermachen eignet sich für gerade, ungefütterte Hosen; der Originalsaum bei Jeans ist für die meisten ein Fall für die Schneiderei.",
   "mistakes": "Ohne Schuhe abzustecken, die Hose erst nach dem Säumen zum ersten Mal zu waschen, bei gefütterten Teilen das billigste Angebot zu wählen.",
   "why": "Ein einfacher Saum bedeutet auftrennen, anzeichnen, zuschneiden, bügeln und eine Nahtlinie: fünfzehn bis zwanzig Minuten reine Arbeitszeit. Der Preis steigt, wenn die Schneiderin oder der Schneider zusätzlich ein Futter bearbeiten, einen Aufschlag neu aufbauen oder einen werkseitigen Jeanssaum wieder ansetzen muss.",
@@ -1148,25 +1148,25 @@
   "line": [
    [
     "Einfacher Saum",
-    "$10–35 / £10–20"
+    "8–15 €"
    ],
    [
     "Jeans",
-    "$15–35 / £12–25"
+    "8–16 €"
    ],
    [
     "Originalsaum",
-    "$25–45 / £15–30"
+    "13–18 €"
    ],
    [
     "Gefüttert / Aufschlag",
-    "$30–60 / £20–40"
+    "12–18 €"
    ]
   ]
  },
  {
   "slug": "cost-to-alter-a-dress",
-  "answer": "<b>Einfacher Kleidsaum: etwa $25–60 US / £15–35 UK.</b> Enger nähen, Träger, Reißverschlüsse, Futter und Lagen kosten jeweils extra – „ein Kleid ändern“ sind mehrere Arbeiten, nicht ein Preis.",
+  "answer": "<b>Einfacher Kleidsaum: etwa 12–20 €.</b> Enger nähen, Träger, Reißverschlüsse, Futter und Lagen kosten jeweils extra – „ein Kleid ändern“ sind mehrere Arbeiten, nicht ein Preis.",
   "decision": "Übersteigen die Änderungen ~50% des Kleiderwerts und stimmt die Passform grundsätzlich nicht, kann Zurückgeben oder Weiterverkaufen sinnvoller sein als Ändern.",
   "mistakes": "Ein einziges vages Angebot, keine letzte Anprobe, festliche Kleider bis zur letzten Woche aufzuschieben.",
   "why": "Kleideränderungen werden pro Arbeitsschritt berechnet, und jeder Schritt vervielfacht sich mit der Verarbeitung des Kleids: Bei einem gefütterten Kleid wird jede Naht zweimal geöffnet und geschlossen, und jede zusätzliche Rocklage ist ein eigener Saum. Ein Angebot mit nur einer Summe verschweigt, welche Arbeiten darin enthalten sind.",
@@ -1180,25 +1180,25 @@
   "line": [
    [
     "Saum",
-    "$25–60 / £15–35"
+    "12–20 €"
    ],
    [
     "Seiten enger nähen",
-    "$30–75 / £20–45"
+    "14–21 €"
    ],
    [
     "Träger",
-    "$15–40 / £10–25"
+    "14–16 €"
    ],
    [
     "Reißverschluss",
-    "$30–80 / £18–35"
+    "12–24 €"
    ]
   ]
  },
  {
   "slug": "cost-to-replace-zipper",
-  "answer": "<b>Reißverschluss an Hose oder Rock: etwa $15–45 US / £15–25 UK.</b> Reißverschlüsse an Kleidern und Mänteln kosten mehr; die Reparatur des Schiebers ist günstiger als ein kompletter Austausch.",
+  "answer": "<b>Reißverschluss an Hose oder Rock: etwa 14–20 €.</b> Reißverschlüsse an Kleidern und Mänteln kosten mehr; die Reparatur des Schiebers ist günstiger als ein kompletter Austausch.",
   "decision": "Sind die Zähne intakt und der Schieber locker, zuerst reparieren lassen. Gebrochene Zähne bedeuten Austausch.",
   "mistakes": "Einen klemmenden Reißverschluss mit Gewalt zu ziehen, den falschen Reißverschlusstyp zu kaufen, den Arbeitsaufwand für das Futter zu übersehen.",
   "why": "Der Reißverschluss selbst kostet sehr wenig; du bezahlst dafür, dass der alte herausgetrennt, Futter oder Beleg geöffnet, der neue gerade eingesetzt und alles wieder geschlossen wird. Nahtverdeckte Reißverschlüsse und Mantelreißverschlüsse dauern am längsten und liegen deshalb am oberen Ende der Spanne.",
@@ -1212,25 +1212,25 @@
   "line": [
    [
     "Schieber reparieren",
-    "$10–25 / £8–18"
+    "6–10 €"
    ],
    [
     "Hose oder Rock",
-    "$15–45 / £15–25"
+    "14–20 €"
    ],
    [
     "Kleid",
-    "$30–80 / £18–35"
+    "12–24 €"
    ],
    [
     "Mantel",
-    "$60–100 / £25–50"
+    "26–40 €"
    ]
   ]
  },
  {
   "slug": "cost-to-take-in-waist-pants",
-  "answer": "<b>Etwa $18–55 US / £15–35 UK</b>, je nachdem, ob der Bund neu aufgebaut oder nur die hintere Mittelnaht enger genäht wird, und abhängig von Taschen und Gürtelschlaufen.",
+  "answer": "<b>Etwa 12–18 €</b>, je nachdem, ob der Bund neu aufgebaut oder nur die hintere Mittelnaht enger genäht wird, und abhängig von Taschen und Gürtelschlaufen.",
   "decision": "Mehr als ~5 cm / 2 in enger zu nähen kann Taschen und Leibhöhe verziehen; ziehe eine andere Größe oder eine umfassendere Änderung in Betracht.",
   "mistakes": "Bei großen Änderungen nur die hintere Naht einzuhalten; den Sitz an der Hüfte außer Acht zu lassen.",
   "why": "Die meisten Hosen haben an der hinteren Mitte genau für diese Arbeit zusätzliche Nahtzugabe, sodass eine kleine Änderung nur eine Naht und eine Bundverbindung bedeutet. Bei Jeans und Hosen mit durchgehendem Bund muss der Bund aufgeschnitten und neu aufgebaut werden – dieser Mehraufwand erklärt die obere Preisspanne.",
@@ -1244,15 +1244,15 @@
   "line": [
    [
     "Hintere Mittelnaht",
-    "$18–40 / £15–30"
+    "12–18 €"
    ],
    [
     "Bund erneuern",
-    "$35–65 / £25–45"
+    "25–29 €"
    ],
    [
     "Elastischer Bund",
-    "$15–35 / £12–25"
+    "8–10 €"
    ],
    [
     "Grenze",
@@ -1262,7 +1262,7 @@
  },
  {
   "slug": "hem-pants-at-home-vs-tailor",
-  "answer": "<b>Saumband zum Selbermachen: $5–10 Anschaffung, 20–40 Minuten. Schneiderei: $10–35, professionelles Ergebnis.</b> Mach es bei geraden, ungefütterten Hosen selbst und geh mit Jeans, gefütterten und festlichen Teilen in die Schneiderei.",
+  "answer": "<b>Saumband zum Selbermachen: wenige Euro Anschaffung, 20–40 Minuten. Schneiderei: 8–15 €, professionelles Ergebnis.</b> Mach es bei geraden, ungefütterten Hosen selbst und geh mit Jeans, gefütterten und festlichen Teilen in die Schneiderei.",
   "decision": "Gerade und ungefüttert: selbst machen. Jeans mit Originalsaum, Futter, Aufschläge oder Kleidung für einen Anlass: Schneiderei.",
   "mistakes": "Zu schneiden, bevor beide Beine abgesteckt sind; Saumband auf schwerem Denim; nicht zu bügeln. Die Folgen: ein unumkehrbarer erster Schnitt, ungleich lange Beine, Saumband, das sich in der Wäsche löst.",
   "why": "Die Ersparnis beim Selbermachen ist der Preis der Schneiderei abzüglich deines Materials und deiner Zeit. Bei einer geraden, ungefütterten Hose ist sie echt – und sie verschwindet, sobald die Arbeit Fertigkeiten oder Maschinen verlangt, die du nicht hast, etwa den Kettenstich bei Denim oder das Neufüttern eines Aufschlags.",
@@ -1276,7 +1276,7 @@
   "line": [
    [
     "Saumband",
-    "$5–10, 20–40 Min."
+    "wenige Euro, 20–40 Min."
    ],
    [
     "Handstich",
@@ -1288,13 +1288,13 @@
    ],
    [
     "Schneiderei",
-    "$10–35, 2–7 Tage"
+    "8–15 €, 2–7 Tage"
    ]
   ]
  },
  {
   "slug": "clothing-alteration-price-list",
-  "answer": "<b>Arbeite mit Preisspannen, nicht mit Einzelpreisen.</b> Einfacher Saum $10–35 / £10–20; Kleidsaum $25–60 / £15–35; Reißverschluss $15–80 je nach Kleidungsstück. Stand Dez. 2026, Methode siehe unten.",
+  "answer": "<b>Arbeite mit Preisspannen, nicht mit Einzelpreisen.</b> Einfacher Saum 8–15 €; Kleidsaum 12–20 €; Reißverschluss 12–40 € je nach Kleidungsstück. Stand Dez. 2026, Methode siehe unten.",
   "decision": "Das Ergebnis des Rechners ist eine Spanne für die Budgetplanung, niemals ein Angebot. Maßgeblich ist das aufgeschlüsselte Angebot der Schneiderei.",
   "mistakes": "„Ab“-Preise für typisch zu halten; US-Preise per Wechselkurs in UK-Preise umzurechnen.",
   "why": "Schneidereien veröffentlichen selten einen Einzelpreis, weil dieselbe Bezeichnung unterschiedlich viel Arbeit umfasst. Eine Spanne bildet den Abstand zwischen einem ungefütterten Teil von der Stange in einer Kleinstadt und einem gefütterten Stück in einer Großstadt ab; die Spannen für US und UK wurden getrennt erhoben, nicht umgerechnet.",
@@ -1308,19 +1308,19 @@
   "line": [
    [
     "Hosensaum",
-    "$10–35 / £10–20"
+    "8–15 €"
    ],
    [
     "Kleidsaum",
-    "$25–60 / £15–35"
+    "12–20 €"
    ],
    [
     "Taille",
-    "$18–55 / £15–35"
+    "12–18 €"
    ],
    [
     "Ärmel",
-    "$20–50 / £15–35"
+    "9–25 €"
    ]
   ]
  },
@@ -2470,7 +2470,7 @@
  },
  {
   "slug": "cost-to-hem-a-dress",
-  "answer": "<b>Einfacher Kleidsaum $25-60 US / £15-35 UK; gefüttert oder mehrlagig kostet mehr.</b>",
+  "answer": "<b>Einfacher Kleidsaum 12–20 €; gefüttert oder mehrlagig kostet mehr.</b>",
   "decision": "Lagen und Perlenstickerei beeinflussen den Preis am stärksten.",
   "mistakes": "Ohne Schuhe abstecken.",
   "why": "Ein Kleidsaum wird nach seinem Umfang und der Zahl seiner Lagen berechnet. Ein gerades Etuikleid hat etwa anderthalb Meter Saum, ein voller Tellerrock ein Mehrfaches davon, und bei einem gefütterten oder mit Tüll unterlegten Kleid fällt diese Länge für jede Lage erneut an. Perlenbestickte Säume werden von Hand aufgetrennt und neu genäht.",
@@ -2484,15 +2484,15 @@
   "line": [
    [
     "Einfach",
-    "$25–60 / £15–35"
+    "12–20 €"
    ],
    [
     "Gefüttert oder mehrlagig",
-    "$40–90 / £30–60"
+    "17–25 €"
    ],
    [
     "Festlich oder perlenbestickt",
-    "$60–150 / £40–90"
+    "25–50 €"
    ],
    [
     "Preistreiber",
@@ -2502,7 +2502,7 @@
  },
  {
   "slug": "cost-to-shorten-sleeves",
-  "answer": "<b>Etwa $20-50 US / £15-35 UK</b>, mehr bei Manschetten, Futter und Knöpfen.",
+  "answer": "<b>Etwa 9–25 €</b>, mehr bei Manschetten, Futter und Knöpfen.",
   "decision": "Die Manschette nach oben zu versetzen kostet mehr als ein einfacher Saum.",
   "mistakes": "Nur an einem Ärmel Maß nehmen.",
   "why": "Ein schlichter Ärmel wird am Saum gekürzt wie ein Hosenbein. Eine Hemdmanschette muss abgetrennt und samt Ärmelschlitz neu angesetzt werden, und ein Sakkoärmel mit funktionsfähigen Knopflöchern lässt sich von der Manschette aus gar nicht kürzen: Er wird von der Schulter her gekürzt, was weit aufwendiger ist.",
@@ -2516,15 +2516,15 @@
   "line": [
    [
     "Einfach",
-    "$20–40 / £15–30"
+    "9–16 €"
    ],
    [
     "Manschetten & Knöpfe",
-    "$35–65 / £25–45"
+    "15–20 €"
    ],
    [
     "Gefütterte Jacke",
-    "$40–80 / £30–55"
+    "15–25 €"
    ],
    [
     "Echte Knopflöcher",
@@ -2534,7 +2534,7 @@
  },
  {
   "slug": "cost-jeans-original-hem",
-  "answer": "<b>Jeans mit Originalsaum $25-45 US / £15-30 UK</b>, damit die Optik des Fabriksaums erhalten bleibt.",
+  "answer": "<b>Jeans mit Originalsaum 13–18 €</b>, damit die Optik des Fabriksaums erhalten bleibt.",
   "decision": "Lohnt sich für die Optik von Premium- und Raw-Denim.",
   "mistakes": "Abschneiden, bevor die Entscheidung gefallen ist.",
   "why": "Für einen Originalsaum trennt die Schneiderei den Fabriksaum ab, kürzt das Bein und näht den alten Saum knapp oberhalb seiner Steppnaht wieder an, sodass die Ansatznaht im Umschlag verschwindet. So behältst du die Garnfarbe ab Werk und die getragene, wulstige Ausbleichung, für die ein neuer Saum Monate braucht.",
@@ -2548,11 +2548,11 @@
   "line": [
    [
     "Standardsaum",
-    "$15–35 / £12–25"
+    "8–16 €"
    ],
    [
     "Originalsaum",
-    "$25–45 / £15–30"
+    "13–18 €"
    ],
    [
     "Bleibt erhalten",
@@ -2566,7 +2566,7 @@
  },
  {
   "slug": "bridesmaid-dress-alterations-cost",
-  "answer": "<b>Plane $50-150 US / £35-100 UK ein</b>, je nach Saum, Seitennähten, Trägern und Lagen.",
+  "answer": "<b>Rechne mit 25–50 € für den einfachen Saum eines Abendkleids; Engernähen, Träger und Komplettpaket gibt es nach Angebot.</b>",
   "decision": "6-8 Wochen vor dem Anlass buchen.",
   "mistakes": "Hektik in letzter Minute.",
   "why": "Brautjungfernkleider werden nach einer Größentabelle bestellt, meist nach dem größten Maß; die meisten brauchen daher mindestens einen neuen Saum, und oft muss auch das Oberteil enger genäht werden. Ein Chiffonrock mit Futter bedeutet zwei oder drei Säume – deshalb landet selbst eine einfache Längenänderung im mittleren Bereich der Preisspanne.",
@@ -2580,15 +2580,15 @@
   "line": [
    [
     "Saum",
-    "$30–70 / £20–45"
+    "25–50 €"
    ],
    [
     "Enger nähen",
-    "$40–90 / £25–60"
+    "nach Angebot"
    ],
    [
     "Träger",
-    "$20–50 / £15–35"
+    "nach Angebot"
    ],
    [
     "Buchen",
