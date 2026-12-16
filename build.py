@@ -707,10 +707,39 @@ def cluster_info(c):
         deep="Alteration pricing is skilled labour plus construction complexity. A plain hem is measuring, cutting, pressing and stitching; a lined or layered garment adds opening and reclosing lining, matching layers, handling beading or boning, and a second fitting. City rent and wages move the same job between price bands, and rush work adds a surcharge. Our ranges were compiled from published US and UK tailor price lists and national cost guides checked in December 2026, presented as ranges with the variables that move a quote. They are budgeting guidance, never a quote: an itemised in-person quote after pinning is the only price that counts."
     return src,deep
 
+# Sources that differ from the cluster default. Every one was opened and checked on 16 Dec 2026
+# (ISO catalogue entries by title; price pages read for the figures they publish).
+_ISO_BODY=("ISO 8559-1:2017 — Size designation of clothes: anthropometric definitions for body measurement","https://www.iso.org/standard/61686.html")
+_ISO_MONDO=("ISO 9407:2019 — Mondopoint footwear sizing","https://www.iso.org/standard/71594.html")
+_ISO_SHOE=("ISO 19407:2023 — Footwear sizing: conversion of sizing systems","https://www.iso.org/standard/83106.html")
+_ISO_RING=("ISO 8653:2016 — ring-size measurement and designation","https://www.iso.org/standard/65408.html")
+_METHOD=("Size conversion methodology — measured base, rounding and brand variance","https://mysizecharts.com/methodology")
+_PRICER=("ThePricer — pants alteration cost guide, US (updated 21 Sep 2026)","https://www.thepricer.org/how-much-do-pants-alterations-cost/")
+_HUMES=("Humes Outfitters — in-house alterations price list, UK","https://www.ahume.co.uk/alterations-i118")
+_SPENCER=("Oliver Spencer — tailoring, alterations and repairs: indicative prices, UK","https://oliverspencer.co.uk/pages/tailoring-alterations-repairs")
+_IRONING=("ihateironing — alterations and repairs prices per item, UK","https://ihateironing.com/services/alterations")
+_AIRTASKER=("Airtasker UK — clothing alterations cost guide (updated 24 Nov 2025)","https://www.airtasker.com/uk/costs/alteration/alterations-cost")
+_TROUSERS=[_PRICER,_HUMES,_SPENCER,_IRONING]
+_DRESSES=[_IRONING,_HUMES,_AIRTASKER]
+PAGE_SOURCES={
+"eu-39-shoe-size-in-us":[_ISO_MONDO,_ISO_SHOE,_METHOD],
+"ring-size-7-in-mm":[_ISO_RING,_METHOD],
+"cost-to-hem-pants":_TROUSERS,"cost-jeans-original-hem":_TROUSERS,"cost-to-take-in-waist-pants":_TROUSERS,"hem-pants-at-home-vs-tailor":_TROUSERS,
+"cost-to-replace-zipper":[_PRICER,_HUMES,_IRONING],
+"cost-to-alter-a-dress":_DRESSES,"cost-to-hem-a-dress":_DRESSES,"bridesmaid-dress-alterations-cost":_DRESSES,
+"cost-to-shorten-sleeves":[_SPENCER,_HUMES,_AIRTASKER],
+"clothing-alteration-price-list":[_PRICER,_HUMES,_SPENCER,_IRONING,_AIRTASKER],
+}
+def page_sources(p):
+    if p['slug'] in PAGE_SOURCES: return PAGE_SOURCES[p['slug']]
+    if p['cluster']=="Sizes": return [_ISO_BODY,_METHOD]   # body-measurement guides: no shoe or ring standard
+    if p['cluster']=="Alteration costs": raise SystemExit(f"No price sources listed for {p['slug']}")
+    return cluster_info(p['cluster'])[0]
+
 def sources_section(p):
     # Guides list their sources only. The cluster overview paragraph lives once, on the cluster hub
     # (see listing), so it is not repeated word for word on every guide.
-    src,_=cluster_info(p['cluster'])
+    src=page_sources(p)
     lis="".join(f'<li><a href="{u}" rel="noopener" style="text-decoration:underline">{esc(t)}</a></li>' for t,u in src)
     return f"""<section><span class="mono" style="color:var(--accent)">Sources & trust</span><h2>Sources we relied on</h2>
 <ul style="font-size:17px;line-height:1.9">{lis}</ul>
@@ -775,6 +804,7 @@ function findSize(){const b=+document.getElementById("fb").value||0,w=+document.
         calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="39" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){o.textContent="EU "+x+" \u2248 US "+(x-31)+"\u2013"+(x-30.5)+", UK "+(x-33);n.textContent="Foot centimetres decide half sizes."}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}else{o.textContent="Budget range: see table above";n.textContent="Enter garment complexity in the price list; ranges, never single prices."}}v.oninput=f;f();</script>'
     description=meta_description(p['answer'])
     article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":"2026-12-14","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
+    faq_schema={"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faqs']]}
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(p['title'])} | Tenues à la Carte</title><meta name="description" content="{esc(description)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -783,7 +813,8 @@ function findSize(){const b=+document.getElementById("fb").value||0,w=+document.
 <link rel="alternate" hreflang="fr" href="https://tenuesalacarte.com/fr/{p['slug']}/">
 <link rel="alternate" hreflang="de" href="https://tenuesalacarte.com/de/{p['slug']}/">
 <link rel="alternate" hreflang="x-default" href="https://tenuesalacarte.com/{p['slug']}/"><style>{CSS}</style>
-<script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script></head><body>
+<script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script></head><body>
 {header_html(p['slug'],{'Sizes':'sizes','Fabric care':'fabric-care','Stains':'stains','Alteration costs':'alteration-costs'}.get(p['cluster'],''))}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(p['cluster'])} / {esc(p['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(p['cluster'])} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
@@ -811,6 +842,17 @@ import re
 for p in P:
     d=ROOT/p['slug']; d.mkdir(exist_ok=True); (d/'index.html').write_text(page(p))
 # hubs + home + tools
+# The kit named in the guides, grouped by job. No brands and no product links: categories only.
+KIT_GROUPS=[
+("Measuring","sizes","Size guides",[("Soft tape measure","body and garment measurements, in centimetres"),("Tailor's chalk","marks a hem or seam line before anything is cut")]),
+("Washing","fabric-care","Fabric care guides",[("Mesh wash bag","protects knits and delicates in the machine"),("Enzyme-free delicates detergent","for wool and silk, which enzymes damage"),("Flat drying rack","dries knitwear without stretching it"),("Clothes steamer","takes out creases without pressing the fabric")]),
+("Stains","stains","Stain guides",[("Oxygen bleach","soaks out tannin and dye stains on colourfast fabric"),("Enzyme pre-treater","for protein stains such as blood and grass; never on wool or silk"),("Soft brush","works a product in and lifts dried residue"),("White cloths","blot without transferring colour")]),
+("Hems and repairs","alteration-costs","Alteration guides",[("Fabric scissors","a clean cut that does not fray the edge"),("Seam ripper","unpicks a hem or seam without cutting the cloth"),("Pins","hold a hem at the right length while you check it"),("Iron-on hem tape","a no-sew hem for straight, unlined trousers"),("Pressing cloth","keeps the iron from leaving a shine")]),
+]
+def kit_section():
+    cards="".join(f'<article class="card"><div class="body"><span class="mono">{esc(group)}</span><ul style="padding-left:18px;line-height:1.7">'+"".join(f"<li><b>{esc(a)}</b> — {esc(b)}</li>" for a,b in items)+f'</ul><p><a href="../{hub}/" style="text-decoration:underline">{esc(label)} ↗</a></p></div></article>' for group,hub,label,items in KIT_GROUPS)
+    return f'<section><span class="mono" style="color:var(--accent)">The kit</span><h2>What each job needs</h2><div class="grid">{cards}</div><p style="color:var(--grey)">Categories only, no brands. Every guide is complete without buying anything.</p></section>'
+
 def listing(slug,title,cluster,img,intro,items):
     cards="".join(f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>' for x in items)
     prefix="../" if slug else ""
@@ -820,7 +862,7 @@ def listing(slug,title,cluster,img,intro,items):
 {header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
 <main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">Convert my size ↗</a></p></div>
 <div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(items)} visual guides</label></div></div>
-<div class="wrap"><section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section>{overview}</div></main>
+<div class="wrap">{kit_section() if slug=="tools" else ""}<section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section>{overview}</div></main>
 <footer><p style="color:#aaa59a">Size · Fabric · Care · Repair</p><p><a href="{prefix}about/">About</a> · <a href="{prefix}editorial-standards/">Editorial standards</a> · <a href="{prefix}affiliate-disclosure/">Affiliate disclosure</a> · <a href="{prefix}privacy/">Privacy</a> · <a href="{prefix}contact/">Contact</a></p></footer></body></html>"""
     d=ROOT/slug if slug else ROOT; d.mkdir(exist_ok=True); (d/'index.html').write_text(html_doc)
 listing("","Find your size. Keep the dress.","Home","dresses.webp","Visual guides for dresses, shirts, knitwear, jeans and shoes — convert the size, decode the fabric, wash it correctly, repair it for less.",P[:12])

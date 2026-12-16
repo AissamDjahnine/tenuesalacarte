@@ -217,6 +217,21 @@ CALC_TERMS={
 HUB_IMG={'':'dresses.webp','sizes':'measuring.webp','fabric-care':'knitwear.webp','stains':'laundry.webp','alteration-costs':'tailor.webp','tools':'tailor.webp'}
 # Each guide keeps the image chosen for its English page.
 IMG={p['slug']:re.search(r'heroimg"><img src="\.\./assets/([^"]+)"',(ROOT/p['slug']/'index.html').read_text()).group(1) for p in pages}
+# The Tools page kit, grouped by job: (group, hub, link label, [(item, use)]). Mirrors KIT_GROUPS in build.py.
+TOOLKIT={
+'fr':dict(eyebrow='Le kit',heading='Ce qu’il faut pour chaque geste',note='Des catégories seulement, aucune marque. Chaque guide est complet sans rien acheter.',groups=[
+('Mesurer','sizes','Guides des tailles',[('Mètre ruban souple','mesures du corps et du vêtement, en centimètres'),('Craie tailleur','marque la ligne d’ourlet ou de couture avant de couper')]),
+('Laver','fabric-care','Guides d’entretien',[('Filet de lavage','protège les mailles et les textiles délicats en machine'),('Lessive pour délicats sans enzymes','pour la laine et la soie, que les enzymes abîment'),('Séchoir à plat','sèche les mailles sans les déformer'),('Défroisseur vapeur','efface les plis sans écraser le tissu')]),
+('Détacher','stains','Guides de détachage',[('Blanchissant à l’oxygène actif','trempage contre les taches de tanin et de colorant sur tissu grand teint'),('Détachant enzymatique','pour les taches de protéines comme le sang et l’herbe ; jamais sur la laine ni la soie'),('Brosse douce','fait pénétrer le produit et décolle les résidus secs'),('Chiffons blancs','tamponnent sans transférer de couleur')]),
+('Ourlets et réparations','alteration-costs','Guides des retouches',[('Ciseaux de couture','une coupe nette qui n’effiloche pas le bord'),('Découd-vite','défait un ourlet ou une couture sans couper le tissu'),('Épingles','tiennent l’ourlet à la bonne longueur le temps de vérifier'),('Ruban thermocollant pour ourlets','un ourlet sans couture pour les pantalons droits non doublés'),('Pattemouille','évite que le fer ne lustre le tissu')]),
+]),
+'de':dict(eyebrow='Die Ausstattung',heading='Was jede Aufgabe braucht',note='Nur Kategorien, keine Marken. Jeder Ratgeber ist vollständig, ohne dass du etwas kaufen musst.',groups=[
+('Messen','sizes','Größen-Ratgeber',[('Flexibles Maßband','Körper- und Kleidungsmaße in Zentimetern'),('Schneiderkreide','markiert Saum- oder Nahtlinie vor dem Zuschneiden')]),
+('Waschen','fabric-care','Pflege-Ratgeber',[('Wäschenetz','schützt Strick und Feines in der Maschine'),('Enzymfreies Feinwaschmittel','für Wolle und Seide, die von Enzymen angegriffen werden'),('Liegetrockner','trocknet Strick, ohne ihn zu verziehen'),('Dampfglätter','glättet Falten, ohne den Stoff zu pressen')]),
+('Flecken','stains','Flecken-Ratgeber',[('Sauerstoffbleiche','Einweichen gegen Gerbstoff- und Farbflecken auf farbechtem Stoff'),('Enzymhaltiger Vorbehandler','für Eiweißflecken wie Blut und Gras; nie auf Wolle oder Seide'),('Weiche Bürste','arbeitet das Mittel ein und löst getrocknete Reste'),('Weiße Tücher','tupfen ab, ohne Farbe zu übertragen')]),
+('Säume und Reparaturen','alteration-costs','Änderungs-Ratgeber',[('Stoffschere','ein sauberer Schnitt, der die Kante nicht ausfranst'),('Nahttrenner','öffnet Saum oder Naht, ohne den Stoff zu schneiden'),('Stecknadeln','halten den Saum auf der richtigen Länge, während du prüfst'),('Saumband zum Aufbügeln','ein Saum ohne Nähen für gerade, ungefütterte Hosen'),('Bügeltuch','verhindert Glanzstellen durch das Bügeleisen')]),
+]),
+}
 def eyebrow(text): return f'<span class="mono" style="color:var(--accent)">{esc(text)}</span>'
 for lang in ('fr','de'):
     trans={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}.json').read_text())}
@@ -240,6 +255,11 @@ for lang in ('fr','de'):
         assets=prefix+'../assets/'
         cards=''.join(card(p,prefix,assets) for p in items)
         # The cluster overview appears once, on its hub, instead of on every guide.
+        kit=''
+        if hub=='tools':
+            tk=TOOLKIT[lang]
+            kit_cards=''.join(f'<article class="card"><div class="body"><span class="mono">{esc(group)}</span><ul style="padding-left:18px;line-height:1.7">'+''.join(f'<li><b>{esc(a)}</b> — {esc(b)}</li>' for a,b in items)+f'</ul><p><a href="../{hub_t}/" style="text-decoration:underline">{esc(label)} ↗</a></p></div></article>' for group,hub_t,label,items in tk['groups'])
+            kit=f'<section>{eyebrow(tk["eyebrow"])}<h2>{esc(tk["heading"])}</h2><div class="grid">{kit_cards}</div><p style="color:var(--grey)">{esc(tk["note"])}</p></section>'
         overview=''
         if hub in NAV_PATHS:
             deep_title,deep_text=DEEP[lang][NAV_PATHS[hub]]
@@ -250,7 +270,7 @@ for lang in ('fr','de'):
 {header_html(lang,hub,hub if hub in NAV_PATHS else '',nav_labels)}
 <main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">{ui['cta']}</a></p></div>
 <div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(items)} {ui['count']}</label></div></div>
-<div class="wrap"><section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section>{overview}</div></main>
+<div class="wrap">{kit}<section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section>{overview}</div></main>
 {footer_html(prefix)}</body></html>''')
     detail={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
     missing=[g['slug'] for g in GUIDES if g['slug'] not in detail]
@@ -272,7 +292,9 @@ for lang in ('fr','de'):
         calc=calc.replace('v.oninput=f;f();','const g=()=>{f();o.textContent=o.textContent.replace(/(\\d)\\.(\\d)/g,"$1,$2")};v.oninput=g;g();')
         steps=''.join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
         extra=dt.get('extra') if p.get('extra') else None
-        faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in list(dt.get('faqs',t['faqs']))+(extra['faqs'] if extra else []))
+        faq_list=list(dt.get('faqs',t['faqs']))+(extra['faqs'] if extra else [])
+        faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faq_list)
+        faq_schema={"@context":"https://schema.org","@type":"FAQPage","inLanguage":lang,"mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq_list]}
         extra_html=''
         if p.get('extra'):
             if not extra: raise SystemExit(f"{lang}_detail.json has no 'extra' for {p['slug']}")
@@ -299,6 +321,7 @@ for lang in ('fr','de'):
 <link rel="canonical" href="https://tenuesalacarte.com/{lang}/{p['slug']}/">{alternate_links(p['slug'],lang)}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 <script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script>
 {header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),nav_labels)}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
