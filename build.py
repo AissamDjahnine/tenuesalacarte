@@ -167,7 +167,8 @@ for _prefix in ('','fr/','de/'):
         _redirect_rules.extend((f'{_source} {_destination} 301',f'{_source}/ {_destination} 301'))
 # The repo root is the site root, so the build scripts and data files would be downloadable.
 # Pages follows a redirect even when a file matches, which keeps them off the public site.
-_private=('build.py','build_i18n.py','pages.json','guides.json','extras.json','related.json','fr.json','de.json','fr_detail.json','de_detail.json')
+_private=('build.py','build_i18n.py','pages.json','guides.json','extras.json','related.json','fr.json','de.json','fr_detail.json','de_detail.json',
+          'PAGE-INVENTORY-AND-VALIDATION.md')  # removed from the repo; Pages kept serving a cached copy
 _redirect_rules.extend(f'/{_name} / 302' for _name in _private)
 (ROOT/'_redirects').write_text('\n'.join(_redirect_rules)+'\n')
 
