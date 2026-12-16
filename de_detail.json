@@ -749,6 +749,74 @@
      "Mantel / Canvas"
     ]
    ]
+  },
+  "extra": {
+   "label": "Vergleich",
+   "heading": "Grammatur nach Kleidungsstück",
+   "intro": "Dieselbe Zahl bedeutet bei verschiedenen Kleidungsstücken etwas anderes. Das sind typische Spannen; Marken weichen ab.",
+   "cols": [
+    "Kleidungsstück",
+    "Leicht",
+    "Typisch",
+    "Schwer"
+   ],
+   "rows": [
+    [
+     "T-Shirt",
+     "120–150",
+     "160–180",
+     "200–240"
+    ],
+    [
+     "Gewebtes Hemd oder Bluse",
+     "80–110",
+     "110–140",
+     "150–200"
+    ],
+    [
+     "Kleid",
+     "90–130",
+     "140–200",
+     "220–280"
+    ],
+    [
+     "Sweatshirt oder Hoodie",
+     "240–280",
+     "300–340",
+     "360–450"
+    ],
+    [
+     "Leggings",
+     "180–220",
+     "230–280",
+     "300 und mehr"
+    ],
+    [
+     "Jeans",
+     "270–340",
+     "370–440",
+     "475 und mehr"
+    ]
+   ],
+   "note": "Alle Angaben in g/m². Vergleiche nur innerhalb einer Zeile.",
+   "faqs": [
+    [
+     "Bedeutet eine höhere Grammatur bessere Qualität?",
+     "Nein. Sie bedeutet nur mehr Material pro Quadratmeter. Ein T-Shirt mit 160 g/m² aus langem, feinem Baumwollgarn kann länger halten als eines mit 220 g/m² aus kurzem, grobem Garn."
+    ],
+    [
+     "Ab welcher Grammatur ist ein weißes T-Shirt nicht mehr durchsichtig?",
+     "Ab etwa 180 g/m² ist weißer Baumwolljersey meist blickdicht. Unter 150 g/m² scheinen Haut oder Unterwäsche in der Regel durch."
+    ],
+    [
+     "Wie rechne ich g/m² in Unzen um?",
+     "Teile durch 33,9, um Unzen pro Quadratyard zu erhalten: 200 g/m² ÷ 33,9 ≈ 5,9 oz/yd²."
+    ],
+    [
+     "Kann ich die Grammatur zu Hause schätzen?",
+     "Ungefähr. Wiege das Kleidungsstück auf der Küchenwaage und vergleiche es mit einem ähnlichen Teil derselben Größe, dessen Grammatur du kennst: Das Verhältnis der Gewichte entspricht ungefähr dem der Stoffgewichte."
+    ]
+   ]
   }
  },
  {
@@ -1428,6 +1496,74 @@
      "sehr schwer"
     ]
    ]
+  },
+  "extra": {
+   "label": "Vergleich",
+   "heading": "Denim-Gewichte im Vergleich",
+   "intro": "12 oz liegt in der Mitte der Skala. So unterscheiden sich die anderen Gewichte beim Tragen.",
+   "cols": [
+    "Gewicht",
+    "g/m²",
+    "Jahreszeit",
+    "Einlaufzeit",
+    "Typischer Einsatz"
+   ],
+   "rows": [
+    [
+     "6–8 oz",
+     "203–271",
+     "Heiße Tage",
+     "Keine",
+     "Hemden, Sommerkleider, leichte Jeans"
+    ],
+    [
+     "9–11 oz",
+     "305–373",
+     "Frühling bis Herbst",
+     "Kurz",
+     "Stretch- und lockere Jeans, Röcke"
+    ],
+    [
+     "12–13 oz",
+     "407–441",
+     "Ganzjährig",
+     "Ein paar Wochen",
+     "Klassische Five-Pocket-Jeans, Jacken"
+    ],
+    [
+     "14–16 oz",
+     "475–542",
+     "Kühle Tage",
+     "Wochen bis Monate",
+     "Feste Jeans, Arbeitskleidung"
+    ],
+    [
+     "17 oz und mehr",
+     "576 und mehr",
+     "Kalte Tage",
+     "Lang",
+     "Sehr schwerer Denim für Liebhaber"
+    ]
+   ],
+   "note": "Das Gewicht gilt pro Quadratyard Stoff. Stretch-Denim fühlt sich bei gleichem Gewicht leichter an als fester Denim.",
+   "faqs": [
+    [
+     "Ist 12 oz Denim zu warm für den Sommer?",
+     "Bei Hitze empfinden ihn die meisten als warm. Denim mit 8–10 oz oder ein weiterer Schnitt in 12 oz ist luftiger."
+    ],
+    [
+     "Hält schwerer Denim länger?",
+     "Meistens, denn das Garn ist dicker und verträgt mehr Abrieb, bevor es durchscheuert. Passform und Waschhäufigkeit zählen genauso: Zu enge Jeans reißen an den Belastungsstellen, egal wie schwer der Stoff ist."
+    ],
+    [
+     "Wie finde ich das Gewicht heraus, wenn es nicht auf dem Etikett steht?",
+     "Frag im Geschäft nach oder vergleiche mit der Hand: Falte das Hosenbein und fühle die Dicke im Vergleich zu einer Jeans, deren Gewicht du kennst. Bei festen Jeans steht es meist in der Produktbeschreibung, bei Stretch-Jeans oft nicht."
+    ],
+    [
+     "Wird das Gewicht vor oder nach dem Waschen gemessen?",
+     "Es ist das Gewicht des Stoffs, wie er die Weberei verlässt. Nicht sanforisierter Denim läuft bei der ersten Wäsche ein; derselbe Stoff wird dadurch etwas dichter und pro Quadratyard schwerer."
+    ]
+   ]
   }
  },
  {
@@ -1613,7 +1749,63 @@
     "Weite",
     "wie Normalgröße"
    ]
-  ]
+  ],
+  "extra": {
+   "label": "Vergleich",
+   "heading": "Welche Innenbeinlänge bei welcher Körpergröße",
+   "intro": "Ein Ausgangspunkt für Hosen, die du mit flachen Schuhen trägst. Die Beinlänge variiert bei gleicher Körpergröße, miss also eine Hose, die dir passt.",
+   "cols": [
+    "Körpergröße",
+    "Innenbein (cm)",
+    "Innenbein (Zoll)"
+   ],
+   "rows": [
+    [
+     "175 cm",
+     "84–86",
+     "33–34"
+    ],
+    [
+     "178 cm",
+     "86",
+     "34"
+    ],
+    [
+     "180 cm",
+     "86–89",
+     "34–35"
+    ],
+    [
+     "183 cm",
+     "89–91",
+     "35–36"
+    ],
+    [
+     "185 cm und mehr",
+     "91 und mehr",
+     "36 und mehr"
+    ]
+   ],
+   "note": "Für Absätze 2–3 cm (etwa 1 Zoll) hinzurechnen.",
+   "faqs": [
+    [
+     "Ist Tall dasselbe wie Long?",
+     "Nein. „Long“ ändert nur die Innenbeinlänge. „Tall“ verlängert auch Leibhöhe, Oberkörper und Ärmel und setzt Knie und Taille tiefer."
+    ],
+    [
+     "Kann ich Tall-Hosen mit normalen Oberteilen kombinieren?",
+     "Ja, das ist üblich. Die Körpergröße verteilt sich von Mensch zu Mensch unterschiedlich auf Beine und Oberkörper, wähle also jede Hälfte nach ihrem eigenen Maß."
+    ],
+    [
+     "Ist Tall eine größere Größe?",
+     "Nein. Eine 38 in Tall hat denselben Brust-, Taillen- und Hüftumfang wie eine normale 38; nur die Längen ändern sich."
+    ],
+    [
+     "Ab welcher Körpergröße beginnen Tall-Linien?",
+     "Die meisten beginnen bei etwa 173–175 cm. Sieh in der Größentabelle der Marke nach, denn Grenze und zusätzliche Länge variieren."
+    ]
+   ]
+  }
  },
  {
   "slug": "how-to-wash-wool",

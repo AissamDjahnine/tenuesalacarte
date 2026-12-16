@@ -74,7 +74,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "eu-38-clothing-size-in-us",
@@ -151,7 +152,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "what-size-is-a-medium",
@@ -204,7 +206,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "jeans-size-28-waist",
@@ -281,7 +284,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "eu-39-shoe-size-in-us",
@@ -358,7 +362,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "bra-size-34c-sister-sizes",
@@ -411,7 +416,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "ring-size-7-in-mm",
@@ -488,7 +494,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "necklace-length-18-inches",
@@ -570,7 +577,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-measure-bust-waist-hips",
@@ -647,7 +655,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-wash-cashmere",
@@ -700,7 +709,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-wash-silk",
@@ -753,7 +763,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-wash-linen",
@@ -806,7 +817,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-wash-viscose-rayon",
@@ -859,7 +871,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cashmere-vs-merino-wool",
@@ -912,7 +925,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "silk-vs-satin",
@@ -965,7 +979,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "linen-vs-cotton",
@@ -1018,7 +1033,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "viscose-vs-modal-vs-lyocell",
@@ -1071,7 +1087,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "what-does-200-gsm-mean",
@@ -1095,6 +1112,22 @@
    [
     "200 gsm in oz?",
     "About 5.9 oz per square yard."
+   ],
+   [
+    "Is a higher gsm better quality?",
+    "No. It only means more material per square metre. A 160 gsm tee in long, fine cotton yarn can outlast a 220 gsm tee in short, coarse yarn."
+   ],
+   [
+    "What gsm stops a white t-shirt being see-through?",
+    "Around 180 gsm and above is usually opaque in white cotton jersey. Below 150 gsm, expect skin tone or underwear to show through."
+   ],
+   [
+    "How do I convert gsm to ounces?",
+    "Divide by 33.9 to get ounces per square yard: 200 gsm ÷ 33.9 ≈ 5.9 oz/yd²."
+   ],
+   [
+    "Can I estimate gsm at home?",
+    "Roughly. Weigh the garment on kitchen scales and compare it with a similar garment of known gsm in the same size; the ratio of the two weights is close to the ratio of the fabric weights."
    ]
   ],
   "why": "GSM is mass per unit area: weigh one square metre of the cloth and that is the figure. It rises with thicker yarn and tighter knitting or weaving, so it predicts opacity and warmth reasonably well, but not softness or durability, which depend on fibre and yarn quality.",
@@ -1153,7 +1186,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": true
  },
  {
   "slug": "silk-19-momme-meaning",
@@ -1235,7 +1269,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-grease-stain",
@@ -1288,7 +1323,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-red-wine-stain",
@@ -1341,7 +1377,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-deodorant-stains",
@@ -1394,7 +1431,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-ink-from-clothes",
@@ -1447,7 +1485,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-blood-stain",
@@ -1500,7 +1539,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-foundation-makeup",
@@ -1553,7 +1593,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-grass-stain",
@@ -1606,7 +1647,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-sunscreen-stain",
@@ -1659,7 +1701,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cost-to-hem-pants",
@@ -1712,7 +1755,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cost-to-alter-a-dress",
@@ -1765,7 +1809,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cost-to-replace-zipper",
@@ -1818,7 +1863,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cost-to-take-in-waist-pants",
@@ -1871,7 +1917,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "hem-pants-at-home-vs-tailor",
@@ -1924,7 +1971,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "clothing-alteration-price-list",
@@ -1977,7 +2025,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "hat-size-7-1-4-in-cm",
@@ -2030,7 +2079,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "womens-glove-size-chart",
@@ -2083,7 +2133,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "waterproof-10000mm-meaning",
@@ -2160,7 +2211,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "denim-12-oz-meaning",
@@ -2184,6 +2236,22 @@
    [
     "12 oz in gsm?",
     "About 407 gsm."
+   ],
+   [
+    "Is 12 oz denim too warm for summer?",
+    "In hot weather most people find it warm. Denim of 8–10 oz, or a looser cut in 12 oz, breathes better."
+   ],
+   [
+    "Does heavier denim last longer?",
+    "Usually, because the yarn is thicker and takes more abrasion before it wears through. Fit and how often you wash matter as much: tight jeans fail at the stress points whatever the weight."
+   ],
+   [
+    "How do I find the weight if the label does not say?",
+    "Ask the seller, or compare by hand: fold the leg and feel the thickness against a pair whose weight you know. Listings for rigid jeans usually state it; stretch jeans often do not."
+   ],
+   [
+    "Is the weight measured before or after washing?",
+    "It is the weight of the cloth as it leaves the mill. Unsanforized denim shrinks on its first wash, which makes the same cloth slightly denser and heavier per square yard."
    ]
   ],
   "why": "Denim weight is the weight in ounces of one square yard of the cloth before it is cut. Heavier denim uses thicker yarn, so it resists abrasion and holds creases and fades longer, at the cost of stiffness and warmth.",
@@ -2242,7 +2310,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": true
  },
  {
   "slug": "laundry-care-symbols-chart",
@@ -2324,7 +2393,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "womens-belt-size-conversion",
@@ -2377,7 +2447,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "petite-size-meaning",
@@ -2430,7 +2501,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "plus-size-meaning",
@@ -2483,7 +2555,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "tall-size-meaning",
@@ -2507,6 +2580,22 @@
    [
     "What inseam for 5'10\"?",
     "Often L34, depending leg length and shoes."
+   ],
+   [
+    "Is tall the same as long?",
+    "No. Long changes the inseam only. Tall also lengthens the rise, the torso and the sleeves, and moves the knee and waist shaping lower."
+   ],
+   [
+    "Can I wear tall trousers and regular tops?",
+    "Yes, and many people do. Height is split differently between legs and torso from one person to the next, so choose each half by its own measurement."
+   ],
+   [
+    "Is tall a bigger size?",
+    "No. A tall 10 has the same bust, waist and hip measurements as a regular 10; only the lengths change."
+   ],
+   [
+    "What height do tall ranges start at?",
+    "Most start around 5'8\" to 5'9\" (173–175 cm). Check the brand's own chart, because the cut-off and the extra length both vary."
    ]
   ],
   "why": "Tall ranges add length where it is needed, several centimetres in the leg and smaller amounts in the sleeve, torso and rise, while keeping the circumferences of the regular size. Sizing up instead adds width everywhere and still leaves the sleeves short.",
@@ -2536,7 +2625,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": true
  },
  {
   "slug": "how-to-wash-wool",
@@ -2589,7 +2679,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "what-is-lyocell",
@@ -2666,7 +2757,8 @@
     ]
    ]
   },
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "fabric-care-chart",
@@ -2719,7 +2811,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-coffee-stain",
@@ -2772,7 +2865,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-chocolate-stain",
@@ -2825,7 +2919,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-lipstick-stain",
@@ -2878,7 +2973,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-sweat-yellow-stains",
@@ -2931,7 +3027,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cotton-vs-polyester",
@@ -2984,7 +3081,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "wool-vs-acrylic",
@@ -3037,7 +3135,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "modal-vs-lyocell",
@@ -3090,7 +3189,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "stain-removal-chart",
@@ -3143,7 +3243,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "how-to-remove-tea-stain",
@@ -3202,7 +3303,8 @@
    "mistakes",
    "rows",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "how-to-remove-tomato-stain",
@@ -3261,7 +3363,8 @@
    "mistakes",
    "rows",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "how-to-remove-curry-stain",
@@ -3320,7 +3423,8 @@
    "mistakes",
    "rows",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "how-to-remove-berry-stain",
@@ -3379,7 +3483,8 @@
    "mistakes",
    "rows",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "how-to-remove-rust-stain",
@@ -3438,7 +3543,8 @@
    "mistakes",
    "rows",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "how-to-remove-paint-stain",
@@ -3497,7 +3603,8 @@
    "mistakes",
    "rows",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "cost-to-hem-a-dress",
@@ -3550,7 +3657,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cost-to-shorten-sleeves",
@@ -3603,7 +3711,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "cost-jeans-original-hem",
@@ -3656,7 +3765,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "bridesmaid-dress-alterations-cost",
@@ -3709,7 +3819,8 @@
    ]
   ],
   "diagram": null,
-  "custom": []
+  "custom": [],
+  "extra": false
  },
  {
   "slug": "what-is-chiffon",
@@ -3791,7 +3902,8 @@
    "faqs",
    "mistakes",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "what-is-crepe",
@@ -3873,7 +3985,8 @@
    "faqs",
    "mistakes",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "what-is-poplin",
@@ -3955,7 +4068,8 @@
    "faqs",
    "mistakes",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "what-is-twill",
@@ -4037,7 +4151,8 @@
    "faqs",
    "mistakes",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "what-is-ponte",
@@ -4119,7 +4234,8 @@
    "faqs",
    "mistakes",
    "steps"
-  ]
+  ],
+  "extra": false
  },
  {
   "slug": "what-is-boucle",
@@ -4201,6 +4317,7 @@
    "faqs",
    "mistakes",
    "steps"
-  ]
+  ],
+  "extra": false
  }
 ]

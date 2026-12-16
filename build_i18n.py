@@ -253,7 +253,17 @@ for lang in ('fr','de'):
         for src,dst in sorted(CALC_TERMS.items(),key=lambda kv:-len(kv[0])):
             calc=calc.replace(src,dst[0 if lang=='fr' else 1])
         steps=''.join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
-        faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in dt.get('faqs',t['faqs']))
+        extra=dt.get('extra') if p.get('extra') else None
+        faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in list(dt.get('faqs',t['faqs']))+(extra['faqs'] if extra else []))
+        extra_html=''
+        if p.get('extra'):
+            if not extra: raise SystemExit(f"{lang}_detail.json has no 'extra' for {p['slug']}")
+            hot=json.loads((ROOT/'extras.json').read_text())[p['slug']]['hot']
+            head=''.join(f'<th>{esc(c)}</th>' for c in extra['cols'])
+            body=''.join('<tr'+(' class="hot"' if i==hot else '')+'>'+''.join(f'<td>{esc(c)}</td>' for c in r)+'</tr>' for i,r in enumerate(extra['rows']))
+            extra_html=(f'<section class="extra">{eyebrow(extra["label"])}<h2>{esc(extra["heading"])}</h2>'
+                        f'<p style="font-size:18px;max-width:860px">{esc(extra["intro"])}</p><div class="table-wrap"><table><tr>{head}</tr>{body}</table></div>'
+                        f'<p style="color:var(--grey)">{esc(extra["note"])}</p></section>')
         answer=esc(dt['answer']).replace('&lt;b&gt;','<b>').replace('&lt;/b&gt;','</b>')
         diagram=''
         if p['diagram']:
@@ -281,7 +291,7 @@ for lang in ('fr','de'):
 {calc}
 <div class="wrap">
 <section>{eyebrow(ui['e_table'])}<h2>{ui['table']}</h2><div class="table-wrap">{table}</div>
-<p style="color:var(--grey)">{ui['note_table']}</p>{euro_note}</section>
+<p style="color:var(--grey)">{ui['note_table']}</p>{euro_note}</section>{extra_html}
 <section>{eyebrow(ui['e_method'])}<h2>{ui['method']}</h2><div class="steps">{steps}</div></section>
 <section>{eyebrow(ui['e_decision'])}<h2>{ui['h_decision']}</h2><p style="font-size:20px;max-width:820px">{esc(dt['decision'])}</p>
 <h2 style="margin-top:44px">{ui['h_mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(dt['mistakes'])}</p></section>

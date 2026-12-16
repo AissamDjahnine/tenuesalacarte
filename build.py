@@ -582,6 +582,20 @@ detail("bridesmaid-dress-alterations-cost",
  "The exact shoes and bra|The dress in hand before you book|Wedding date and any travel dates|Who pays: confirm with the bride early",
  "Hem:$30–70 / £20–45|Take in:$40–90 / £25–60|Straps:$20–50 / £15–35|Book:6–8 weeks ahead")
 
+# Optional second table and extra FAQs (extras.json) for guides whose topic is one value on a scale:
+# the table shows the rest of the scale. FR/DE text lives in fr_detail.json / de_detail.json under "extra".
+EXTRA=json.loads((ROOT/'extras.json').read_text())
+_p_by_slug={p['slug']:p for p in P}
+for _slug,_x in EXTRA.items():
+    _p_by_slug[_slug]['faqs']=list(_p_by_slug[_slug]['faqs'])+[tuple(f) for f in _x['faqs']]
+def extra_table(p):
+    x=EXTRA.get(p['slug'])
+    if not x: return ''
+    head=''.join(f'<th>{esc(c)}</th>' for c in x['cols'])
+    body=''.join('<tr'+(' class="hot"' if i==x['hot'] else '')+'>'+''.join(f'<td>{esc(c)}</td>' for c in r)+'</tr>' for i,r in enumerate(x['rows']))
+    return (f'<section class="extra"><span class="mono" style="color:var(--accent)">{esc(x["label"])}</span><h2>{esc(x["heading"])}</h2>'
+            f'<p style="font-size:18px;max-width:860px">{esc(x["intro"])}</p><div class="table-wrap"><table><tr>{head}</tr>{body}</table></div>'
+            f'<p style="color:var(--grey)">{esc(x["note"])}</p></section>')
 _missing=[p['slug'] for p in P if p['slug'] not in DETAIL]
 _unknown=[s for s in DETAIL if s not in {p['slug'] for p in P}]
 if _missing or _unknown:
@@ -760,7 +774,7 @@ function findSize(){const b=+document.getElementById("fb").value||0,w=+document.
 <div class="wrap">
 <section><span class="mono" style="color:var(--accent)">The visual table</span><h2>At a glance</h2>
 <div class="table-wrap"><table><tr>{''.join(f'<th>{esc(c)}</th>' for c in p['cols'])}</tr>{rows}</table></div>
-<p style="color:var(--grey)">Ranges are honest ranges: brands, conventions and garment construction vary. The highlighted row is the reference point for this guide.</p></section>
+<p style="color:var(--grey)">Ranges are honest ranges: brands, conventions and garment construction vary. The highlighted row is the reference point for this guide.</p></section>{extra_table(p)}
 <section><span class="mono" style="color:var(--accent)">Method</span><h2>Do it in four moves</h2><div class="steps">{steps}</div></section>
 <section><span class="mono" style="color:var(--accent)">Decision rule</span><h2>Between two choices?</h2><p style="font-size:20px;max-width:820px">{esc(p['decision'])}</p>
 <h2 style="margin-top:44px">Mistakes that ruin it</h2><p style="font-size:18px;max-width:820px">{esc(p['mistakes'])}</p></section>
@@ -812,6 +826,6 @@ urls=["https://tenuesalacarte.com/"]+[f"https://tenuesalacarte.com/{s}/" for s i
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://tenuesalacarte.com/sitemap.xml\n')
 # Full English guide data: the source for the FR/DE translations and for build_i18n.py, which mirrors this layout.
-(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over'])) for p in P],ensure_ascii=False,indent=1))
+(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over']),extra=p['slug'] in EXTRA) for p in P],ensure_ascii=False,indent=1))
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))
 print(len(P),'guide pages + home + 5 hubs')

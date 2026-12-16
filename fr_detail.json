@@ -749,6 +749,74 @@
      "manteau / toile épaisse"
     ]
    ]
+  },
+  "extra": {
+   "label": "Comparer",
+   "heading": "Le grammage selon le vêtement",
+   "intro": "Un même chiffre ne veut pas dire la même chose d'un vêtement à l'autre. Ce sont des fourchettes courantes ; les marques varient.",
+   "cols": [
+    "Vêtement",
+    "Léger",
+    "Courant",
+    "Lourd"
+   ],
+   "rows": [
+    [
+     "T-shirt",
+     "120–150",
+     "160–180",
+     "200–240"
+    ],
+    [
+     "Chemise ou blouse tissée",
+     "80–110",
+     "110–140",
+     "150–200"
+    ],
+    [
+     "Robe",
+     "90–130",
+     "140–200",
+     "220–280"
+    ],
+    [
+     "Sweat ou hoodie",
+     "240–280",
+     "300–340",
+     "360–450"
+    ],
+    [
+     "Legging",
+     "180–220",
+     "230–280",
+     "300 et plus"
+    ],
+    [
+     "Jean",
+     "270–340",
+     "370–440",
+     "475 et plus"
+    ]
+   ],
+   "note": "Tous les chiffres sont en g/m² (gsm). Ne comparez qu'à l'intérieur d'une même ligne.",
+   "faqs": [
+    [
+     "Un grammage plus élevé est-il un gage de qualité ?",
+     "Non. Il indique seulement qu'il y a plus de matière au mètre carré. Un t-shirt de 160 gsm en fil de coton long et fin peut durer plus longtemps qu'un t-shirt de 220 gsm en fil court et grossier."
+    ],
+    [
+     "À partir de quel grammage un t-shirt blanc n'est-il plus transparent ?",
+     "À partir de 180 gsm environ, un jersey de coton blanc est en général opaque. En dessous de 150 gsm, attendez-vous à voir la peau ou les sous-vêtements par transparence."
+    ],
+    [
+     "Comment convertir des gsm en onces ?",
+     "Divisez par 33,9 pour obtenir des onces par yard carré : 200 gsm ÷ 33,9 ≈ 5,9 oz/yd²."
+    ],
+    [
+     "Peut-on estimer le grammage chez soi ?",
+     "Approximativement. Pesez le vêtement sur une balance de cuisine et comparez-le à un vêtement similaire, de même taille, dont vous connaissez le grammage : le rapport des deux poids est proche du rapport des grammages."
+    ]
+   ]
   }
  },
  {
@@ -1428,6 +1496,74 @@
      "très lourd"
     ]
    ]
+  },
+  "extra": {
+   "label": "Comparer",
+   "heading": "Les poids de denim comparés",
+   "intro": "Le 12 oz se situe au milieu de l'échelle. Voici ce qui change, au porter, avec les autres poids.",
+   "cols": [
+    "Poids",
+    "g/m²",
+    "Saison",
+    "Rodage",
+    "Usage courant"
+   ],
+   "rows": [
+    [
+     "6–8 oz",
+     "203–271",
+     "Fortes chaleurs",
+     "Aucun",
+     "Chemises, robes d'été, jeans légers"
+    ],
+    [
+     "9–11 oz",
+     "305–373",
+     "Du printemps à l'automne",
+     "Court",
+     "Jeans stretch ou amples, jupes"
+    ],
+    [
+     "12–13 oz",
+     "407–441",
+     "Toute l'année",
+     "Quelques semaines",
+     "Jean cinq poches classique, vestes"
+    ],
+    [
+     "14–16 oz",
+     "475–542",
+     "Temps frais",
+     "De quelques semaines à plusieurs mois",
+     "Jeans rigides, vêtements de travail"
+    ],
+    [
+     "17 oz et plus",
+     "576 et plus",
+     "Temps froid",
+     "Long",
+     "Denim très lourd, pour connaisseurs"
+    ]
+   ],
+   "note": "Le poids s'entend par yard carré de tissu. À poids égal, un denim stretch paraît plus léger qu'un denim rigide.",
+   "faqs": [
+    [
+     "Le denim 12 oz est-il trop chaud pour l'été ?",
+     "Par forte chaleur, la plupart des gens le trouvent chaud. Un denim de 8–10 oz, ou une coupe plus ample en 12 oz, respire mieux."
+    ],
+    [
+     "Un denim plus lourd dure-t-il plus longtemps ?",
+     "En général oui, car le fil est plus épais et supporte davantage de frottements avant de céder. La coupe et la fréquence des lavages comptent tout autant : un jean trop serré lâche aux points de tension, quel que soit son poids."
+    ],
+    [
+     "Comment connaître le poids si l'étiquette ne l'indique pas ?",
+     "Demandez au vendeur, ou comparez à la main : pliez la jambe et sentez l'épaisseur par rapport à un jean dont vous connaissez le poids. Les fiches produit des jeans rigides l'indiquent en général ; celles des jeans stretch, rarement."
+    ],
+    [
+     "Le poids est-il mesuré avant ou après lavage ?",
+     "C'est le poids du tissu à la sortie de l'usine de tissage. Un denim non sanforisé rétrécit au premier lavage, ce qui rend le même tissu un peu plus dense, donc plus lourd au yard carré."
+    ]
+   ]
   }
  },
  {
@@ -1613,7 +1749,63 @@
     "Largeur",
     "comme en standard"
    ]
-  ]
+  ],
+  "extra": {
+   "label": "Comparer",
+   "heading": "Quel entrejambe essayer selon votre taille",
+   "intro": "Un point de départ pour un pantalon porté avec des chaussures plates. À taille égale, la longueur des jambes varie : mesurez un pantalon qui vous va.",
+   "cols": [
+    "Taille",
+    "Entrejambe (cm)",
+    "Entrejambe (pouces)"
+   ],
+   "rows": [
+    [
+     "1,75 m",
+     "84–86",
+     "33–34"
+    ],
+    [
+     "1,78 m",
+     "86",
+     "34"
+    ],
+    [
+     "1,80 m",
+     "86–89",
+     "34–35"
+    ],
+    [
+     "1,83 m",
+     "89–91",
+     "35–36"
+    ],
+    [
+     "1,85 m et plus",
+     "91 et plus",
+     "36 et plus"
+    ]
+   ],
+   "note": "Ajoutez 2 à 3 cm (environ 1 pouce) pour des talons.",
+   "faqs": [
+    [
+     "Tall et long, est-ce la même chose ?",
+     "Non. « Long » ne modifie que l'entrejambe. « Tall » allonge aussi la fourche, le buste et les manches, et place plus bas le genou et la taille."
+    ],
+    [
+     "Peut-on porter un pantalon tall avec un haut standard ?",
+     "Oui, et c'est courant. La taille se répartit différemment entre jambes et buste d'une personne à l'autre : choisissez chaque moitié d'après sa propre mesure."
+    ],
+    [
+     "Tall, est-ce une taille plus grande ?",
+     "Non. Un 38 tall a les mêmes tours de poitrine, de taille et de hanches qu'un 38 standard ; seules les longueurs changent."
+    ],
+    [
+     "À partir de quelle taille les gammes tall commencent-elles ?",
+     "La plupart commencent vers 1,73–1,75 m. Vérifiez le guide de la marque, car le seuil et la longueur ajoutée varient."
+    ]
+   ]
+  }
  },
  {
   "slug": "how-to-wash-wool",

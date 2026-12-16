@@ -1,0 +1,66 @@
+{
+ "denim-12-oz-meaning": {
+  "label": "Compare",
+  "heading": "Denim weights compared",
+  "intro": "Twelve ounces sits in the middle of the range. This is how the other weights differ in wear.",
+  "cols": ["Weight", "gsm", "Season", "Break-in", "Typical use"],
+  "rows": [
+   ["6–8 oz", "203–271", "Hot weather", "None", "Shirts, summer dresses, lightweight jeans"],
+   ["9–11 oz", "305–373", "Spring to autumn", "Short", "Stretch and relaxed jeans, skirts"],
+   ["12–13 oz", "407–441", "Year-round", "A few weeks", "Classic five-pocket jeans, jackets"],
+   ["14–16 oz", "475–542", "Cool weather", "Weeks to months", "Rigid jeans, workwear"],
+   ["17 oz and over", "576 and over", "Cold weather", "Long", "Heavyweight specialist denim"]
+  ],
+  "hot": 2,
+  "note": "Weights are per square yard of cloth. Stretch denim feels lighter than rigid denim of the same weight.",
+  "faqs": [
+   ["Is 12 oz denim too warm for summer?", "In hot weather most people find it warm. Denim of 8–10 oz, or a looser cut in 12 oz, breathes better."],
+   ["Does heavier denim last longer?", "Usually, because the yarn is thicker and takes more abrasion before it wears through. Fit and how often you wash matter as much: tight jeans fail at the stress points whatever the weight."],
+   ["How do I find the weight if the label does not say?", "Ask the seller, or compare by hand: fold the leg and feel the thickness against a pair whose weight you know. Listings for rigid jeans usually state it; stretch jeans often do not."],
+   ["Is the weight measured before or after washing?", "It is the weight of the cloth as it leaves the mill. Unsanforized denim shrinks on its first wash, which makes the same cloth slightly denser and heavier per square yard."]
+  ]
+ },
+ "what-does-200-gsm-mean": {
+  "label": "Compare",
+  "heading": "GSM by garment type",
+  "intro": "The same number means different things in different garments. These are typical ranges; brands differ.",
+  "cols": ["Garment", "Light", "Typical", "Heavy"],
+  "rows": [
+   ["T-shirt", "120–150", "160–180", "200–240"],
+   ["Woven shirt or blouse", "80–110", "110–140", "150–200"],
+   ["Dress", "90–130", "140–200", "220–280"],
+   ["Sweatshirt or hoodie", "240–280", "300–340", "360–450"],
+   ["Leggings", "180–220", "230–280", "300 and over"],
+   ["Jeans", "270–340", "370–440", "475 and over"]
+  ],
+  "hot": 0,
+  "note": "All figures are in gsm. Compare only within one row.",
+  "faqs": [
+   ["Is a higher gsm better quality?", "No. It only means more material per square metre. A 160 gsm tee in long, fine cotton yarn can outlast a 220 gsm tee in short, coarse yarn."],
+   ["What gsm stops a white t-shirt being see-through?", "Around 180 gsm and above is usually opaque in white cotton jersey. Below 150 gsm, expect skin tone or underwear to show through."],
+   ["How do I convert gsm to ounces?", "Divide by 33.9 to get ounces per square yard: 200 gsm ÷ 33.9 ≈ 5.9 oz/yd²."],
+   ["Can I estimate gsm at home?", "Roughly. Weigh the garment on kitchen scales and compare it with a similar garment of known gsm in the same size; the ratio of the two weights is close to the ratio of the fabric weights."]
+  ]
+ },
+ "tall-size-meaning": {
+  "label": "Compare",
+  "heading": "Inseam to try, by height",
+  "intro": "A starting point for trousers worn with flat shoes. Leg length varies at the same height, so measure a pair that fits.",
+  "cols": ["Height", "Inseam (in)", "Inseam (cm)"],
+  "rows": [
+   ["5'9\" / 175 cm", "33–34", "84–86"],
+   ["5'10\" / 178 cm", "34", "86"],
+   ["5'11\" / 180 cm", "34–35", "86–89"],
+   ["6'0\" / 183 cm", "35–36", "89–91"],
+   ["6'1\" / 185 cm and over", "36 and over", "91 and over"]
+  ],
+  "hot": 1,
+  "note": "Add about 1 in (2–3 cm) for heels.",
+  "faqs": [
+   ["Is tall the same as long?", "No. Long changes the inseam only. Tall also lengthens the rise, the torso and the sleeves, and moves the knee and waist shaping lower."],
+   ["Can I wear tall trousers and regular tops?", "Yes, and many people do. Height is split differently between legs and torso from one person to the next, so choose each half by its own measurement."],
+   ["Is tall a bigger size?", "No. A tall 10 has the same bust, waist and hip measurements as a regular 10; only the lengths change."],
+   ["What height do tall ranges start at?", "Most start around 5'8\" to 5'9\" (173–175 cm). Check the brand's own chart, because the cut-off and the extra length both vary."]
+  ]
+ }
+}
