@@ -87,6 +87,14 @@ def alternate_links(slug,lang):
     slug=slug.strip('/')
     paths={'en':'/'+(slug+'/' if slug else ''),'fr':'/fr/'+(slug+'/' if slug else ''),'de':'/de/'+(slug+'/' if slug else ''),'x-default':'/'+(slug+'/' if slug else '')}
     return ''.join(f'<link rel="alternate" hreflang="{locale}" href="https://tenuesalacarte.com{path}">' for locale,path in paths.items())
+def local_numbers(value,lang):
+    """French and German number formats in every text value: decimal comma, and a space (fr) or dot (de) for thousands."""
+    if isinstance(value,list): return [local_numbers(v,lang) for v in value]
+    if isinstance(value,dict): return {k:(v if k=='slug' else local_numbers(v,lang)) for k,v in value.items()}
+    if not isinstance(value,str): return value
+    value=re.sub(r'(?<![\d.,])(\d{1,3}),(\d{3})(?![\d,])',(lambda m:m.group(1)+('\u00a0' if lang=='fr' else '.')+m.group(2)),value)
+    value=re.sub(r'(?<![\d.,])(\d+)\.(\d{1,2})(?!\d|\.\d)',r'\1,\2',value)
+    return re.sub(r'(\d)mm\b',r'\1 mm',value)
 def translate_table(table,lang):
     def cell(match):
         value=html.unescape(match.group(2))
@@ -104,7 +112,7 @@ def translate_table(table,lang):
     def row(m):
         if ' cm' in m.group(0): return m.group(0)
         return re.sub(r'(\d+(?:,\d+)?)(?:–(\d+(?:,\d+)?))? (?:pouces|Zoll)',to_cm,m.group(0))
-    return re.sub(r'<tr.*?</tr>',row,table,flags=re.S)
+    return local_numbers(re.sub(r'<tr.*?</tr>',row,table,flags=re.S),lang)
 def header_html(lang,slug='',active='',labels=None):
     slug=slug.strip('/')
     labels=labels or NAV_PATHS
@@ -213,7 +221,7 @@ HUB_IMG={'':'dresses.webp','sizes':'measuring.webp','fabric-care':'knitwear.webp
 IMG={p['slug']:re.search(r'heroimg"><img src="\.\./assets/([^"]+)"',(ROOT/p['slug']/'index.html').read_text()).group(1) for p in pages}
 def eyebrow(text): return f'<span class="mono" style="color:var(--accent)">{esc(text)}</span>'
 for lang in ('fr','de'):
-    trans={x['slug']:x for x in json.loads((ROOT/f'{lang}.json').read_text())}
+    trans={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}.json').read_text())}
     ui=UI[lang]
     nav_labels={path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()}
     def cluster_name(p): return ui['clusters'].get(p['cluster'],p['cluster'])
@@ -239,7 +247,7 @@ for lang in ('fr','de'):
 <div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(items)} {ui['count']}</label></div></div>
 <div class="wrap"><section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section></div></main>
 {footer_html(prefix)}</body></html>''')
-    detail={x['slug']:x for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
+    detail={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
     missing=[g['slug'] for g in GUIDES if g['slug'] not in detail]
     if missing: raise SystemExit(f'{lang}_detail.json has no entry for: {missing}')
     for p in GUIDES:
