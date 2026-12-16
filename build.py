@@ -680,8 +680,7 @@ def diagram_section(p):
     return f'<section><span class="mono" style="color:var(--accent)">Visual summary</span><h2>The whole guide in one line</h2><div class="diagram"><div style="display:flex;flex-wrap:wrap;align-items:flex-start">{cells}</div></div></section>'
 
 
-def sources_section(p):
-    c=p['cluster']
+def cluster_info(c):
     if c=="Sizes":
         src=[("ISO 8653:2016 — ring-size measurement and designation","https://www.iso.org/standard/65408.html"),
              ("ISO 9407:2019 — Mondopoint footwear sizing","https://www.iso.org/standard/71594.html"),
@@ -701,13 +700,16 @@ def sources_section(p):
         src=[("US FTC Care Labeling Rule, 16 CFR Part 423 — care and construction context","https://www.govinfo.gov/content/pkg/CFR-2023-title16-vol1/pdf/CFR-2023-title16-vol1-part423.pdf"),
              ("GINETEX — care symbols under ISO 3758:2023","https://www.ginetex.net/share/article/4201/care-symbols")]
         deep="Alteration pricing is skilled labour plus construction complexity. A plain hem is measuring, cutting, pressing and stitching; a lined or layered garment adds opening and reclosing lining, matching layers, handling beading or boning, and a second fitting. City rent and wages move the same job between price bands, and rush work adds a surcharge. Our ranges were compiled from published US and UK tailor price lists and national cost guides checked in December 2026, presented as ranges with the variables that move a quote. They are budgeting guidance, never a quote: an itemised in-person quote after pinning is the only price that counts."
+    return src,deep
+
+def sources_section(p):
+    # Guides list their sources only. The cluster overview paragraph lives once, on the cluster hub
+    # (see listing), so it is not repeated word for word on every guide.
+    src,_=cluster_info(p['cluster'])
     lis="".join(f'<li><a href="{u}" rel="noopener" style="text-decoration:underline">{esc(t)}</a></li>' for t,u in src)
-    return f"""<section><span class="mono" style="color:var(--accent)">Deep dive</span><h2>The complete picture</h2>
-<p style="font-size:18px;max-width:880px">{esc(deep)}</p>
-<p style="font-size:18px;max-width:880px">How to use this guide: start with the quick answer, confirm with the table, follow the method in order, and use the decision rule when you fall between two options. If your garment, label or measurements contradict generic guidance, trust the specific evidence in front of you — that hierarchy is deliberate.</p></section>
-<section><span class="mono" style="color:var(--accent)">Sources & trust</span><h2>Sources we relied on</h2>
+    return f"""<section><span class="mono" style="color:var(--accent)">Sources & trust</span><h2>Sources we relied on</h2>
 <ul style="font-size:17px;line-height:1.9">{lis}</ul>
-<p style="color:var(--grey);max-width:880px">Editorial standards: measurement-first data, honest ranges where conventions disagree, dated price ranges, no brand names in informational content, no fake reviews, affiliate disclosure on tools. Last verified 13 Dec 2026. Corrections welcome — pages are rechecked when standards or price lists change.</p></section>"""
+<p style="color:var(--grey);max-width:880px">Last verified 13 Dec 2026 · <a href="../editorial-standards/" style="text-decoration:underline">Editorial standards</a></p></section>"""
 
 
 def svg_diagram(p):
@@ -807,12 +809,13 @@ for p in P:
 def listing(slug,title,cluster,img,intro,items):
     cards="".join(f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>' for x in items)
     prefix="../" if slug else ""
+    overview=f'<section><span class="mono" style="color:var(--accent)">Deep dive</span><h2>The complete picture</h2><p style="font-size:18px;max-width:880px">{esc(cluster_info(cluster)[1])}</p></section>' if slug in ("sizes","fabric-care","stains","alteration-costs") else ""
     canonical=f"https://tenuesalacarte.com/{slug+'/' if slug else ''}"
     html_doc=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
 <main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">Convert my size ↗</a></p></div>
 <div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(items)} visual guides</label></div></div>
-<div class="wrap"><section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section></div></main>
+<div class="wrap"><section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section>{overview}</div></main>
 <footer><p style="color:#aaa59a">Size · Fabric · Care · Repair</p><p><a href="{prefix}about/">About</a> · <a href="{prefix}editorial-standards/">Editorial standards</a> · <a href="{prefix}affiliate-disclosure/">Affiliate disclosure</a> · <a href="{prefix}privacy/">Privacy</a> · <a href="{prefix}contact/">Contact</a></p></footer></body></html>"""
     d=ROOT/slug if slug else ROOT; d.mkdir(exist_ok=True); (d/'index.html').write_text(html_doc)
 listing("","Find your size. Keep the dress.","Home","dresses.webp","Visual guides for dresses, shirts, knitwear, jeans and shoes — convert the size, decode the fabric, wash it correctly, repair it for less.",P[:12])

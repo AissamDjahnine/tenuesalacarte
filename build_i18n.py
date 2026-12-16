@@ -223,6 +223,8 @@ def eyebrow(text): return f'<span class="mono" style="color:var(--accent)">{esc(
 for lang in ('fr','de'):
     trans={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}.json').read_text())}
     ui=UI[lang]
+    # Guides carry a one-line trust note linking to the standards page, not the full paragraph on every page.
+    ui['srcnote']={'fr':'Dernière vérification : 13 déc. 2026','de':'Zuletzt geprüft: 13. Dez. 2026'}[lang]+f' · <a href="../editorial-standards/" style="text-decoration:underline">{esc(dict((a,b) for a,b,_ in TRUST[lang])["editorial-standards"])}</a>'
     nav_labels={path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()}
     def cluster_name(p): return ui['clusters'].get(p['cluster'],p['cluster'])
     def footer_html(prefix):
@@ -239,13 +241,18 @@ for lang in ('fr','de'):
         prefix='../' if hub else ''
         assets=prefix+'../assets/'
         cards=''.join(card(p,prefix,assets) for p in items)
+        # The cluster overview appears once, on its hub, instead of on every guide.
+        overview=''
+        if hub in NAV_PATHS:
+            deep_title,deep_text=DEEP[lang][NAV_PATHS[hub]]
+            overview=f'<section>{eyebrow(ui["e_deep"])}<h2>{deep_title}</h2><p style="font-size:18px;max-width:880px">{deep_text}</p></section>'
         d=ROOT/lang/hub; d.mkdir(parents=True,exist_ok=True)
         canonical='https://tenuesalacarte.com/'+lang+'/'+(hub+'/' if hub else '')
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(hub,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(lang,hub,hub if hub in NAV_PATHS else '',nav_labels)}
 <main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">{ui['cta']}</a></p></div>
 <div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(items)} {ui['count']}</label></div></div>
-<div class="wrap"><section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section></div></main>
+<div class="wrap"><section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section>{overview}</div></main>
 {footer_html(prefix)}</body></html>''')
     detail={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
     missing=[g['slug'] for g in GUIDES if g['slug'] not in detail]
@@ -282,7 +289,6 @@ for lang in ('fr','de'):
             diagram=f'<section>{eyebrow(ui["e_diagram"])}<h2>{esc(dt["diagram"]["title"])}</h2><div class="diagram">{bars}</div></section>'
         cells=''.join(f'<div style="flex:1;text-align:center;padding:18px 8px"><div style="width:64px;height:64px;margin:auto;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;color:var(--accent)">{i+1}</div><div style="font-weight:700;margin-top:10px">{esc(a)}</div><div style="color:var(--grey);font-size:14px">{esc(b)}</div></div>' for i,(a,b) in enumerate(dt['line']))
         checklist=''.join(f'<li>{esc(c)}</li>' for c in dt['check'])
-        deep_title,deep_text=DEEP[lang].get(p['cluster'],DEEP[lang]['Tools'])
         relcards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['related'])
         crosscards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['cross'])
         description=meta_description(t['quick'])
@@ -315,9 +321,6 @@ for lang in ('fr','de'):
 <ul style="font-size:18px;line-height:1.9">{checklist}</ul>
 <p style="color:var(--grey)">{ui['method_note']}</p></section>
 <section><div class="kit"><div><span class="mono">{ui['e_kit']}</span><h2 style="margin:6px 0">{ui['h_kit']}</h2><p>{esc(KIT[p['kit']][0 if lang=='fr' else 1])}</p><p style="color:var(--grey);font-size:13px">{ui['affiliate']}</p></div><a class="btn" href="../tools/">{ui['kit_btn']}</a></div></section>
-<section>{eyebrow(ui['e_deep'])}<h2>{deep_title}</h2>
-<p style="font-size:18px;max-width:880px">{deep_text}</p>
-<p style="font-size:18px;max-width:880px">{ui['howto']}</p></section>
 <section>{eyebrow(ui['e_sources'])}<h2>{ui['sources']}</h2>{source_list}<p style="color:var(--grey);max-width:880px">{ui['srcnote']}</p></section>
 <section>{eyebrow(ui['e_faq'])}<h2>{ui['faq']}</h2><div class="faq">{faqs}</div></section>
 <section>{eyebrow(ui['e_next'])}<h2>{ui['next']}</h2><div class="grid">{relcards}</div></section>
