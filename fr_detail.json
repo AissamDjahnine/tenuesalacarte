@@ -2377,7 +2377,7 @@
   "answer": "<b>Prévoyez $50-150 US / £35-100 UK</b> selon l'ourlet, les côtés, les bretelles et les couches.",
   "decision": "Réservez 6-8 semaines avant l'événement.",
   "mistakes": "S'y prendre à la dernière minute.",
-  "why": "Les robes de demoiselle d'honneur se commandent d'après un guide des tailles, en général selon la mensuration la plus forte : la plupart demandent donc au moins un ourlet, et souvent une reprise du corsage. Une jupe en chiffon doublée, ce sont deux ou trois ourlets, ce qui explique que même un simple changement de longueur atteigne le milieu de la fourchette.",
+  "why": "Les robes de demoiselle d'honneur se commandent d'après un guide des tailles, en général selon la mensuration la plus forte : la plupart demandent donc au moins un ourlet, et souvent une reprise du corsage. Une jupe en mousseline doublée, ce sont deux ou trois ourlets, ce qui explique que même un simple changement de longueur atteigne le milieu de la fourchette.",
   "expect": "Comptez un premier essayage environ six à huit semaines avant le mariage, et un dernier une à deux semaines avant. Demandez si le défroissage à la vapeur ou le repassage est compris dans le prix.",
   "check": [
    "Les chaussures et le soutien-gorge exacts",
@@ -2406,11 +2406,11 @@
  },
  {
   "slug": "what-is-chiffon",
-  "answer": "<b>Le chiffon est un tissu à armure toile, transparent et léger</b>, au tombé souple, en soie ou en polyester.",
-  "decision": "Le chiffon de polyester convient aux pièces que vous laverez souvent ; le chiffon de soie a un tombé plus souple, mais demande en général un nettoyage à sec.",
-  "mistakes": "Repasser à chaud directement sur l'endroit ; le laver sans protection avec des fermetures éclair et des agrafes ; couper un ourlet sans arrêter le bord.",
-  "why": "Le chiffon est tissé à partir de fils très tordus, dans une armure toile lâche et équilibrée. La torsion donne un toucher légèrement granuleux, et l'espacement des fils le rend transparent. En soie, il est mat et doux ; en polyester, plus résistant et plus nerveux.",
-  "expect": "Attendez-vous à ce que le chiffon s'effiloche aux bords coupés et s'accroche aux bijoux. Les vêtements sont en général doublés ou superposés, et les ourlets sont d'étroits ourlets roulottés, plus chers à retoucher qu'un ourlet simple.",
+  "answer": "<b>La mousseline est un tissu à armure toile, transparent et léger</b>, au tombé souple, en soie ou en polyester. En anglais, on l'appelle « chiffon ».",
+  "decision": "La mousseline de polyester convient aux pièces que vous laverez souvent ; la mousseline de soie a un tombé plus souple, mais demande en général un nettoyage à sec.",
+  "mistakes": "Repasser à chaud directement sur l'endroit ; la laver sans protection avec des fermetures éclair et des agrafes ; couper un ourlet sans arrêter le bord.",
+  "why": "La mousseline est tissée à partir de fils très tordus, dans une armure toile lâche et équilibrée. La torsion donne un toucher légèrement granuleux, et l'espacement des fils la rend transparente. En soie, elle est mate et douce ; en polyester, plus résistante et plus nerveuse.",
+  "expect": "Attendez-vous à ce que la mousseline s'effiloche aux bords coupés et s'accroche aux bijoux. Les vêtements sont en général doublés ou superposés, et les ourlets sont d'étroits ourlets roulottés, plus chers à retoucher qu'un ourlet simple.",
   "check": [
    "La fibre : soie, polyester ou viscose",
    "Une doublure ou une superposition pour l'opacité",
@@ -2458,17 +2458,17 @@
   },
   "steps": [
    "Lisez la fibre : soie ou polyester",
-   "Tenez-le à la lumière pour juger de la transparence",
+   "Tenez-la à la lumière pour juger de la transparence",
    "Vérifiez que l'ourlet est roulotté, et non plié",
    "Lavez en filet, ou confiez la soie au pressing"
   ],
   "faqs": [
    [
-    "Le chiffon est-il une fibre ?",
+    "La mousseline est-elle une fibre ?",
     "Non. C'est une armure toile transparente faite de fils tordus ; la fibre est en général de la soie ou du polyester."
    ],
    [
-    "Peut-on repasser le chiffon ?",
+    "Peut-on repasser la mousseline ?",
     "Au réglage le plus bas, sur l'envers, à travers une pattemouille. La vapeur tenue à quelques centimètres est plus sûre."
    ]
   ]

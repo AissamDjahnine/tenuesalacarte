@@ -112,6 +112,54 @@ def header_html(lang,slug='',active='',labels=None):
     languages=''.join('<a href="/{}{}" lang="{}"{}>{}</a>'.format((locale+'/') if locale else '',(slug+'/') if slug else '',locale or 'en',' aria-current="page"' if lang==(locale or 'en') else '',(locale or 'en').upper()) for locale in ('','fr','de'))
     ui=UI[lang]
     return f'<header class="top"><a class="logo" href="/" aria-label="Tenues à la Carte — {ui["home"]}"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><nav class="primary-nav" aria-label="{ui["nav"]}">{nav}</nav><div class="header-controls"><nav class="language-switcher" aria-label="{ui["language"]}">{languages}</nav><details class="mobile-menu"><summary aria-label="{ui["menu"]}"><span class="menu-icon"></span></summary><nav class="mobile-panel" aria-label="{ui["nav"]}">{nav}</nav></details></div></header>'
+# Euro price ranges for the alteration guides. Source: published price lists of 22 French and 18 German
+# alteration shops, read in December 2026; each range is the middle half (25th-75th percentile) of the
+# observed prices. '*' marks a range resting on fewer than six shops. Never derive these by converting $ or £.
+EURO_PRICES={
+'fr':{1:'10–13 €',2:'9–13 €',3:'15–20 € *',4:'13–20 €',5:'12–16 €',6:'18–26 €',7:'28–30 € *',8:'15–24 €',9:'10–16 €',10:'15–20 €',11:'17–24 €',12:'28–50 €',13:'9–10 € *',14:'15–25 €',15:'17–20 € *',16:'10–16 €',17:'12–20 €',18:'18–29 €',19:'24–30 €','zip':'15–50 €','sleeve':'12–30 €','quote':'Sur devis'},
+'de':{1:'8–15 €',2:'8–16 €',3:'13–18 €',4:'12–18 €',5:'12–20 €',6:'17–25 € *',7:'25–50 €',8:'14–21 €',9:'14–16 € *',10:'14–20 €',11:'12–24 €',12:'26–40 €',13:'6–10 € *',14:'12–18 €',15:'25–29 € *',16:'8–10 € *',17:'9–16 €',18:'15–20 €',19:'15–25 €','zip':'12–40 €','sleeve':'9–25 €','quote':'Nach Angebot'},
+}
+# Guide -> price key for each table row, in row order.
+EURO_ROWS={
+'cost-to-hem-pants':[1,2,3,4],
+'cost-to-alter-a-dress':[5,6,8,9,11],
+'cost-to-replace-zipper':[10,11,12,13],
+'cost-to-take-in-waist-pants':[14,15,16],
+'clothing-alteration-price-list':[1,5,14,'zip','sleeve'],
+'cost-to-hem-a-dress':[5,6,7],
+'cost-to-shorten-sleeves':[17,18,19],
+'cost-jeans-original-hem':[2,3],
+'bridesmaid-dress-alterations-cost':[7,'quote','quote','quote'],
+}
+EURO_HEAD={'fr':'Fourchette France','de':'Spanne Deutschland'}
+EURO_NOTE={
+'fr':'Prix en euros : relevés en décembre 2026 sur les grilles tarifaires publiques de 22 ateliers de retouche en France (moitié centrale des prix observés). Les fournitures, comme la fermeture éclair, sont souvent en supplément. * Moins de six ateliers : valeur indicative.',
+'de':'Euro-Preise: Auswertung veröffentlichter Preislisten von 18 Änderungsschneidereien in Deutschland, Stand Dezember 2026 (mittlere Hälfte der beobachteten Preise). Material wie der Reißverschluss kommt oft hinzu. * Weniger als sechs Betriebe: Richtwert.',
+}
+EURO_NOTE_BRIDESMAID={
+'fr':' Aucun atelier ne publie de tarif propre aux robes de demoiselle d’honneur : la ligne « ourlet » reprend la fourchette des robes de soirée, le reste se fait sur devis.',
+'de':' Keine Schneiderei veröffentlicht eigene Preise für Brautjungfernkleider: Die Zeile „Saum“ zeigt die Spanne für Abendkleider, alles Weitere nach Angebot.',
+}
+EURO_NOTE_FORMAL={
+'fr':' La ligne « habillé » correspond à l’ourlet simple d’une robe de soirée ; les robes perlées ou à plusieurs épaisseurs de tulle se font sur devis.',
+'de':' Die Zeile „Festlich“ entspricht dem einfachen Saum eines Abendkleids; Kleider mit Perlen oder mehreren Tülllagen nach Angebot.',
+}
+def add_euro(table,slug,lang):
+    """Insert the local euro column right after the job column; returns (table, note)."""
+    prices=EURO_PRICES[lang]
+    if slug=='hem-pants-at-home-vs-tailor':
+        # Only the tailor row has local data: its cost cell is the plain trouser hem.
+        rows=re.findall(r'<tr.*?</tr>',table,flags=re.S)
+        last=re.sub(r'(<td>.*?</td>)<td>.*?</td>',lambda m:m.group(1)+'<td>'+prices[1]+'</td>',rows[-1],count=1,flags=re.S)
+        return table.replace(rows[-1],last),EURO_NOTE[lang]
+    keys=EURO_ROWS.get(slug)
+    if not keys: return table,''
+    rows=re.findall(r'<tr.*?</tr>',table,flags=re.S)
+    if len(rows)!=len(keys)+1: raise SystemExit(f'Euro rows out of step with the table of {slug}')
+    out=[re.sub(r'(</th>)',r'\1<th>'+EURO_HEAD[lang]+'</th>',rows[0],count=1)]
+    for row,key in zip(rows[1:],keys):
+        out.append(re.sub(r'(</td>)',lambda m:m.group(1)+'<td>'+prices[key]+'</td>',row,count=1))
+    return '<table>'+''.join(out)+'</table>',EURO_NOTE[lang]+(EURO_NOTE_BRIDESMAID[lang] if slug.startswith('bridesmaid') else '')+(EURO_NOTE_FORMAL[lang] if slug=='cost-to-hem-a-dress' else '')
 # Layout strings that mirror the English templates in build.py, so every language renders the same page structure.
 UI['fr'].update(eyebrow='La mode pratique, montrée plutôt que racontée',cta='Convertir ma taille ↗',count='guides visuels',guides='Guides',start='Commencez par la pièce.',trust='Confiance',guide_label='Guide',e_table='Le tableau visuel',e_method='Méthode',e_deep='En détail',e_sources='Sources',e_faq='FAQ',e_next='À lire ensuite')
 UI['de'].update(eyebrow='Praktische Mode, gezeigt statt nur erklärt',cta='Meine Größe umrechnen ↗',count='visuelle Ratgeber',guides='Ratgeber',start='Beginne mit dem Kleidungsstück.',trust='Vertrauen',guide_label='Ratgeber',e_table='Die Tabelle',e_method='Methode',e_deep='Im Detail',e_sources='Quellen',e_faq='FAQ',e_next='Weiterlesen')
@@ -198,6 +246,8 @@ for lang in ('fr','de'):
         source_match=re.search(r'<h2>Sources we relied on</h2>.*?(<ul[^>]*>.*?</ul>)',en,re.S)
         source_list=source_match.group(1) if source_match else ''
         table=translate_table(re.search(r'<table>.*?</table>',en,re.S).group(0),lang)
+        table,euro_note=add_euro(table,p['slug'],lang)
+        euro_note=f'<p style="color:var(--grey)">{esc(euro_note)}</p>' if euro_note else ''
         # Interactive converters are taken from the English page and their visible strings translated.
         calc=re.search(r'guide</label></div></div>\n(.*?)\n<div class="wrap">\n<section>',en,re.S).group(1)
         for src,dst in sorted(CALC_TERMS.items(),key=lambda kv:-len(kv[0])):
@@ -231,7 +281,7 @@ for lang in ('fr','de'):
 {calc}
 <div class="wrap">
 <section>{eyebrow(ui['e_table'])}<h2>{ui['table']}</h2><div class="table-wrap">{table}</div>
-<p style="color:var(--grey)">{ui['note_table']}</p></section>
+<p style="color:var(--grey)">{ui['note_table']}</p>{euro_note}</section>
 <section>{eyebrow(ui['e_method'])}<h2>{ui['method']}</h2><div class="steps">{steps}</div></section>
 <section>{eyebrow(ui['e_decision'])}<h2>{ui['h_decision']}</h2><p style="font-size:20px;max-width:820px">{esc(dt['decision'])}</p>
 <h2 style="margin-top:44px">{ui['h_mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(dt['mistakes'])}</p></section>

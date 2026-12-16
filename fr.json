@@ -1324,8 +1324,8 @@
   },
   {
     "slug": "what-is-chiffon",
-    "title": "Qu'est-ce que le chiffon ? Guide des tissus",
-    "quick": "Le chiffon est un tissu uni, transparent et léger, au tombé souple, en soie ou en polyester.",
+    "title": "Qu'est-ce que la mousseline ? Guide des tissus",
+    "quick": "La mousseline (« chiffon » en anglais) est un tissu uni, transparent et léger, au tombé souple, en soie ou en polyester.",
     "steps": [
       "Lisez la composition",
       "Appréciez le tombé/la texture",
@@ -1334,11 +1334,11 @@
     ],
     "faqs": [
       [
-        "Le chiffon est-il une fibre ?",
+        "La mousseline est-elle une fibre ?",
         "En général, c'est une structure tissée/tricotée ; vérifiez la composition."
       ],
       [
-        "Comment le laver ?",
+        "Comment la laver ?",
         "Suivez les indications selon la fibre et l'étiquette."
       ]
     ]
