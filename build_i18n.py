@@ -270,6 +270,8 @@ for lang in ('fr','de'):
         calc=re.search(r'guide</label></div></div>\n(.*?)\n<div class="wrap">\n<section>',en,re.S).group(1)
         for src,dst in sorted(CALC_TERMS.items(),key=lambda kv:-len(kv[0])):
             calc=calc.replace(src,dst[0 if lang=='fr' else 1])
+        # Calculated results use the decimal comma, like the rest of the page.
+        calc=calc.replace('v.oninput=f;f();','const g=()=>{f();o.textContent=o.textContent.replace(/(\\d)\\.(\\d)/g,"$1,$2")};v.oninput=g;g();')
         steps=''.join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
         extra=dt.get('extra') if p.get('extra') else None
         faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in list(dt.get('faqs',t['faqs']))+(extra['faqs'] if extra else []))
