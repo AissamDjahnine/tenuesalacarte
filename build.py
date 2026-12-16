@@ -674,28 +674,27 @@ def headings(p):
                  why="Why does this method work?",check="What do you need before you start?",mis_lead="Avoid these mistakes: ")
     return h
 def lead(prefix,text): return (prefix+text[0].lower()+text[1:]) if prefix else text
-# Step illustrations for stain guides: our own line drawings, one per kind of action.
-_S='fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
-_A='fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"'
-_F='fill="var(--sand)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"'
-def _drop(x,y,style): return f'<path d="M{x} {y}c-3 4-5 6.5-5 9a5 5 0 0 0 10 0c0-2.500-2-5-5-9z" {style}/>'
+# Step icons for stain guides, 24x24 line icons.
+# 13 are from Tabler Icons (https://github.com/tabler/tabler-icons), MIT License, Copyright (c) 2020-2026 Paweł Kuna;
+# the full licence text ships in assets/TABLER-ICONS-LICENSE.txt. Tabler names: nowater=droplet-off, powder=salt, inspect=zoom-check, tap=faucet, spray=spray, wash=wash-machine, hanger=hanger, label=tag, dropper=color-picker, repeat=refresh, soak=bucket-droplet, sun=sun, lemon=lemon.
+# blot, spoon and soap are our own drawings in the same grid and line weight (Tabler has no close match).
 STEP_ICONS={
- "blot":f'<ellipse cx="32" cy="50" rx="15" ry="4.500" {_A}/><rect x="16" y="24" width="32" height="18" rx="5" {_F}/><path d="M32 8v12m-5-5 5 5 5-5" {_S}/>',
- "nowater":_drop(32,14,_F.replace('2"','2" transform="scale(1.6) translate(-12 -6)"',1))+f'<path d="M14 50 50 14" {_A}/>',
- "powder":f'<path d="M22 30h20l-2 24H24z" {_F}/><path d="M20 30a12 8 0 0 1 24 0z" {_F}/><path d="M27 24h.01M32 22h.01M37 24h.01" {_S}/><path d="M12 12h.01M18 8h.01M22 14h.01M14 19h.01" {_A}/>',
- "soap":f'<path d="M22 28h20v24a4 4 0 0 1-4 4H26a4 4 0 0 1-4-4z" {_F}/><path d="M28 28v-8h8v8M32 20v-8h10" {_S}/>'+_drop(48,18,_A),
- "inspect":f'<circle cx="28" cy="28" r="15" {_F}/><path d="M39 39l14 14" {_S}/><path d="M21 28l5 5 9-10" {_A}/>',
- "tap":f'<path d="M10 16h22a10 10 0 0 1 10 10v4H32v-4H10z" {_F}/><path d="M20 16V8m-6 0h12" {_S}/>'+_drop(37,36,_A)+f'<path d="M26 54h22" {_A}/>',
- "spray":f'<path d="M24 30h16v22a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4z" {_F}/><path d="M26 30v-8h14l-4 8M26 22l-8-4v8l8 2" {_S}/><path d="M48 14h.01M52 20h.01M48 26h.01M54 12h.01M56 26h.01" {_A}/>',
- "wash":f'<rect x="12" y="8" width="40" height="48" rx="6" {_F}/><path d="M12 20h40M19 14h.01M25 14h.01" {_S}/><circle cx="32" cy="37" r="11" {_A}/><path d="M24 39c3-3 5 3 8 0s5 3 8 0" {_A}/>',
- "hanger":f'<path d="M32 20c0-3 4-3 4-7a4 4 0 0 0-8 0" {_S}/><path d="M32 20 8 36a2 2 0 0 0 1 4h46a2 2 0 0 0 1-4z" {_F}/><path d="M20 48v6M32 46v10M44 48v6" {_A}/>',
- "label":f'<path d="M18 12h28v40H18z" {_F}/><path d="M26 6v6m12-6v6" {_S}/><path d="M24 24h16l-2 10H26z" {_A}/><path d="M26 42h12M26 47h8" {_S}/>',
- "dropper":f'<path d="M40 8l16 16-6 6-16-16z" {_F}/><path d="M37 17 18 36l-4 12 12-4 19-19" {_S}/>'+_drop(14,50,_A.replace('2.4"','2.4" transform="translate(0 -2) scale(.9) translate(1 6)"',1)),
- "repeat":f'<path d="M12 30a20 20 0 0 1 34-12l6 6m0-12v12H40" {_S}/><path d="M52 34a20 20 0 0 1-34 12l-6-6m0 12V40h12" {_A}/>',
- "soak":f'<path d="M8 28h48l-4 22a6 6 0 0 1-6 5H18a6 6 0 0 1-6-5z" {_F}/><path d="M14 38c4-3 6 3 10 0s6 3 10 0 6 3 10 0 4 2 6 0" {_A}/><path d="M22 22a10 6 0 0 1 20 0" {_S}/>',
- "spoon":f'<ellipse cx="44" cy="20" rx="9" ry="12" transform="rotate(40 44 20)" {_F}/><path d="M37 29 12 54" {_S}/><path d="M40 50h.01M46 54h.01M50 46h.01" {_A}/>',
- "sun":f'<circle cx="32" cy="32" r="10" {_F}/><path d="M32 8v8m0 32v8M8 32h8m32 0h8M15 15l6 6m22 22 6 6M49 15l-6 6M21 43l-6 6" {_A}/>',
- "lemon":f'<circle cx="32" cy="32" r="20" {_F}/><circle cx="32" cy="32" r="14" {_A}/><path d="M32 18v28M18 32h28M22 22l20 20M42 22 22 42" {_A}/>',
+ "blot":'<path d="M7 3h7l4 4v8h-11z"/><path d="M14 3v4h4"/><path d="M8 19.5a4 1.5 0 1 0 8 0a4 1.5 0 1 0 -8 0"/><path d="M3.5 13v-4"/><path d="M20.5 13v-4"/>',
+ "nowater":'<path d="M18.963 14.938a6.54 6.54 0 0 0 -.899 -4.06l-4.89 -7.26c-.42 -.626 -1.287 -.804 -1.936 -.398a1.376 1.376 0 0 0 -.41 .397l-1.282 1.9m-1.625 2.415l-1.986 2.946c-1.695 2.837 -1.035 6.44 1.567 8.545c2.602 2.105 6.395 2.105 8.996 0a6.83 6.83 0 0 0 1.376 -1.499" /><path d="M3 3l18 18" />',
+ "powder":'<path d="M12 13v.01" /><path d="M10 16v.01" /><path d="M14 16v.01" /><path d="M7.5 8h9l-.281 -2.248a2 2 0 0 0 -1.985 -1.752h-4.468a2 2 0 0 0 -1.986 1.752l-.28 2.248" /><path d="M7.5 8l-1.612 9.671a2 2 0 0 0 1.973 2.329h8.278a2 2 0 0 0 1.973 -2.329l-1.612 -9.671" />',
+ "soap":'<path d="M8 10h8v9a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2z"/><path d="M10 10v-3h4v3"/><path d="M12 7v-3h4"/><path d="M11 15h2"/>',
+ "inspect":'<path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" /><path d="M21 21l-6 -6" /><path d="M7 10l2 2l4 -4" />',
+ "tap":'<path d="M4 9h11a5 5 0 0 1 5 5v2h-4v-2a1 1 0 0 0 -1 -1h-11" /><path d="M4 7v8" /><path d="M10 9v-4" /><path d="M7 5h6" /><path d="M18 20v.01" />',
+ "spray":'<path d="M4 12a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v7a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2l0 -7" /><path d="M6 10v-4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v4" /><path d="M15 7h.01" /><path d="M18 9h.01" /><path d="M18 5h.01" /><path d="M21 3h.01" /><path d="M21 7h.01" /><path d="M21 11h.01" /><path d="M10 7h1" />',
+ "wash":'<path d="M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14" /><path d="M8 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M8 6h.01" /><path d="M11 6h.01" /><path d="M14 6h2" /><path d="M8 14c1.333 -.667 2.667 -.667 4 0c1.333 .667 2.667 .667 4 0" />',
+ "hanger":'<path d="M14 6a2 2 0 1 0 -4 0c0 1.667 .67 3 2 4h-.008l7.971 4.428a2 2 0 0 1 1.029 1.749v.823a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-.823a2 2 0 0 1 1.029 -1.749l7.971 -4.428" />',
+ "label":'<path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3" />',
+ "dropper":'<path d="M11 7l6 6" /><path d="M4 16l11.7 -11.7a1 1 0 0 1 1.4 0l2.6 2.6a1 1 0 0 1 0 1.4l-11.7 11.7h-4v-4" />',
+ "repeat":'<path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" />',
+ "soak":'<path d="M5 16l1.465 1.638a2 2 0 1 1 -3.015 .099l1.55 -1.737" /><path d="M13.737 9.737c2.299 -2.3 3.23 -5.095 2.081 -6.245c-1.15 -1.15 -3.945 -.217 -6.244 2.082c-2.3 2.299 -3.231 5.095 -2.082 6.244c1.15 1.15 3.946 .218 6.245 -2.081" /><path d="M7.492 11.818c.362 .362 .768 .676 1.208 .934l6.895 4.047c1.078 .557 2.255 -.075 3.692 -1.512c1.437 -1.437 2.07 -2.614 1.512 -3.692c-.372 -.718 -1.72 -3.017 -4.047 -6.895a6.015 6.015 0 0 0 -.934 -1.208" />',
+ "spoon":'<path d="M3 12c0 3.5 2.5 6 6 6s6 -2.5 6 -6z"/><path d="M15 13l6 -5"/><path d="M6 9h.01"/><path d="M9 7h.01"/><path d="M11 9.5h.01"/>',
+ "sun":'<path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />',
+ "lemon":'<path d="M17.536 3.393c3.905 3.906 3.905 10.237 0 14.143c-3.906 3.905 -10.237 3.905 -14.143 0l14.143 -14.143" /><path d="M5.868 15.06a6.5 6.5 0 0 0 9.193 -9.192" /><path d="M10.464 10.464l4.597 4.597" /><path d="M10.464 10.464v6.364" /><path d="M10.464 10.464h6.364" />',
 }
 STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-remove-red-wine-stain":"blot tap spray inspect","how-to-remove-deodorant-stains":"inspect spray wash hanger",
  "how-to-remove-ink-from-clothes":"label dropper blot wash","how-to-remove-blood-stain":"tap blot spray inspect","how-to-remove-foundation-makeup":"blot soap spray inspect",
@@ -706,7 +705,7 @@ STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-
 def step_icon(p,i):
     keys=STAIN_STEPS.get(p['slug'])
     if not keys: return ''
-    return f'<svg class="ico" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">{STEP_ICONS[keys.split()[i]]}</svg>'
+    return f'<svg class="ico" viewBox="0 0 24 24" width="56" height="56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{STEP_ICONS[keys.split()[i]]}</svg>'
 def _sentences(s):
     text=html.unescape(re.sub(r'<[^>]+>','',str(s)))
     return [x for x in re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-ÝÄÖÜ„«])',re.sub(r'\s+',' ',text).strip()) if x]
