@@ -200,12 +200,12 @@
     ],
     "faqs": [
       [
-        "Puis-je laver le cachemire en machine ?",
-        "Souvent oui, en cycle laine à 30°C dans un filet de lavage, si l'étiquette l'autorise."
+        "Peut-on laver le cachemire en machine ?",
+        "Souvent oui, si l’étiquette l’autorise. Utilisez le programme laine à 30 °C et placez le vêtement dans un filet de lavage."
       ],
       [
-        "À quelle fréquence ?",
-        "Aérez entre les ports ; lavez tous les 3–5 ports ou en cas de tache."
+        "À quelle fréquence faut-il laver le cachemire ?",
+        "Aérez-le entre deux ports. Lavez-le tous les trois à cinq ports, ou dès qu’il est taché."
       ]
     ]
   },
@@ -221,12 +221,12 @@
     ],
     "faqs": [
       [
-        "La soie peut-elle passer en machine ?",
-        "Uniquement la soie lavable, en cycle délicat dans un filet de lavage."
+        "Peut-on laver la soie en machine ?",
+        "Uniquement si la soie est indiquée comme lavable. Utilisez le programme délicat et placez le vêtement dans un filet de lavage."
       ],
       [
-        "Pourquoi y a-t-il des auréoles d'eau ?",
-        "Un séchage irrégulier ; défroissez délicatement à la vapeur ou relavez de manière uniforme."
+        "Pourquoi la soie fait-elle des auréoles d’eau ?",
+        "Les auréoles viennent d’un séchage irrégulier. Passez délicatement la zone à la vapeur, ou relavez tout le vêtement de façon uniforme."
       ]
     ]
   },
@@ -242,12 +242,12 @@
     ],
     "faqs": [
       [
-        "Le lin rétrécit-il ?",
-        "Un peu lors des premiers lavages, surtout à chaud."
+        "Le lin rétrécit-il au lavage ?",
+        "Le lin rétrécit un peu lors des premiers lavages. Il rétrécit davantage à l’eau chaude."
       ],
       [
         "Pourquoi le lin est-il raide après le lavage ?",
-        "Il s'assouplit avec le port et les lavages."
+        "Cette raideur est passagère. Le lin s’assouplit à mesure qu’on le porte et qu’on le lave."
       ]
     ]
   },
@@ -264,11 +264,11 @@
     "faqs": [
       [
         "La rayonne et la viscose, est-ce la même chose ?",
-        "La viscose est un type de rayonne ; les étiquettes US indiquent souvent « rayon »."
+        "La viscose est un type de rayonne. Les étiquettes américaines indiquent souvent « rayon » pour le même tissu."
       ],
       [
-        "Pourquoi a-t-il rétréci ?",
-        "La chaleur et l'agitation alors que les fibres étaient fragiles et mouillées."
+        "Pourquoi ma viscose a-t-elle rétréci ?",
+        "Les fibres de viscose sont fragiles quand elles sont mouillées. La chaleur et l’agitation à ce moment-là font rétrécir le vêtement."
       ]
     ]
   },
@@ -284,12 +284,12 @@
     ],
     "faqs": [
       [
-        "Lequel est le plus chaud ?",
-        "Le cachemire, à poids égal."
+        "Lequel est le plus chaud, le cachemire ou le mérinos ?",
+        "Le cachemire est le plus chaud, à poids égal."
       ],
       [
-        "Lequel dure le plus longtemps ?",
-        "Généralement le mérinos, à entretien équivalent."
+        "Lequel dure le plus longtemps, le cachemire ou le mérinos ?",
+        "Le mérinos dure généralement plus longtemps, à entretien équivalent."
       ]
     ]
   },
@@ -305,12 +305,12 @@
     ],
     "faqs": [
       [
-        "Le satin est-il un tissu ?",
-        "C'est une armure qui peut être réalisée dans de nombreuses fibres."
+        "Le satin est-il un tissu ou une armure ?",
+        "Le satin est une armure, pas une fibre. Il peut être réalisé dans de nombreuses fibres, dont la soie et le polyester."
       ],
       [
-        "Satin de soie ou satin de polyester ?",
-        "Même famille d'armure, mais fibre, entretien et prix différents."
+        "Quelle différence entre un satin de soie et un satin de polyester ?",
+        "Ils appartiennent à la même famille d’armure. La fibre, l’entretien et le prix sont différents."
       ]
     ]
   },
@@ -326,12 +326,12 @@
     ],
     "faqs": [
       [
-        "Lequel est le mieux pour l'été ?",
-        "Généralement le lin, pour sa respirabilité et son évacuation de l'humidité."
+        "Le lin ou le coton : lequel est le mieux pour l’été ?",
+        "Le lin est généralement préférable en été. Il laisse mieux passer l’air et évacue plus vite l’humidité."
       ],
       [
-        "Et un mélange lin-coton ?",
-        "Un bon compromis au quotidien."
+        "Un mélange lin-coton est-il un bon choix ?",
+        "Oui. Un mélange lin-coton est un compromis pratique entre les deux."
       ]
     ]
   },
@@ -347,12 +347,12 @@
     ],
     "faqs": [
       [
-        "Laquelle est la plus durable ?",
-        "Cela dépend du producteur et du procédé ; le lyocell en circuit fermé est souvent privilégié."
+        "Viscose, modal ou lyocell : laquelle est la plus durable ?",
+        "Cela dépend du producteur et du procédé. Le lyocell produit en circuit fermé est souvent privilégié."
       ],
       [
-        "Laquelle rétrécit le moins ?",
-        "Généralement le lyocell/modal plutôt que la viscose."
+        "Viscose, modal ou lyocell : laquelle rétrécit le moins ?",
+        "Le lyocell et le modal rétrécissent généralement moins que la viscose."
       ]
     ]
   },
@@ -368,12 +368,12 @@
     ],
     "faqs": [
       [
-        "200 gsm, est-ce épais ?",
-        "Poids moyen ; épais pour un t-shirt, normal pour beaucoup de robes."
+        "Un tissu de 200 gsm est-il épais ?",
+        "C’est un tissu de poids moyen. C’est épais pour un t-shirt et normal pour beaucoup de robes."
       ],
       [
-        "200 gsm en oz ?",
-        "Environ 5.9 oz par yard carré."
+        "Combien font 200 gsm en onces ?",
+        "200 gsm correspondent à environ 5,9 oz par yard carré."
       ]
     ]
   },
@@ -389,12 +389,12 @@
     ],
     "faqs": [
       [
-        "19 ou 22 momme ?",
-        "Le 22 est plus dense et plus lourd, et généralement plus cher."
+        "Quelle différence entre une soie de 19 et de 22 momme ?",
+        "Une soie de 22 momme est plus dense et plus lourde qu’une soie de 19 momme. Elle est généralement plus chère."
       ],
       [
-        "Que signifie « mm » sur la soie ?",
-        "Momme, et non millimètres."
+        "Que signifie « mm » sur une étiquette de soie ?",
+        "Sur la soie, « mm » désigne le momme, une unité de poids. Il ne s’agit pas de millimètres."
       ]
     ]
   },
@@ -746,12 +746,12 @@
     ],
     "faqs": [
       [
-        "10 000 mm est-il imperméable ?",
-        "Oui pour la plupart des pluies, avec une construction étanche."
+        "Un indice de 10 000 mm est-il imperméable ?",
+        "Oui, pour la plupart des pluies. Le vêtement doit aussi avoir une construction étanche, par exemple des coutures étanchées."
       ],
       [
-        "Résistant à l’eau ou imperméable ?",
-        "Résistant repousse la pluie légère ; imperméable utilise membrane/enduction + coutures."
+        "Quelle différence entre résistant à l’eau et imperméable ?",
+        "Un tissu résistant à l’eau repousse une pluie légère. Un vêtement imperméable associe une membrane ou une enduction à des coutures étanches."
       ]
     ]
   },
@@ -767,12 +767,12 @@
     ],
     "faqs": [
       [
-        "Le denim 12 oz est-il lourd ?",
-        "Moyennement lourd ; standard pour les jeans de qualité."
+        "Un denim de 12 oz est-il lourd ?",
+        "Il est moyennement lourd. 12 oz est le poids standard des jeans de qualité."
       ],
       [
-        "12 oz en gsm ?",
-        "Environ 407 gsm."
+        "Combien font 12 oz de denim en gsm ?",
+        "Un denim de 12 oz correspond à environ 407 gsm."
       ]
     ]
   },
@@ -788,12 +788,12 @@
     ],
     "faqs": [
       [
-        "Que signifie une croix ?",
-        "Ne pas faire ce traitement."
+        "Que signifie une croix sur un symbole d’entretien ?",
+        "Une croix signifie qu’il ne faut pas appliquer ce traitement. Un fer barré, par exemple, signifie : ne pas repasser."
       ],
       [
-        "Symbole de lavage à la main ?",
-        "Une main dans une cuve."
+        "Quel est le symbole du lavage à la main ?",
+        "Le symbole du lavage à la main est une main dans une cuve."
       ]
     ]
   },
@@ -893,12 +893,12 @@
     ],
     "faqs": [
       [
-        "Puis-je laver la laine en machine ?",
-        "Si l'étiquette l'autorise, programme laine à 30°C."
+        "Peut-on laver la laine en machine ?",
+        "Oui, si l’étiquette l’autorise. Utilisez le programme laine à 30 °C."
       ],
       [
-        "Pourquoi la laine a-t-elle rétréci ?",
-        "À cause du feutrage provoqué par la chaleur et l'agitation."
+        "Pourquoi mon pull en laine a-t-il rétréci ?",
+        "La laine rétrécit par feutrage. La chaleur et l’agitation font s’accrocher les fibres entre elles."
       ]
     ]
   },
@@ -914,12 +914,12 @@
     ],
     "faqs": [
       [
-        "Lyocell ou viscose ?",
-        "Le lyocell est plus résistant à l'état humide et plus stable."
+        "Quelle différence entre le lyocell et la viscose ?",
+        "Le lyocell est plus résistant que la viscose à l’état humide. Il garde aussi mieux sa forme."
       ],
       [
         "Le lyocell est-il respirant ?",
-        "Oui, il est à base de cellulose et absorbe l'humidité."
+        "Oui. Le lyocell est à base de cellulose et absorbe l’humidité."
       ]
     ]
   },
@@ -935,12 +935,12 @@
     ],
     "faqs": [
       [
-        "Quel est le lavage universel le plus sûr ?",
-        "30°C en cycle délicat pour les matières fragiles mélangées, si l'étiquette l'autorise."
+        "Quel est le réglage de lavage le plus sûr pour des tissus mélangés ?",
+        "Un cycle délicat à 30 °C est le choix le plus sûr pour des matières fragiles mélangées. Vérifiez que chaque étiquette l’autorise."
       ],
       [
-        "Qu'est-ce qui abîme le plus les vêtements ?",
-        "La chaleur, les enzymes sur la laine et la soie, et le séchage en machine des taches."
+        "Qu’est-ce qui abîme le plus les vêtements au lavage ?",
+        "La chaleur fait le plus de dégâts. Viennent ensuite les lessives enzymatiques sur la laine ou la soie, et le passage d’une tache au sèche-linge."
       ]
     ]
   },
@@ -1040,12 +1040,12 @@
     ],
     "faqs": [
       [
-        "Lequel dure le plus longtemps ?",
-        "Souvent le polyester, mais le coton vieillit bien."
+        "Lequel dure le plus longtemps, le coton ou le polyester ?",
+        "Le polyester dure souvent plus longtemps. Le coton, lui, vieillit mieux."
       ],
       [
-        "Avantages des mélanges ?",
-        "Ils combinent les qualités des deux."
+        "Quels sont les avantages d’un mélange coton-polyester ?",
+        "Un mélange réunit les qualités des deux fibres."
       ]
     ]
   },
@@ -1061,12 +1061,12 @@
     ],
     "faqs": [
       [
-        "Lequel est le plus chaud ?",
-        "La laine, qui apporte une chaleur respirante."
+        "Lequel est le plus chaud, la laine ou l’acrylique ?",
+        "La laine est plus chaude. Sa chaleur est aussi respirante."
       ],
       [
-        "Les mites attaquent-elles l'acrylique ?",
-        "Les mites préfèrent la laine ; rangez vos vêtements propres."
+        "Les mites attaquent-elles l’acrylique ?",
+        "Les mites préfèrent la laine. Rangez toutes vos mailles propres pour les tenir à distance."
       ]
     ]
   },
@@ -1082,12 +1082,12 @@
     ],
     "faqs": [
       [
-        "Lequel rétrécit le moins ?",
-        "Le lyocell, en général."
+        "Lequel rétrécit le moins, le modal ou le lyocell ?",
+        "Le lyocell rétrécit généralement moins que le modal."
       ],
       [
-        "Lequel pour les robes ?",
-        "Les deux ; le lyocell est fluide, le modal est doux."
+        "Le modal ou le lyocell : lequel choisir pour une robe ?",
+        "Les deux conviennent pour une robe. Le lyocell est plus fluide et le modal plus doux."
       ]
     ]
   },

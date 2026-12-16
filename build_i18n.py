@@ -254,13 +254,26 @@ def eyebrow(text): return f'<span class="mono" style="color:var(--accent)">{esc(
 STAIN_H={'fr':dict(steps_tail=', étape par étape ?',steps_chart='Comment traiter une tache, étape par étape ?',h_decision='Quels tissus demandent une autre méthode ?',h_mistakes='Quelles erreurs rendent la tache définitive ?',h_why='Pourquoi cette méthode fonctionne-t-elle ?',h_check='De quoi avez-vous besoin avant de commencer ?',mis_lead='Erreurs à éviter : '),
  'de':dict(steps_chart='Wie behandelt man einen Fleck, Schritt für Schritt?',h_decision='Welche Stoffe brauchen eine andere Methode?',h_mistakes='Welche Fehler machen den Fleck dauerhaft?',h_why='Warum funktioniert diese Methode?',h_check='Was brauchst du, bevor du anfängst?',mis_lead='Diese Fehler solltest du vermeiden: ')}
 DE_ARTICLE={'how-to-remove-grease-stain':'einen ','how-to-remove-red-wine-stain':'einen '}
+FABRIC_H={'fr':dict(wash_tail=', étape par étape ?',vs='Comment choisir ?',number='Comment utiliser ce chiffre au moment d’acheter ?',whatis='Comment reconnaître et entretenir ce tissu ?',
+  symbols='Comment lire une étiquette d’entretien, étape par étape ?',chart='Comment laver ses vêtements sans risque, étape par étape ?',
+  h_decision='Dans quels cas le conseil change-t-il ?',h_mistakes='Quelles erreurs éviter ?',h_why='Quelle est l’explication ?',h_check='Que vérifier d’abord ?',mis_lead='Erreurs à éviter : '),
+ 'de':dict(vs='Wie entscheidest du dich?',number='Wie nutzt du diese Zahl beim Kauf?',whatis='Wie erkennst und pflegst du diesen Stoff?',
+  symbols='Wie liest man ein Pflegeetikett, Schritt für Schritt?',chart='Wie wäscht man Kleidung sicher, Schritt für Schritt?',
+  h_decision='Wann gilt etwas anderes?',h_mistakes='Welche Fehler solltest du vermeiden?',h_why='Was ist die Erklärung?',h_check='Was solltest du zuerst prüfen?',mis_lead='Diese Fehler solltest du vermeiden: ')}
 def stain_headings(lang,p,title,ui):
-    """Question headings for stain guides; other sections keep the shared labels."""
+    """Question headings for stain and fabric care guides; other sections keep the shared labels."""
     h=dict(method=ui['method'],h_decision=ui['h_decision'],h_mistakes=ui['h_mistakes'],h_why=ui['h_why'],h_check=ui['h_check'],mis_lead='')
-    if p['cluster']!='Stains':return h
-    k=STAIN_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')})
-    if lang=='fr': h['method']=title+k['steps_tail'] if title.startswith('Comment ') else k['steps_chart']
-    else: h['method']='Wie entfernt man '+DE_ARTICLE.get(p['slug'],'')+title[:-len(' entfernen')]+', Schritt für Schritt?' if title.endswith(' entfernen') else k['steps_chart']
+    if p['cluster']=='Stains':
+        k=STAIN_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')})
+        if lang=='fr': h['method']=title+k['steps_tail'] if title.startswith('Comment ') else k['steps_chart']
+        else: h['method']='Wie entfernt man '+DE_ARTICLE.get(p['slug'],'')+title[:-len(' entfernen')]+', Schritt für Schritt?' if title.endswith(' entfernen') else k['steps_chart']
+    elif p['cluster']=='Fabric care':
+        k=FABRIC_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')}); s=p['slug']
+        if s.startswith('how-to-wash-'): h['method']=(title+k['wash_tail']) if lang=='fr' else 'Wie wäscht man '+title[:-len(' waschen')]+', Schritt für Schritt?'
+        elif '-vs-' in s: h['method']=k['vs']
+        elif s=='laundry-care-symbols-chart': h['method']=k['symbols']
+        elif s=='fabric-care-chart': h['method']=k['chart']
+        else: h['method']=k['whatis'] if s.startswith('what-is-') else k['number']
     return h
 def lead(lang,prefix,text):
     if not prefix:return text

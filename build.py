@@ -662,21 +662,69 @@ FAQ_FULL={'how-to-remove-grease-stain': [('How do you get an old grease stain ou
                                        ('How do you prevent yellow armpit stains?', 'Let deodorant dry before dressing and wash garments promptly. Avoid fabric-softener build-up.')],
  'stain-removal-chart': [('What is the first step for any stain?', 'Blot the stain and identify what it is. Rinse with cold water if you are unsure.'),
                          ('When should a stain go to a professional cleaner?', 'Take silk, cashmere and lace to a professional. Do the same for any piece that is valuable.')]}
+FAQ_FULL.update({'how-to-wash-cashmere': [('Can you machine wash cashmere?', 'Often yes, if the care label allows it. Use the wool cycle at 30°C and put the garment in a mesh bag.'),
+                          ('How often should you wash cashmere?', 'Air it between wears. Wash it every three to five wears, or when it is soiled.')],
+ 'how-to-wash-silk': [('Can you wash silk in a washing machine?', 'Only if the silk is labelled washable. Use the delicate cycle and put the garment in a mesh bag.'),
+                      ('Why does silk get water spots?', 'Water spots come from uneven drying. Steam the area gently, or rewash the whole garment evenly.')],
+ 'how-to-wash-linen': [('Does linen shrink when you wash it?', 'Linen shrinks a little in its first washes. It shrinks more in hot water.'),
+                       ('Why is linen stiff after washing?', 'The stiffness is temporary. Linen softens with wear and with each wash.')],
+ 'how-to-wash-viscose-rayon': [('Is rayon the same as viscose?', 'Viscose is a type of rayon. US labels often say rayon for the same fabric.'),
+                               ('Why did my viscose shrink?', 'Viscose fibres are weak when wet. Heat and agitation at that stage make the garment shrink.')],
+ 'cashmere-vs-merino-wool': [('Which is warmer, cashmere or merino?', 'Cashmere is warmer, weight for weight.'), ('Which lasts longer, cashmere or merino?', 'Merino usually lasts longer when both get similar care.')],
+ 'silk-vs-satin': [('Is satin a fabric or a weave?', 'Satin is a weave, not a fibre. It can be made from many fibres, including silk and polyester.'),
+                   ('What is the difference between silk satin and polyester satin?', 'They belong to the same weave family. The fibre, the care and the price are different.')],
+ 'linen-vs-cotton': [('Is linen or cotton better for summer?', 'Linen is usually better for summer. It lets more air through and releases moisture faster.'),
+                     ('Is a linen-cotton blend a good choice?', 'Yes. A linen-cotton blend is a practical middle ground between the two.')],
+ 'viscose-vs-modal-vs-lyocell': [('Which is most sustainable: viscose, modal or lyocell?', 'It depends on the producer and the process. Lyocell made in a closed loop is often favoured.'),
+                                 ('Which shrinks least: viscose, modal or lyocell?', 'Lyocell and modal usually shrink less than viscose.')],
+ 'what-does-200-gsm-mean': [('Is 200 gsm fabric thick?', 'It is a midweight fabric. That is thick for a T-shirt and normal for many dresses.'), ('What is 200 gsm in ounces?', '200 gsm is about 5.9 oz per square yard.')],
+ 'silk-19-momme-meaning': [('What is the difference between 19 and 22 momme silk?', '22 momme silk is denser and heavier than 19 momme. It is usually more expensive.'),
+                           ('What does mm mean on a silk label?', 'On silk, mm stands for momme, a unit of weight. It does not mean millimetres.')],
+ 'waterproof-10000mm-meaning': [('Is a 10,000 mm rating waterproof?', 'Yes, for most rain. The garment also needs sealed construction, such as taped seams.'),
+                                ('What is the difference between water-resistant and waterproof?',
+                                 'A water-resistant fabric sheds light rain. A waterproof garment uses a membrane or coating together with sealed seams.')],
+ 'denim-12-oz-meaning': [('Is 12 oz denim heavy?', 'It is mid-heavy. 12 oz is the standard weight for quality jeans.'), ('What is 12 oz denim in gsm?', '12 oz denim is about 407 gsm.')],
+ 'laundry-care-symbols-chart': [('What does a cross on a care symbol mean?', 'A cross means do not use that process. A crossed-out iron, for example, means do not iron.'),
+                                ('What is the hand wash symbol?', 'The hand wash symbol is a hand in a wash tub.')],
+ 'how-to-wash-wool': [('Can you machine wash wool?', 'Yes, if the care label allows it. Use the wool cycle at 30°C.'),
+                      ('Why did my wool jumper shrink?', 'Wool shrinks by felting. Heat and agitation make the fibres lock together.')],
+ 'what-is-lyocell': [('What is the difference between lyocell and viscose?', 'Lyocell is stronger when wet than viscose. It also keeps its shape better.'),
+                     ('Is lyocell breathable?', 'Yes. Lyocell is made from cellulose and absorbs moisture.')],
+ 'fabric-care-chart': [('What is the safest wash setting for mixed fabrics?', 'A gentle cycle at 30°C is the safest choice for mixed delicates. Check that every label allows it.'),
+                       ('What ruins most clothes in the wash?', 'Heat does the most damage. Enzyme detergents on wool or silk, and tumble drying a stain, come next.')],
+ 'cotton-vs-polyester': [('Which lasts longer, cotton or polyester?', 'Polyester often lasts longer. Cotton ages more gracefully.'),
+                         ('What are the benefits of a cotton-polyester blend?', 'A blend gives a balance of both fibres’ qualities.')],
+ 'wool-vs-acrylic': [('Which is warmer, wool or acrylic?', 'Wool is warmer. Its warmth is also breathable.'), ('Do moths eat acrylic?', 'Moths prefer wool. Store all knitwear clean to keep them away.')],
+ 'modal-vs-lyocell': [('Which shrinks less, modal or lyocell?', 'Lyocell usually shrinks less than modal.'),
+                      ('Is modal or lyocell better for dresses?', 'Both work for dresses. Lyocell is more fluid and modal is softer.')]})
 for _p in P:
-    if _p['slug'] in FAQ_FULL: _p['faqs']=FAQ_FULL[_p['slug']]
+    if _p['slug'] in FAQ_FULL: _p['faqs'][:2]=FAQ_FULL[_p['slug']]  # extra FAQs after the first two are kept
+def fabric_kind(slug):
+    if slug.startswith('how-to-wash-'): return 'wash'
+    if '-vs-' in slug: return 'vs'
+    if slug in ('laundry-care-symbols-chart','fabric-care-chart'): return slug
+    return 'whatis' if slug.startswith('what-is-') else 'number'
 def headings(p):
-    """Section headings. Stain guides use question headings; other sections keep the labels until they are rewritten."""
+    """Section headings. Stain and fabric care guides use question headings; other sections keep the labels until they are rewritten."""
     h=dict(steps="Do it in four moves",decision="Between two choices?",mistakes="Mistakes that ruin it",why="Why this works",check="Checklist",mis_lead="")
+    t=p['title']
     if p['cluster']=="Stains":
-        t=p['title']
         h.update(steps=("How do you "+t[7:].lower()+", step by step?") if t.startswith("How to ") else "How do you treat a stain, step by step?",
                  decision="Which fabrics need a different method?",mistakes="Which mistakes make the stain permanent?",
                  why="Why does this method work?",check="What do you need before you start?",mis_lead="Avoid these mistakes: ")
+    elif p['cluster']=="Fabric care":
+        k=fabric_kind(p['slug'])
+        steps={'wash':"How do you "+t[7:].lower()+", step by step?",'vs':"How do you choose between them?",'number':"How do you use this number when you shop?",
+               'whatis':"How do you recognise and care for this fabric?",'laundry-care-symbols-chart':"How do you read a care label, step by step?",
+               'fabric-care-chart':"How do you wash clothes safely, step by step?"}[k]
+        h.update(steps=steps,decision="When does the advice change?",mistakes="Which mistakes should you avoid?",
+                 why="What is the explanation?",check="What should you check first?",mis_lead="Avoid these mistakes: ")
     return h
 def lead(prefix,text): return (prefix+text[0].lower()+text[1:]) if prefix else text
 # Step icons for stain guides, 24x24 line icons.
 # 13 are from Tabler Icons (https://github.com/tabler/tabler-icons), MIT License, Copyright (c) 2020-2026 Paweł Kuna;
 # the full licence text ships in assets/TABLER-ICONS-LICENSE.txt. Tabler names: nowater=droplet-off, powder=salt, inspect=zoom-check, tap=faucet, spray=spray, wash=wash-machine, hanger=hanger, label=tag, dropper=color-picker, repeat=refresh, soak=bucket-droplet, sun=sun, lemon=lemon.
+# Icons listed under their own Tabler name further down (fabric care guides) are also from Tabler Icons.
 # blot, spoon and soap are our own drawings in the same grid and line weight (Tabler has no close match).
 STEP_ICONS={
  "blot":'<path d="M7 3h7l4 4v8h-11z"/><path d="M14 3v4h4"/><path d="M8 19.5a4 1.5 0 1 0 8 0a4 1.5 0 1 0 -8 0"/><path d="M3.5 13v-4"/><path d="M20.5 13v-4"/>',
@@ -695,6 +743,44 @@ STEP_ICONS={
  "spoon":'<path d="M3 12c0 3.5 2.5 6 6 6s6 -2.5 6 -6z"/><path d="M15 13l6 -5"/><path d="M6 9h.01"/><path d="M9 7h.01"/><path d="M11 9.5h.01"/>',
  "sun":'<path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />',
  "lemon":'<path d="M17.536 3.393c3.905 3.906 3.905 10.237 0 14.143c-3.906 3.905 -10.237 3.905 -14.143 0l14.143 -14.143" /><path d="M5.868 15.06a6.5 6.5 0 0 0 9.193 -9.192" /><path d="M10.464 10.464l4.597 4.597" /><path d="M10.464 10.464v6.364" /><path d="M10.464 10.464h6.364" />',
+ # Tabler icons used on fabric care guides, under their Tabler names.
+ "arrows-horizontal":'<path d="M7 8l-4 4l4 4" /><path d="M17 8l4 4l-4 4" /><path d="M3 12l18 0" />',
+ "basket":'<path d="M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M5.001 8h13.999a2 2 0 0 1 1.977 2.304l-1.255 7.152a3 3 0 0 1 -2.966 2.544h-9.512a3 3 0 0 1 -2.965 -2.544l-1.255 -7.152a2 2 0 0 1 1.977 -2.304" /><path d="M17 10l-2 -6" /><path d="M7 10l2 -6" />',
+ "bleach":'<path d="M5 19h14a2 2 0 0 0 1.84 -2.75l-7.1 -12.25a2 2 0 0 0 -3.5 0l-7.1 12.25a2 2 0 0 0 1.75 2.75" />',
+ "bottle":'<path d="M10 5h4v-2a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v2" /><path d="M14 3.5c0 1.626 .507 3.212 1.45 4.537l.05 .07a8.093 8.093 0 0 1 1.5 4.694v6.199a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2v-6.2c0 -1.682 .524 -3.322 1.5 -4.693l.05 -.07a7.823 7.823 0 0 0 1.45 -4.537" /><path d="M7 14.803a2.4 2.4 0 0 0 1 -.803a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 1 -.805" />',
+ "brush":'<path d="M3 21v-4a4 4 0 1 1 4 4h-4" /><path d="M21 3a16 16 0 0 0 -12.8 10.2" /><path d="M21 3a16 16 0 0 1 -10.2 12.8" /><path d="M10.6 9a9 9 0 0 1 4.4 4.4" />',
+ "bulb":'<path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7" /><path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3" /><path d="M9.7 17l4.6 0" />',
+ "calculator":'<path d="M4 5a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -14" /><path d="M8 8a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1l0 -1" /><path d="M8 14l0 .01" /><path d="M12 14l0 .01" /><path d="M16 14l0 .01" /><path d="M8 17l0 .01" /><path d="M12 17l0 .01" /><path d="M16 17l0 .01" />',
+ "calendar-repeat":'<path d="M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v3" /><path d="M16 3v4" /><path d="M8 3v4" /><path d="M4 11h12" /><path d="M20 14l2 2h-3" /><path d="M20 18l2 -2" /><path d="M19 16a3 3 0 1 0 2 5.236" />',
+ "dimensions":'<path d="M3 5h11" /><path d="M12 7l2 -2l-2 -2" /><path d="M5 3l-2 2l2 2" /><path d="M19 10v11" /><path d="M17 19l2 2l2 -2" /><path d="M21 12l-2 -2l-2 2" /><path d="M3 12a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v7a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2l0 -7" />',
+ "droplets":'<path d="M4.072 20.3a2.999 2.999 0 0 0 3.856 0a3.002 3.002 0 0 0 .67 -3.798l-2.095 -3.227a.6 .6 0 0 0 -1.005 0l-2.098 3.227a3.003 3.003 0 0 0 .671 3.798" /><path d="M16.072 20.3a2.999 2.999 0 0 0 3.856 0a3.002 3.002 0 0 0 .67 -3.798l-2.095 -3.227a.6 .6 0 0 0 -1.005 0l-2.098 3.227a3.003 3.003 0 0 0 .671 3.798" /><path d="M10.072 10.3a2.999 2.999 0 0 0 3.856 0a3.002 3.002 0 0 0 .67 -3.798l-2.095 -3.227a.6 .6 0 0 0 -1.005 0l-2.098 3.227a3.003 3.003 0 0 0 .671 3.798l.001 0" />',
+ "eye-search":'<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M12 18c-.328 0 -.652 -.017 -.97 -.05c-3.172 -.332 -5.85 -2.315 -8.03 -5.95c2.4 -4 5.4 -6 9 -6c3.465 0 6.374 1.853 8.727 5.558" /><path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M20.2 20.2l1.8 1.8" />',
+ "feather":'<path d="M4 20l10 -10m0 -5v5h5m-9 -1v5h5m-9 -1v5h5m-5 -5l4 -4l4 -4" /><path d="M19 10c.638 -.636 1 -1.515 1 -2.486a3.515 3.515 0 0 0 -3.517 -3.514c-.97 0 -1.847 .367 -2.483 1m-3 13l4 -4l4 -4" />',
+ "gauge":'<path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M13.41 10.59l2.59 -2.59" /><path d="M7 12a5 5 0 0 1 5 -5" />',
+ "hand-stop":'<path d="M8 13v-7.5a1.5 1.5 0 0 1 3 0v6.5" /><path d="M11 5.5v-2a1.5 1.5 0 1 1 3 0v8.5" /><path d="M14 5.5a1.5 1.5 0 0 1 3 0v6.5" /><path d="M17 7.5a1.5 1.5 0 0 1 3 0v8.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7a69.74 69.74 0 0 1 -.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47" />',
+ "ironing-1":'<path d="M9 6h7.459a3 3 0 0 1 2.959 2.507l.577 3.464l.81 4.865a1 1 0 0 1 -.985 1.164h-16.82a7 7 0 0 1 7 -7h9.8" /><path d="M12 15h.01" />',
+ "ironing-steam":'<path d="M12 19v2" /><path d="M9 4h7.459a3 3 0 0 1 2.959 2.507l.577 3.464l.81 4.865a1 1 0 0 1 -.985 1.164h-16.82a7 7 0 0 1 7 -7h9.8" /><path d="M8 19l-1 2" /><path d="M16 19l1 2" />',
+ "list-check":'<path d="M3.5 5.5l1.5 1.5l2.5 -2.5" /><path d="M3.5 11.5l1.5 1.5l2.5 -2.5" /><path d="M3.5 17.5l1.5 1.5l2.5 -2.5" /><path d="M11 6l9 0" /><path d="M11 12l9 0" /><path d="M11 18l9 0" />',
+ "needle-thread":'<path d="M3 21c-.667 -.667 3.262 -6.236 11.785 -16.709a3.5 3.5 0 1 1 5.078 4.791c-10.575 8.612 -16.196 12.585 -16.863 11.918" /><path d="M17.5 6.5l-1 1" /><path d="M17 7c-2.333 -2.667 -3.5 -4 -5 -4s-2 1 -2 2c0 4 8.161 8.406 6 11c-1.056 1.268 -3.363 1.285 -5.75 .808" /><path d="M5.739 15.425c-1.393 -.565 -3.739 -1.925 -3.739 -3.425" /><path d="M19.5 9.5l1.5 1.5" />',
+ "percentage":'<path d="M16 17a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M6 7a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M6 18l12 -12" />',
+ "refresh":'<path d="M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4" /><path d="M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4" />',
+ "scale":'<path d="M7 20l10 0" /><path d="M6 6l6 -1l6 1" /><path d="M12 3l0 17" /><path d="M9 12l-3 -6l-3 6a3 3 0 0 0 6 0" /><path d="M21 12l-3 -6l-3 6a3 3 0 0 0 6 0" />',
+ "shield-check":'<path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" /><path d="M15 19l2 2l4 -4" />',
+ "shirt":'<path d="M15 4l6 2v5h-3v8a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1v-8h-3v-5l6 -2a3 3 0 0 0 6 0" />',
+ "snowflake":'<path d="M10 4l2 1l2 -1" /><path d="M12 2v6.5l3 1.72" /><path d="M17.928 6.268l.134 2.232l1.866 1.232" /><path d="M20.66 7l-5.629 3.25l.01 3.458" /><path d="M19.928 14.268l-1.866 1.232l-.134 2.232" /><path d="M20.66 17l-5.629 -3.25l-2.99 1.738" /><path d="M14 20l-2 -1l-2 1" /><path d="M12 22v-6.5l-3 -1.72" /><path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232" /><path d="M3.34 17l5.629 -3.25l-.01 -3.458" /><path d="M4.072 9.732l1.866 -1.232l.134 -2.232" /><path d="M3.34 7l5.629 3.25l2.99 -1.738" />',
+ "tag":'<path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3" />',
+ "temperature":'<path d="M10 13.5a4 4 0 1 0 4 0v-8.5a2 2 0 0 0 -4 0v8.5" /><path d="M10 9l4 0" />',
+ "texture":'<path d="M6 3l-3 3" /><path d="M21 18l-3 3" /><path d="M11 3l-8 8" /><path d="M16 3l-13 13" /><path d="M21 3l-18 18" /><path d="M21 8l-13 13" /><path d="M21 13l-8 8" />',
+ "wallet":'<path d="M17 8v-3a1 1 0 0 0 -1 -1h-10a2 2 0 0 0 0 4h12a1 1 0 0 1 1 1v3m0 4v3a1 1 0 0 1 -1 1h-12a2 2 0 0 1 -2 -2v-12" /><path d="M20 12v4h-4a2 2 0 0 1 0 -4h4" />',
+ "wash-dry-flat":'<path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M7 12h10" />',
+ "wash-dry-hang":'<path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M4 4.01c5.333 5.323 10.667 5.32 16 -.01" />',
+ "wash-dry-shade":'<path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M3 11l8 -8" /><path d="M3 17l14 -14" />',
+ "wash-dryclean":'<path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />',
+ "wash-gentle":'<path d="M3.486 5.965c.168 .02 .34 .033 .514 .035c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.17 0 .339 -.014 .503 -.034" /><path d="M3 3l1.721 10.329a2 2 0 0 0 1.973 1.671h10.612a2 2 0 0 0 1.973 -1.671l1.721 -10.329" /><path d="M5 18h14" /><path d="M5 21h14" />',
+ "wash-machine":'<path d="M5 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -14" /><path d="M8 14a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" /><path d="M8 6h.01" /><path d="M11 6h.01" /><path d="M14 6h2" /><path d="M8 14c1.333 -.667 2.667 -.667 4 0c1.333 .667 2.667 .667 4 0" />',
+ "wash-tumble-dry":'<path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" />',
+ "wind":'<path d="M5 8h8.5a2.5 2.5 0 1 0 -2.34 -3.24" /><path d="M3 12h15.5a2.5 2.5 0 1 1 -2.34 3.24" /><path d="M4 16h5.5a2.5 2.5 0 1 1 -2.34 3.24" />',
+ "wash-tub":'<path d="M3.486 8.965c.168 .02 .34 .033 .514 .035c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.17 0 .339 -.014 .503 -.034" /><path d="M3 6l1.721 10.329a2 2 0 0 0 1.973 1.671h10.612a2 2 0 0 0 1.973 -1.671l1.721 -10.329" />',  # Tabler name: wash
 }
 STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-remove-red-wine-stain":"blot tap spray inspect","how-to-remove-deodorant-stains":"inspect spray wash hanger",
  "how-to-remove-ink-from-clothes":"label dropper blot wash","how-to-remove-blood-stain":"tap blot spray inspect","how-to-remove-foundation-makeup":"blot soap spray inspect",
@@ -702,6 +788,31 @@ STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-
  "how-to-remove-chocolate-stain":"spoon soap spray hanger","how-to-remove-lipstick-stain":"spoon dropper blot wash","how-to-remove-sweat-yellow-stains":"soak spray wash repeat",
  "stain-removal-chart":"inspect label spray hanger","how-to-remove-tea-stain":"blot tap soap soak","how-to-remove-tomato-stain":"spoon tap soap sun",
  "how-to-remove-curry-stain":"spoon soap dropper sun","how-to-remove-berry-stain":"spoon tap lemon soak","how-to-remove-rust-stain":"inspect lemon tap wash","how-to-remove-paint-stain":"label spoon dropper wash"}
+STAIN_STEPS.update({'how-to-wash-cashmere': 'refresh snowflake hand-stop wash-dry-flat',
+ 'how-to-wash-silk': 'eye-search snowflake hand-stop wash-dry-shade',
+ 'how-to-wash-linen': 'refresh wash-machine droplets ironing-1',
+ 'how-to-wash-viscose-rayon': 'tag basket hand-stop dimensions',
+ 'cashmere-vs-merino-wool': 'feather texture calendar-repeat wallet',
+ 'silk-vs-satin': 'tag feather wash-tub list-check',
+ 'linen-vs-cotton': 'sun ironing-1 texture percentage',
+ 'viscose-vs-modal-vs-lyocell': 'tag calendar-repeat shirt list-check',
+ 'what-does-200-gsm-mean': 'calculator shirt texture sun',
+ 'silk-19-momme-meaning': 'calculator shirt texture wallet',
+ 'waterproof-10000mm-meaning': 'gauge needle-thread wind shield-check',
+ 'denim-12-oz-meaning': 'calculator sun arrows-horizontal scale',
+ 'laundry-care-symbols-chart': 'wash-tub bleach wash-tumble-dry ironing-1',
+ 'how-to-wash-wool': 'refresh bottle gauge wash-dry-flat',
+ 'what-is-lyocell': 'tag wash-gentle wash-dry-hang ironing-steam',
+ 'fabric-care-chart': 'tag list-check snowflake wash-dry-hang',
+ 'cotton-vs-polyester': 'sun calendar-repeat percentage list-check',
+ 'wool-vs-acrylic': 'percentage texture calendar-repeat wallet',
+ 'modal-vs-lyocell': 'tag shirt wash-gentle wash-dry-hang',
+ 'what-is-chiffon': 'tag bulb needle-thread basket',
+ 'what-is-crepe': 'tag wash-dryclean ironing-steam hanger',
+ 'what-is-poplin': 'tag temperature hanger ironing-1',
+ 'what-is-twill': 'eye-search tag refresh ironing-1',
+ 'what-is-ponte': 'percentage arrows-horizontal snowflake wash-dry-flat',
+ 'what-is-boucle': 'tag eye-search brush wash-dryclean'})
 def step_icon(p,i):
     keys=STAIN_STEPS.get(p['slug'])
     if not keys: return ''
