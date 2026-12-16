@@ -58,3 +58,13 @@
 /de/eu-38-shoe-size-in-us/ /de/eu-39-shoe-size-in-us/ 301
 /de/eu-40-shoe-size-in-us /de/eu-39-shoe-size-in-us/ 301
 /de/eu-40-shoe-size-in-us/ /de/eu-39-shoe-size-in-us/ 301
+/build.py / 302
+/build_i18n.py / 302
+/pages.json / 302
+/guides.json / 302
+/extras.json / 302
+/related.json / 302
+/fr.json / 302
+/de.json / 302
+/fr_detail.json / 302
+/de_detail.json / 302
