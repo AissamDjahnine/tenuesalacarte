@@ -130,7 +130,7 @@ for slug,name,ans,first in [
 ("how-to-remove-paint-stain","Paint","<b>Water-based paint: rinse wet. Oil paint: solvent before drying.</b> Dried paint may be permanent.","Act while wet")]:
     stain(slug,f"How to Remove {name} Stains from Clothes",ans,["1|"+first,"2|Pre-treat","3|Wash per label","4|Air-dry inspect"],["Blot/scrape","Treat by family","Wash","Inspect before heat"],"Delicates professional; colourfast test first.","Heat, rubbing, wrong bleach.",[("Old stain?","Repeat gentle treatment; may fade."),("White fabric?","Oxygen soak if label allows.")])
 cost("cost-to-hem-a-dress","How Much Does It Cost to Hem a Dress?","<b>Simple dress hem $25-60 US / \u00a315-35 UK; lined/layered more.</b>",["Simple|$25-60|\u00a315-35","Lined/layered|$40-90|\u00a330-60","Formal/beaded|$60-150|\u00a340-90"],["Pin with shoes","Count layers","Itemised quote","Final fitting"],"Layers/beading move price most.","Pinning without shoes.",[("Turnaround?","Days to weeks formal."),("Shorten lining too?","Usually yes, charged.")])
-cost("cost-to-shorten-sleeves","How Much Does It Cost to Shorten Sleeves?","<b>About $20-50 US / \u00a315-35 UK</b>, more with cuffs, lining, buttons.",["Plain|$20-40|\u00a315-30","Cuff/buttons|$35-65|\u00a325-45","Jacket lined|$40-80|\u00a330-55"],["Pin both sleeves","Check cuff detail","Quote method","Try on"],"Moving cuff up costs more than simple hem.","Shortening one sleeve only measurement.",[("Blazer sleeves?","Buttons/vents raise cost."),("DIY?","Plain sleeves possible.")])
+cost("cost-to-shorten-sleeves","How Much Does It Cost to Shorten Sleeves?","<b>About $20-50 US / \u00a315-35 UK</b>, more with cuffs, lining, buttons.",["Plain|$20-40|\u00a315-30","Cuff/buttons|$35-65|\u00a325-45","Jacket lined|$40-80|\u00a330-55"],["Pin both sleeves","Check cuff detail","Quote method","Try on"],"Moving cuff up costs more than simple hem.","Measuring only one sleeve.",[("Blazer sleeves?","Buttons/vents raise cost."),("DIY?","Plain sleeves possible.")])
 cost("cost-jeans-original-hem","Jeans Original Hem Cost","<b>Original-hem jeans $25-45 US / \u00a315-30 UK</b> to keep factory hem look.",["Standard hem|$15-35|\u00a312-25","Original hem|$25-45|\u00a315-30"],["Pin with shoes","Ask original hem","Check fading match","Try on"],"Worth it for premium/raw denim look.","Cutting before deciding.",[("What is original hem?","Factory hem reattached."),("DIY?","Possible with machine/denim needle.")])
 cost("bridesmaid-dress-alterations-cost","Bridesmaid Dress Alterations Cost","<b>Budget $50-150 US / \u00a335-100 UK</b> depending hem, sides, straps, layers.",["Hem|$30-70|\u00a320-45","Take in|$40-90|\u00a325-60","Straps|$20-50|\u00a315-35","Full package|$50-150|\u00a335-100"],["Book early","Correct shoes/underwear","Itemised jobs","Final fitting"],"Book 6-8 weeks before event.","Last-minute rush.",[("Who pays?","Agree with bride upfront."),("Multiple fittings?","Often 1-2.")])
 for slug,name,ans,props in [
@@ -697,6 +697,26 @@ FAQ_FULL.update({'how-to-wash-cashmere': [('Can you machine wash cashmere?', 'Of
  'wool-vs-acrylic': [('Which is warmer, wool or acrylic?', 'Wool is warmer. Its warmth is also breathable.'), ('Do moths eat acrylic?', 'Moths prefer wool. Store all knitwear clean to keep them away.')],
  'modal-vs-lyocell': [('Which shrinks less, modal or lyocell?', 'Lyocell usually shrinks less than modal.'),
                       ('Is modal or lyocell better for dresses?', 'Both work for dresses. Lyocell is more fluid and modal is softer.')]})
+FAQ_FULL.update({'cost-to-hem-pants': [('How long does it take to get pants hemmed?', 'Hemming often takes two to seven days. Faster service usually carries a rush fee.'),
+                       ('Can you hem jeans and keep the original hem?', 'Yes. It costs more than a standard hem.')],
+ 'cost-to-alter-a-dress': [('How much should you budget for bridesmaid dress alterations?', 'Budget more than for an everyday dress. Layers, boning and multiple fittings all add to the price.'),
+                           ('Can any dress be taken in?', 'Most dresses can be taken in by one to two sizes. The structure of the dress limits anything beyond that.')],
+ 'cost-to-replace-zipper': [('Does an invisible zip cost more to replace?', 'Usually yes. An invisible zip needs more precise work.'),
+                            ('How much does it cost to replace a jeans zip?', 'A jeans zip sits in the middle of the price range. It needs a heavy-duty zip and the labour of working on denim.')],
+ 'cost-to-take-in-waist-pants': [('Can the waist of pants be let out?', 'Only if there is seam allowance inside the waistband. Without spare fabric, the waist cannot be let out.'),
+                                 ('How do you fix a gap at the back of a jeans waist?', 'A tailor takes in the centre-back seam or reworks the waistband. A belt is the cheap fix.')],
+ 'hem-pants-at-home-vs-tailor': [('Does hem tape survive washing?', 'Good tape on a suitable fabric lasts several washes. A stitched hem lasts longer.'),
+                                 ('Can you hem jeans without sewing?', 'It is possible. The original-hem look, however, needs sewing.')],
+ 'clothing-alteration-price-list': [('Why do alteration prices vary so much?', 'Prices change with the city and the shop’s rent. Lining, layers, beading and rush orders also add to the bill.'),
+                                    ('Do rush alterations cost more?', 'Expect a surcharge for rush work. Ask what it is before you commit.')],
+ 'cost-to-hem-a-dress': [('How long does it take to hem a dress?', 'It takes a few days for a simple dress. A formal dress can take weeks.'),
+                         ('Does the lining have to be shortened too?', 'Usually yes. Shortening the lining is charged as well.')],
+ 'cost-to-shorten-sleeves': [('Does it cost more to shorten blazer sleeves?', 'Yes. Buttons and vents at the cuff raise the cost.'),
+                             ('Can you shorten sleeves yourself?', 'It is possible on plain sleeves. Sleeves with cuff details are better left to a tailor.')],
+ 'cost-jeans-original-hem': [('What is an original hem on jeans?', 'It is the factory hem, cut off and reattached after the leg is shortened. The jeans keep their original stitching and fading.'),
+                             ('Can you do an original hem yourself?', 'It is possible with a sewing machine and a denim needle.')],
+ 'bridesmaid-dress-alterations-cost': [('Who pays for bridesmaid dress alterations?', 'There is no fixed rule. Agree it with the bride upfront.'),
+                                       ('How many fittings does a bridesmaid dress need?', 'A bridesmaid dress often needs one or two fittings.')]})
 for _p in P:
     if _p['slug'] in FAQ_FULL: _p['faqs'][:2]=FAQ_FULL[_p['slug']]  # extra FAQs after the first two are kept
 def fabric_kind(slug):
@@ -719,6 +739,10 @@ def headings(p):
                'fabric-care-chart':"How do you wash clothes safely, step by step?"}[k]
         h.update(steps=steps,decision="When does the advice change?",mistakes="Which mistakes should you avoid?",
                  why="What is the explanation?",check="What should you check first?",mis_lead="Avoid these mistakes: ")
+    elif p['cluster']=="Alteration costs":
+        steps={'hem-pants-at-home-vs-tailor':"How do you hem pants at home, step by step?",'clothing-alteration-price-list':"How do you estimate your price, step by step?"}.get(p['slug'],"What should you do at the tailor's, step by step?")
+        h.update(steps=steps,decision="When does the price or the advice change?",mistakes="Which mistakes should you avoid?",
+                 why="What explains the price?",check="What should you bring or decide beforehand?",mis_lead="Avoid these mistakes: ")
     return h
 def lead(prefix,text): return (prefix+text[0].lower()+text[1:]) if prefix else text
 # Step icons for stain guides, 24x24 line icons.
@@ -781,6 +805,18 @@ STEP_ICONS={
  "wash-tumble-dry":'<path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" /><path d="M6 12a6 6 0 1 0 12 0a6 6 0 1 0 -12 0" />',
  "wind":'<path d="M5 8h8.5a2.5 2.5 0 1 0 -2.34 -3.24" /><path d="M3 12h15.5a2.5 2.5 0 1 1 -2.34 3.24" /><path d="M4 16h5.5a2.5 2.5 0 1 1 -2.34 3.24" />',
  "wash-tub":'<path d="M3.486 8.965c.168 .02 .34 .033 .514 .035c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.17 0 .339 -.014 .503 -.034" /><path d="M3 6l1.721 10.329a2 2 0 0 0 1.973 1.671h10.612a2 2 0 0 0 1.973 -1.671l1.721 -10.329" />',  # Tabler name: wash
+ # Tabler icons used on alteration cost guides.
+ "armchair":'<path d="M5 11a2 2 0 0 1 2 2v2h10v-2a2 2 0 1 1 4 0v4a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-4a2 2 0 0 1 2 -2" /><path d="M5 11v-5a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v5" /><path d="M6 19v2" /><path d="M18 19v2" />',
+ "building-skyscraper":'<path d="M3 21l18 0" /><path d="M5 21v-14l8 -4v18" /><path d="M19 21v-10l-6 -4" /><path d="M9 9l0 .01" /><path d="M9 12l0 .01" /><path d="M9 15l0 .01" /><path d="M9 18l0 .01" />',
+ "calendar-event":'<path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" /><path d="M16 3l0 4" /><path d="M8 3l0 4" /><path d="M4 11l16 0" /><path d="M8 15h2v2h-2l0 -2" />',
+ "clock":'<path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 7v5l3 3" />',
+ "message-question":'<path d="M8 9h8" /><path d="M8 13h6" /><path d="M14 18h-1l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5" /><path d="M19 22v.01" /><path d="M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483" />',
+ "pencil":'<path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" /><path d="M13.5 6.5l4 4" />',
+ "pin":'<path d="M15 4.5l-4 4l-4 1.5l-1.5 1.5l7 7l1.5 -1.5l1.5 -4l4 -4" /><path d="M9 15l-4.5 4.5" /><path d="M14.5 4l5.5 5.5" />',
+ "receipt":'<path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" />',
+ "ruler-measure":'<path d="M19.875 12c.621 0 1.125 .512 1.125 1.143v5.714c0 .631 -.504 1.143 -1.125 1.143h-15.875a1 1 0 0 1 -1 -1v-5.857c0 -.631 .504 -1.143 1.125 -1.143h15.75" /><path d="M9 12v2" /><path d="M6 12v3" /><path d="M12 12v3" /><path d="M18 12v3" /><path d="M15 12v2" /><path d="M3 3v4" /><path d="M3 5h18" /><path d="M21 3v4" />',
+ "shoe":'<path d="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1" /><path d="M14 13l1 -2" /><path d="M8 18v-1a4 4 0 0 0 -4 -4h-1" /><path d="M10 12l1.5 -3" />',
+ "stack-2":'<path d="M12 4l-8 4l8 4l8 -4l-8 -4" /><path d="M4 12l8 4l8 -4" /><path d="M4 16l8 4l8 -4" />',
 }
 STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-remove-red-wine-stain":"blot tap spray inspect","how-to-remove-deodorant-stains":"inspect spray wash hanger",
  "how-to-remove-ink-from-clothes":"label dropper blot wash","how-to-remove-blood-stain":"tap blot spray inspect","how-to-remove-foundation-makeup":"blot soap spray inspect",
@@ -813,6 +849,16 @@ STAIN_STEPS.update({'how-to-wash-cashmere': 'refresh snowflake hand-stop wash-dr
  'what-is-twill': 'eye-search tag refresh ironing-1',
  'what-is-ponte': 'percentage arrows-horizontal snowflake wash-dry-flat',
  'what-is-boucle': 'tag eye-search brush wash-dryclean'})
+STAIN_STEPS.update({'cost-to-hem-pants': 'shoe message-question clock hanger',
+ 'cost-to-alter-a-dress': 'shoe list-check stack-2 calendar-event',
+ 'cost-to-replace-zipper': 'eye-search ruler-measure message-question inspect',
+ 'cost-to-take-in-waist-pants': 'pin message-question eye-search armchair',
+ 'hem-pants-at-home-vs-tailor': 'pin pencil ironing-1 wash',
+ 'clothing-alteration-price-list': 'shirt stack-2 building-skyscraper receipt',
+ 'cost-to-hem-a-dress': 'shoe stack-2 receipt hanger',
+ 'cost-to-shorten-sleeves': 'pin eye-search receipt hanger',
+ 'cost-jeans-original-hem': 'shoe message-question eye-search hanger',
+ 'bridesmaid-dress-alterations-cost': 'calendar-event shoe list-check hanger'})
 def step_icon(p,i):
     keys=STAIN_STEPS.get(p['slug'])
     if not keys: return ''

@@ -260,6 +260,10 @@ FABRIC_H={'fr':dict(wash_tail=', étape par étape ?',vs='Comment choisir ?',num
  'de':dict(vs='Wie entscheidest du dich?',number='Wie nutzt du diese Zahl beim Kauf?',whatis='Wie erkennst und pflegst du diesen Stoff?',
   symbols='Wie liest man ein Pflegeetikett, Schritt für Schritt?',chart='Wie wäscht man Kleidung sicher, Schritt für Schritt?',
   h_decision='Wann gilt etwas anderes?',h_mistakes='Welche Fehler solltest du vermeiden?',h_why='Was ist die Erklärung?',h_check='Was solltest du zuerst prüfen?',mis_lead='Diese Fehler solltest du vermeiden: ')}
+COST_H={'fr':{'tailor':'Que faire chez le retoucheur, étape par étape ?','hem-pants-at-home-vs-tailor':'Comment faire un ourlet de pantalon à la maison, étape par étape ?','clothing-alteration-price-list':'Comment estimer votre prix, étape par étape ?',
+  'h_decision':'Dans quels cas le prix ou le conseil change-t-il ?','h_mistakes':'Quelles erreurs éviter ?','h_why':'Qu’est-ce qui explique le prix ?','h_check':'Que faut-il apporter ou décider avant ?','mis_lead':'Erreurs à éviter : '},
+ 'de':{'tailor':'Wie gehst du in der Änderungsschneiderei vor, Schritt für Schritt?','hem-pants-at-home-vs-tailor':'Wie säumt man eine Hose zu Hause, Schritt für Schritt?','clothing-alteration-price-list':'Wie schätzt du deinen Preis, Schritt für Schritt?',
+  'h_decision':'Wann ändert sich der Preis oder der Rat?','h_mistakes':'Welche Fehler solltest du vermeiden?','h_why':'Was erklärt den Preis?','h_check':'Was solltest du vorher mitbringen oder entscheiden?','mis_lead':'Diese Fehler solltest du vermeiden: '}}
 def stain_headings(lang,p,title,ui):
     """Question headings for stain and fabric care guides; other sections keep the shared labels."""
     h=dict(method=ui['method'],h_decision=ui['h_decision'],h_mistakes=ui['h_mistakes'],h_why=ui['h_why'],h_check=ui['h_check'],mis_lead='')
@@ -274,6 +278,9 @@ def stain_headings(lang,p,title,ui):
         elif s=='laundry-care-symbols-chart': h['method']=k['symbols']
         elif s=='fabric-care-chart': h['method']=k['chart']
         else: h['method']=k['whatis'] if s.startswith('what-is-') else k['number']
+    elif p['cluster']=='Alteration costs':
+        k=COST_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')})
+        h['method']=k.get(p['slug'],k['tailor'])
     return h
 def lead(lang,prefix,text):
     if not prefix:return text

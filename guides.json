@@ -1990,12 +1990,12 @@
   ],
   "faqs": [
    [
-    "How long does hemming take?",
-    "Often 2–7 days; rush fees apply."
+    "How long does it take to get pants hemmed?",
+    "Hemming often takes two to seven days. Faster service usually carries a rush fee."
    ],
    [
-    "Hem jeans keeping original hem?",
-    "Yes, costs more than a standard hem."
+    "Can you hem jeans and keep the original hem?",
+    "Yes. It costs more than a standard hem."
    ]
   ],
   "why": "A plain hem is unpicking, marking, cutting, pressing and one line of stitching: fifteen to twenty minutes of bench time. The price climbs when the tailor must also handle a lining, rebuild a cuff or reattach a factory jeans hem.",
@@ -2054,12 +2054,12 @@
   ],
   "faqs": [
    [
-    "Bridesmaid alterations?",
-    "Budget more for layers, boning and multiple fittings."
+    "How much should you budget for bridesmaid dress alterations?",
+    "Budget more than for an everyday dress. Layers, boning and multiple fittings all add to the price."
    ],
    [
     "Can any dress be taken in?",
-    "Usually 1–2 sizes; structure limits more."
+    "Most dresses can be taken in by one to two sizes. The structure of the dress limits anything beyond that."
    ]
   ],
   "why": "Dress alterations are priced per operation, and each one is multiplied by the dress's construction: a lined dress means every seam is opened and closed twice, and each extra skirt layer is a separate hem. A quote that gives one figure hides which jobs are in it.",
@@ -2118,12 +2118,12 @@
   ],
   "faqs": [
    [
-    "Invisible zip cost more?",
-    "Usually yes, more precise work."
+    "Does an invisible zip cost more to replace?",
+    "Usually yes. An invisible zip needs more precise work."
    ],
    [
-    "Jeans zip?",
-    "Heavy-duty zip and denim labour; mid-range."
+    "How much does it cost to replace a jeans zip?",
+    "A jeans zip sits in the middle of the price range. It needs a heavy-duty zip and the labour of working on denim."
    ]
   ],
   "why": "The zip itself costs very little; you are paying for unpicking the old one, opening any lining or facing, setting the new zip straight and closing everything again. Invisible zips and coat zips take longest, which is why they sit at the top of the range.",
@@ -2182,12 +2182,12 @@
   ],
   "faqs": [
    [
-    "Can waist be let out?",
-    "Only if seam allowance exists."
+    "Can the waist of pants be let out?",
+    "Only if there is seam allowance inside the waistband. Without spare fabric, the waist cannot be let out."
    ],
    [
-    "Jeans waist gap?",
-    "Centre-back take-in or waistband work; belt is the cheap fix."
+    "How do you fix a gap at the back of a jeans waist?",
+    "A tailor takes in the centre-back seam or reworks the waistband. A belt is the cheap fix."
    ]
   ],
   "why": "Most trousers carry spare seam allowance at the centre back for exactly this job, so a small reduction is one seam and a waistband join. Jeans and trousers with a continuous waistband need the band cut and rebuilt, and that extra labour is the upper price band.",
@@ -2247,11 +2247,11 @@
   "faqs": [
    [
     "Does hem tape survive washing?",
-    "Good tape on suitable fabric, several washes; stitching lasts longer."
+    "Good tape on a suitable fabric lasts several washes. A stitched hem lasts longer."
    ],
    [
-    "No-sew jeans hem?",
-    "Possible, but original-hem look needs sewing."
+    "Can you hem jeans without sewing?",
+    "It is possible. The original-hem look, however, needs sewing."
    ]
   ],
   "why": "The saving from doing it yourself is the tailor's fee minus your materials and time. It is real on a straight, unlined trouser and disappears once the job needs skills or machinery you do not have, such as chain-stitching denim or re-lining a cuff.",
@@ -2310,12 +2310,12 @@
   ],
   "faqs": [
    [
-    "Why do prices vary so much?",
-    "City, lining, layers, beading, rush and rent."
+    "Why do alteration prices vary so much?",
+    "Prices change with the city and the shop’s rent. Lining, layers, beading and rush orders also add to the bill."
    ],
    [
-    "Rush alterations?",
-    "Expect a surcharge; ask before committing."
+    "Do rush alterations cost more?",
+    "Expect a surcharge for rush work. Ask what it is before you commit."
    ]
   ],
   "why": "Tailors rarely publish a single price because the same job name covers different amounts of work. A range captures the spread between an unlined high-street garment in a small town and a lined piece in a big city; the US and UK ranges were compiled separately, not converted.",
@@ -4212,12 +4212,12 @@
   ],
   "faqs": [
    [
-    "Turnaround?",
-    "Days to weeks formal."
+    "How long does it take to hem a dress?",
+    "It takes a few days for a simple dress. A formal dress can take weeks."
    ],
    [
-    "Shorten lining too?",
-    "Usually yes, charged."
+    "Does the lining have to be shortened too?",
+    "Usually yes. Shortening the lining is charged as well."
    ]
   ],
   "why": "A dress hem is priced by its circumference and its layers. A straight shift has about a metre and a half of hem; a full circle skirt has several times that, and a lined or tulle-layered dress repeats it for each layer. Beaded hems are unpicked and re-sewn by hand.",
@@ -4266,7 +4266,7 @@
   "cluster": "Alteration costs",
   "answer": "<b>About $20-50 US / £15-35 UK</b>, more with cuffs, lining, buttons.",
   "decision": "Moving cuff up costs more than simple hem.",
-  "mistakes": "Shortening one sleeve only measurement.",
+  "mistakes": "Measuring only one sleeve.",
   "kit": "Soft tape measure, tailor's chalk, fabric scissors, seam ripper and iron-on hem tape for DIY jobs.",
   "steps": [
    "Pin both sleeves",
@@ -4276,12 +4276,12 @@
   ],
   "faqs": [
    [
-    "Blazer sleeves?",
-    "Buttons/vents raise cost."
+    "Does it cost more to shorten blazer sleeves?",
+    "Yes. Buttons and vents at the cuff raise the cost."
    ],
    [
-    "DIY?",
-    "Plain sleeves possible."
+    "Can you shorten sleeves yourself?",
+    "It is possible on plain sleeves. Sleeves with cuff details are better left to a tailor."
    ]
   ],
   "why": "A plain sleeve is shortened at the hem like a trouser leg. A shirt cuff has to be removed and reset with its placket, and a jacket sleeve with working buttonholes cannot be shortened from the cuff at all: it is taken up from the shoulder, a far bigger job.",
@@ -4340,12 +4340,12 @@
   ],
   "faqs": [
    [
-    "What is original hem?",
-    "Factory hem reattached."
+    "What is an original hem on jeans?",
+    "It is the factory hem, cut off and reattached after the leg is shortened. The jeans keep their original stitching and fading."
    ],
    [
-    "DIY?",
-    "Possible with machine/denim needle."
+    "Can you do an original hem yourself?",
+    "It is possible with a sewing machine and a denim needle."
    ]
   ],
   "why": "For an original hem the tailor cuts off the factory hem, shortens the leg and sews the old hem back on just above its stitching, hiding the join in the fold. You keep the factory thread colour and the worn, roped fading that a new hem takes months to develop.",
@@ -4404,12 +4404,12 @@
   ],
   "faqs": [
    [
-    "Who pays?",
-    "Agree with bride upfront."
+    "Who pays for bridesmaid dress alterations?",
+    "There is no fixed rule. Agree it with the bride upfront."
    ],
    [
-    "Multiple fittings?",
-    "Often 1-2."
+    "How many fittings does a bridesmaid dress need?",
+    "A bridesmaid dress often needs one or two fittings."
    ]
   ],
   "why": "Bridesmaid dresses are ordered from a size chart, usually by the largest measurement, so most need at least a hem and often the bodice taken in. A chiffon skirt with a lining means two or three hems, which is why even a simple length change reaches the middle of the range.",
