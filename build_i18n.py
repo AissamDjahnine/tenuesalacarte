@@ -72,13 +72,23 @@ TABLE_TERMS.update({
 })
 TABLE_TERMS.update({'W label':('Étiquette W','W-Angabe'),'Inches':('Pouces','Zoll'),'26 in':('26 pouces','26 Zoll'),'66 cm':('66 cm','66 cm'),'71 cm':('71 cm','71 cm'),'76 cm':('76 cm','76 cm'),'34 approx.':('Environ 34','Etwa 34'),'42 approx.':('Environ 42','Etwa 42')})
 def esc(s): return html.escape(str(s))
-def meta_description(s,limit=155):
+def _sentences(s):
     text=html.unescape(re.sub(r'<[^>]+>','',str(s)))
-    text=re.sub(r'\s+',' ',text).strip()
-    if len(text)<=limit:return text
-    sentence=re.search(r'^(.+?[.!?])(?:\s|$)',text)
-    if sentence and len(sentence.group(1))<=limit:return sentence.group(1)
-    return text[:limit].rsplit(' ',1)[0].rstrip(' ,;:-')+'…'
+    return [x for x in re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-ÝÄÖÜ„«])',re.sub(r'\s+',' ',text).strip()) if x]
+def meta_description(s,limit=155,extra=''):
+    """Whole sentences of the answer up to the limit; if that stays short, add sentences from the explanation."""
+    parts=_sentences(s)
+    if not parts:return ''
+    out=parts[0]
+    if len(out)>limit:return out[:limit].rsplit(' ',1)[0].rstrip(' ,;:-')+'…'
+    for x in parts[1:]:
+        if len(out)+1+len(x)>limit:break
+        out+=' '+x
+    if len(out)<110:
+        for x in _sentences(extra):
+            if len(out)+1+len(x)<=limit:out+=' '+x
+            if len(out)>=110:break
+    return out
 NAV_PATHS={'sizes':'Sizes','fabric-care':'Fabric care','stains':'Stains','alteration-costs':'Alteration costs'}
 ACTIVE_BY_CLUSTER={'Sizes':'sizes','Fabric care':'fabric-care','Stains':'stains','Alteration costs':'alteration-costs'}
 def alternate_links(slug,lang):
@@ -200,6 +210,7 @@ CALC_TERMS={
 'aria-pressed="false">in</button>':('aria-pressed="false">pouces</button>','aria-pressed="false">Zoll</button>'),
 '<label class="sf-fit">Fit ':('<label class="sf-fit">Coupe ','<label class="sf-fit">Passform '),
 'Find your size from measurements':('Trouvez votre taille à partir de vos mesures','Finde deine Größe anhand deiner Maße'),
+'This chart covers EU 38 to 41.':('Ce tableau couvre les pointures EU 38 à 41.','Diese Tabelle deckt EU 38 bis 41 ab.'),
 'Foot centimetres decide half sizes.':('La longueur du pied en centimètres départage les demi-pointures.','Die Fußlänge in Zentimetern entscheidet über halbe Größen.'),
 'EU/ISO size is circumference in mm.':('La taille EU/ISO correspond à la circonférence en mm.','Die EU/ISO-Größe ist der Umfang in mm.'),
 'Compare within the same garment type.':('Comparez au sein d’un même type de vêtement.','Vergleiche innerhalb derselben Kleidungsart.'),
@@ -320,7 +331,7 @@ for lang in ('fr','de'):
         checklist=''.join(f'<li>{esc(c)}</li>' for c in dt['check'])
         relcards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['related'])
         crosscards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['cross'])
-        description=meta_description(t['quick'])
+        description=meta_description(dt['answer'],extra=dt.get('decision','')+' '+dt['why']+' '+dt.get('expect',''))
         article_schema={"@context":"https://schema.org","@type":"Article","headline":t['title'],"description":description,"dateModified":"2026-12-14","inLanguage":lang,"mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{lang}/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
         d=ROOT/lang/p['slug']; d.mkdir(parents=True,exist_ok=True)
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">

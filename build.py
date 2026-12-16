@@ -634,13 +634,23 @@ for _p in P:
 
 CLUSTERS=["Sizes","Fabric care","Stains","Alteration costs"]
 def esc(s): return html.escape(str(s))
-def meta_description(s,limit=155):
+def _sentences(s):
     text=html.unescape(re.sub(r'<[^>]+>','',str(s)))
-    text=re.sub(r'\s+',' ',text).strip()
-    if len(text)<=limit:return text
-    sentence=re.search(r'^(.+?[.!?])(?:\s|$)',text)
-    if sentence and len(sentence.group(1))<=limit:return sentence.group(1)
-    return text[:limit].rsplit(' ',1)[0].rstrip(' ,;:-')+'…'
+    return [x for x in re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-ÝÄÖÜ„«])',re.sub(r'\s+',' ',text).strip()) if x]
+def meta_description(s,limit=155,extra=''):
+    """Whole sentences of the answer up to the limit; if that stays short, add sentences from the explanation."""
+    parts=_sentences(s)
+    if not parts:return ''
+    out=parts[0]
+    if len(out)>limit:return out[:limit].rsplit(' ',1)[0].rstrip(' ,;:-')+'…'
+    for x in parts[1:]:
+        if len(out)+1+len(x)>limit:break
+        out+=' '+x
+    if len(out)<110:
+        for x in _sentences(extra):
+            if len(out)+1+len(x)<=limit:out+=' '+x
+            if len(out)>=110:break
+    return out
 NAV_LABELS={"sizes":"Sizes","fabric-care":"Fabric care","stains":"Stains","alteration-costs":"Alteration costs"}
 def alternate_links(slug=""):
     slug=slug.strip("/")
@@ -833,9 +843,9 @@ $("fo").textContent=R[sel][0]+" — "+R[sel][4];const fit=$("ff").value;$("fn").
 function setUnit(u){if(u===unit)return;ids.forEach(id=>{const v=parseFloat($(id).value)||0;$(id).value=u==="in"?Math.round(v/2.54*2)/2:Math.round(v*2.54)});unit=u;$("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");document.querySelectorAll(".sf-f em").forEach(e=>e.textContent=$(u==="cm"?"ucm":"uin").textContent);draw();find()}
 $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");ids.concat("ff").forEach(id=>$(id).oninput=find);draw();find()})();</script>""".replace("ICON_BUST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="21" rx="13" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_WAIST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="32" rx="10" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_HIPS",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="46" rx="14" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>')
 
-    elif p['slug'] in ("eu-39-shoe-size-in-us","ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning","clothing-alteration-price-list","cost-to-hem-pants"):
-        calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="39" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){o.textContent="EU "+x+" \u2248 US "+(x-31)+"\u2013"+(x-30.5)+", UK "+(x-33);n.textContent="Foot centimetres decide half sizes."}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}else{o.textContent="Budget range: see table above";n.textContent="Enter garment complexity in the price list; ranges, never single prices."}}v.oninput=f;f();</script>'
-    description=meta_description(p['answer'])
+    elif p['slug'] in ("eu-39-shoe-size-in-us","ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning"):
+        calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="'+{"ring-size-7-in-mm":"7","what-does-200-gsm-mean":"200","silk-19-momme-meaning":"19","denim-12-oz-meaning":"12"}.get(p['slug'],"39")+'" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const SHOE='+(json.dumps({r.split('|')[0]:r.split('|')[1:3] for r in p['rows']},ensure_ascii=False) if 'shoe' in p['slug'] else '{}')+';const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){const r=SHOE[Math.round(x)];if(r){o.textContent="EU "+Math.round(x)+" \u2248 US "+r[0]+", UK "+r[1];n.textContent="Foot centimetres decide half sizes."}else{o.textContent="\u2014";n.textContent="This chart covers EU 38 to 41."}}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}}v.oninput=f;f();</script>'
+    description=meta_description(p['answer'],extra=p['decision']+' '+DETAIL[p['slug']]['why']+' '+DETAIL[p['slug']]['expect'])
     article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":"2026-12-14","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
     faq_schema={"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faqs']]}
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
