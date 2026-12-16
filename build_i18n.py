@@ -251,6 +251,20 @@ TOOLKIT={
 ]),
 }
 def eyebrow(text): return f'<span class="mono" style="color:var(--accent)">{esc(text)}</span>'
+STAIN_H={'fr':dict(steps_tail=', étape par étape ?',steps_chart='Comment traiter une tache, étape par étape ?',h_decision='Quels tissus demandent une autre méthode ?',h_mistakes='Quelles erreurs rendent la tache définitive ?',h_why='Pourquoi cette méthode fonctionne-t-elle ?',h_check='De quoi avez-vous besoin avant de commencer ?',mis_lead='Erreurs à éviter : '),
+ 'de':dict(steps_chart='Wie behandelt man einen Fleck, Schritt für Schritt?',h_decision='Welche Stoffe brauchen eine andere Methode?',h_mistakes='Welche Fehler machen den Fleck dauerhaft?',h_why='Warum funktioniert diese Methode?',h_check='Was brauchst du, bevor du anfängst?',mis_lead='Diese Fehler solltest du vermeiden: ')}
+DE_ARTICLE={'how-to-remove-grease-stain':'einen ','how-to-remove-red-wine-stain':'einen '}
+def stain_headings(lang,p,title,ui):
+    """Question headings for stain guides; other sections keep the shared labels."""
+    h=dict(method=ui['method'],h_decision=ui['h_decision'],h_mistakes=ui['h_mistakes'],h_why=ui['h_why'],h_check=ui['h_check'],mis_lead='')
+    if p['cluster']!='Stains':return h
+    k=STAIN_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')})
+    if lang=='fr': h['method']=title+k['steps_tail'] if title.startswith('Comment ') else k['steps_chart']
+    else: h['method']='Wie entfernt man '+DE_ARTICLE.get(p['slug'],'')+title[:-len(' entfernen')]+', Schritt für Schritt?' if title.endswith(' entfernen') else k['steps_chart']
+    return h
+def lead(lang,prefix,text):
+    if not prefix:return text
+    return prefix+(text if lang=='de' else text[0].lower()+text[1:])
 for lang in ('fr','de'):
     trans={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}.json').read_text())}
     ui=UI[lang]
@@ -295,6 +309,7 @@ for lang in ('fr','de'):
     if missing: raise SystemExit(f'{lang}_detail.json has no entry for: {missing}')
     for p in GUIDES:
         t=trans[p['slug']]; dt=detail[p['slug']]
+        sh=stain_headings(lang,p,t['title'],ui)
         en=(ROOT/p['slug']/'index.html').read_text()
         img=IMG[p['slug']]
         source_match=re.search(r'<h2>Sources we relied on</h2>.*?(<ul[^>]*>.*?</ul>)',en,re.S)
@@ -308,7 +323,8 @@ for lang in ('fr','de'):
             calc=calc.replace(src,dst[0 if lang=='fr' else 1])
         # Calculated results use the decimal comma, like the rest of the page.
         calc=calc.replace('v.oninput=f;f();','const g=()=>{f();o.textContent=o.textContent.replace(/(\\d)\\.(\\d)/g,"$1,$2")};v.oninput=g;g();')
-        steps=''.join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
+        icons=re.findall(r'<div class="step">(<svg.*?</svg>)',(ROOT/p['slug']/'index.html').read_text(),re.S)
+        steps=''.join(f'<div class="step">{icons[i] if icons else ""}<div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
         extra=dt.get('extra') if p.get('extra') else None
         faq_list=list(dt.get('faqs',t['faqs']))+(extra['faqs'] if extra else [])
         faqs=''.join(f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q,a in faq_list)
@@ -350,15 +366,15 @@ for lang in ('fr','de'):
 <div class="wrap">
 <section>{eyebrow(ui['e_table'])}<h2>{ui['table']}</h2><div class="table-wrap">{table}</div>
 <p style="color:var(--grey)">{ui['note_table']}</p>{euro_note}</section>{extra_html}
-<section>{eyebrow(ui['e_method'])}<h2>{ui['method']}</h2><div class="steps">{steps}</div></section>
-<section>{eyebrow(ui['e_decision'])}<h2>{ui['h_decision']}</h2><p style="font-size:20px;max-width:820px">{esc(dt['decision'])}</p>
-<h2 style="margin-top:44px">{ui['h_mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(dt['mistakes'])}</p></section>
+<section>{eyebrow(ui['e_method'])}<h2>{esc(sh['method'])}</h2><div class="steps">{steps}</div></section>
+<section>{eyebrow(ui['e_decision'])}<h2>{sh['h_decision']}</h2><p style="font-size:20px;max-width:820px">{esc(dt['decision'])}</p>
+<h2 style="margin-top:44px">{sh['h_mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(lead(lang,sh['mis_lead'],dt['mistakes']))}</p></section>
 {diagram}
 <section>{eyebrow(ui['e_summary'])}<h2>{ui['h_summary']}</h2><div class="diagram"><div style="display:flex;flex-wrap:wrap;align-items:flex-start">{cells}</div></div></section>
-<section>{eyebrow(ui['e_why'])}<h2>{ui['h_why']}</h2>
+<section>{eyebrow(ui['e_why'])}<h2>{sh['h_why']}</h2>
 <p style="font-size:18px;max-width:860px">{esc(dt['why'])}</p>
 <p style="font-size:18px;max-width:860px">{esc(dt['expect'])}</p></section>
-<section>{eyebrow(ui['e_check'])}<h2>{ui['h_check']}</h2>
+<section>{eyebrow(ui['e_check'])}<h2>{sh['h_check']}</h2>
 <ul style="font-size:18px;line-height:1.9">{checklist}</ul>
 <p style="color:var(--grey)">{ui['method_note']}</p></section>
 <section><div class="kit"><div><span class="mono">{ui['e_kit']}</span><h2 style="margin:6px 0">{ui['h_kit']}</h2><p>{esc(KIT[p['kit']][0 if lang=='fr' else 1])}</p><p style="color:var(--grey);font-size:13px">{ui['affiliate']}</p></div><a class="btn" href="../tools/">{ui['kit_btn']}</a></div></section>

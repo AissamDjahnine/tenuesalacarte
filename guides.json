@@ -1478,12 +1478,12 @@
   ],
   "faqs": [
    [
-    "Old grease stain?",
-    "Repeat absorb + degrease; heat-set stains may need professional help."
+    "How do you get an old grease stain out of clothes?",
+    "Repeat the same two steps: absorb with powder, then degrease with dish soap. A stain that has been set by heat may need professional cleaning."
    ],
    [
-    "Grease on jeans?",
-    "Same method; denim tolerates warmer washing per label."
+    "How do you remove grease from jeans?",
+    "Use the same method: absorb, degrease, then wash. Denim tolerates a warmer wash if the care label allows it."
    ]
   ],
   "why": "Cooking oil and butter are non-polar, so plain water cannot dissolve them and only spreads the mark through the weave. An absorbent powder draws liquid oil out by capillary action; a surfactant such as dish soap then surrounds what remains so the wash can carry it away.",
@@ -1542,12 +1542,12 @@
   ],
   "faqs": [
    [
-    "Dried wine stain?",
-    "Rehydrate, soak with oxygen product if fabric allows, repeat."
+    "How do you remove a dried red wine stain?",
+    "Wet the stain again, then soak it with an oxygen-based product if the fabric allows. Repeat the soak until the mark is gone."
    ],
    [
-    "Wine on white shirt?",
-    "Best-case scenario; oxygen soak usually works."
+    "How do you get red wine out of a white shirt?",
+    "A white shirt is the best case for a wine stain. An oxygen soak usually works."
    ]
   ],
   "why": "Red wine's colour comes from anthocyanins and tannins, plant pigments that bond to fibres as the stain dries and oxidises. Flushing from the back pushes them out the way they came in; oxygen bleach then breaks the remaining colour molecules without stripping most dyes.",
@@ -1606,12 +1606,12 @@
   ],
   "faqs": [
    [
-    "White marks on black dress?",
-    "Dry removal first; no water on fresh powder."
+    "How do you remove white deodorant marks from a black dress?",
+    "Remove them dry first, with a dry brush or a nylon stocking. Do not put water on fresh powder marks."
    ],
    [
-    "Yellow armpit stains?",
-    "Oxygen/enzyme soak on cotton; repeat before heat."
+    "How do you remove yellow armpit stains?",
+    "Soak cotton in an oxygen or enzyme product. Repeat the soak before the garment meets any heat."
    ]
   ],
   "why": "White marks are antiperspirant salts and waxes sitting on the surface. The stiff or yellow patch that builds up over months is aluminium salts combined with sweat proteins and skin oils, bonded into the fibre, which is why ordinary washing does not shift it.",
@@ -1670,12 +1670,12 @@
   ],
   "faqs": [
    [
-    "Permanent marker?",
-    "Often permanent; solvent may lighten, not erase."
+    "Can you remove permanent marker from clothes?",
+    "Often not: permanent marker usually stays. A solvent may lighten the mark, but it rarely erases it."
    ],
    [
-    "Ink on white cotton?",
-    "Alcohol then oxygen soak if needed."
+    "How do you get ink out of white cotton?",
+    "Treat the ink with alcohol first. Follow with an oxygen soak if a mark remains."
    ]
   ],
   "why": "Ballpoint ink is dye in an oily paste that water does not dissolve. Alcohol does, but it only makes the ink mobile: the stain leaves the garment when it wicks into something absorbent underneath, so the paper matters as much as the solvent.",
@@ -1734,12 +1734,12 @@
   ],
   "faqs": [
    [
-    "Dried blood?",
-    "Cold soak with enzyme product, repeat; patience beats heat."
+    "How do you remove dried blood from clothes?",
+    "Soak the stain in cold water with an enzyme product and repeat. Patience works better than heat."
    ],
    [
-    "Blood on sheets?",
-    "Cold soak, oxygen wash for whites."
+    "How do you get blood out of sheets?",
+    "Soak the sheets in cold water. Wash white sheets with an oxygen product afterwards."
    ]
   ],
   "why": "Blood is mostly protein, with haemoglobin giving the colour. Warm or hot water makes the proteins coagulate and bind to the fibre, like egg white setting. Cold water keeps them soluble, and protease enzymes in biological detergent cut them into pieces that rinse away.",
@@ -1798,12 +1798,12 @@
   ],
   "faqs": [
    [
-    "Lipstick?",
-    "Scrape, solvent/degrease, then wash."
+    "How do you remove lipstick from clothes?",
+    "Scrape off the excess, then use a solvent or degreaser on the mark. Wash the garment afterwards."
    ],
    [
-    "Mascara?",
-    "Makeup remover on cloth, then gentle wash."
+    "How do you remove mascara from clothes?",
+    "Put makeup remover on a cloth and dab the mark. Then wash the garment gently."
    ]
   ],
   "why": "Liquid foundation is pigment suspended in oils or silicones, designed to resist water and stay on skin. On fabric the oil carries the pigment into the weave, so the oil has to be broken down first; once it has gone, the pigment has nothing holding it.",
@@ -1862,12 +1862,12 @@
   ],
   "faqs": [
    [
-    "Grass on white jeans?",
-    "Enzyme + oxygen soak is the strong combo."
+    "How do you get grass stains out of white jeans?",
+    "Use an enzyme product together with an oxygen soak. That is the strongest combination for grass."
    ],
    [
-    "Old grass stain?",
-    "Longer soak, repeat; may fade rather than vanish."
+    "Can you remove an old grass stain?",
+    "Soak it for longer and repeat. An old grass stain may fade rather than vanish."
    ]
   ],
   "why": "A grass stain is chlorophyll and other plant pigments mixed with proteins from the crushed leaf, ground into the fabric under pressure. The pigments behave like a dye, so the stain needs enzymes for the protein part and time for the detergent to loosen the colour.",
@@ -1926,12 +1926,12 @@
   ],
   "faqs": [
    [
-    "Orange sunscreen stain?",
-    "Often a reaction with minerals/bleach; oxygen treatment and sun may help."
+    "Why does sunscreen leave an orange stain?",
+    "It is often a reaction with minerals in the water or with bleach. An oxygen treatment and sunlight may help."
    ],
    [
-    "Sunscreen on white dress?",
-    "Degrease, oxygen soak, air-dry in sun if fabric allows."
+    "How do you remove sunscreen from a white dress?",
+    "Degrease the mark, then give it an oxygen soak. Air-dry the dress in the sun if the fabric allows."
    ]
   ],
   "why": "Two things stain: the oily base, and avobenzone, a common UVA filter that reacts with iron in hard water to form rust-coloured marks. Chlorine bleach intensifies that reaction, which is why bleached whites sometimes come out with orange collars and straps.",
@@ -3280,12 +3280,12 @@
   ],
   "faqs": [
    [
-    "Coffee with milk?",
-    "Treat pigment plus protein: cold enzyme if fabric allows."
+    "How do you remove a coffee stain with milk in it?",
+    "Treat both the pigment and the milk protein. Use a cold enzyme product if the fabric allows."
    ],
    [
-    "Old coffee stain?",
-    "Oxygen soak and repeat."
+    "How do you remove an old coffee stain?",
+    "Soak it in an oxygen product. Repeat the soak if a mark remains."
    ]
   ],
   "why": "Coffee stains with tannins and the brown compounds formed during roasting, which are water-soluble when fresh and bind as they dry. Milk adds protein and fat, so a latte stain is a combination stain and needs detergent as well as flushing.",
@@ -3344,12 +3344,12 @@
   ],
   "faqs": [
    [
-    "Chocolate on white shirt?",
-    "Degrease then oxygen soak."
+    "How do you get chocolate out of a white shirt?",
+    "Degrease the mark first. Then give the shirt an oxygen soak."
    ],
    [
-    "Hot chocolate stain?",
-    "Cold rinse plus pre-treat."
+    "How do you remove a hot chocolate stain?",
+    "Rinse it with cold water. Then pre-treat the mark before washing."
    ]
   ],
   "why": "Chocolate is three stains in one: cocoa butter (fat), cocoa solids (tannin pigment) and, in milk chocolate, dairy protein. Heat melts the fat deeper and sets the protein, so the order is scrape, cold, degrease, then deal with the brown.",
@@ -3408,12 +3408,12 @@
   ],
   "faqs": [
    [
-    "Lipstick on collar?",
-    "Makeup remover then gentle wash."
+    "How do you get lipstick off a collar?",
+    "Dab the mark with makeup remover. Then wash the garment gently."
    ],
    [
-    "Red lipstick on white?",
-    "Solvent transfer plus oxygen if safe."
+    "How do you remove red lipstick from white fabric?",
+    "Lift the colour with a solvent onto a clean cloth. Follow with an oxygen product if it is safe for the fabric."
    ]
   ],
   "why": "Lipstick is pigment and dye bound in waxes and oils so that it stays put and repels water. On fabric the wax has to be dissolved before the colour can move, which is why a solvent or an oily makeup remover works and water alone smears it.",
@@ -3472,12 +3472,12 @@
   ],
   "faqs": [
    [
-    "Why yellow?",
-    "Sweat proteins plus deodorant aluminium reactions."
+    "Why do sweat stains turn yellow?",
+    "Proteins in sweat react with the aluminium in deodorant. That reaction leaves the yellow mark."
    ],
    [
-    "Prevent it?",
-    "Let deodorant dry, wash promptly, avoid softener build-up."
+    "How do you prevent yellow armpit stains?",
+    "Let deodorant dry before dressing and wash garments promptly. Avoid fabric-softener build-up."
    ]
   ],
   "why": "Sweat itself is nearly colourless. The yellow comes from proteins and skin oils in sweat reacting with the aluminium compounds in antiperspirant, then being baked in by the dryer. Chlorine bleach reacts with those proteins and turns the patch a darker yellow.",
@@ -3728,12 +3728,12 @@
   ],
   "faqs": [
    [
-    "Universal first step?",
-    "Blot and identify; cold rinse if unsure."
+    "What is the first step for any stain?",
+    "Blot the stain and identify what it is. Rinse with cold water if you are unsure."
    ],
    [
-    "When professional?",
-    "Silk, cashmere, lace, valuable."
+    "When should a stain go to a professional cleaner?",
+    "Take silk, cashmere and lace to a professional. Do the same for any piece that is valuable."
    ]
   ],
   "why": "Stain removers work by one of four mechanisms: surfactants lift oil, enzymes digest protein and starch, oxidisers break colour molecules, and solvents dissolve dyes and waxes. Matching the mechanism to the stain is the whole method; the wrong one often fixes the stain in place.",

@@ -23,7 +23,7 @@ h1{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(
 h2{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(34px,4.5vw,56px);line-height:1.02;letter-spacing:-.02em;margin:8px 0 22px}
 .table-wrap{width:100%;overflow-x:auto;border-radius:22px;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden}th,td{padding:15px;text-align:left;border-bottom:1px solid var(--line)}th{background:var(--sand)}tr.hot td{background:#ffe9f1;font-weight:700}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
-.step{background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;min-height:215px;box-shadow:0 14px 34px rgba(80,40,160,.08)}.step .n{font-family:Georgia,serif;font-size:54px;color:var(--accent);line-height:1}
+.step{background:#fff;border:1px solid var(--line);border-radius:28px;padding:24px;min-height:215px;box-shadow:0 14px 34px rgba(80,40,160,.08)}.step .ico{display:block;margin:0 0 14px}.step:has(.ico){min-height:0}.step:has(.ico) .n{font-size:30px}.step .n{font-family:Georgia,serif;font-size:54px;color:var(--accent);line-height:1}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
 .card{background:#fff;border:1px solid var(--line);border-radius:32px;overflow:hidden;box-shadow:0 18px 40px rgba(80,40,160,.10);transition:transform .2s}.card:hover{transform:translateY(-4px)}.card .ph{aspect-ratio:4/3}.card .body{padding:22px}.card h3{font-family:Georgia,serif;font-weight:400;font-size:27px;line-height:1.1;margin:6px 0}
 .faq{background:#fff;border:1px solid var(--line);border-radius:28px;padding:8px 26px}.faq details{border-bottom:1px solid var(--line);padding:17px 0}.faq summary{font-weight:700;cursor:pointer}
@@ -634,6 +634,79 @@ for _p in P:
 
 CLUSTERS=["Sizes","Fabric care","Stains","Alteration costs"]
 def esc(s): return html.escape(str(s))
+# Full-question FAQs for stain guides (same facts as before, written as complete questions and sentences).
+FAQ_FULL={'how-to-remove-grease-stain': [('How do you get an old grease stain out of clothes?',
+                                 'Repeat the same two steps: absorb with powder, then degrease with dish soap. A stain that has been set by heat may need professional cleaning.'),
+                                ('How do you remove grease from jeans?', 'Use the same method: absorb, degrease, then wash. Denim tolerates a warmer wash if the care label allows it.')],
+ 'how-to-remove-red-wine-stain': [('How do you remove a dried red wine stain?', 'Wet the stain again, then soak it with an oxygen-based product if the fabric allows. Repeat the soak until the mark is gone.'),
+                                  ('How do you get red wine out of a white shirt?', 'A white shirt is the best case for a wine stain. An oxygen soak usually works.')],
+ 'how-to-remove-deodorant-stains': [('How do you remove white deodorant marks from a black dress?', 'Remove them dry first, with a dry brush or a nylon stocking. Do not put water on fresh powder marks.'),
+                                    ('How do you remove yellow armpit stains?', 'Soak cotton in an oxygen or enzyme product. Repeat the soak before the garment meets any heat.')],
+ 'how-to-remove-ink-from-clothes': [('Can you remove permanent marker from clothes?', 'Often not: permanent marker usually stays. A solvent may lighten the mark, but it rarely erases it.'),
+                                    ('How do you get ink out of white cotton?', 'Treat the ink with alcohol first. Follow with an oxygen soak if a mark remains.')],
+ 'how-to-remove-blood-stain': [('How do you remove dried blood from clothes?', 'Soak the stain in cold water with an enzyme product and repeat. Patience works better than heat.'),
+                               ('How do you get blood out of sheets?', 'Soak the sheets in cold water. Wash white sheets with an oxygen product afterwards.')],
+ 'how-to-remove-foundation-makeup': [('How do you remove lipstick from clothes?', 'Scrape off the excess, then use a solvent or degreaser on the mark. Wash the garment afterwards.'),
+                                     ('How do you remove mascara from clothes?', 'Put makeup remover on a cloth and dab the mark. Then wash the garment gently.')],
+ 'how-to-remove-grass-stain': [('How do you get grass stains out of white jeans?', 'Use an enzyme product together with an oxygen soak. That is the strongest combination for grass.'),
+                               ('Can you remove an old grass stain?', 'Soak it for longer and repeat. An old grass stain may fade rather than vanish.')],
+ 'how-to-remove-sunscreen-stain': [('Why does sunscreen leave an orange stain?', 'It is often a reaction with minerals in the water or with bleach. An oxygen treatment and sunlight may help.'),
+                                   ('How do you remove sunscreen from a white dress?', 'Degrease the mark, then give it an oxygen soak. Air-dry the dress in the sun if the fabric allows.')],
+ 'how-to-remove-coffee-stain': [('How do you remove a coffee stain with milk in it?', 'Treat both the pigment and the milk protein. Use a cold enzyme product if the fabric allows.'),
+                                ('How do you remove an old coffee stain?', 'Soak it in an oxygen product. Repeat the soak if a mark remains.')],
+ 'how-to-remove-chocolate-stain': [('How do you get chocolate out of a white shirt?', 'Degrease the mark first. Then give the shirt an oxygen soak.'),
+                                   ('How do you remove a hot chocolate stain?', 'Rinse it with cold water. Then pre-treat the mark before washing.')],
+ 'how-to-remove-lipstick-stain': [('How do you get lipstick off a collar?', 'Dab the mark with makeup remover. Then wash the garment gently.'),
+                                  ('How do you remove red lipstick from white fabric?', 'Lift the colour with a solvent onto a clean cloth. Follow with an oxygen product if it is safe for the fabric.')],
+ 'how-to-remove-sweat-yellow-stains': [('Why do sweat stains turn yellow?', 'Proteins in sweat react with the aluminium in deodorant. That reaction leaves the yellow mark.'),
+                                       ('How do you prevent yellow armpit stains?', 'Let deodorant dry before dressing and wash garments promptly. Avoid fabric-softener build-up.')],
+ 'stain-removal-chart': [('What is the first step for any stain?', 'Blot the stain and identify what it is. Rinse with cold water if you are unsure.'),
+                         ('When should a stain go to a professional cleaner?', 'Take silk, cashmere and lace to a professional. Do the same for any piece that is valuable.')]}
+for _p in P:
+    if _p['slug'] in FAQ_FULL: _p['faqs']=FAQ_FULL[_p['slug']]
+def headings(p):
+    """Section headings. Stain guides use question headings; other sections keep the labels until they are rewritten."""
+    h=dict(steps="Do it in four moves",decision="Between two choices?",mistakes="Mistakes that ruin it",why="Why this works",check="Checklist",mis_lead="")
+    if p['cluster']=="Stains":
+        t=p['title']
+        h.update(steps=("How do you "+t[7:].lower()+", step by step?") if t.startswith("How to ") else "How do you treat a stain, step by step?",
+                 decision="Which fabrics need a different method?",mistakes="Which mistakes make the stain permanent?",
+                 why="Why does this method work?",check="What do you need before you start?",mis_lead="Avoid these mistakes: ")
+    return h
+def lead(prefix,text): return (prefix+text[0].lower()+text[1:]) if prefix else text
+# Step illustrations for stain guides: our own line drawings, one per kind of action.
+_S='fill="none" stroke="var(--ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+_A='fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"'
+_F='fill="var(--sand)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"'
+def _drop(x,y,style): return f'<path d="M{x} {y}c-3 4-5 6.5-5 9a5 5 0 0 0 10 0c0-2.500-2-5-5-9z" {style}/>'
+STEP_ICONS={
+ "blot":f'<ellipse cx="32" cy="50" rx="15" ry="4.500" {_A}/><rect x="16" y="24" width="32" height="18" rx="5" {_F}/><path d="M32 8v12m-5-5 5 5 5-5" {_S}/>',
+ "nowater":_drop(32,14,_F.replace('2"','2" transform="scale(1.6) translate(-12 -6)"',1))+f'<path d="M14 50 50 14" {_A}/>',
+ "powder":f'<path d="M22 30h20l-2 24H24z" {_F}/><path d="M20 30a12 8 0 0 1 24 0z" {_F}/><path d="M27 24h.01M32 22h.01M37 24h.01" {_S}/><path d="M12 12h.01M18 8h.01M22 14h.01M14 19h.01" {_A}/>',
+ "soap":f'<path d="M22 28h20v24a4 4 0 0 1-4 4H26a4 4 0 0 1-4-4z" {_F}/><path d="M28 28v-8h8v8M32 20v-8h10" {_S}/>'+_drop(48,18,_A),
+ "inspect":f'<circle cx="28" cy="28" r="15" {_F}/><path d="M39 39l14 14" {_S}/><path d="M21 28l5 5 9-10" {_A}/>',
+ "tap":f'<path d="M10 16h22a10 10 0 0 1 10 10v4H32v-4H10z" {_F}/><path d="M20 16V8m-6 0h12" {_S}/>'+_drop(37,36,_A)+f'<path d="M26 54h22" {_A}/>',
+ "spray":f'<path d="M24 30h16v22a4 4 0 0 1-4 4h-8a4 4 0 0 1-4-4z" {_F}/><path d="M26 30v-8h14l-4 8M26 22l-8-4v8l8 2" {_S}/><path d="M48 14h.01M52 20h.01M48 26h.01M54 12h.01M56 26h.01" {_A}/>',
+ "wash":f'<rect x="12" y="8" width="40" height="48" rx="6" {_F}/><path d="M12 20h40M19 14h.01M25 14h.01" {_S}/><circle cx="32" cy="37" r="11" {_A}/><path d="M24 39c3-3 5 3 8 0s5 3 8 0" {_A}/>',
+ "hanger":f'<path d="M32 20c0-3 4-3 4-7a4 4 0 0 0-8 0" {_S}/><path d="M32 20 8 36a2 2 0 0 0 1 4h46a2 2 0 0 0 1-4z" {_F}/><path d="M20 48v6M32 46v10M44 48v6" {_A}/>',
+ "label":f'<path d="M18 12h28v40H18z" {_F}/><path d="M26 6v6m12-6v6" {_S}/><path d="M24 24h16l-2 10H26z" {_A}/><path d="M26 42h12M26 47h8" {_S}/>',
+ "dropper":f'<path d="M40 8l16 16-6 6-16-16z" {_F}/><path d="M37 17 18 36l-4 12 12-4 19-19" {_S}/>'+_drop(14,50,_A.replace('2.4"','2.4" transform="translate(0 -2) scale(.9) translate(1 6)"',1)),
+ "repeat":f'<path d="M12 30a20 20 0 0 1 34-12l6 6m0-12v12H40" {_S}/><path d="M52 34a20 20 0 0 1-34 12l-6-6m0 12V40h12" {_A}/>',
+ "soak":f'<path d="M8 28h48l-4 22a6 6 0 0 1-6 5H18a6 6 0 0 1-6-5z" {_F}/><path d="M14 38c4-3 6 3 10 0s6 3 10 0 6 3 10 0 4 2 6 0" {_A}/><path d="M22 22a10 6 0 0 1 20 0" {_S}/>',
+ "spoon":f'<ellipse cx="44" cy="20" rx="9" ry="12" transform="rotate(40 44 20)" {_F}/><path d="M37 29 12 54" {_S}/><path d="M40 50h.01M46 54h.01M50 46h.01" {_A}/>',
+ "sun":f'<circle cx="32" cy="32" r="10" {_F}/><path d="M32 8v8m0 32v8M8 32h8m32 0h8M15 15l6 6m22 22 6 6M49 15l-6 6M21 43l-6 6" {_A}/>',
+ "lemon":f'<circle cx="32" cy="32" r="20" {_F}/><circle cx="32" cy="32" r="14" {_A}/><path d="M32 18v28M18 32h28M22 22l20 20M42 22 22 42" {_A}/>',
+}
+STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-remove-red-wine-stain":"blot tap spray inspect","how-to-remove-deodorant-stains":"inspect spray wash hanger",
+ "how-to-remove-ink-from-clothes":"label dropper blot wash","how-to-remove-blood-stain":"tap blot spray inspect","how-to-remove-foundation-makeup":"blot soap spray inspect",
+ "how-to-remove-grass-stain":"spray tap wash repeat","how-to-remove-sunscreen-stain":"spray soap soak inspect","how-to-remove-coffee-stain":"blot tap spray inspect",
+ "how-to-remove-chocolate-stain":"spoon soap spray hanger","how-to-remove-lipstick-stain":"spoon dropper blot wash","how-to-remove-sweat-yellow-stains":"soak spray wash repeat",
+ "stain-removal-chart":"inspect label spray hanger","how-to-remove-tea-stain":"blot tap soap soak","how-to-remove-tomato-stain":"spoon tap soap sun",
+ "how-to-remove-curry-stain":"spoon soap dropper sun","how-to-remove-berry-stain":"spoon tap lemon soak","how-to-remove-rust-stain":"inspect lemon tap wash","how-to-remove-paint-stain":"label spoon dropper wash"}
+def step_icon(p,i):
+    keys=STAIN_STEPS.get(p['slug'])
+    if not keys: return ''
+    return f'<svg class="ico" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">{STEP_ICONS[keys.split()[i]]}</svg>'
 def _sentences(s):
     text=html.unescape(re.sub(r'<[^>]+>','',str(s)))
     return [x for x in re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-ÝÄÖÜ„«])',re.sub(r'\s+',' ',text).strip()) if x]
@@ -681,10 +754,10 @@ def related_cross(p): return _cards(cross_section(p))
 def extra_sections(p):
     d=DETAIL[p['slug']]; why=d['why']; expect=d['expect']; check=d['check']
     items="".join(f"<li>{esc(c)}</li>" for c in check)
-    return f"""<section><span class="mono" style="color:var(--accent)">The full explanation</span><h2>Why this works</h2>
+    return f"""<section><span class="mono" style="color:var(--accent)">The full explanation</span><h2>{headings(p)['why']}</h2>
 <p style="font-size:18px;max-width:860px">{esc(why)}</p>
 <p style="font-size:18px;max-width:860px">{esc(expect)}</p></section>
-<section><span class="mono" style="color:var(--accent)">Before you start</span><h2>Checklist</h2>
+<section><span class="mono" style="color:var(--accent)">Before you start</span><h2>{headings(p)['check']}</h2>
 <ul style="font-size:18px;line-height:1.9">{items}</ul>
 <p style="color:var(--grey)">Method note: ranges and settings verified 13 Dec 2026 against published charts, care standards and tailor price lists. Labels and itemised quotes overrule generic guidance.</p></section>"""
 
@@ -792,7 +865,7 @@ def page(p):
     for r in p['rows']:
         cells=r.split('|'); hot=' class="hot"' if r==p['rows'][min(1,len(p['rows'])-1)] else ''
         rows+=f"<tr{hot}>"+"".join(f"<td>{esc(c)}</td>" for c in cells)+"</tr>"
-    steps="".join(f'<div class="step"><div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(p['steps']))
+    steps="".join(f'<div class="step">{step_icon(p,i)}<div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(p['steps']))
     faqs="".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q,a in p['faqs'])
     calc=""
     if p['slug'] in ("womens-clothing-size-converter","eu-38-clothing-size-in-us","uk-12-in-us-size","what-size-is-a-medium"):
@@ -869,9 +942,9 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");ids.concat
 <section><span class="mono" style="color:var(--accent)">The visual table</span><h2>At a glance</h2>
 <div class="table-wrap"><table><tr>{''.join(f'<th>{esc(c)}</th>' for c in p['cols'])}</tr>{rows}</table></div>
 <p style="color:var(--grey)">Ranges are honest ranges: brands, conventions and garment construction vary. The highlighted row is the reference point for this guide.</p></section>{extra_table(p)}
-<section><span class="mono" style="color:var(--accent)">Method</span><h2>Do it in four moves</h2><div class="steps">{steps}</div></section>
-<section><span class="mono" style="color:var(--accent)">Decision rule</span><h2>Between two choices?</h2><p style="font-size:20px;max-width:820px">{esc(p['decision'])}</p>
-<h2 style="margin-top:44px">Mistakes that ruin it</h2><p style="font-size:18px;max-width:820px">{esc(p['mistakes'])}</p></section>
+<section><span class="mono" style="color:var(--accent)">Method</span><h2>{headings(p)['steps']}</h2><div class="steps">{steps}</div></section>
+<section><span class="mono" style="color:var(--accent)">Decision rule</span><h2>{headings(p)['decision']}</h2><p style="font-size:20px;max-width:820px">{esc(p['decision'])}</p>
+<h2 style="margin-top:44px">{headings(p)['mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(lead(headings(p)['mis_lead'],p['mistakes']))}</p></section>
 {svg_diagram(p)}
 {diagram_section(p)}
 {extra_sections(p)}
