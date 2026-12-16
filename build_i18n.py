@@ -93,7 +93,18 @@ def translate_table(table,lang):
         translated=TABLE_TERMS.get(value,(None,None))[0 if lang=='fr' else 1]
         if translated is None:return match.group(0)
         return match.group(1)+esc(translated)+match.group(3)
-    return re.sub(r'(<t[hd]\b[^>]*>)(.*?)(</t[hd]>)',cell,table,flags=re.S)
+    table=re.sub(r'(<t[hd]\b[^>]*>)(.*?)(</t[hd]>)',cell,table,flags=re.S)
+    # European readers measure in centimetres: inch-only rows get cm first, with the inches kept in brackets.
+    unit='pouces' if lang=='fr' else 'Zoll'
+    table=re.sub(r'(>\d+(?:[.,]\d+)?) in(</td>)',r'\1 '+unit+r'\2',table)
+    def to_cm(m):
+        lo,hi=m.group(1),m.group(2)
+        cm=lambda v: str(round(float(v.replace(',','.'))*2.54))
+        return (cm(lo)+('–'+cm(hi) if hi else ''))+' cm ('+m.group(0)+')'
+    def row(m):
+        if ' cm' in m.group(0): return m.group(0)
+        return re.sub(r'(\d+(?:,\d+)?)(?:–(\d+(?:,\d+)?))? (?:pouces|Zoll)',to_cm,m.group(0))
+    return re.sub(r'<tr.*?</tr>',row,table,flags=re.S)
 def header_html(lang,slug='',active='',labels=None):
     slug=slug.strip('/')
     labels=labels or NAV_PATHS
@@ -214,7 +225,7 @@ for lang in ('fr','de'):
 {header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),nav_labels)}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
-<p class="quick"><b>{ui['quick']} :</b> {esc(t['quick'])}</p>
+<p class="quick"><b>{ui['quick']}{' :' if lang=='fr' else ':'}</b> {esc(t['quick'])}</p>
 <div class="answer">{answer}</div></div>
 <div class="heroimg"><img src="../../assets/{img}" alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
 {calc}
