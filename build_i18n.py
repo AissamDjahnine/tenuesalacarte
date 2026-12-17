@@ -217,7 +217,7 @@ CALC_TERMS={
 '<th>US women</th>':('<th>Pointure US femme</th>','<th>US-Damenschuhgröße</th>'),'<th>Foot length</th>':('<th>Longueur du pied</th>','<th>Fußlänge</th>'),'<span>Foot length</span>':('<span>Longueur du pied</span>','<span>Fußlänge</span>'),
 '<label class="sf-fit">Foot width ':('<label class="sf-fit">Largeur du pied ','<label class="sf-fit">Fußbreite '),
 '<option value="r" selected>Regular</option>':('<option value="r" selected>Normale</option>','<option value="r" selected>Normal</option>'),'<option value="w">Wide</option>':('<option value="w">Large</option>','<option value="w">Breit</option>'),
-'This chart covers EU 38 to 41.':('Ce tableau couvre les pointures EU 38 à 41.','Diese Tabelle deckt EU 38 bis 41 ab.'),
+'This chart covers EU 35 to 42.':('Ce tableau couvre les pointures EU 35 à 42.','Diese Tabelle deckt EU 35 bis 42 ab.'),
 'Foot centimetres decide half sizes.':('La longueur du pied en centimètres départage les demi-pointures.','Die Fußlänge in Zentimetern entscheidet über halbe Größen.'),
 'EU/ISO size is circumference in mm.':('La taille EU/ISO correspond à la circonférence en mm.','Die EU/ISO-Größe ist der Umfang in mm.'),
 'Compare within the same garment type.':('Comparez au sein d’un même type de vêtement.','Vergleiche innerhalb derselben Kleidungsart.'),
