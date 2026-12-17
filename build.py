@@ -1126,7 +1126,50 @@ $("fo").textContent=R[sel][0]+" — "+R[sel][4];const fit=$("ff").value;$("fn").
 function setUnit(u){if(u===unit)return;ids.forEach(id=>{const v=parseFloat($(id).value)||0;$(id).value=u==="in"?Math.round(v/2.54*2)/2:Math.round(v*2.54)});unit=u;$("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");document.querySelectorAll(".sf-f em").forEach(e=>e.textContent=$(u==="cm"?"ucm":"uin").textContent);draw();find()}
 $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");ids.concat("ff").forEach(id=>$(id).oninput=find);draw();find()})();</script>""".replace("ICON_BUST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="21" rx="13" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_WAIST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="32" rx="10" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_HIPS",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="46" rx="14" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>')
 
-    elif p['slug'] in ("eu-39-shoe-size-in-us","ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning"):
+    elif p['slug']=="eu-39-shoe-size-in-us":
+        # Interactive shoe chart: foot length lights up its row. Rows come from the guide's own table.
+        # Visible strings are translated for FR/DE through CALC_TERMS in build_i18n.py.
+        _rows=[]
+        for r in p['rows']:
+            eu,us,uk,rng=r.split('|'); lo,hi=rng.replace(' cm','').split('–'); _rows.append([eu,us,uk,float(lo),float(hi)])
+        calc="""<section class="wrap"><div class="calc sf"><style>
+.sf-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.sf-unit{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff}
+.sf-unit button{border:0;background:none;font:inherit;font-size:13px;font-weight:700;min-width:52px;min-height:38px;border-radius:999px;color:var(--grey);cursor:pointer}
+.sf-unit button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.sf-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:14px}
+.sf td,.sf th{text-align:center;transition:background .15s,color .15s}
+.sf tr.hot td{background:#ffd0e0;color:var(--ink);font-weight:700}
+.sf-in{display:grid;gap:10px}
+.sf-f{display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid var(--line);border-radius:22px;padding:16px 8px;background:#fff;min-width:0;text-align:center}
+.sf-f svg{color:var(--accent)}
+.sf-f span{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.sf-f div{display:flex;align-items:baseline;gap:4px}
+.sf-f input{width:96px;padding:10px 6px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:17px;text-align:center}
+.sf-f em{font-style:normal;color:var(--grey);font-size:13px}
+@media(max-width:820px){.sf-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.calc.sf{padding:22px 16px}.sf table{min-width:0}.sf td,.sf th{padding:10px 4px;font-size:14px}.sf .calc-out{font-size:26px;line-height:1.25}}
+</style>
+<div class="sf-head"><div><span class="mono">Size finder</span><h2 style="margin:6px 0">Find your shoe size from your foot length</h2></div>
+<div class="sf-unit" role="group"><button type="button" id="ucm" aria-pressed="true">cm</button><button type="button" id="uin" aria-pressed="false">in</button></div></div>
+<p>Enter your foot length, from the heel to the longest toe. The chart lights up the matching row.</p>
+<div class="sf-grid"><div class="table-wrap"><table id="sht"><tr><th>EU</th><th>US women</th><th>UK</th><th>Foot length</th></tr></table></div>
+<div class="sf-in">
+<label class="sf-f">ICON_SHOE<span>Foot length</span><div><input id="sl" type="number" inputmode="decimal" step="0.1" value="24.8"><em>cm</em></div></label>
+<label class="sf-fit">Foot width <select id="sw"><option value="r" selected>Regular</option><option value="w">Wide</option></select></label>
+</div></div>
+<div class="calc-out" id="so" aria-live="polite"></div><p id="sn"></p></div></section>
+<script>(()=>{const R=ROWS;
+const T={r:"Use the centimetre range first; a closed toe may need the larger size.",w:"Wide foot: take the larger size or choose a wide fit.",out:"This chart covers EU 38 to 41."};
+const $=id=>document.getElementById(id),t=$("sht"),dec=document.documentElement.lang==="en"?".":",",loc=s=>String(s).replace(/(\\d)\\.(\\d)/g,"$1"+dec+"$2");let unit="cm";
+const show=c=>loc(unit==="cm"?c.toFixed(1):(c/2.54).toFixed(2));
+function draw(){t.querySelectorAll("tr.r").forEach(e=>e.remove());R.forEach(r=>{const tr=document.createElement("tr");tr.className="r";tr.innerHTML="<td><b>"+r[0]+"</b></td><td>"+loc(r[1])+"</td><td>"+loc(r[2])+"</td><td>"+show(r[3])+"–"+show(r[4])+" "+$(unit==="cm"?"ucm":"uin").textContent+"</td>";t.appendChild(tr)})}
+function find(){const v=parseFloat(String($("sl").value).replace(",","."))||0,lim=c=>unit==="cm"?c:+(c/2.54).toFixed(2);const i=v<lim(R[0][3])||v>lim(R[R.length-1][4])?-1:R.findIndex(r=>v<=lim(r[4]));
+t.querySelectorAll("tr.r").forEach((tr,k)=>tr.classList.toggle("hot",k===i));
+if(i<0){$("so").textContent="—";$("sn").textContent=T.out}else{$("so").textContent=loc("EU "+R[i][0]+" — US "+R[i][1]+" · UK "+R[i][2]);$("sn").textContent=T[$("sw").value]}}
+function setUnit(u){if(u===unit)return;const v=parseFloat($("sl").value)||0;$("sl").value=u==="in"?(v/2.54).toFixed(2):(v*2.54).toFixed(1);$("sl").step=u==="in"?"0.05":"0.1";unit=u;$("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");document.querySelector(".sf-f em").textContent=$(u==="cm"?"ucm":"uin").textContent;draw();find()}
+$("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"].forEach(id=>$(id).oninput=find);draw();find()})();</script>""".replace("ROWS",json.dumps(_rows,ensure_ascii=False)).replace("ICON_SHOE",'<svg viewBox="0 0 24 24" width="52" height="52" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1" /><path d="M14 13l1 -2" /><path d="M8 18v-1a4 4 0 0 0 -4 -4h-1" /><path d="M10 12l1.5 -3" /></svg>')
+    elif p['slug'] in ("ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning"):
         calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="'+{"ring-size-7-in-mm":"7","what-does-200-gsm-mean":"200","silk-19-momme-meaning":"19","denim-12-oz-meaning":"12"}.get(p['slug'],"39")+'" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const SHOE='+(json.dumps({r.split('|')[0]:r.split('|')[1:3] for r in p['rows']},ensure_ascii=False) if 'shoe' in p['slug'] else '{}')+';const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){const r=SHOE[Math.round(x)];if(r){o.textContent="EU "+Math.round(x)+" \u2248 US "+r[0]+", UK "+r[1];n.textContent="Foot centimetres decide half sizes."}else{o.textContent="\u2014";n.textContent="This chart covers EU 38 to 41."}}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}}v.oninput=f;f();</script>'
     description=meta_description(p['answer'],extra=p['decision']+' '+DETAIL[p['slug']]['why']+' '+DETAIL[p['slug']]['expect'])
     article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":"2026-12-14","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
