@@ -264,6 +264,10 @@ COST_H={'fr':{'tailor':'Que faire chez le retoucheur, étape par étape ?','hem-
   'h_decision':'Dans quels cas le prix ou le conseil change-t-il ?','h_mistakes':'Quelles erreurs éviter ?','h_why':'Qu’est-ce qui explique le prix ?','h_check':'Que faut-il apporter ou décider avant ?','mis_lead':'Erreurs à éviter : '},
  'de':{'tailor':'Wie gehst du in der Änderungsschneiderei vor, Schritt für Schritt?','hem-pants-at-home-vs-tailor':'Wie säumt man eine Hose zu Hause, Schritt für Schritt?','clothing-alteration-price-list':'Wie schätzt du deinen Preis, Schritt für Schritt?',
   'h_decision':'Wann ändert sich der Preis oder der Rat?','h_mistakes':'Welche Fehler solltest du vermeiden?','h_why':'Was erklärt den Preis?','h_check':'Was solltest du vorher mitbringen oder entscheiden?','mis_lead':'Diese Fehler solltest du vermeiden: '}}
+SIZE_H={'fr':{'find':'Comment trouver votre taille, étape par étape ?','how-to-measure-bust-waist-hips':'Comment mesurer la poitrine, la taille et les hanches, étape par étape ?','necklace-length-18-inches':'Comment choisir la bonne longueur, étape par étape ?',
+  'h_decision':'Dans quels cas faut-il choisir autrement ?','h_mistakes':'Quelles erreurs éviter ?','h_why':'Quelle est l’explication ?','h_check':'Que vérifier avant d’acheter ?','mis_lead':'Erreurs à éviter : '},
+ 'de':{'find':'Wie findest du deine Größe, Schritt für Schritt?','how-to-measure-bust-waist-hips':'Wie misst du Brust, Taille und Hüfte, Schritt für Schritt?','necklace-length-18-inches':'Wie wählst du die richtige Länge, Schritt für Schritt?',
+  'h_decision':'Wann solltest du anders wählen?','h_mistakes':'Welche Fehler solltest du vermeiden?','h_why':'Was ist die Erklärung?','h_check':'Was solltest du vor dem Kauf prüfen?','mis_lead':'Diese Fehler solltest du vermeiden: '}}
 def stain_headings(lang,p,title,ui):
     """Question headings for stain and fabric care guides; other sections keep the shared labels."""
     h=dict(method=ui['method'],h_decision=ui['h_decision'],h_mistakes=ui['h_mistakes'],h_why=ui['h_why'],h_check=ui['h_check'],mis_lead='')
@@ -281,6 +285,9 @@ def stain_headings(lang,p,title,ui):
     elif p['cluster']=='Alteration costs':
         k=COST_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')})
         h['method']=k.get(p['slug'],k['tailor'])
+    elif p['cluster']=='Sizes':
+        k=SIZE_H[lang]; h.update({x:k[x] for x in ('h_decision','h_mistakes','h_why','h_check','mis_lead')})
+        h['method']=k.get(p['slug'],k['find'])
     return h
 def lead(lang,prefix,text):
     if not prefix:return text

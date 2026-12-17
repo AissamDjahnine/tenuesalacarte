@@ -717,6 +717,33 @@ FAQ_FULL.update({'cost-to-hem-pants': [('How long does it take to get pants hemm
                              ('Can you do an original hem yourself?', 'It is possible with a sewing machine and a denim needle.')],
  'bridesmaid-dress-alterations-cost': [('Who pays for bridesmaid dress alterations?', 'There is no fixed rule. Agree it with the bride upfront.'),
                                        ('How many fittings does a bridesmaid dress need?', 'A bridesmaid dress often needs one or two fittings.')]})
+FAQ_FULL.update({'womens-clothing-size-converter': [('Is EU 38 a US 6 or a US 8?', "For women's clothing, EU 38 is usually US 6 / UK 10. Some German charts label it differently, so your measurements decide."),
+                                    ('What is a medium in EU sizes?', 'A medium is usually EU 40–42. That matches US 8–10 and UK 12–14.')],
+ 'eu-38-clothing-size-in-us': [('Is EU 38 a small or a medium?', 'EU 38 is usually a small (S). Some brands label it S/M.'),
+                               ('What is EU 38 in shoes?', 'Shoe sizes use a different scale from clothing. See the shoe guide: EU 39 shoes are about US 8–8.5.')],
+ 'what-size-is-a-medium': [('Is a medium EU 38 or EU 40?', 'A medium is usually EU 40–42. EU 38 is normally a small.'), ('Why do mediums differ from brand to brand?', 'No legal standard defines letter sizes.')],
+ 'jeans-size-28-waist': [('What do W26, W28 and W30 mean?', 'They refer to a labelled waist of 26, 28 and 30 inches. That is about 66, 71 and 76 cm.'),
+                         ('Is W28 a US size 6?', "Approximately, in women's sizing. Compare your body measurements with the garment's size chart.")],
+ 'eu-39-shoe-size-in-us': [("What is EU 39 in US women's shoes?", 'EU 39 is usually US 8–8.5. Your foot length, around 24.5–25.0 cm, decides between the two.'),
+                           ('Which EU shoe sizes does this chart cover?', 'It covers EU 38, 39, 40 and 41. Each comes with its US and UK size and a foot-length range.')],
+ 'bra-size-34c-sister-sizes': [('What is a 34C in EU and French sizes?', 'A 34C is about EU 75C. In French sizing it is 90C.'),
+                               ('Is a 36B bigger than a 34C?', 'The cup volume is the same. The band of a 36B is longer.')],
+ 'ring-size-7-in-mm': [('What does an EU ring size mean?', 'It is the inside circumference of the ring in millimetres.'),
+                       ("What is the average women's ring size?", 'It is often around US 6–7. Measure rather than guess, especially for a gift.')],
+ 'necklace-length-18-inches': [('Is 18 inches a standard necklace length?', 'Yes. It is the most common length for women.'), ('How long is 18 inches in centimetres?', 'It is 45.7 cm. It is usually sold as 45 cm.')],
+ 'how-to-measure-bust-waist-hips': [('Where is your natural waist?', 'It is the crease that forms when you bend sideways. It usually sits above the navel.'),
+                                    ('Should you measure in centimetres or inches?', 'Record both. Centimetres are more precise for EU charts.')],
+ 'hat-size-7-1-4-in-cm': [('What does an EU hat size mean?', 'It is your head circumference in centimetres.'), ('How is a US hat size calculated?', 'It is your head circumference in inches divided by pi.')],
+ 'womens-glove-size-chart': [("What is a women's medium in glove sizes?", 'It is often a numeric 7–7.5. Charts conflict, however.'),
+                             ('How do you convert a glove size to centimetres?', 'Multiply the numeric size by 2.54. The result is roughly your hand circumference in centimetres.')],
+ 'womens-belt-size-conversion': [('Which belt size goes with 28-inch waist jeans?', 'Often a 30-inch belt. It depends on where the belt sits.'),
+                                 ('What does an EU belt size mean?', 'It is the length in centimetres to the middle hole. Sizes go up in 5 cm steps.')],
+ 'petite-size-meaning': [('What is the difference between petite and short jeans?', 'Petite adjusts the proportions of the garment. Short mainly changes the inseam.'),
+                         ('Can tall women wear petite sizes?', 'Only when a cropped look is intentional.')],
+ 'plus-size-meaning': [('Is a size 14 a plus size?', 'It is often where plus ranges start. That depends on the brand.'),
+                       ('What is the difference between 1X and XL?', 'A 1X is usually larger. It is also proportioned differently.')],
+ 'tall-size-meaning': [('What is the difference between tall and long jeans?', 'Long refers to the inseam. Tall adjusts the proportions too.'),
+                       ('What inseam suits a height of 5\'10"?', 'Often L34. It depends on your leg length and your shoes.')]})
 for _p in P:
     if _p['slug'] in FAQ_FULL: _p['faqs'][:2]=FAQ_FULL[_p['slug']]  # extra FAQs after the first two are kept
 def fabric_kind(slug):
@@ -743,6 +770,10 @@ def headings(p):
         steps={'hem-pants-at-home-vs-tailor':"How do you hem pants at home, step by step?",'clothing-alteration-price-list':"How do you estimate your price, step by step?"}.get(p['slug'],"What should you do at the tailor's, step by step?")
         h.update(steps=steps,decision="When does the price or the advice change?",mistakes="Which mistakes should you avoid?",
                  why="What explains the price?",check="What should you bring or decide beforehand?",mis_lead="Avoid these mistakes: ")
+    elif p['cluster']=="Sizes":
+        steps={'how-to-measure-bust-waist-hips':"How do you measure bust, waist and hips, step by step?",'necklace-length-18-inches':"How do you choose the right length, step by step?"}.get(p['slug'],"How do you find your size, step by step?")
+        h.update(steps=steps,decision="When should you choose differently?",mistakes="Which mistakes should you avoid?",
+                 why="What is the explanation?",check="What should you check before you buy?",mis_lead="Avoid these mistakes: ")
     return h
 def lead(prefix,text): return (prefix+text[0].lower()+text[1:]) if prefix else text
 # Step icons for stain guides, 24x24 line icons.
@@ -817,6 +848,14 @@ STEP_ICONS={
  "ruler-measure":'<path d="M19.875 12c.621 0 1.125 .512 1.125 1.143v5.714c0 .631 -.504 1.143 -1.125 1.143h-15.875a1 1 0 0 1 -1 -1v-5.857c0 -.631 .504 -1.143 1.125 -1.143h15.75" /><path d="M9 12v2" /><path d="M6 12v3" /><path d="M12 12v3" /><path d="M18 12v3" /><path d="M15 12v2" /><path d="M3 3v4" /><path d="M3 5h18" /><path d="M21 3v4" />',
  "shoe":'<path d="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1" /><path d="M14 13l1 -2" /><path d="M8 18v-1a4 4 0 0 0 -4 -4h-1" /><path d="M10 12l1.5 -3" />',
  "stack-2":'<path d="M12 4l-8 4l8 4l8 -4l-8 -4" /><path d="M4 12l8 4l8 -4" /><path d="M4 16l8 4l8 -4" />',
+ # Tabler icons used on sizes guides.
+ "arrows-exchange":'<path d="M7 10h14l-4 -4" /><path d="M17 14h-14l4 4" />',
+ "arrows-vertical":'<path d="M8 7l4 -4l4 4" /><path d="M8 17l4 4l4 -4" /><path d="M12 3l0 18" />',
+ "circle":'<path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />',
+ "circle-dot":'<path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />',
+ "hand-finger":'<path d="M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5" /><path d="M11 11.5v-2a1.5 1.5 0 1 1 3 0v2.5" /><path d="M14 10.5a1.5 1.5 0 0 1 3 0v1.5" /><path d="M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7a69.74 69.74 0 0 1 -.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47" />',
+ "link":'<path d="M9 15l6 -6" /><path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" /><path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />',
+ "plus":'<path d="M12 5l0 14" /><path d="M5 12l14 0" />',
 }
 STAIN_STEPS={"how-to-remove-grease-stain":"nowater powder soap inspect","how-to-remove-red-wine-stain":"blot tap spray inspect","how-to-remove-deodorant-stains":"inspect spray wash hanger",
  "how-to-remove-ink-from-clothes":"label dropper blot wash","how-to-remove-blood-stain":"tap blot spray inspect","how-to-remove-foundation-makeup":"blot soap spray inspect",
@@ -859,6 +898,21 @@ STAIN_STEPS.update({'cost-to-hem-pants': 'shoe message-question clock hanger',
  'cost-to-shorten-sleeves': 'pin eye-search receipt hanger',
  'cost-jeans-original-hem': 'shoe message-question eye-search hanger',
  'bridesmaid-dress-alterations-cost': 'calendar-event shoe list-check hanger'})
+STAIN_STEPS.update({'womens-clothing-size-converter': 'label arrows-horizontal ruler-measure texture',
+ 'eu-38-clothing-size-in-us': 'shirt ruler-measure dimensions texture',
+ 'what-size-is-a-medium': 'ruler-measure list-check shirt label',
+ 'jeans-size-28-waist': 'label ruler-measure arrows-vertical list-check',
+ 'eu-39-shoe-size-in-us': 'ruler-measure plus dimensions arrows-horizontal',
+ 'bra-size-34c-sister-sizes': 'ruler-measure eye-search arrows-exchange repeat',
+ 'ring-size-7-in-mm': 'circle ruler-measure hand-finger plus',
+ 'necklace-length-18-inches': 'ruler-measure plus link arrows-vertical',
+ 'how-to-measure-bust-waist-hips': 'shirt wind arrows-horizontal pencil',
+ 'hat-size-7-1-4-in-cm': 'ruler-measure arrows-horizontal dimensions plus',
+ 'womens-glove-size-chart': 'ruler-measure hand-stop hand-finger arrows-horizontal',
+ 'womens-belt-size-conversion': 'ruler-measure plus circle-dot arrows-vertical',
+ 'petite-size-meaning': 'arrows-vertical ruler-measure shirt label',
+ 'plus-size-meaning': 'ruler-measure list-check dimensions shirt',
+ 'tall-size-meaning': 'ruler-measure shirt arrows-vertical label'})
 def step_icon(p,i):
     keys=STAIN_STEPS.get(p['slug'])
     if not keys: return ''
