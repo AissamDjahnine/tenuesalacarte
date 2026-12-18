@@ -633,6 +633,7 @@ for _p in P:
 
 CLUSTERS=["Sizes","Fabric care","Stains","Alteration costs"]
 def esc(s): return html.escape(str(s))
+def clabel(c): return {"Alteration costs":"Alterations & repair"}.get(c,c)  # displayed section name; the data key stays
 # Full-question FAQs for stain guides (same facts as before, written as complete questions and sentences).
 FAQ_FULL={'how-to-remove-grease-stain': [('How do you get an old grease stain out of clothes?',
                                  'Repeat the same two steps: absorb with powder, then degrease with dish soap. A stain that has been set by heat may need professional cleaning.'),
@@ -953,7 +954,7 @@ def same_section(p):
     return [sec[(i+k)%len(sec)] for k in (1,2,3)]
 def cross_section(p): return [_slugs[s] for s in CROSS[p['slug']]]
 def _cards(items):
-    return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in items)
+    return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(clabel(x["cluster"]))}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in items)
 def related(p): return _cards(same_section(p))
 def related_cross(p): return _cards(cross_section(p))
 
@@ -1245,10 +1246,10 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"
 <script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script></head><body>
 {header_html(p['slug'],{'Sizes':'sizes','Fabric care':'fabric-care','Stains':'stains','Alteration costs':'alteration-costs'}.get(p['cluster'],''))}
-<main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(p['cluster'])} / {esc(p['title'])}</div>
-<span class="mono" style="color:var(--accent)">{esc(p['cluster'])} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
+<main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(clabel(p['cluster']))} / {esc(p['title'])}</div>
+<span class="mono" style="color:var(--accent)">{esc(clabel(p['cluster']))} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
 <div class="answer"><span class="mono">Quick answer</span>{p['answer']}</div></div>
-<div class="heroimg"><img src="../assets/{p['img']}" alt="{esc(p['title'])}"><label>{esc(p['cluster'])} guide</label></div></div>
+<div class="heroimg"><img src="../assets/{p['img']}" alt="{esc(p['title'])}"><label>{esc(clabel(p['cluster']))} guide</label></div></div>
 {calc}
 <div class="wrap">
 <section><span class="mono" style="color:var(--accent)">The visual table</span><h2>At a glance</h2>
@@ -1285,7 +1286,7 @@ def kit_section():
 HUB_CTA={'':('womens-clothing-size-converter','Convert my size'),'fabric-care':('laundry-care-symbols-chart','Read a care label'),
 'stains':('stain-removal-chart','Find my stain'),'alteration-costs':('clothing-alteration-price-list','See the price list')}
 def listing(slug,title,cluster,img,intro,items):
-    card=lambda x:f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>'
+    card=lambda x:f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(clabel(x["cluster"]))}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>'
     cards="".join(card(x) for x in items)
     home=slug==""
     if home: body=chrome.home_sections('en',hub_counts(),{h:"".join(card(x) for x in [p for p in P if p['cluster']==chrome.CLUSTER_OF[h]][:3]) for h in chrome.HUBS})
