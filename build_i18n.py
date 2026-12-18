@@ -422,7 +422,7 @@ for lang in ('fr','de'):
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
 <div class="answer"><span class="mono">{ui['quick']}</span>{answer}</div></div>
-<div class="heroimg"><img src="../../assets/{img}" alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
+<div class="heroimg"><img src="../../assets/{img}"{chrome.focus(p['slug'])} alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
 {calc}
 <div class="wrap">
 <section>{eyebrow(ui['e_table'])}<h2>{ui['table']}</h2><div class="table-wrap">{table}</div>

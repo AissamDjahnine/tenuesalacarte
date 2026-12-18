@@ -1249,7 +1249,7 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(clabel(p['cluster']))} / {esc(p['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(clabel(p['cluster']))} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
 <div class="answer"><span class="mono">Quick answer</span>{p['answer']}</div></div>
-<div class="heroimg"><img src="../assets/{p['img']}" alt="{esc(p['title'])}"><label>{esc(clabel(p['cluster']))} guide</label></div></div>
+<div class="heroimg"><img src="../assets/{p['img']}"{chrome.focus(p['slug'])} alt="{esc(p['title'])}"><label>{esc(clabel(p['cluster']))} guide</label></div></div>
 {calc}
 <div class="wrap">
 <section><span class="mono" style="color:var(--accent)">The visual table</span><h2>At a glance</h2>
