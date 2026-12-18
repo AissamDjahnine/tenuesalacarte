@@ -22,26 +22,111 @@
  },
  "what-does-200-gsm-mean": {
   "label": "Compare",
-  "heading": "GSM by garment type",
-  "intro": "The same number means different things in different garments. These are typical ranges; brands differ.",
-  "cols": ["Garment", "Light", "Typical", "Heavy"],
-  "rows": [
-   ["T-shirt", "120–150", "160–180", "200–240"],
-   ["Woven shirt or blouse", "80–110", "110–140", "150–200"],
-   ["Dress", "90–130", "140–200", "220–280"],
-   ["Sweatshirt or hoodie", "240–280", "300–340", "360–450"],
-   ["Leggings", "180–220", "230–280", "300 and over"],
-   ["Jeans", "270–340", "370–440", "475 and over"]
+  "heading": "Fabric weights that brands publish",
+  "intro": "Read on each brand's own page in December 2026, women's garments only. Two tops share the 200 gsm figure and are made of different fibres, which is why the number alone does not tell you how a garment feels.",
+  "cols": [
+    "Brand",
+    "Garment",
+    "Fabric",
+    "Weight"
   ],
-  "hot": 0,
-  "note": "All figures are in gsm. Compare only within one row.",
+  "rows": [
+    [
+      "Asket",
+      "Linen shirt",
+      "Linen, woven",
+      "126 gsm"
+    ],
+    [
+      "Asket",
+      "Poplin shirt",
+      "Organic cotton, woven",
+      "130 gsm"
+    ],
+    [
+      "Asket",
+      "T-shirt",
+      "Organic cotton jersey",
+      "180 gsm"
+    ],
+    [
+      "Stanley/Stella",
+      "Stella Ella fitted T-shirt",
+      "Organic cotton jersey",
+      "180 gsm"
+    ],
+    [
+      "Asket",
+      "Long-sleeve T-shirt",
+      "Organic cotton",
+      "200 gsm"
+    ],
+    [
+      "Asket",
+      "Scoop-neck top",
+      "Tencel lyocell",
+      "200 gsm"
+    ],
+    [
+      "Asket",
+      "Tank top",
+      "Cotton with 3% elastane",
+      "230 gsm"
+    ],
+    [
+      "Trigema",
+      "Heavy Oversized T-shirt",
+      "Cotton",
+      "230 g/m²"
+    ],
+    [
+      "Stanley/Stella",
+      "Stella Ida zip hoodie",
+      "Organic cotton",
+      "300 gsm"
+    ],
+    [
+      "Trigema",
+      "Brushed sweatshirt fabric",
+      "70% cotton, 30% polyester",
+      "380 g/m²"
+    ],
+    [
+      "Asket",
+      "Regular jeans",
+      "Cotton denim",
+      "13.5 oz (about 458 gsm)"
+    ]
+  ],
+  "hot": 4,
+  "note": "Asket and Stanley/Stella write gsm and Trigema g/m²; it is the same unit. The jeans figure is converted from ounces per square yard.",
   "faqs": [
-   ["Is a higher gsm better quality?", "No. It only means more material per square metre. A 160 gsm tee in long, fine cotton yarn can outlast a 220 gsm tee in short, coarse yarn."],
-   ["What gsm stops a white t-shirt being see-through?", "Around 180 gsm and above is usually opaque in white cotton jersey. Below 150 gsm, expect skin tone or underwear to show through."],
-   ["How do I convert gsm to ounces?", "Divide by 33.9 to get ounces per square yard: 200 gsm ÷ 33.9 ≈ 5.9 oz/yd²."],
-   ["Can I estimate gsm at home?", "Roughly. Weigh the garment on kitchen scales and compare it with a similar garment of known gsm in the same size; the ratio of the two weights is close to the ratio of the fabric weights."]
+    [
+      "Is 180 gsm or 200 gsm better for a T-shirt?",
+      "Neither is better. 200 gsm is a little heavier and holds its shape more. Asket uses 180 gsm for its women's T-shirt and 200 gsm for the long-sleeve version."
+    ],
+    [
+      "What gsm is a typical T-shirt?",
+      "Around 150 to 180 gsm. Trigema's fabric guide puts T-shirts at about 150 g/m², and both Asket and Stanley/Stella sell a 180 gsm women's tee."
+    ],
+    [
+      "What gsm is a hoodie or sweatshirt?",
+      "Usually 270 to 380 gsm. Trigema's guide gives about 270 g/m² for sweatshirts, its sweatshirt fabrics are 300 and 380 g/m², and Stanley/Stella's women's zip hoodie is 300 gsm."
+    ],
+    [
+      "Is a higher gsm better quality?",
+      "No. It only says how much material there is per square metre. Fibre and yarn are a separate matter: Asket's 200 gsm lyocell top and its 200 gsm cotton tee weigh the same and are different fabrics."
+    ],
+    [
+      "Are gsm and g/m² the same?",
+      "Yes. Both mean grams per square metre. French labels say grammage and German ones Grammatur or Flächengewicht."
+    ],
+    [
+      "How is gsm measured?",
+      "A sample of known area is cut from the fabric and weighed. EN 12127 covers the method for fabrics in general, ISO 3801 for woven fabrics and ASTM D3776 in the United States."
+    ]
   ]
- },
+},
  "tall-size-meaning": {
   "label": "Compare",
   "heading": "What seven retailers call tall",

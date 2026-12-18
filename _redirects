@@ -60,6 +60,8 @@
 /de/eu-40-shoe-size-in-us/ /de/eu-39-shoe-size-in-us/ 301
 /build.py / 302
 /build_i18n.py / 302
+/chrome.py / 302
+/updated.json / 302
 /pages.json / 302
 /guides.json / 302
 /extras.json / 302

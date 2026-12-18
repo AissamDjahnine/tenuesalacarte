@@ -178,3 +178,33 @@ document.addEventListener("click",e=>{if(panel&&!panel.hidden&&!panel.contains(e
 document.querySelectorAll(".lang-menu[open]").forEach(d=>{if(!d.contains(e.target))d.open=false});
 document.querySelectorAll(".hero-search .search-results").forEach(b=>{if(!b.parentNode.contains(e.target))b.hidden=true})});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".lang-menu[open]").forEach(d=>{d.open=false;d.querySelector("summary").focus()})})})();</script>"""
+
+
+# ---- Per-page "updated" dates -------------------------------------------------------------
+# updated.json maps "lang/slug" to [hash of the guide's own content, date it last changed].
+# A build that finds a different hash stamps today's date, so the date moves only when the
+# guide's text, tables, questions or sources change, never for a layout change.
+import hashlib, datetime, pathlib
+_UPD_PATH=pathlib.Path(__file__).with_name("updated.json")
+_UPD=json.loads(_UPD_PATH.read_text()) if _UPD_PATH.exists() else {}
+_MONTHS={"en":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+         "fr":["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],
+         "de":["Jan.","Feb.","März","Apr.","Mai","Juni","Juli","Aug.","Sept.","Okt.","Nov.","Dez."]}
+def updated(lang,slug,data):
+    """ISO date of the guide's last content change."""
+    key=f"{lang}/{slug}"
+    h=hashlib.sha1(json.dumps(data,ensure_ascii=False,sort_keys=True,default=str).encode()).hexdigest()[:16]
+    cur=_UPD.get(key)
+    if not cur: _UPD[key]=[h,datetime.date.today().isoformat()]
+    elif cur[0]=="seed": _UPD[key]=[h,cur[1]]          # date taken from the commit history
+    elif cur[0]!=h: _UPD[key]=[h,datetime.date.today().isoformat()]
+    return _UPD[key][1]
+def updated_label(lang,iso):
+    y,m,d=(int(x) for x in iso.split("-")); mon=_MONTHS[lang][m-1]
+    return {"en":f"Updated {d} {mon} {y}","fr":f"Mis à jour le {d}{'er' if d==1 else ''} {mon} {y}","de":f"Aktualisiert am {d}. {mon} {y}"}[lang]
+def lastmod(url):
+    """Date for a sitemap entry, or None for pages that carry no date."""
+    path=url.split("tenuesalacarte.com/",1)[1].strip("/")
+    lang,_,slug=path.partition("/") if path.split("/")[0] in ("fr","de") else ("en","",path)
+    return (_UPD.get(f"{lang}/{slug}") or [None,None])[1]
+def save_updated(): _UPD_PATH.write_text(json.dumps(_UPD,ensure_ascii=False,indent=0,sort_keys=True)+"\n")

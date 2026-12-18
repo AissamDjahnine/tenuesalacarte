@@ -358,22 +358,22 @@
   },
   {
     "slug": "what-does-200-gsm-mean",
-    "title": "Que signifie 200 GSM ?",
-    "quick": "200 gsm = 200 grammes par mètre carré (environ 5.9 oz/yd²) : un tissu de poids moyen — épais pour un t-shirt, léger à moyen pour une robe.",
+    "title": "Que signifie 200 g/m² ? Le grammage expliqué avec de vrais vêtements",
+    "quick": "200 g/m² (200 gsm) signifie qu'un mètre carré du tissu pèse 200 grammes. C'est un poids moyen : un peu plus lourd qu'un t-shirt standard de 180 g/m² et bien en dessous d'un sweat de 300 g/m².",
     "steps": [
-      "Convertissez les gsm en oz/yd²",
+      "Cherchez le grammage dans la fiche produit",
       "Comparez au sein d'un même type de vêtement",
-      "Vérifiez la fibre et l'armure",
-      "Testez l'opacité à la lumière du jour"
+      "Vérifiez la fibre et le tricot ou le tissage",
+      "Convertissez en oz/yd² si besoin"
     ],
     "faqs": [
       [
-        "Un tissu de 200 gsm est-il épais ?",
-        "C’est un tissu de poids moyen. C’est épais pour un t-shirt et normal pour beaucoup de robes."
+        "Un tissu de 200 g/m² est-il épais ?",
+        "Pour un t-shirt, c'est plutôt lourd : Stanley/Stella appelle 180 g/m² son poids moyen et 240 g/m² son poids lourd, et le t-shirt femme standard d'Asket fait 180 g/m². Pour un sweat, ce serait léger ; les sweats et hoodies relevés font 300 à 380 g/m²."
       ],
       [
-        "Combien font 200 gsm en onces ?",
-        "200 gsm correspondent à environ 5,9 oz par yard carré."
+        "Combien font 200 g/m² en onces ?",
+        "Environ 5,9 oz par yard carré. Divisez les g/m² par 33,9 pour convertir."
       ]
     ]
   },

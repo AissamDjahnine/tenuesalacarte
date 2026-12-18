@@ -57,7 +57,7 @@ add("cashmere-vs-merino-wool","Cashmere vs Merino Wool","Fabric care","knitwear.
 add("silk-vs-satin","Silk vs Satin: Fibre vs Weave","Fabric care","dresses.webp","<b>Silk is a fibre; satin is a weave.</b> Satin can be silk, polyester or other fibres — check the composition label.",["Question","Silk","Satin"],["What is it?|Natural fibre|Weave structure","Shine|Soft glow|High sheen face","Breathability|High|Depends on fibre","Care|Delicate|Depends on fibre","Price|High|Varies widely"],["Read composition label","Feel drape and temperature","Check care symbols","Decide by use, not shine"],"Want breathability and natural fibre: silk. Want sheen on a budget: polyester satin, with heat/sweat trade-offs.","Assuming satin means silk; washing polyester satin like silk or vice versa.",[("Is satin a fabric?","It's a weave that can be made from many fibres."),("Silk satin vs polyester satin?","Same weave family, different fibre, care and price.")])
 add("linen-vs-cotton","Linen vs Cotton","Fabric care","shirt.webp","<b>Linen is cooler and dries faster; cotton is softer, smoother and easier to iron.</b> Both breathe; linen creases more.",["Property","Linen","Cotton"],["Cooling|Excellent|Good","Wrinkles|Creases easily|Less","Softness|Crisp, softens|Soft from start","Durability|Very strong|Strong","Drying|Fast|Slower","Ironing|Hot, damp|Medium–hot"],["Consider climate","Decide crease tolerance","Check weave/weight","Choose blend for balance"],"Hot humid days: linen. Smooth everyday shirt: cotton poplin.","Expecting linen to behave like cotton; over-softening linen with fabric conditioner.",[("Which is better for summer?","Usually linen for airflow and moisture release."),("Linen-cotton blend?","A practical middle ground.")])
 add("viscose-vs-modal-vs-lyocell","Viscose vs Modal vs Lyocell","Fabric care","dresses.webp","All three are regenerated cellulose. <b>Lyocell is strongest wet, modal is soft and stable, viscose is drapey but weakest wet.</b>",["Property","Viscose","Modal","Lyocell"],["Wet strength|Low|Medium|High","Drape|Fluid|Soft|Fluid, heavier","Shrink risk|Higher|Lower|Low","Care|Delicate|Easier|Easier","Feel|Silky|Very soft|Smooth, cool"],["Check exact fibre name","Consider wash frequency","Match drape to garment","Follow label over generic advice"],"Frequent washing: modal/lyocell. Maximum fluid drape: viscose, with gentle care.","Treating all three as identical; hot washing viscose.",[("Which is most sustainable?","Depends on producer/process; lyocell closed-loop is often favoured."),("Which shrinks least?","Usually lyocell/modal over viscose.")])
-add("what-does-200-gsm-mean","What Does 200 GSM Mean?","Fabric care","shirt.webp","<b>200 gsm = 200 grams per square metre</b> (about 5.9 oz/yd²): a midweight fabric — substantial for a t-shirt, light-medium for a dress.",["GSM","Feel","Typical use"],["120–140|Light|Summer tees, blouses","160–180|Classic tee|Everyday t-shirts","200|Midweight|Premium tees, dresses","240–320|Heavy|Hoodies, sweatshirts","400+|Very heavy|Coats, canvas"],["Convert gsm to oz/yd²","Compare within garment type","Check fibre and weave","Opacity test in daylight"],"200 gsm cotton tee: opaque, structured. 200 gsm viscose dress: fluid, not thick-feeling. Fibre matters.","Using gsm as a quality score; comparing across fibres/weaves.",[("Is 200 gsm thick?","Midweight; thick for a tee, normal for many dresses."),("200 gsm in oz?","About 5.9 oz per square yard.")])
+add("what-does-200-gsm-mean","What Does 200 GSM Mean? Fabric Weight Explained with Real Garments","Fabric care","shirt.webp","<b>200 gsm means one square metre of the fabric weighs 200 grams</b> (about 5.9 oz/yd²). That is a midweight: slightly heavier than a standard 180 gsm T-shirt and well below a 300 gsm sweatshirt.",["GSM","Weight class","Real example"],["126–140|Light|Asket linen shirt, 126 gsm","150–180|Standard T-shirt|Asket women's T-shirt, 180 gsm","200|Midweight|Asket long-sleeve T-shirt, 200 gsm","230–240|Heavy T-shirt|Trigema Heavy Oversized T-shirt, 230 g/m²","300–380|Sweatshirt or hoodie|Stanley/Stella Stella Ida zip hoodie, 300 gsm"],["Find the gsm in the product details","Compare within one garment type","Check the fibre and the knit or weave","Convert to oz/yd² if needed"],"At the same 200 gsm, a cotton jersey tee is structured and a lyocell top drapes. Choose by fibre first, then use gsm to compare two garments of the same kind.","Using gsm as a quality score; comparing a T-shirt's gsm with a sweatshirt's or a woven shirt's.",[("Is 200 gsm thick?","Midweight; heavy-ish for a tee."),("200 gsm in oz?","About 5.9 oz per square yard.")])
 add("silk-19-momme-meaning","Silk 19 Momme Meaning","Fabric care","dresses.webp","<b>19 momme silk ≈ 82 g/m²</b> (1 momme ≈ 4.34 g/m²): a versatile midweight silk for blouses, dresses and pillowcases. Momme is weight, not quality grade.",["Momme","g/m²","Typical use"],["12|52|Scarves, linings","16|69|Light blouses","19|82|Blouses, dresses, pillowcases","22|95|Premium pillowcases, dresses","25|108|Heavy silk, durability focus"],["Convert momme to gsm","Match weight to garment","Check silk grade/weave","Don't pay for weight you don't need"],"Everyday blouse/dress: 19 momme is a sweet spot. Pillowcase durability: 22–25.","Confusing momme with millimetres; assuming heavier always means better.",[("19 vs 22 momme?","22 is denser/heavier and usually pricier."),("What does mm mean on silk?","Momme, not millimetres.")])
 
 # STAINS
@@ -162,7 +162,7 @@ for _prefix in ('','fr/','de/'):
         _redirect_rules.extend((f'{_source} {_destination} 301',f'{_source}/ {_destination} 301'))
 # The repo root is the site root, so the build scripts and data files would be downloadable.
 # Pages follows a redirect even when a file matches, which keeps them off the public site.
-_private=('build.py','build_i18n.py','pages.json','guides.json','extras.json','related.json','fr.json','de.json','fr_detail.json','de_detail.json',
+_private=('build.py','build_i18n.py','chrome.py','updated.json','pages.json','guides.json','extras.json','related.json','fr.json','de.json','fr_detail.json','de_detail.json',
           'PAGE-INVENTORY-AND-VALIDATION.md')  # removed from the repo; Pages kept serving a cached copy
 _redirect_rules.extend(f'/{_name} / 302' for _name in _private)
 (ROOT/'_redirects').write_text('\n'.join(_redirect_rules)+'\n')
@@ -294,10 +294,10 @@ detail("viscose-vs-modal-vs-lyocell",
  "Exact fibre names on the composition tag|Blend percentages|How often the piece will be washed|Garment weight: heavy viscose stretches when hung",
  "Viscose:most drape, weakest wet|Modal:softest|Lyocell:strongest wet|Care:the label decides")
 detail("what-does-200-gsm-mean",
- "GSM is mass per unit area: weigh one square metre of the cloth and that is the figure. It rises with thicker yarn and tighter knitting or weaving, so it predicts opacity and warmth reasonably well, but not softness or durability, which depend on fibre and yarn quality.",
- "Expect the number to be useful only within one garment type. A 200 gsm tee is on the heavy side; a 200 gsm sweatshirt would be unusually light.",
- "The garment type you are comparing within|Fibre: cotton, viscose or polyester|Knit or woven|Opacity, held against daylight",
- "200 gsm:5.9 oz/yd²|As a tee:heavy, opaque|As a dress:light-medium|As a hoodie:too light")
+ "GSM is mass per unit area: weigh one square metre of the cloth and that is the figure. It rises with thicker yarn and tighter knitting or weaving, so it predicts opacity and warmth reasonably well, but not softness or durability, which depend on fibre and yarn quality. Mills measure it by cutting and weighing a sample of known area; EN 12127 and ISO 3801 describe the method.",
+ "Expect the number to be useful only within one garment type. Among the garments checked for this guide, woven shirts are 126–130 gsm, T-shirts 180–240 gsm and hoodies 300 gsm and up, so 200 gsm is a fairly heavy tee and would be a light sweatshirt.",
+ "The garment type you are comparing within|Fibre: cotton, lyocell, linen or polyester|Knit or woven|Whether the weight is given in gsm or in oz/yd²",
+ "200 gsm:5.9 oz/yd²|Standard tee:150–180 gsm|Heavy tee:230–240 gsm|Hoodie:300–380 gsm")
 detail("silk-19-momme-meaning",
  "Momme is a Japanese weight unit applied to silk: the weight in pounds of a piece 45 inches wide and 100 yards long. More momme means more silk per square metre, so the cloth is more opaque and wears longer, but it also drapes less freely.",
  "Expect 19 momme charmeuse to be opaque in dark colours and slightly sheer in white or ivory. The same momme feels thinner in a satin weave than in a crepe de chine.",
@@ -677,7 +677,7 @@ FAQ_FULL.update({'how-to-wash-cashmere': [('Can you machine wash cashmere?', 'Of
                      ('Is a linen-cotton blend a good choice?', 'Yes. A linen-cotton blend is a practical middle ground between the two.')],
  'viscose-vs-modal-vs-lyocell': [('Which is most sustainable: viscose, modal or lyocell?', 'It depends on the producer and the process. Lyocell made in a closed loop is often favoured.'),
                                  ('Which shrinks least: viscose, modal or lyocell?', 'Lyocell and modal usually shrink less than viscose.')],
- 'what-does-200-gsm-mean': [('Is 200 gsm fabric thick?', 'It is a midweight fabric. That is thick for a T-shirt and normal for many dresses.'), ('What is 200 gsm in ounces?', '200 gsm is about 5.9 oz per square yard.')],
+ 'what-does-200-gsm-mean': [('Is 200 gsm fabric thick?', "For a T-shirt it is on the heavy side of normal: Stanley/Stella calls 180 gsm its midweight and 240 gsm its heavyweight, and Asket's standard women's tee is 180 gsm. For a sweatshirt it would be light; the hoodie and sweatshirt fabrics checked are 300 to 380 gsm."), ('What is 200 gsm in ounces?', 'About 5.9 oz per square yard. Divide gsm by 33.9 to convert.')],
  'silk-19-momme-meaning': [('What is the difference between 19 and 22 momme silk?', '22 momme silk is denser and heavier than 19 momme. It is usually more expensive.'),
                            ('What does mm mean on a silk label?', 'On silk, mm stands for momme, a unit of weight. It does not mean millimetres.')],
  'waterproof-10000mm-meaning': [('Is a 10,000 mm rating waterproof?', 'Yes, for most rain. The garment also needs sealed construction, such as taped seams.'),
@@ -1027,7 +1027,25 @@ _TALL=[("Next — women's sizing guides: Tall range height, leg lengths and extr
 ("Otto — Größentabellen Damen: Normal-, Kurz- and Langgrößen","https://www.otto.de/shoppages/groessentabellen_damen"),
 ("Baur — Größentabelle Langgrößen: how German long sizes are numbered","https://www.baur.de/magazin/groessentabelle-langgroessen"),
 ("C&A — Tall Jeans für Damen: height and extra length","https://www.c-and-a.com/de/de/shop/damen-bekleidung-jeans-tall-jeans")]
+_AK="https://www.asket.com/en-us/"
+_GSM=[("Asket — women's T-shirt: fabric weight 180gsm, organic cotton (read Dec 2026)","https://www.asket.com/us/womens/t-shirts/t-shirt-white"),
+("Asket — women's long-sleeve T-shirt: 200gsm organic cotton",_AK+"womens-long-sleeve-t-shirt-white"),
+("Asket — women's scoop-neck top: 200gsm Tencel lyocell",_AK+"womens-scoop-neck-top-black"),
+("Asket — women's tank top: 230gsm cotton with elastane",_AK+"womens-tank-top-white"),
+("Asket — women's poplin shirt: 130gsm organic cotton",_AK+"womens-poplin-shirt-white"),
+("Asket — women's linen shirt: 126gsm linen",_AK+"womens-linen-shirt-black"),
+("Asket — women's regular jeans: 13.5oz denim",_AK+"womens-regular-jeans-grey-wash"),
+("Stanley/Stella — T-shirts: why weight matters (155, 180 and 240 GSM styles)","https://stanleystella.com/en-us/blog/post/t-shirts-why-weight-matters"),
+("Stanley/Stella — Stella Ella women's fitted T-shirt: 180 GSM","https://www.stanleystella.com/en-gb/stella-ella-sttw174"),
+("Stanley/Stella — Stella Ida women's zip hoodie: 300 GSM","https://stanleystella.com/en-de/stella-ida-stsw214"),
+("Trigema — Heavy Oversized T-Shirt, Damen: 230 g/m²","https://www.trigema.de/damen/t-shirts/Heavy-Oversized-T-Shirt.html"),
+("Trigema — Materialien: Flächengewicht of each fabric quality","https://www.trigema.de/unternehmen/produktion/materialien/"),
+("Trigema Magazin — Grundbegriffe der Stoffe: Grammatur of T-shirts, polos and sweatshirts (2017)","https://www.trigema.de/magazin/grundbegriffe-der-stoffe/"),
+("EN 12127:1997 — Textiles, fabrics: determination of mass per unit area using small samples (DIN catalogue)","https://www.din.de/en/wdc-beuth:din21:3569979"),
+("ISO 3801:1977 — Textiles, woven fabrics: determination of mass per unit length and mass per unit area","https://committee.iso.org/standard/9335.html?browse=ics"),
+("ASTM D3776/D3776M — Standard test methods for mass per unit area (weight) of fabric","https://store.astm.org/d3776_d3776m-20r25.html")]
 PAGE_SOURCES={
+"what-does-200-gsm-mean":_GSM+[_METHOD],
 "tall-size-meaning":_TALL+[_METHOD],
 "bra-size-34c-sister-sizes":[_BRASTOP,_ISO_BODY,_METHOD],
 "eu-39-shoe-size-in-us":[_ISO_MONDO,_ISO_SHOE,_NIKE_SHOE,_BIRK,_METHOD],
@@ -1061,7 +1079,7 @@ def svg_diagram(p):
     def bars(title,items):
         p['diagram']=dict(title=title,items=[list(i) for i in items])
     
-        rows="".join(f'<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="width:130px;font-weight:700">{a}</div><div style="height:22px;border-radius:999px;background:linear-gradient(90deg,var(--rose),var(--accent));width:{w}%"></div><div style="color:var(--grey)">{b}</div></div>' for a,b,w in items)
+        rows="".join(f'<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="width:clamp(76px,24vw,130px);flex:none;font-weight:700">{a}</div><div style="flex:1;min-width:0"><div style="height:22px;border-radius:999px;background:linear-gradient(90deg,var(--rose),var(--accent));width:{w}%"></div></div><div style="color:var(--grey);flex:none;width:clamp(84px,24vw,170px)">{b}</div></div>' for a,b,w in items)
         return f'<section><span class="mono" style="color:var(--accent)">Diagram</span><h2>{title}</h2><div class="diagram">{rows}</div></section>'
     if slug=="necklace-length-18-inches":
         return bars("Where each length falls",[("14 in","choker",35),("16 in","base of neck",45),("18 in","collarbones",58),("20 in","below collarbones",70),("24 in","on the chest",88)])
@@ -1072,7 +1090,7 @@ def svg_diagram(p):
     if slug=="jeans-size-28-waist":
         return bars("Inseam by height (approx.)",[("L28","petite / cropped",55),("L30","average",70),("L32","tall / full length",85),("L34","extra tall",100)])
     if slug=="what-does-200-gsm-mean":
-        return bars("Fabric weight scale",[("120 gsm","light tee",30),("160 gsm","classic tee",45),("200 gsm","midweight",60),("280 gsm","hoodie",82),("400 gsm","coat / canvas",100)])
+        return bars("Fabric weight scale",[("126 gsm","linen shirt",27),("180 gsm","standard tee",38),("200 gsm","midweight",42),("240 gsm","heavy tee",51),("300 gsm","hoodie",63),("380 gsm","brushed sweat",80)])
     if slug=="silk-19-momme-meaning":
         return bars("Silk weight scale",[("12 momme","scarf",35),("16 momme","light blouse",50),("19 momme","dress / blouse",65),("22 momme","premium",80),("25 momme","heavy silk",95)])
     if slug=="denim-12-oz-meaning":
@@ -1090,7 +1108,7 @@ def svg_diagram(p):
 def page(p):
     rows=""
     for r in p['rows']:
-        cells=r.split('|'); hot=' class="hot"' if r==p['rows'][min(2 if p['slug'] in ('what-size-is-a-medium','eu-38-clothing-size-in-us') else 1,len(p['rows'])-1)] else ''
+        cells=r.split('|'); hot=' class="hot"' if r==p['rows'][min(2 if p['slug'] in ('what-size-is-a-medium','eu-38-clothing-size-in-us','what-does-200-gsm-mean') else 1,len(p['rows'])-1)] else ''
         rows+=f"<tr{hot}>"+"".join(f"<td>{esc(c)}</td>" for c in cells)+"</tr>"
     steps="".join(f'<div class="step">{step_icon(p,i)}<div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(p['steps']))
     faqs="".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q,a in p['faqs'])
@@ -1243,7 +1261,8 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"
     elif p['slug'] in ("ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning"):
         calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="'+{"ring-size-7-in-mm":"7","what-does-200-gsm-mean":"200","silk-19-momme-meaning":"19","denim-12-oz-meaning":"12"}.get(p['slug'],"39")+'" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const SHOE='+(json.dumps({r.split('|')[0]:r.split('|')[1:3] for r in p['rows']},ensure_ascii=False) if 'shoe' in p['slug'] else '{}')+';const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){const r=SHOE[Math.round(x)];if(r){o.textContent="EU "+Math.round(x)+" \u2248 US "+r[0]+", UK "+r[1];n.textContent="Foot centimetres decide half sizes."}else{o.textContent="\u2014";n.textContent="This chart covers EU 35 to 42."}}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}}v.oninput=f;f();</script>'
     description=meta_description(p['answer'],extra=p['decision']+' '+DETAIL[p['slug']]['why']+' '+DETAIL[p['slug']]['expect'])
-    article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":"2026-12-14","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
+    _upd=chrome.updated('en',p['slug'],[{k:p[k] for k in ('title','answer','cols','rows','steps','decision','mistakes','faqs')},DETAIL[p['slug']],EXTRA.get(p['slug']),page_sources(p)])
+    article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":_upd,"inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
     faq_schema={"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faqs']]}
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(p['title'])} | Tenues à la Carte</title><meta name="description" content="{esc(description)}">
@@ -1257,7 +1276,7 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"
 <script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script></head><body>
 {header_html(p['slug'],{'Sizes':'sizes','Fabric care':'fabric-care','Stains':'stains','Alteration costs':'alteration-costs'}.get(p['cluster'],''))}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(clabel(p['cluster']))} / {esc(p['title'])}</div>
-<span class="mono" style="color:var(--accent)">{esc(clabel(p['cluster']))} · Updated 14 Dec 2026</span><h1>{esc(p['title'])}</h1>
+<span class="mono" style="color:var(--accent)">{esc(clabel(p['cluster']))} · {chrome.updated_label('en',_upd)}</span><h1>{esc(p['title'])}</h1>
 <div class="answer"><span class="mono">Quick answer</span>{p['answer']}</div></div>
 <div class="heroimg"><img src="../assets/{p['img']}"{chrome.focus(p['slug'])} alt="{esc(p['title'])}"><label>{esc(clabel(p['cluster']))} guide</label></div></div>
 {calc}
@@ -1340,3 +1359,4 @@ _hub_of={v:k for k,v in chrome.CLUSTER_OF.items()}
 chrome.write_index(ROOT/'search-en.json',[[p['title'],'/'+p['slug']+'/',chrome.S['en']['nav'][chrome.HUBS.index(_hub_of[p['cluster']])],p['slug'].replace('-',' ')+' '+re.sub('<[^>]+>','',p['answer'])] for p in P])
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))
 print(len(P),'guide pages + home + 5 hubs')
+chrome.save_updated()

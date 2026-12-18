@@ -858,129 +858,171 @@
   ]
  },
  {
-  "slug": "what-does-200-gsm-mean",
-  "answer": "<b>200 g/m² = 200 Gramm pro Quadratmeter</b> (etwa 5.9 oz/yd²): ein mittelschwerer Stoff – kräftig für ein T-Shirt, leicht bis mittelschwer für ein Kleid.",
-  "decision": "Baumwoll-T-Shirt mit 200 g/m²: blickdicht und formstabil. Viskosekleid mit 200 g/m²: fließend, fühlt sich nicht dick an. Es kommt auf die Faser an.",
-  "mistakes": "Das Flächengewicht als Qualitätsnote zu verwenden; über verschiedene Fasern und Webarten hinweg zu vergleichen.",
-  "why": "Die Angabe g/m² (englisch GSM) ist Masse pro Flächeneinheit: Wiege einen Quadratmeter des Stoffs, und du hast den Wert. Er steigt mit dickerem Garn und dichterem Stricken oder Weben. Blickdichte und Wärme lassen sich damit recht gut vorhersagen, nicht aber Weichheit oder Haltbarkeit – die hängen von der Faser- und Garnqualität ab.",
-  "expect": "Rechne damit, dass die Zahl nur innerhalb einer Kleidungsart aussagekräftig ist. Ein T-Shirt mit 200 g/m² ist eher schwer; ein Sweatshirt mit 200 g/m² wäre ungewöhnlich leicht.",
-  "check": [
-   "Die Kleidungsart, innerhalb der du vergleichst",
-   "Faser: Baumwolle, Viskose oder Polyester",
-   "Gestrickt oder gewebt",
-   "Blickdichte, gegen das Tageslicht gehalten"
-  ],
-  "line": [
-   [
-    "200 g/m²",
-    "5.9 oz/yd²"
+   "slug": "what-does-200-gsm-mean",
+   "answer": "<b>200 g/m² (oder 200 gsm) bedeutet: Ein Quadratmeter des Stoffs wiegt 200 Gramm</b> (etwa 5,9 oz/yd²). Das ist mittelschwer: etwas schwerer als ein normales T-Shirt mit 180 g/m² und deutlich leichter als ein Sweatshirt mit 300 g/m².",
+   "decision": "Bei gleichen 200 g/m² hat ein T-Shirt aus Baumwolljersey Stand, während ein Oberteil aus Lyocell fließt. Wähle zuerst die Faser und nutze die Grammatur dann, um zwei Teile derselben Art zu vergleichen.",
+   "mistakes": "Die Grammatur als Qualitätsnote lesen; die Grammatur eines T-Shirts mit der eines Sweatshirts oder einer gewebten Bluse vergleichen.",
+   "why": "Die Grammatur ist die Masse pro Fläche: Man wiegt einen Quadratmeter Stoff, und das ist der Wert. Sie steigt mit dickerem Garn und dichterem Strick oder Gewebe und sagt deshalb recht gut etwas über Blickdichte und Wärme aus, aber nicht über Weichheit oder Haltbarkeit, die von Faser und Garn abhängen. Gemessen wird, indem eine Probe bekannter Fläche ausgeschnitten und gewogen wird; EN 12127 und ISO 3801 beschreiben das Verfahren.",
+   "expect": "Der Wert hilft nur innerhalb einer Kleidungsart. Unter den für diesen Ratgeber geprüften Teilen haben gewebte Hemden 126 bis 130 g/m², T-Shirts 180 bis 240 g/m² und Hoodies 300 g/m² und mehr: 200 g/m² ist also ein eher schweres T-Shirt und wäre ein leichtes Sweatshirt.",
+   "check": [
+     "Die Kleidungsart, innerhalb der du vergleichst",
+     "Faser: Baumwolle, Lyocell, Leinen oder Polyester",
+     "Gestrickt oder gewebt",
+     "Ob das Gewicht in g/m² oder in oz/yd² angegeben ist"
    ],
-   [
-    "Als T-Shirt",
-    "schwer, blickdicht"
+   "line": [
+     [
+       "200 g/m²",
+       "5,9 oz/yd²"
+     ],
+     [
+       "Normales T-Shirt",
+       "150–180 g/m²"
+     ],
+     [
+       "Schweres T-Shirt",
+       "230–240 g/m²"
+     ],
+     [
+       "Hoodie",
+       "300–380 g/m²"
+     ]
    ],
-   [
-    "Als Kleid",
-    "leicht bis mittelschwer"
-   ],
-   [
-    "Als Kapuzenpullover",
-    "zu leicht"
-   ]
-  ],
-  "diagram": {
-   "title": "Skala der Stoffgewichte",
-   "items": [
-    [
-     "120 g/m²",
-     "leichtes T-Shirt"
-    ],
-    [
-     "160 g/m²",
-     "klassisches T-Shirt"
-    ],
-    [
-     "200 g/m²",
-     "mittelschwer"
-    ],
-    [
-     "280 g/m²",
-     "Kapuzenpullover"
-    ],
-    [
-     "400 g/m²",
-     "Mantel / Canvas"
-    ]
-   ]
-  },
-  "extra": {
-   "label": "Vergleich",
-   "heading": "Grammatur nach Kleidungsstück",
-   "intro": "Dieselbe Zahl bedeutet bei verschiedenen Kleidungsstücken etwas anderes. Das sind typische Spannen; Marken weichen ab.",
-   "cols": [
-    "Kleidungsstück",
-    "Leicht",
-    "Typisch",
-    "Schwer"
-   ],
-   "rows": [
-    [
-     "T-Shirt",
-     "120–150",
-     "160–180",
-     "200–240"
-    ],
-    [
-     "Gewebtes Hemd oder Bluse",
-     "80–110",
-     "110–140",
-     "150–200"
-    ],
-    [
-     "Kleid",
-     "90–130",
-     "140–200",
-     "220–280"
-    ],
-    [
-     "Sweatshirt oder Hoodie",
-     "240–280",
-     "300–340",
-     "360–450"
-    ],
-    [
-     "Leggings",
-     "180–220",
-     "230–280",
-     "300 und mehr"
-    ],
-    [
-     "Jeans",
-     "270–340",
-     "370–440",
-     "475 und mehr"
-    ]
-   ],
-   "note": "Alle Angaben in g/m². Vergleiche nur innerhalb einer Zeile.",
-   "faqs": [
-    [
-     "Bedeutet eine höhere Grammatur bessere Qualität?",
-     "Nein. Sie bedeutet nur mehr Material pro Quadratmeter. Ein T-Shirt mit 160 g/m² aus langem, feinem Baumwollgarn kann länger halten als eines mit 220 g/m² aus kurzem, grobem Garn."
-    ],
-    [
-     "Ab welcher Grammatur ist ein weißes T-Shirt nicht mehr durchsichtig?",
-     "Ab etwa 180 g/m² ist weißer Baumwolljersey meist blickdicht. Unter 150 g/m² scheinen Haut oder Unterwäsche in der Regel durch."
-    ],
-    [
-     "Wie rechne ich g/m² in Unzen um?",
-     "Teile durch 33,9, um Unzen pro Quadratyard zu erhalten: 200 g/m² ÷ 33,9 ≈ 5,9 oz/yd²."
-    ],
-    [
-     "Kann ich die Grammatur zu Hause schätzen?",
-     "Ungefähr. Wiege das Kleidungsstück auf der Küchenwaage und vergleiche es mit einem ähnlichen Teil derselben Größe, dessen Grammatur du kennst: Das Verhältnis der Gewichte entspricht ungefähr dem der Stoffgewichte."
-    ]
-   ]
-  }
+   "diagram": {
+     "title": "Skala der Stoffgewichte",
+     "items": [
+       [
+         "126 g/m²",
+         "Leinenhemd"
+       ],
+       [
+         "180 g/m²",
+         "normales T-Shirt"
+       ],
+       [
+         "200 g/m²",
+         "mittelschwer"
+       ],
+       [
+         "240 g/m²",
+         "schweres T-Shirt"
+       ],
+       [
+         "300 g/m²",
+         "Hoodie"
+       ],
+       [
+         "380 g/m²",
+         "Sweat, angeraut"
+       ]
+     ]
+   },
+   "extra": {
+     "label": "Vergleich",
+     "heading": "Stoffgewichte, die Marken selbst angeben",
+     "intro": "Im Dezember 2026 auf der Seite jeder Marke nachgelesen, nur Damenbekleidung. Zwei Oberteile haben 200 g/m² und bestehen aus unterschiedlichen Fasern: Die Zahl allein sagt nicht, wie sich ein Teil trägt.",
+     "cols": [
+       "Marke",
+       "Kleidungsstück",
+       "Stoff",
+       "Gewicht"
+     ],
+     "rows": [
+       [
+         "Asket",
+         "Leinenhemd",
+         "Leinen, gewebt",
+         "126 g/m²"
+       ],
+       [
+         "Asket",
+         "Popeline-Hemd",
+         "Bio-Baumwolle, gewebt",
+         "130 g/m²"
+       ],
+       [
+         "Asket",
+         "T-Shirt",
+         "Jersey aus Bio-Baumwolle",
+         "180 g/m²"
+       ],
+       [
+         "Stanley/Stella",
+         "Tailliertes T-Shirt Stella Ella",
+         "Jersey aus Bio-Baumwolle",
+         "180 g/m²"
+       ],
+       [
+         "Asket",
+         "Langarmshirt",
+         "Bio-Baumwolle",
+         "200 g/m²"
+       ],
+       [
+         "Asket",
+         "Oberteil mit rundem Ausschnitt",
+         "Tencel-Lyocell",
+         "200 g/m²"
+       ],
+       [
+         "Asket",
+         "Tanktop",
+         "Baumwolle mit 3 % Elasthan",
+         "230 g/m²"
+       ],
+       [
+         "Trigema",
+         "Heavy Oversized T-Shirt",
+         "Baumwolle",
+         "230 g/m²"
+       ],
+       [
+         "Stanley/Stella",
+         "Zip-Hoodie Stella Ida",
+         "Bio-Baumwolle",
+         "300 g/m²"
+       ],
+       [
+         "Trigema",
+         "Sweat-Qualität mit angerauter Innenseite",
+         "70 % Baumwolle, 30 % Polyester",
+         "380 g/m²"
+       ],
+       [
+         "Asket",
+         "Jeans, gerader Schnitt",
+         "Baumwoll-Denim",
+         "13,5 oz (etwa 458 g/m²)"
+       ]
+     ],
+     "note": "Asket und Stanley/Stella schreiben „gsm“, Trigema „g/m²“: Es ist dieselbe Einheit. Der Wert der Jeans ist aus Unzen pro Quadratyard umgerechnet.",
+     "faqs": [
+       [
+         "180 oder 200 g/m²: Was ist besser für ein T-Shirt?",
+         "Keines ist besser. 200 g/m² ist etwas schwerer und formstabiler. Asket nimmt 180 g/m² für sein Damen-T-Shirt und 200 g/m² für die Langarm-Version."
+       ],
+       [
+         "Welche Grammatur hat ein übliches T-Shirt?",
+         "Etwa 150 bis 180 g/m². Der Stoffratgeber von Trigema nennt für T-Shirts ca. 150 g/m², und sowohl Asket als auch Stanley/Stella verkaufen ein Damen-T-Shirt mit 180 g/m²."
+       ],
+       [
+         "Welche Grammatur hat ein Hoodie oder Sweatshirt?",
+         "Meist 270 bis 380 g/m². Trigemas Ratgeber nennt etwa 270 g/m² für Sweatshirts, die Sweat-Qualitäten des Herstellers haben 300 und 380 g/m², und der Damen-Zip-Hoodie von Stanley/Stella hat 300 g/m²."
+       ],
+       [
+         "Bedeutet eine höhere Grammatur bessere Qualität?",
+         "Nein. Sie sagt nur, wie viel Material auf einen Quadratmeter kommt. Faser und Garn sind eine andere Frage: Das Lyocell-Oberteil und das Baumwoll-Langarmshirt von Asket wiegen beide 200 g/m² und sind verschiedene Stoffe."
+       ],
+       [
+         "Sind gsm und g/m² dasselbe?",
+         "Ja. Beides heißt Gramm pro Quadratmeter. Im Deutschen sagt man Grammatur oder Flächengewicht, im Französischen grammage."
+       ],
+       [
+         "Wie wird die Grammatur gemessen?",
+         "Aus dem Stoff wird eine Probe bekannter Fläche geschnitten und gewogen. EN 12127 beschreibt das Verfahren für textile Flächengebilde allgemein, ISO 3801 für Gewebe und ASTM D3776 in den USA."
+       ]
+     ]
+   }
  },
  {
   "slug": "silk-19-momme-meaning",

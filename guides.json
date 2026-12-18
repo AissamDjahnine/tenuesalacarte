@@ -1374,51 +1374,59 @@
  },
  {
   "slug": "what-does-200-gsm-mean",
-  "title": "What Does 200 GSM Mean?",
+  "title": "What Does 200 GSM Mean? Fabric Weight Explained with Real Garments",
   "cluster": "Fabric care",
-  "answer": "<b>200 gsm = 200 grams per square metre</b> (about 5.9 oz/yd²): a midweight fabric — substantial for a t-shirt, light-medium for a dress.",
-  "decision": "200 gsm cotton tee: opaque, structured. 200 gsm viscose dress: fluid, not thick-feeling. Fibre matters.",
-  "mistakes": "Using gsm as a quality score; comparing across fibres/weaves.",
+  "answer": "<b>200 gsm means one square metre of the fabric weighs 200 grams</b> (about 5.9 oz/yd²). That is a midweight: slightly heavier than a standard 180 gsm T-shirt and well below a 300 gsm sweatshirt.",
+  "decision": "At the same 200 gsm, a cotton jersey tee is structured and a lyocell top drapes. Choose by fibre first, then use gsm to compare two garments of the same kind.",
+  "mistakes": "Using gsm as a quality score; comparing a T-shirt's gsm with a sweatshirt's or a woven shirt's.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
   "steps": [
-   "Convert gsm to oz/yd²",
-   "Compare within garment type",
-   "Check fibre and weave",
-   "Opacity test in daylight"
+   "Find the gsm in the product details",
+   "Compare within one garment type",
+   "Check the fibre and the knit or weave",
+   "Convert to oz/yd² if needed"
   ],
   "faqs": [
    [
     "Is 200 gsm fabric thick?",
-    "It is a midweight fabric. That is thick for a T-shirt and normal for many dresses."
+    "For a T-shirt it is on the heavy side of normal: Stanley/Stella calls 180 gsm its midweight and 240 gsm its heavyweight, and Asket's standard women's tee is 180 gsm. For a sweatshirt it would be light; the hoodie and sweatshirt fabrics checked are 300 to 380 gsm."
    ],
    [
     "What is 200 gsm in ounces?",
-    "200 gsm is about 5.9 oz per square yard."
+    "About 5.9 oz per square yard. Divide gsm by 33.9 to convert."
+   ],
+   [
+    "Is 180 gsm or 200 gsm better for a T-shirt?",
+    "Neither is better. 200 gsm is a little heavier and holds its shape more. Asket uses 180 gsm for its women's T-shirt and 200 gsm for the long-sleeve version."
+   ],
+   [
+    "What gsm is a typical T-shirt?",
+    "Around 150 to 180 gsm. Trigema's fabric guide puts T-shirts at about 150 g/m², and both Asket and Stanley/Stella sell a 180 gsm women's tee."
+   ],
+   [
+    "What gsm is a hoodie or sweatshirt?",
+    "Usually 270 to 380 gsm. Trigema's guide gives about 270 g/m² for sweatshirts, its sweatshirt fabrics are 300 and 380 g/m², and Stanley/Stella's women's zip hoodie is 300 gsm."
    ],
    [
     "Is a higher gsm better quality?",
-    "No. It only means more material per square metre. A 160 gsm tee in long, fine cotton yarn can outlast a 220 gsm tee in short, coarse yarn."
+    "No. It only says how much material there is per square metre. Fibre and yarn are a separate matter: Asket's 200 gsm lyocell top and its 200 gsm cotton tee weigh the same and are different fabrics."
    ],
    [
-    "What gsm stops a white t-shirt being see-through?",
-    "Around 180 gsm and above is usually opaque in white cotton jersey. Below 150 gsm, expect skin tone or underwear to show through."
+    "Are gsm and g/m² the same?",
+    "Yes. Both mean grams per square metre. French labels say grammage and German ones Grammatur or Flächengewicht."
    ],
    [
-    "How do I convert gsm to ounces?",
-    "Divide by 33.9 to get ounces per square yard: 200 gsm ÷ 33.9 ≈ 5.9 oz/yd²."
-   ],
-   [
-    "Can I estimate gsm at home?",
-    "Roughly. Weigh the garment on kitchen scales and compare it with a similar garment of known gsm in the same size; the ratio of the two weights is close to the ratio of the fabric weights."
+    "How is gsm measured?",
+    "A sample of known area is cut from the fabric and weighed. EN 12127 covers the method for fabrics in general, ISO 3801 for woven fabrics and ASTM D3776 in the United States."
    ]
   ],
-  "why": "GSM is mass per unit area: weigh one square metre of the cloth and that is the figure. It rises with thicker yarn and tighter knitting or weaving, so it predicts opacity and warmth reasonably well, but not softness or durability, which depend on fibre and yarn quality.",
-  "expect": "Expect the number to be useful only within one garment type. A 200 gsm tee is on the heavy side; a 200 gsm sweatshirt would be unusually light.",
+  "why": "GSM is mass per unit area: weigh one square metre of the cloth and that is the figure. It rises with thicker yarn and tighter knitting or weaving, so it predicts opacity and warmth reasonably well, but not softness or durability, which depend on fibre and yarn quality. Mills measure it by cutting and weighing a sample of known area; EN 12127 and ISO 3801 describe the method.",
+  "expect": "Expect the number to be useful only within one garment type. Among the garments checked for this guide, woven shirts are 126–130 gsm, T-shirts 180–240 gsm and hoodies 300 gsm and up, so 200 gsm is a fairly heavy tee and would be a light sweatshirt.",
   "check": [
    "The garment type you are comparing within",
-   "Fibre: cotton, viscose or polyester",
+   "Fibre: cotton, lyocell, linen or polyester",
    "Knit or woven",
-   "Opacity, held against daylight"
+   "Whether the weight is given in gsm or in oz/yd²"
   ],
   "line": [
    [
@@ -1426,45 +1434,50 @@
     "5.9 oz/yd²"
    ],
    [
-    "As a tee",
-    "heavy, opaque"
+    "Standard tee",
+    "150–180 gsm"
    ],
    [
-    "As a dress",
-    "light-medium"
+    "Heavy tee",
+    "230–240 gsm"
    ],
    [
-    "As a hoodie",
-    "too light"
+    "Hoodie",
+    "300–380 gsm"
    ]
   ],
   "diagram": {
    "title": "Fabric weight scale",
    "items": [
     [
-     "120 gsm",
-     "light tee",
-     30
+     "126 gsm",
+     "linen shirt",
+     27
     ],
     [
-     "160 gsm",
-     "classic tee",
-     45
+     "180 gsm",
+     "standard tee",
+     38
     ],
     [
      "200 gsm",
      "midweight",
-     60
+     42
     ],
     [
-     "280 gsm",
+     "240 gsm",
+     "heavy tee",
+     51
+    ],
+    [
+     "300 gsm",
      "hoodie",
-     82
+     63
     ],
     [
-     "400 gsm",
-     "coat / canvas",
-     100
+     "380 gsm",
+     "brushed sweat",
+     80
     ]
    ]
   },

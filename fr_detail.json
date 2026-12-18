@@ -858,129 +858,171 @@
   ]
  },
  {
-  "slug": "what-does-200-gsm-mean",
-  "answer": "<b>200 gsm = 200 grammes par mètre carré</b> (environ 5.9 oz/yd²) : un tissu de poids moyen — épais pour un t-shirt, léger à moyen pour une robe.",
-  "decision": "T-shirt en coton de 200 gsm : opaque, avec de la tenue. Robe en viscose de 200 gsm : fluide, sans impression d’épaisseur. La fibre compte.",
-  "mistakes": "Prendre les gsm pour une note de qualité ; comparer des fibres ou des armures différentes.",
-  "why": "Le GSM est une masse par unité de surface : pesez un mètre carré du tissu, et vous avez le chiffre. Il augmente avec un fil plus gros et un tricotage ou un tissage plus serré ; il prédit donc assez bien l’opacité et la chaleur, mais pas la douceur ni la résistance, qui dépendent de la qualité de la fibre et du fil.",
-  "expect": "Attendez-vous à ce que ce chiffre ne soit utile qu’au sein d’un même type de vêtement. Un t-shirt de 200 gsm est plutôt lourd ; un sweat-shirt de 200 gsm serait inhabituellement léger.",
-  "check": [
-   "Le type de vêtement au sein duquel vous comparez",
-   "La fibre : coton, viscose ou polyester",
-   "Maille ou tissu chaîne et trame",
-   "L’opacité, vérifiée à la lumière du jour"
-  ],
-  "line": [
-   [
-    "200 gsm",
-    "5.9 oz/yd²"
+   "slug": "what-does-200-gsm-mean",
+   "answer": "<b>200 g/m² (ou 200 gsm) signifie qu'un mètre carré du tissu pèse 200 grammes</b> (environ 5,9 oz/yd²). C'est un poids moyen : un peu plus lourd qu'un t-shirt standard de 180 g/m² et bien en dessous d'un sweat de 300 g/m².",
+   "decision": "À 200 g/m² égaux, un t-shirt en jersey de coton a de la tenue et un haut en lyocell est fluide. Choisissez d'abord la fibre, puis servez-vous du grammage pour comparer deux vêtements du même type.",
+   "mistakes": "Prendre le grammage pour une note de qualité ; comparer le grammage d'un t-shirt à celui d'un sweat ou d'une chemise tissée.",
+   "why": "Le grammage est une masse par unité de surface : on pèse un mètre carré de tissu, et c'est le chiffre. Il augmente avec un fil plus épais et un tricot ou un tissage plus serré ; il renseigne donc assez bien sur l'opacité et la chaleur, mais pas sur la douceur ni la solidité, qui dépendent de la fibre et du fil. On le mesure en découpant et en pesant un échantillon de surface connue ; les normes EN 12127 et ISO 3801 décrivent la méthode.",
+   "expect": "Le chiffre n'est utile qu'au sein d'un même type de vêtement. Parmi les vêtements relevés pour ce guide, les chemises tissées font 126 à 130 g/m², les t-shirts 180 à 240 g/m² et les hoodies 300 g/m² et plus : 200 g/m², c'est un t-shirt plutôt lourd, et ce serait un sweat léger.",
+   "check": [
+     "Le type de vêtement au sein duquel vous comparez",
+     "La fibre : coton, lyocell, lin ou polyester",
+     "Tricot ou tissé",
+     "Si le poids est donné en g/m² ou en oz/yd²"
    ],
-   [
-    "En t-shirt",
-    "lourd, opaque"
+   "line": [
+     [
+       "200 g/m²",
+       "5,9 oz/yd²"
+     ],
+     [
+       "T-shirt standard",
+       "150–180 g/m²"
+     ],
+     [
+       "T-shirt lourd",
+       "230–240 g/m²"
+     ],
+     [
+       "Hoodie",
+       "300–380 g/m²"
+     ]
    ],
-   [
-    "En robe",
-    "léger à moyen"
-   ],
-   [
-    "En hoodie",
-    "trop léger"
-   ]
-  ],
-  "diagram": {
-   "title": "Échelle des grammages",
-   "items": [
-    [
-     "120 gsm",
-     "t-shirt léger"
-    ],
-    [
-     "160 gsm",
-     "t-shirt classique"
-    ],
-    [
-     "200 gsm",
-     "poids moyen"
-    ],
-    [
-     "280 gsm",
-     "sweat à capuche"
-    ],
-    [
-     "400 gsm",
-     "manteau / toile épaisse"
-    ]
-   ]
-  },
-  "extra": {
-   "label": "Comparer",
-   "heading": "Le grammage selon le vêtement",
-   "intro": "Un même chiffre ne veut pas dire la même chose d'un vêtement à l'autre. Ce sont des fourchettes courantes ; les marques varient.",
-   "cols": [
-    "Vêtement",
-    "Léger",
-    "Courant",
-    "Lourd"
-   ],
-   "rows": [
-    [
-     "T-shirt",
-     "120–150",
-     "160–180",
-     "200–240"
-    ],
-    [
-     "Chemise ou blouse tissée",
-     "80–110",
-     "110–140",
-     "150–200"
-    ],
-    [
-     "Robe",
-     "90–130",
-     "140–200",
-     "220–280"
-    ],
-    [
-     "Sweat ou hoodie",
-     "240–280",
-     "300–340",
-     "360–450"
-    ],
-    [
-     "Legging",
-     "180–220",
-     "230–280",
-     "300 et plus"
-    ],
-    [
-     "Jean",
-     "270–340",
-     "370–440",
-     "475 et plus"
-    ]
-   ],
-   "note": "Tous les chiffres sont en g/m² (gsm). Ne comparez qu'à l'intérieur d'une même ligne.",
-   "faqs": [
-    [
-     "Un grammage plus élevé est-il un gage de qualité ?",
-     "Non. Il indique seulement qu'il y a plus de matière au mètre carré. Un t-shirt de 160 gsm en fil de coton long et fin peut durer plus longtemps qu'un t-shirt de 220 gsm en fil court et grossier."
-    ],
-    [
-     "À partir de quel grammage un t-shirt blanc n'est-il plus transparent ?",
-     "À partir de 180 gsm environ, un jersey de coton blanc est en général opaque. En dessous de 150 gsm, attendez-vous à voir la peau ou les sous-vêtements par transparence."
-    ],
-    [
-     "Comment convertir des gsm en onces ?",
-     "Divisez par 33,9 pour obtenir des onces par yard carré : 200 gsm ÷ 33,9 ≈ 5,9 oz/yd²."
-    ],
-    [
-     "Peut-on estimer le grammage chez soi ?",
-     "Approximativement. Pesez le vêtement sur une balance de cuisine et comparez-le à un vêtement similaire, de même taille, dont vous connaissez le grammage : le rapport des deux poids est proche du rapport des grammages."
-    ]
-   ]
-  }
+   "diagram": {
+     "title": "Échelle des grammages",
+     "items": [
+       [
+         "126 g/m²",
+         "chemise en lin"
+       ],
+       [
+         "180 g/m²",
+         "t-shirt standard"
+       ],
+       [
+         "200 g/m²",
+         "poids moyen"
+       ],
+       [
+         "240 g/m²",
+         "t-shirt lourd"
+       ],
+       [
+         "300 g/m²",
+         "hoodie"
+       ],
+       [
+         "380 g/m²",
+         "sweat gratté"
+       ]
+     ]
+   },
+   "extra": {
+     "label": "Comparer",
+     "heading": "Les grammages que les marques publient",
+     "intro": "Relevés sur la page de chaque marque en décembre 2026, vêtements femme uniquement. Deux hauts affichent 200 g/m² et sont faits de fibres différentes : le chiffre seul ne dit pas comment un vêtement se porte.",
+     "cols": [
+       "Marque",
+       "Vêtement",
+       "Tissu",
+       "Grammage"
+     ],
+     "rows": [
+       [
+         "Asket",
+         "Chemise en lin",
+         "Lin, tissé",
+         "126 g/m²"
+       ],
+       [
+         "Asket",
+         "Chemise en popeline",
+         "Coton bio, tissé",
+         "130 g/m²"
+       ],
+       [
+         "Asket",
+         "T-shirt",
+         "Jersey de coton bio",
+         "180 g/m²"
+       ],
+       [
+         "Stanley/Stella",
+         "T-shirt ajusté Stella Ella",
+         "Jersey de coton bio",
+         "180 g/m²"
+       ],
+       [
+         "Asket",
+         "T-shirt manches longues",
+         "Coton bio",
+         "200 g/m²"
+       ],
+       [
+         "Asket",
+         "Haut col rond échancré",
+         "Lyocell Tencel",
+         "200 g/m²"
+       ],
+       [
+         "Asket",
+         "Débardeur",
+         "Coton avec 3 % d'élasthanne",
+         "230 g/m²"
+       ],
+       [
+         "Trigema",
+         "T-shirt Heavy Oversized",
+         "Coton",
+         "230 g/m²"
+       ],
+       [
+         "Stanley/Stella",
+         "Hoodie zippé Stella Ida",
+         "Coton bio",
+         "300 g/m²"
+       ],
+       [
+         "Trigema",
+         "Molleton gratté pour sweat",
+         "70 % coton, 30 % polyester",
+         "380 g/m²"
+       ],
+       [
+         "Asket",
+         "Jean droit",
+         "Denim de coton",
+         "13,5 oz (environ 458 g/m²)"
+       ]
+     ],
+     "note": "Asket et Stanley/Stella écrivent « gsm » et Trigema « g/m² » : c'est la même unité. Le chiffre du jean est converti à partir des onces par yard carré.",
+     "faqs": [
+       [
+         "180 ou 200 g/m² : lequel choisir pour un t-shirt ?",
+         "Aucun n'est meilleur. 200 g/m² est un peu plus lourd et tient mieux sa forme. Asket utilise 180 g/m² pour son t-shirt femme et 200 g/m² pour la version à manches longues."
+       ],
+       [
+         "Quel est le grammage d'un t-shirt courant ?",
+         "Autour de 150 à 180 g/m². Le guide des tissus de Trigema situe les t-shirts à environ 150 g/m², et Asket comme Stanley/Stella vendent un t-shirt femme de 180 g/m²."
+       ],
+       [
+         "Quel est le grammage d'un hoodie ou d'un sweat ?",
+         "En général 270 à 380 g/m². Le guide de Trigema donne environ 270 g/m² pour les sweats, ses molletons font 300 et 380 g/m², et le hoodie zippé femme de Stanley/Stella fait 300 g/m²."
+       ],
+       [
+         "Un grammage plus élevé est-il un gage de qualité ?",
+         "Non. Il indique seulement la quantité de matière par mètre carré. La fibre et le fil sont une autre question : le haut en lyocell et le t-shirt en coton d'Asket pèsent tous deux 200 g/m² et sont des tissus différents."
+       ],
+       [
+         "gsm et g/m², est-ce la même chose ?",
+         "Oui. Les deux signifient grammes par mètre carré. En français on parle de grammage ; en allemand, de Grammatur ou de Flächengewicht."
+       ],
+       [
+         "Comment mesure-t-on le grammage ?",
+         "On découpe dans le tissu un échantillon de surface connue et on le pèse. La norme EN 12127 décrit la méthode pour les étoffes en général, ISO 3801 pour les tissus et ASTM D3776 aux États-Unis."
+       ]
+     ]
+   }
  },
  {
   "slug": "silk-19-momme-meaning",

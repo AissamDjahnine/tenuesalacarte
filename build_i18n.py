@@ -109,6 +109,8 @@ def local_numbers(value,lang):
     return re.sub(r'(\d)mm\b',r'\1 mm',value)
 # Tall-size guide table. setdefault keeps any earlier translation of a shared term.
 for _k,_v in {'Height it is cut for': ('Stature visée', 'Körpergröße'), 'From 5\'8"–5\'10" (172–178 cm), by retailer': ('À partir de 172–178 cm, selon l’enseigne', 'Ab 172–178 cm, je nach Händler'), 'About 5\'3"–5\'8" (160–172 cm)': ('Environ 160–172 cm', 'Etwa 160–172 cm'), 'Inside leg': ('Entrejambe', 'Innenbeinlänge'), '34–36 in (86–91 cm)': ('86–91 cm (34–36 pouces)', '86–91 cm (34–36 Zoll)'), '29–32 in (74–81 cm)': ('74–81 cm (29–32 pouces)', '74–81 cm (29–32 Zoll)'), 'Sleeves': ('Manches', 'Ärmel'), '1.5–5 cm longer': ('1,5 à 5 cm de plus', '1,5–5 cm länger'), 'Dresses and skirts': ('Robes et jupes', 'Kleider und Röcke'), '3–17 cm longer': ('3 à 17 cm de plus', '3–17 cm länger'), 'Trouser rise': ('Fourche du pantalon', 'Leibhöhe der Hose'), 'About 2 cm longer': ('Environ 2 cm de plus', 'Etwa 2 cm länger'), 'Width (bust, waist, hips)': ('Largeur (poitrine, taille, hanches)', 'Weite (Brust, Taille, Hüfte)'), 'Same as regular': ('Comme en standard', 'Wie Normalgröße'), 'Standard': ('Standard', 'Normal'), 'Feature': ('Critère', 'Merkmal'), 'Tall': ('Tall', 'Tall'), 'Regular': ('Standard', 'Normal')}.items(): TABLE_TERMS.setdefault(_k,_v)
+# 200 gsm guide table.
+for _k,_v in {'Weight class': ('Catégorie', 'Gewichtsklasse'), 'Real example': ('Exemple réel', 'Echtes Beispiel'), 'Standard T-shirt': ('T-shirt standard', 'Normales T-Shirt'), 'Heavy T-shirt': ('T-shirt lourd', 'Schweres T-Shirt'), 'Sweatshirt or hoodie': ('Sweat ou hoodie', 'Sweatshirt oder Hoodie'), 'Asket linen shirt, 126 gsm': ('Chemise en lin Asket, 126 g/m²', 'Leinenhemd von Asket, 126 g/m²'), "Asket women's T-shirt, 180 gsm": ('T-shirt femme Asket, 180 g/m²', 'Damen-T-Shirt von Asket, 180 g/m²'), 'Asket long-sleeve T-shirt, 200 gsm': ('T-shirt manches longues Asket, 200 g/m²', 'Langarmshirt von Asket, 200 g/m²'), 'Trigema Heavy Oversized T-shirt, 230 g/m²': ('T-shirt Heavy Oversized Trigema, 230 g/m²', 'Heavy Oversized T-Shirt von Trigema, 230 g/m²'), 'Stanley/Stella Stella Ida zip hoodie, 300 gsm': ('Hoodie zippé Stella Ida de Stanley/Stella, 300 g/m²', 'Zip-Hoodie Stella Ida von Stanley/Stella, 300 g/m²'), 'GSM': ('g/m²', 'g/m²')}.items(): TABLE_TERMS.setdefault(_k,_v)
 def translate_table(table,lang):
     def cell(match):
         value=html.unescape(match.group(2))
@@ -405,14 +407,15 @@ for lang in ('fr','de'):
         answer=esc(dt['answer']).replace('&lt;b&gt;','<b>').replace('&lt;/b&gt;','</b>')
         diagram=''
         if p['diagram']:
-            bars=''.join(f'<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="width:130px;font-weight:700">{esc(a)}</div><div style="height:22px;border-radius:999px;background:linear-gradient(90deg,var(--rose),var(--accent));width:{w}%"></div><div style="color:var(--grey)">{esc(b)}</div></div>' for (a,b),(_,_,w) in zip(dt['diagram']['items'],p['diagram']['items']))
+            bars=''.join(f'<div style="display:flex;align-items:center;gap:14px;margin:10px 0"><div style="width:clamp(76px,24vw,130px);flex:none;font-weight:700">{esc(a)}</div><div style="flex:1;min-width:0"><div style="height:22px;border-radius:999px;background:linear-gradient(90deg,var(--rose),var(--accent));width:{w}%"></div></div><div style="color:var(--grey);flex:none;width:clamp(84px,24vw,170px)">{esc(b)}</div></div>' for (a,b),(_,_,w) in zip(dt['diagram']['items'],p['diagram']['items']))
             diagram=f'<section>{eyebrow(ui["e_diagram"])}<h2>{esc(dt["diagram"]["title"])}</h2><div class="diagram">{bars}</div></section>'
         cells=''.join(f'<div style="flex:1;text-align:center;padding:18px 8px"><div style="width:64px;height:64px;margin:auto;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;color:var(--accent)">{i+1}</div><div style="font-weight:700;margin-top:10px">{esc(a)}</div><div style="color:var(--grey);font-size:14px">{esc(b)}</div></div>' for i,(a,b) in enumerate(dt['line']))
         checklist=''.join(f'<li>{esc(c)}</li>' for c in dt['check'])
         relcards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['related'])
         crosscards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['cross'])
         description=meta_description(dt['answer'],extra=dt.get('decision','')+' '+dt['why']+' '+dt.get('expect',''))
-        article_schema={"@context":"https://schema.org","@type":"Article","headline":t['title'],"description":description,"dateModified":"2026-12-14","inLanguage":lang,"mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{lang}/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
+        _upd=chrome.updated(lang,p['slug'],[t,dt,table])
+        article_schema={"@context":"https://schema.org","@type":"Article","headline":t['title'],"description":description,"dateModified":_upd,"inLanguage":lang,"mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{lang}/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
         d=ROOT/lang/p['slug']; d.mkdir(parents=True,exist_ok=True)
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(t['title'])} | Tenues à la Carte</title><meta name="description" content="{esc(description)}">
@@ -422,7 +425,7 @@ for lang in ('fr','de'):
 <script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script>
 {header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),nav_labels)}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
-<span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
+<span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {chrome.updated_label(lang,_upd)}</span><h1>{esc(t['title'])}</h1>
 <div class="answer"><span class="mono">{ui['quick']}</span>{answer}</div></div>
 <div class="heroimg"><img src="../../assets/{img}"{chrome.focus(p['slug'])} alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
 {calc}
@@ -462,6 +465,7 @@ for path in sorted(ROOT.rglob('index.html')):
     if '.git' in path.parts or '__pycache__' in path.parts:continue
     relative=path.parent.relative_to(ROOT).as_posix()
     urls.append('https://tenuesalacarte.com/'+(relative.strip('/')+'/' if relative!='.' else ''))
-entries='\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)
+entries='\n'.join(f'<url><loc>{u}</loc>'+(f'<lastmod>{chrome.lastmod(u)}</lastmod>' if chrome.lastmod(u) else '')+'</url>' for u in urls)
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+entries+'\n</urlset>\n')
 print('sitemap urls',len(urls))
+chrome.save_updated()
