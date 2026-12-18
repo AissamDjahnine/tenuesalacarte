@@ -129,5 +129,110 @@
     "A bust of 90–98 cm, a waist of 74–82 cm and hips of 98–106 cm. The exact band depends on the brand's chart."
    ]
   ]
+ },
+ "eu-38-clothing-size-in-us": {
+  "label": "Compare",
+  "heading": "EU 38 next to the sizes around it",
+  "intro": "One size is a 4 cm step at the bust, waist and hips. If one of your measurements lands in the next row, that row is your size in woven fabrics.",
+  "cols": [
+   "EU",
+   "US",
+   "UK",
+   "FR",
+   "IT",
+   "Bust",
+   "Waist",
+   "Hips"
+  ],
+  "rows": [
+   [
+    "34",
+    "2",
+    "6",
+    "36",
+    "38",
+    "78–82 cm",
+    "62–66 cm",
+    "86–90 cm"
+   ],
+   [
+    "36",
+    "4",
+    "8",
+    "38",
+    "40",
+    "82–86 cm",
+    "66–70 cm",
+    "90–94 cm"
+   ],
+   [
+    "38",
+    "6",
+    "10",
+    "40",
+    "42",
+    "86–90 cm",
+    "70–74 cm",
+    "94–98 cm"
+   ],
+   [
+    "40",
+    "8",
+    "12",
+    "42",
+    "44",
+    "90–94 cm",
+    "74–78 cm",
+    "98–102 cm"
+   ],
+   [
+    "42",
+    "10",
+    "14",
+    "44",
+    "46",
+    "94–98 cm",
+    "78–82 cm",
+    "102–106 cm"
+   ],
+   [
+    "44",
+    "12",
+    "16",
+    "46",
+    "48",
+    "98–102 cm",
+    "82–86 cm",
+    "106–110 cm"
+   ]
+  ],
+  "hot": 2,
+  "note": "Measurements are the EN 13402 bands for each size. In inches, EU 38 is a 34–35.5 in bust, a 27.5–29 in waist and 37–38.5 in hips.",
+  "faqs": [
+   [
+    "What is size 38 in US sizes?",
+    "A European 38 is a US 6 in women's clothing. On a French label a 38 is a US 4, and on an Italian label a US 2."
+   ],
+   [
+    "What is size 38 in UK sizes?",
+    "A European 38 is a UK 10. A French 38 is a UK 8 and an Italian 38 is a UK 6."
+   ],
+   [
+    "Is a French 38 the same as an EU 38?",
+    "Usually not: French labels run one size higher, so a French 38 is an EU 36. Some retailers' charts, John Lewis's among them, list both under the same number, so check which country the label follows."
+   ],
+   [
+    "What is an Italian 38 in US sizes?",
+    "About a US 2 / UK 6. Italian labels run two sizes above EU, so an IT 38 is an EU 34."
+   ],
+   [
+    "What are the measurements of an EU 38?",
+    "A bust of 86–90 cm (34–35.5 in), a waist of 70–74 cm (27.5–29 in) and hips of 94–98 cm (37–38.5 in), following EN 13402."
+   ],
+   [
+    "Which jeans waist is an EU 38?",
+    "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."
+   ]
+  ]
  }
 }

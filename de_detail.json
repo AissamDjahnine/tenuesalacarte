@@ -54,7 +54,7 @@
  },
  {
   "slug": "eu-38-clothing-size-in-us",
-  "answer": "<b>EU 38 bei Kleidung = US 6, UK 10, FR 40, IT 42</b> – etwa die Buchstabengröße S. Gemeint ist die Konfektionsgröße für Kleider und Bekleidung, nicht die Schuhgröße.",
+  "answer": "<b>EU 38 bei Kleidung = US 6, UK 10, FR 40, IT 42</b> – etwa die Buchstabengröße S. Sie passt bei einem Brustumfang von etwa 86–90 cm, einer Taille von 70–74 cm und einer Hüfte von 94–98 cm. Gemeint ist die Konfektionsgröße für Kleider und Bekleidung, nicht die Schuhgröße.",
   "decision": "Strukturiertes Kleid: eine Größe größer. Dehnbare Strickware: bei EU 38 bleiben.",
   "mistakes": "EU 38 bei Kleidung mit EU 38 bei Schuhen zu verwechseln; anzunehmen, FR 38 stehe für dieselbe Körpergröße.",
   "why": "Eine 38 auf einem deutschen oder niederländischen Etikett und eine 38 auf einem französischen Etikett sind unterschiedliche Kleidungsstücke: Die französische Größenskala liegt eine Stufe höher, eine französische 38 entspricht also eher einer EU 36. Das und die Schuhgröße mit derselben Zahl sind die Ursache der meisten Fehlbestellungen in dieser Größe.",
@@ -101,6 +101,110 @@
     [
      "Innenbeinlänge",
      "Schritt bis Knöchel"
+    ]
+   ]
+  },
+  "extra": {
+   "label": "Vergleichen",
+   "heading": "EU 38 neben den Nachbargrößen",
+   "intro": "Eine Größe entspricht einem Schritt von 4 cm an Brust, Taille und Hüfte. Fällt eines deiner Maße in die nächste Zeile, ist bei Webstoffen diese Zeile deine Größe.",
+   "cols": [
+    "EU",
+    "US",
+    "UK",
+    "FR",
+    "IT",
+    "Brust",
+    "Taille",
+    "Hüfte"
+   ],
+   "rows": [
+    [
+     "34",
+     "2",
+     "6",
+     "36",
+     "38",
+     "78–82 cm",
+     "62–66 cm",
+     "86–90 cm"
+    ],
+    [
+     "36",
+     "4",
+     "8",
+     "38",
+     "40",
+     "82–86 cm",
+     "66–70 cm",
+     "90–94 cm"
+    ],
+    [
+     "38",
+     "6",
+     "10",
+     "40",
+     "42",
+     "86–90 cm",
+     "70–74 cm",
+     "94–98 cm"
+    ],
+    [
+     "40",
+     "8",
+     "12",
+     "42",
+     "44",
+     "90–94 cm",
+     "74–78 cm",
+     "98–102 cm"
+    ],
+    [
+     "42",
+     "10",
+     "14",
+     "44",
+     "46",
+     "94–98 cm",
+     "78–82 cm",
+     "102–106 cm"
+    ],
+    [
+     "44",
+     "12",
+     "16",
+     "46",
+     "48",
+     "98–102 cm",
+     "82–86 cm",
+     "106–110 cm"
+    ]
+   ],
+   "note": "Die Maße sind die Spannen der Norm EN 13402 für jede Größe.",
+   "faqs": [
+    [
+     "Was ist Größe 38 in US-Größen?",
+     "Eine europäische 38 ist bei Damenbekleidung US 6. Auf einem französischen Etikett ist eine 38 US 4, auf einem italienischen US 2."
+    ],
+    [
+     "Was ist Größe 38 in UK-Größen?",
+     "Eine europäische 38 ist UK 10. Eine französische 38 ist UK 8 und eine italienische 38 UK 6."
+    ],
+    [
+     "Ist eine französische 38 dasselbe wie EU 38?",
+     "Meist nicht: Französische Etiketten liegen eine Größe höher, eine französische 38 ist also EU 36. Manche Händlertabellen, darunter die von John Lewis, führen beide unter derselben Zahl – prüfe, welchem Land das Etikett folgt."
+    ],
+    [
+     "Was ist eine italienische 38 in US-Größen?",
+     "Etwa US 2 / UK 6. Italienische Etiketten liegen zwei Größen über EU, IT 38 ist also EU 34."
+    ],
+    [
+     "Welche Maße hat EU 38?",
+     "Brustumfang 86–90 cm, Taille 70–74 cm und Hüfte 94–98 cm nach EN 13402."
+    ],
+    [
+     "Welche Jeansweite entspricht EU 38?",
+     "Etwa W28, also eine Bundweite von 28 Zoll (71 cm) laut Etikett. Leibhöhe und Stretch verändern die Passform – miss eine Jeans, die dir passt."
     ]
    ]
   }

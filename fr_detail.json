@@ -54,7 +54,7 @@
  },
  {
   "slug": "eu-38-clothing-size-in-us",
-  "answer": "<b>Vêtement EU 38 = US 6, UK 10, FR 40, IT 42</b> — environ une taille S. Il s’agit de tailles de robes et de vêtements, pas de pointures.",
+  "answer": "<b>Vêtement EU 38 = US 6, UK 10, FR 40, IT 42</b> — environ une taille S. Il convient à un tour de poitrine d’environ 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm. Il s’agit de tailles de robes et de vêtements, pas de pointures.",
   "decision": "Robe structurée : prenez la taille au-dessus. Maille extensible : restez sur le EU 38.",
   "mistakes": "Confondre le EU 38 en vêtements avec le EU 38 en chaussures ; croire qu’un FR 38 correspond à la même morphologie.",
   "why": "Un 38 sur une étiquette allemande ou néerlandaise et un 38 sur une étiquette française ne désignent pas le même vêtement : les tailles françaises sont décalées d’un cran vers le haut, si bien qu’un 38 français se rapproche d’un EU 36. Cette différence, ajoutée à la pointure qui porte le même numéro, explique la plupart des erreurs de commande dans cette taille.",
@@ -101,6 +101,110 @@
     [
      "Entrejambe",
      "de la fourche à la cheville"
+    ]
+   ]
+  },
+  "extra": {
+   "label": "Comparer",
+   "heading": "Le EU 38 et les tailles voisines",
+   "intro": "Une taille représente un pas de 4 cm à la poitrine, à la taille et aux hanches. Si l’une de vos mesures tombe dans la ligne suivante, cette ligne est votre taille pour les tissus chaîne et trame.",
+   "cols": [
+    "EU",
+    "US",
+    "UK",
+    "FR",
+    "IT",
+    "Poitrine",
+    "Tour de taille",
+    "Hanches"
+   ],
+   "rows": [
+    [
+     "34",
+     "2",
+     "6",
+     "36",
+     "38",
+     "78–82 cm",
+     "62–66 cm",
+     "86–90 cm"
+    ],
+    [
+     "36",
+     "4",
+     "8",
+     "38",
+     "40",
+     "82–86 cm",
+     "66–70 cm",
+     "90–94 cm"
+    ],
+    [
+     "38",
+     "6",
+     "10",
+     "40",
+     "42",
+     "86–90 cm",
+     "70–74 cm",
+     "94–98 cm"
+    ],
+    [
+     "40",
+     "8",
+     "12",
+     "42",
+     "44",
+     "90–94 cm",
+     "74–78 cm",
+     "98–102 cm"
+    ],
+    [
+     "42",
+     "10",
+     "14",
+     "44",
+     "46",
+     "94–98 cm",
+     "78–82 cm",
+     "102–106 cm"
+    ],
+    [
+     "44",
+     "12",
+     "16",
+     "46",
+     "48",
+     "98–102 cm",
+     "82–86 cm",
+     "106–110 cm"
+    ]
+   ],
+   "note": "Les mensurations sont les fourchettes de la norme EN 13402 pour chaque taille.",
+   "faqs": [
+    [
+     "À quoi correspond une taille 38 en tailles américaines ?",
+     "Un 38 européen est un US 6 en vêtements femme. Sur une étiquette française, un 38 est un US 4 ; sur une étiquette italienne, un US 2."
+    ],
+    [
+     "À quoi correspond une taille 38 en tailles britanniques ?",
+     "Un 38 européen est un UK 10. Un 38 français est un UK 8 et un 38 italien un UK 6."
+    ],
+    [
+     "Un 38 français est-il identique à un EU 38 ?",
+     "En général non : les étiquettes françaises taillent un cran au-dessus, si bien qu’un 38 français est un EU 36. Certains tableaux de marques, dont celui de John Lewis, donnent le même chiffre aux deux : vérifiez le pays que suit l’étiquette."
+    ],
+    [
+     "À quoi correspond un 38 italien en tailles américaines ?",
+     "Environ US 2 / UK 6. Les étiquettes italiennes taillent deux crans au-dessus du EU : un IT 38 est un EU 34."
+    ],
+    [
+     "Quelles sont les mensurations d’un EU 38 ?",
+     "Un tour de poitrine de 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm, d’après la norme EN 13402."
+    ],
+    [
+     "Quelle taille de jean correspond à un EU 38 ?",
+     "Environ W28, soit un tour de taille indiqué de 28 pouces (71 cm). La hauteur de taille et l’élasticité changent le tombé : mesurez un jean qui vous va."
     ]
    ]
   }

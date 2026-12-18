@@ -89,9 +89,9 @@
  },
  {
   "slug": "eu-38-clothing-size-in-us",
-  "title": "EU 38 Clothing Size in US & UK",
+  "title": "EU Size 38 in US & UK: Women's Clothing Conversion",
   "cluster": "Sizes",
-  "answer": "<b>EU 38 clothing = US 6, UK 10, FR 40, IT 42</b> — about a letter S. This is dress/clothing sizing, not shoes.",
+  "answer": "<b>EU 38 clothing = US 6, UK 10, FR 40, IT 42</b> — about a letter S. It fits a bust of about 86–90 cm (34–35.5 in), a waist of 70–74 cm and hips of 94–98 cm. This is dress and clothing sizing, not shoes.",
   "decision": "Structured dress: size up. Stretch knit: stay with EU 38.",
   "mistakes": "Confusing EU 38 clothing with EU 38 shoes; assuming FR 38 is the same body size.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
@@ -104,11 +104,35 @@
   "faqs": [
    [
     "Is EU 38 a small or a medium?",
-    "EU 38 is usually a small (S). Some brands label it S/M."
+    "EU 38 is usually a small (S). Some charts, John Lewis's among them, label it M."
    ],
    [
     "What is EU 38 in shoes?",
     "Shoe sizes use a different scale from clothing. See the shoe guide: EU 39 shoes are about US 8–8.5."
+   ],
+   [
+    "What is size 38 in US sizes?",
+    "A European 38 is a US 6 in women's clothing. On a French label a 38 is a US 4, and on an Italian label a US 2."
+   ],
+   [
+    "What is size 38 in UK sizes?",
+    "A European 38 is a UK 10. A French 38 is a UK 8 and an Italian 38 is a UK 6."
+   ],
+   [
+    "Is a French 38 the same as an EU 38?",
+    "Usually not: French labels run one size higher, so a French 38 is an EU 36. Some retailers' charts, John Lewis's among them, list both under the same number, so check which country the label follows."
+   ],
+   [
+    "What is an Italian 38 in US sizes?",
+    "About a US 2 / UK 6. Italian labels run two sizes above EU, so an IT 38 is an EU 34."
+   ],
+   [
+    "What are the measurements of an EU 38?",
+    "A bust of 86–90 cm (34–35.5 in), a waist of 70–74 cm (27.5–29 in) and hips of 94–98 cm (37–38.5 in), following EN 13402."
+   ],
+   [
+    "Which jeans waist is an EU 38?",
+    "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."
    ]
   ],
   "why": "A 38 on a German or Dutch label and a 38 on a French label are different garments: French sizing sits one step higher, so a French 38 is closer to an EU 36. That, and the shoe size with the same number, causes most wrong orders for this size.",
@@ -163,7 +187,7 @@
    ]
   },
   "custom": [],
-  "extra": false,
+  "extra": true,
   "related": [
    "what-size-is-a-medium",
    "jeans-size-28-waist",
