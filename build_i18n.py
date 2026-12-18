@@ -424,8 +424,7 @@ for lang in ('fr','de'):
 {header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),nav_labels)}
 <main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {ui['updated']}</span><h1>{esc(t['title'])}</h1>
-<p class="quick"><b>{ui['quick']}{' :' if lang=='fr' else ':'}</b> {esc(t['quick'])}</p>
-<div class="answer">{answer}</div></div>
+<div class="answer"><span class="mono">{ui['quick']}</span>{answer}</div></div>
 <div class="heroimg"><img src="../../assets/{img}" alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
 {calc}
 <div class="wrap">
