@@ -43,7 +43,7 @@ def add(slug,title,cluster,img,answer,cols,rows,steps,decision,mistakes,faqs,kit
 add("womens-clothing-size-converter","Women's Clothing Size Converter: US, UK, EU, FR & IT","Sizes","dresses.webp","<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, about a letter S. Use measurements, not labels alone, when you are between sizes.",["Letter","US","UK","EU","FR","IT","Bust"],["XS|2|6|34|36|38|32.5–34 in","S|4–6|8–10|36–38|38–40|40–42|34.5–36.5 in","M|8–10|12–14|40–42|42–44|44–46|37–39 in","L|12–14|16–18|44–46|46–48|48–50|39.5–42 in","XL|16–18|20–22|48–50|50–52|52–54|42.5–45.5 in"],["Find the size you know","Read across the row","Check bust, waist and hips","Size up for structure, down for stretch"],"If your measurements fall in two rows, choose by garment: dresses by bust/hips, trousers by waist/hips, stretch knits can go down.","Treating FR and EU as identical; trusting a letter size without measurements; ignoring vanity sizing.",[("Is EU 38 a US 6 or US 8?","For women's clothing, EU 38 is usually US 6 / UK 10. Some German charts label differently, so measurements decide."),("What is a medium in EU size?","Usually EU 40–42, US 8–10, UK 12–14.")])
 add("eu-38-clothing-size-in-us","EU 38 Clothing Size in US & UK","Sizes","dresses.webp","<b>EU 38 clothing = US 6, UK 10, FR 40, IT 42</b> — about a letter S. This is dress/clothing sizing, not shoes.",["System","Size","Notes"],["US|6|Women's misses","UK|10|AU 10 as well","EU|38|DE/NL convention","FR|40|French labels run +2","IT|42|Italian labels run +4","Letter|S|Range, not exact"],["Confirm it is clothing, not shoes","Compare bust 34.5–36.5 in","Check waist and hips","Between sizes? Choose by fabric"],"Structured dress: size up. Stretch knit: stay with EU 38.","Confusing EU 38 clothing with EU 38 shoes; assuming FR 38 is the same body size.",[("Is EU 38 small or medium?","Usually small (S), sometimes S/M depending on brand."),("EU 38 shoes instead?","See the shoe guide — EU 39 shoes are about US 8–8.5.")])
 add("uk-12-in-us-size","UK 12 in US Size","Sizes","shirt.webp","<b>UK 12 = US 8 = EU 40 = FR 42 = IT 44</b>, about a letter M.",["System","Size"],["UK|12","US|8","EU|40","FR|42","IT|44","Letter|M (range)"],["Start from UK 12","Subtract 4 for US","Add 28 for EU","Verify with measurements"],"UK sizes are even numbers; if a label says UK 11, it is probably a different system.","Adding 4 instead of subtracting; treating M as one exact size.",[("Is UK 12 a medium?","Usually yes, M range US 8–10."),("UK 12 in EU?","EU 40 in most charts.")])
-add("what-size-is-a-medium","What Size Is a Medium? US, UK & EU Letter Sizes","Sizes","shirt.webp","<b>Medium ≈ US 8–10, UK 12–14, EU 40–42.</b> Letter sizes are ranges, which is why two mediums fit differently.",["Letter","US","UK","EU","Bust"],["XS|0–2|4–6|32–34|31.5–34 in","S|4–6|8–10|36–38|34.5–36.5 in","M|8–10|12–14|40–42|37–39 in","L|12–14|16–18|44–46|39.5–42 in","XL|16–18|20–22|48–50|42.5–45.5 in"],["Measure bust, waist, hips","Find your row","Check garment type","Read the brand chart last"],"If you are between S and M, fitted garments usually need M; oversized cuts may not.","Buying M by habit across countries; ignoring that M spans two numeric sizes.",[("Is medium EU 38 or 40?","Usually 40–42; EU 38 is normally S."),("Why do mediums differ?","No legal standard defines letter sizes.")])
+add("what-size-is-a-medium","What Size Is a Medium? Women's M in US, UK & EU Numbers","Sizes","shirt.webp","<b>A women's medium is about US 8–10, UK 12–14 and EU 40–42.</b> In body measurements that is a bust of roughly 90–99 cm (35.5–39 in). Letter sizes are ranges, which is why two mediums fit differently.",["Letter","US","UK","EU","Bust"],["XS|0–2|4–6|32–34|31.5–34 in (80–86 cm)","S|4–6|8–10|36–38|34.5–36.5 in (88–93 cm)","M|8–10|12–14|40–42|37–39 in (94–99 cm)","L|12–14|16–18|44–46|39.5–42 in (100–107 cm)","XL|16–18|20–22|48–50|42.5–45.5 in (108–116 cm)"],["Measure bust, waist, hips","Find your row","Check garment type","Read the brand chart last"],"If you are between S and M, fitted garments usually need M; oversized cuts may not.","Buying M by habit across countries; ignoring that M spans two numeric sizes.",[("Is medium EU 38 or 40?","Usually 40–42; EU 38 is normally S."),("Why do mediums differ?","No legal standard defines letter sizes.")])
 add("jeans-size-28-waist","Jeans Waist Sizes W26–W30: US, UK, EU & cm","Sizes","jeans.webp","<b>W26 ≈ US 2 / UK 6 / EU 34; W28 ≈ US 6 / UK 10 / EU 38; W30 ≈ US 10 / UK 14 / EU 42.</b> These labels indicate 26, 28 and 30 inches (66, 71 and 76 cm); actual fit varies with rise, stretch and brand.",["W label","Inches","cm","US","UK","EU"],["W26|26 in|66 cm|2 approx.|6 approx.|34 approx.","W28|28 in|71 cm|6 approx.|10 approx.|38 approx.","W30|30 in|76 cm|10 approx.|14 approx.|42 approx."],["Read W as labelled waist inches","Measure a pair that fits","Check rise and stretch","Use the size chart for the garment"],"Rigid high-rise denim may need one size up when between sizes; stretch denim can relax with wear.","Confusing the label waist with body waist; ignoring rise and fabric stretch.",[("What do W26, W28 and W30 mean?","They refer to a labelled waist of 26, 28 and 30 inches (about 66, 71 and 76 cm)."),("Is W28 a US size 6?","Approximately, in women's sizing; compare body measurements with the garment chart.")])
 add("eu-39-shoe-size-in-us","Women's EU Shoe Sizes 35–42: US, UK & cm Chart","Sizes","heels.webp","<b>EU 35–42 run from about US women's 5–11 and UK 2.5–8.5.</b> EU 39 is usually US 8–8.5 / UK 6; use foot length in centimetres to choose between chart ranges.",["EU","US women","UK","Foot length"],["35|5|2.5–3|22.0–22.7 cm","36|5.5–6|3.5–4|22.7–23.3 cm","37|6.5–7|4–4.5|23.3–24.0 cm","38|7.5|5.5|24.0–24.5 cm","39|8–8.5|6|24.5–25.0 cm","40|9|6.5–7|25.0–25.7 cm","41|10|7.5|25.7–26.4 cm","42|10.5–11|8–8.5|26.4–27.1 cm"],["Measure foot heel to toe","Add 0.5 cm wearing room","Match cm, not label","Wide foot? Size up or wide fit"],"Use the centimetre range first; between sizes, a wider foot or closed toe may need the larger size.","Converting from another shoe label; measuring in the morning when feet are smallest.",[("What is EU 39 in US women's shoes?","Usually US 8–8.5; foot length around 24.5–25.0 cm decides."),("What EU shoe sizes are in this chart?","EU 38, 39, 40 and 41, with US, UK and foot-length ranges.")])
 add("bra-size-34c-sister-sizes","Bra Size 34C Sister Sizes & Conversions","Sizes","shirt.webp","<b>34C sister sizes are 32D and 36B</b> — same cup volume, different band. 34C ≈ EU 75C, FR 90C.",["Size","Band","Cup volume"],["32D|Tighter|Same as 34C","34C|Reference|Reference","36B|Looser|Same as 34C"],["Check band snugness","Check cup spillage/gaping","Move one band, opposite cup","Retest on loosest hook"],"Band rides up: try 32D. Band digs in: try 36B.","Changing cup letter without band; using the old +4 method without noting it.",[("What is 34C in EU?","About EU 75C, FR 90C."),("Is 36B bigger than 34C?","Same cup volume, longer band.")])
@@ -193,8 +193,8 @@ detail("eu-38-clothing-size-in-us",
  "EU 38:US 6 · UK 10|FR label:reads 40|IT label:reads 42|Letter:about S")
 detail("what-size-is-a-medium",
  "A letter covers two numeric sizes, so a brand can cut its M at the US 8 end or the US 10 end and both are honest. Add ease, the room designed into an oversized or slim style, and two mediums can differ by several centimetres at the bust.",
- "Expect to be an M in some brands and an S or L in others without your body changing. A 37–39 in bust is the centre of the range; at either edge the cut of the garment decides.",
- "Bust measurement against the 37–39 in band|Whether the cut is slim, regular or oversized|The numeric size the brand maps to M|Country the brand sizes for",
+ "Expect to be an M in some brands and an S or L in others without your body changing. A 37–39 in (94–99 cm) bust is the centre of this chart's range; at either edge the cut of the garment decides.",
+ "Bust measurement against the 37–39 in (94–99 cm) band|Whether the cut is slim, regular or oversized|The numeric size the brand maps to M|Country the brand sizes for",
  "M:US 8–10|UK:12–14|EU:40–42|Bust:37–39 in")
 detail("jeans-size-28-waist",
  "A W number is the nominal waistband in inches, but women's jeans sit anywhere from the hip to the natural waist, so the same body needs a different W in low-rise and high-rise cuts. Denim with elastane also relaxes by a centimetre or two over a day's wear.",
@@ -721,7 +721,7 @@ FAQ_FULL.update({'womens-clothing-size-converter': [('Is EU 38 a US 6 or a US 8?
                                     ('What is a medium in EU sizes?', 'A medium is usually EU 40–42. That matches US 8–10 and UK 12–14.')],
  'eu-38-clothing-size-in-us': [('Is EU 38 a small or a medium?', 'EU 38 is usually a small (S). Some brands label it S/M.'),
                                ('What is EU 38 in shoes?', 'Shoe sizes use a different scale from clothing. See the shoe guide: EU 39 shoes are about US 8–8.5.')],
- 'what-size-is-a-medium': [('Is a medium EU 38 or EU 40?', 'A medium is usually EU 40–42. EU 38 is normally a small.'), ('Why do mediums differ from brand to brand?', 'No legal standard defines letter sizes.')],
+ 'what-size-is-a-medium': [('Is a medium EU 38 or EU 40?', "A medium is usually EU 40–42, and EU 38 is normally a small. Some charts start M one size lower: John Lewis's conversion guide labels EU 38 as M."), ('Why do mediums differ from brand to brand?', 'No legal standard defines letter sizes.')],
  'jeans-size-28-waist': [('What do W26, W28 and W30 mean?', 'They refer to a labelled waist of 26, 28 and 30 inches. That is about 66, 71 and 76 cm.'),
                          ('Is W28 a US size 6?', "Approximately, in women's sizing. Compare your body measurements with the garment's size chart.")],
  'eu-39-shoe-size-in-us': [("What is EU 39 in US women's shoes?", 'EU 39 is usually US 8–8.5. Your foot length, around 24.5–25.0 cm, decides between the two.'),
@@ -1014,9 +1014,13 @@ _IRONING=("ihateironing — alterations and repairs prices per item, UK","https:
 _AIRTASKER=("Airtasker UK — clothing alterations cost guide (updated 24 Nov 2025)","https://www.airtasker.com/uk/costs/alteration/alterations-cost")
 _TROUSERS=[_PRICER,_HUMES,_SPENCER,_IRONING]
 _DRESSES=[_IRONING,_HUMES,_AIRTASKER]
+_EN13402=("EN 13402 — European size designation of clothes: letter codes and dress-size steps (Wikipedia summary of the standard)","https://en.wikipedia.org/wiki/EN_13402")
+_NIKE_W=("Nike — women's tops size chart: letter sizes with US, UK and EU numbers and body measurements","https://www.nike.com/gb/size-fit/womens-tops-alpha")
+_JLEWIS=("John Lewis — international size conversion guide for women's clothing","https://www.johnlewis.com/buying-guides/intenational-size-conversion")
 PAGE_SOURCES={
 "eu-39-shoe-size-in-us":[_ISO_MONDO,_ISO_SHOE,_METHOD],
 "ring-size-7-in-mm":[_ISO_RING,_METHOD],
+"what-size-is-a-medium":[_EN13402,_NIKE_W,_JLEWIS,_ISO_BODY,_METHOD],
 "cost-to-hem-pants":_TROUSERS,"cost-jeans-original-hem":_TROUSERS,"cost-to-take-in-waist-pants":_TROUSERS,"hem-pants-at-home-vs-tailor":_TROUSERS,
 "cost-to-replace-zipper":[_PRICER,_HUMES,_IRONING],
 "cost-to-alter-a-dress":_DRESSES,"cost-to-hem-a-dress":_DRESSES,"bridesmaid-dress-alterations-cost":_DRESSES,
@@ -1073,13 +1077,28 @@ def svg_diagram(p):
 def page(p):
     rows=""
     for r in p['rows']:
-        cells=r.split('|'); hot=' class="hot"' if r==p['rows'][min(1,len(p['rows'])-1)] else ''
+        cells=r.split('|'); hot=' class="hot"' if r==p['rows'][min(2 if p['slug']=='what-size-is-a-medium' else 1,len(p['rows'])-1)] else ''
         rows+=f"<tr{hot}>"+"".join(f"<td>{esc(c)}</td>" for c in cells)+"</tr>"
     steps="".join(f'<div class="step">{step_icon(p,i)}<div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(p['steps']))
     faqs="".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q,a in p['faqs'])
     calc=""
-    if p['slug'] in ("womens-clothing-size-converter","eu-38-clothing-size-in-us","uk-12-in-us-size","what-size-is-a-medium"):
+    if p['slug'] in ("womens-clothing-size-converter","eu-38-clothing-size-in-us","uk-12-in-us-size"):
         calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Try it</h2><label>Value <select id="v"><option>34</option><option>36</option><option selected>38</option><option>40</option><option>42</option><option>44</option></select></label><div class="calc-out" id="o"></div><p>EU clothing size to US/UK, using the table above. Measurements still decide fit.</p></div></section><script>const m={34:"US 2 · UK 6",36:"US 4 · UK 8",38:"US 6 · UK 10",40:"US 8 · UK 12",42:"US 10 · UK 14",44:"US 12 · UK 16"};const v=document.getElementById("v"),o=document.getElementById("o");function f(){o.textContent="EU "+v.value+" → "+m[v.value]}v.onchange=f;f();</script>'
+
+    if p['slug']=="what-size-is-a-medium":
+        # Number-to-letter tool: pick a system and a numeric size, get the letter. Ranges come from the guide's own table.
+        # Visible strings are translated for FR/DE through CALC_TERMS in build_i18n.py.
+        _lt=[]
+        for r in p['rows']:
+            c=r.split('|'); _lt.append([c[0]]+[[int(x) for x in c[k].split('–')] for k in (1,2,3)])
+        calc="""<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Which letter is your number?</h2>
+<div style="display:flex;gap:14px;flex-wrap:wrap"><label>Size system <select id="ms"><option>US</option><option>UK</option><option>EU</option></select></label>
+<label>Size number <select id="mn"></select></label></div>
+<div class="calc-out" id="mo" aria-live="polite"></div><p id="mx"></p><p style="color:var(--grey)">Based on the chart on this page. A brand's own chart can move a size by one letter.</p></div></section>
+<script>(()=>{const R=ROWS,S=["US","UK","EU"],$=id=>document.getElementById(id),ms=$("ms"),mn=$("mn");
+function fill(){const k=S.indexOf(ms.value)+1,a=R[0][k][0],b=R[R.length-1][k][1],keep=k===1?8:k===2?12:40;mn.innerHTML="";for(let n=a;n<=b;n+=2){const o=document.createElement("option");o.textContent=n;if(n===keep)o.selected=true;mn.appendChild(o)}show()}
+function show(){const k=S.indexOf(ms.value)+1,n=+mn.value,r=R.find(r=>n>=r[k][0]&&n<=r[k][1]);$("mo").textContent=ms.value+" "+n+" → "+r[0];$("mx").textContent=r[0]+" = "+S.map((s,i)=>s+" "+r[i+1][0]+"–"+r[i+1][1]).join(" · ")}
+ms.onchange=fill;mn.onchange=show;fill()})();</script>""".replace("ROWS",json.dumps(_lt))
 
     if p['slug']=="womens-clothing-size-converter":
         # Interactive size chart: each measurement lights up its own cell, the largest one picks the row.

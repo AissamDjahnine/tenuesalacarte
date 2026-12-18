@@ -62,5 +62,72 @@
    ["Is tall a bigger size?", "No. A tall 10 has the same bust, waist and hip measurements as a regular 10; only the lengths change."],
    ["What height do tall ranges start at?", "Most start around 5'8\" to 5'9\" (173–175 cm). Check the brand's own chart, because the cut-off and the extra length both vary."]
   ]
+ },
+ "what-size-is-a-medium": {
+  "label": "Compare",
+  "heading": "How three references define a women's M",
+  "intro": "No law fixes what M means, so each chart draws its own line. These three were read in December 2026; between them, M starts anywhere from UK 10 to UK 12.",
+  "cols": [
+   "Reference",
+   "Sizes labelled M",
+   "Bust",
+   "Waist",
+   "Hips"
+  ],
+  "rows": [
+   [
+    "European standard EN 13402",
+    "Not given",
+    "90–98 cm",
+    "74–82 cm",
+    "98–106 cm"
+   ],
+   [
+    "Nike, women's tops",
+    "US 8–10 · UK 12–14 · EU 40–42",
+    "35.5–38 in (90–97 cm)",
+    "29–31.5 in (74–80 cm)",
+    "38.5–41 in (98–104 cm)"
+   ],
+   [
+    "John Lewis conversion guide",
+    "US 6–8 · UK 10–12 · EU 38–40",
+    "Not given",
+    "Not given",
+    "Not given"
+   ]
+  ],
+  "hot": 0,
+  "note": "EN 13402 figures come from the published summary of the standard. Nike lists inches; the centimetres are converted.",
+  "faqs": [
+   [
+    "What is a medium in numbers?",
+    "A women's medium is usually US 8–10, UK 12–14 and EU 40–42. Some charts start one size lower, at US 6, UK 10 and EU 38."
+   ],
+   [
+    "Is a size 8 a medium?",
+    "In US sizes, yes: a US 8 is the lower half of a medium. A UK 8 is a small."
+   ],
+   [
+    "Is a size 10 a medium?",
+    "A US 10 is the upper half of a medium. A UK 10 is usually a small, though some UK charts label it M."
+   ],
+   [
+    "Is a size 6 a medium?",
+    "Usually not: a US 6 is normally a small. A few charts, John Lewis's among them, label US 6 / UK 10 as M."
+   ],
+   [
+    "Is a size 12 a medium or a large?",
+    "It depends on the country. A UK 12 is a medium, while a US 12 is a large."
+   ],
+   [
+    "What waist size is a medium?",
+    "About 29–32 in (74–82 cm). EN 13402 pairs M with a 74–82 cm waist, and Nike's women's chart gives 29–31.5 in."
+   ],
+   [
+    "What is a medium in cm?",
+    "A bust of about 90–99 cm, a waist of 74–82 cm and hips of 98–106 cm. The exact band depends on the brand's chart."
+   ]
+  ]
  }
 }

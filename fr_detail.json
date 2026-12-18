@@ -107,13 +107,13 @@
  },
  {
   "slug": "what-size-is-a-medium",
-  "answer": "<b>M ≈ US 8–10, UK 12–14, EU 40–42.</b> Les tailles en lettres sont des fourchettes : voilà pourquoi deux M ne vont pas de la même façon.",
+  "answer": "<b>Un M femme correspond à peu près à US 8–10, UK 12–14 et EU 40–42.</b> En mensurations, cela représente un tour de poitrine d’environ 90–99 cm. Les tailles en lettres sont des fourchettes : voilà pourquoi deux M ne vont pas de la même façon.",
   "decision": "Entre S et M, les vêtements ajustés demandent généralement un M ; pas forcément les coupes oversize.",
   "mistakes": "Acheter du M par habitude d’un pays à l’autre ; oublier qu’un M couvre deux tailles numériques.",
   "why": "Une lettre couvre deux tailles numériques : une marque peut donc couper son M du côté du US 8 ou du côté du US 10, et les deux sont honnêtes. Ajoutez l’aisance, c’est-à-dire l’ampleur prévue dans un modèle oversize ou près du corps, et deux M peuvent différer de plusieurs centimètres à la poitrine.",
-  "expect": "Attendez-vous à faire du M chez certaines marques et du S ou du L chez d’autres, sans que votre corps ait changé. Un tour de poitrine de 37–39 in se situe au milieu de la fourchette ; aux deux extrémités, c’est la coupe du vêtement qui décide.",
+  "expect": "Attendez-vous à faire du M chez certaines marques et du S ou du L chez d’autres, sans que votre corps ait changé. Un tour de poitrine de 94–99 cm (37–39 pouces) se situe au milieu de la fourchette de ce tableau ; aux deux extrémités, c’est la coupe du vêtement qui décide.",
   "check": [
-   "Votre tour de poitrine par rapport à la fourchette 37–39 in",
+   "Votre tour de poitrine par rapport à la fourchette 94–99 cm (37–39 pouces)",
    "La coupe : près du corps, classique ou oversize",
    "La taille numérique que la marque associe au M",
    "Le pays pour lequel la marque taille"
@@ -133,9 +133,75 @@
    ],
    [
     "Poitrine",
-    "37–39 in"
+    "94–99 cm"
    ]
-  ]
+  ],
+  "extra": {
+   "label": "Comparer",
+   "heading": "Comment trois références définissent le M femme",
+   "intro": "Aucune loi ne fixe ce que veut dire M : chaque tableau trace sa propre limite. Ces trois références ont été consultées en décembre 2026 ; de l’une à l’autre, le M commence au UK 10 ou au UK 12.",
+   "cols": [
+    "Référence",
+    "Tailles classées M",
+    "Poitrine",
+    "Tour de taille",
+    "Hanches"
+   ],
+   "rows": [
+    [
+     "Norme européenne EN 13402",
+     "Non indiqué",
+     "90–98 cm",
+     "74–82 cm",
+     "98–106 cm"
+    ],
+    [
+     "Nike, hauts femme",
+     "US 8–10 · UK 12–14 · EU 40–42",
+     "90–97 cm (35,5–38 pouces)",
+     "74–80 cm (29–31,5 pouces)",
+     "98–104 cm (38,5–41 pouces)"
+    ],
+    [
+     "Guide de conversion John Lewis",
+     "US 6–8 · UK 10–12 · EU 38–40",
+     "Non indiqué",
+     "Non indiqué",
+     "Non indiqué"
+    ]
+   ],
+   "note": "Les chiffres EN 13402 proviennent du résumé publié de la norme. Nike indique des pouces ; les centimètres sont convertis.",
+   "faqs": [
+    [
+     "À quels chiffres correspond un M ?",
+     "Un M femme correspond généralement à US 8–10, UK 12–14 et EU 40–42. Certains tableaux commencent une taille plus bas, à US 6, UK 10 et EU 38."
+    ],
+    [
+     "Une taille 8 est-elle un M ?",
+     "En tailles américaines, oui : le US 8 est la moitié basse du M. Un UK 8 est un S."
+    ],
+    [
+     "Une taille 10 est-elle un M ?",
+     "Un US 10 est la moitié haute du M. Un UK 10 est généralement un S, même si certains tableaux britanniques le classent en M."
+    ],
+    [
+     "Une taille 6 est-elle un M ?",
+     "En général non : un US 6 est normalement un S. Quelques tableaux, dont celui de John Lewis, classent le US 6 / UK 10 en M."
+    ],
+    [
+     "Une taille 12 est-elle un M ou un L ?",
+     "Cela dépend du pays. Un UK 12 est un M, alors qu’un US 12 est un L."
+    ],
+    [
+     "Quel tour de taille correspond à un M ?",
+     "Environ 74–82 cm (29–32 pouces). La norme EN 13402 associe le M à un tour de taille de 74–82 cm, et le tableau femme de Nike indique 29–31,5 pouces."
+    ],
+    [
+     "À quoi correspond un M en cm ?",
+     "Un tour de poitrine d’environ 90–99 cm, un tour de taille de 74–82 cm et des hanches de 98–106 cm. La fourchette exacte dépend du tableau de la marque."
+    ]
+   ]
+  }
  },
  {
   "slug": "jeans-size-28-waist",

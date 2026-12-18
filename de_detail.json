@@ -107,13 +107,13 @@
  },
  {
   "slug": "what-size-is-a-medium",
-  "answer": "<b>M ≈ US 8–10, UK 12–14, EU 40–42.</b> Buchstabengrößen sind Spannen – deshalb sitzen zwei Teile in M unterschiedlich.",
+  "answer": "<b>Damengröße M entspricht etwa US 8–10, UK 12–14 und EU 40–42.</b> In Körpermaßen ist das ein Brustumfang von rund 90–99 cm. Buchstabengrößen sind Spannen – deshalb sitzen zwei Teile in M unterschiedlich.",
   "decision": "Liegst du zwischen S und M, brauchst du bei figurbetonten Teilen meist M; bei Oversize-Schnitten nicht unbedingt.",
   "mistakes": "Aus Gewohnheit in jedem Land M zu kaufen; zu übersehen, dass M zwei Zahlengrößen umfasst.",
   "why": "Ein Buchstabe deckt zwei Zahlengrößen ab. Eine Marke kann ihr M also am Ende von US 8 oder am Ende von US 10 ansetzen, und beides ist korrekt. Hinzu kommt die Bequemlichkeitszugabe, also die Weite, die in einen Oversize- oder Slim-Schnitt eingeplant ist – so können sich zwei Teile in M am Brustumfang um mehrere Zentimeter unterscheiden.",
-  "expect": "Rechne damit, bei manchen Marken M und bei anderen S oder L zu tragen, ohne dass sich dein Körper verändert. Ein Brustumfang von 37–39 in liegt in der Mitte der Spanne; an beiden Rändern entscheidet der Schnitt des Kleidungsstücks.",
+  "expect": "Rechne damit, bei manchen Marken M und bei anderen S oder L zu tragen, ohne dass sich dein Körper verändert. Ein Brustumfang von 94–99 cm (37–39 Zoll) liegt in der Mitte der Spanne dieser Tabelle; an beiden Rändern entscheidet der Schnitt des Kleidungsstücks.",
   "check": [
-   "Brustumfang im Vergleich zum Bereich 37–39 in",
+   "Brustumfang im Vergleich zum Bereich 94–99 cm (37–39 Zoll)",
    "Ob der Schnitt schmal, normal oder oversize ist",
    "Die Zahlengröße, die die Marke ihrem M zuordnet",
    "Das Land, für das die Marke ihre Größen auslegt"
@@ -133,9 +133,75 @@
    ],
    [
     "Brust",
-    "37–39 in"
+    "94–99 cm"
    ]
-  ]
+  ],
+  "extra": {
+   "label": "Vergleichen",
+   "heading": "Wie drei Referenzen Damengröße M festlegen",
+   "intro": "Kein Gesetz legt fest, was M bedeutet – jede Tabelle zieht ihre eigene Grenze. Diese drei wurden im Dezember 2026 gelesen; je nach Tabelle beginnt M bei UK 10 oder bei UK 12.",
+   "cols": [
+    "Referenz",
+    "Größen mit Etikett M",
+    "Brust",
+    "Taille",
+    "Hüfte"
+   ],
+   "rows": [
+    [
+     "Europäische Norm EN 13402",
+     "Keine Angabe",
+     "90–98 cm",
+     "74–82 cm",
+     "98–106 cm"
+    ],
+    [
+     "Nike, Damenoberteile",
+     "US 8–10 · UK 12–14 · EU 40–42",
+     "90–97 cm (35,5–38 Zoll)",
+     "74–80 cm (29–31,5 Zoll)",
+     "98–104 cm (38,5–41 Zoll)"
+    ],
+    [
+     "Umrechnungstabelle von John Lewis",
+     "US 6–8 · UK 10–12 · EU 38–40",
+     "Keine Angabe",
+     "Keine Angabe",
+     "Keine Angabe"
+    ]
+   ],
+   "note": "Die Werte zu EN 13402 stammen aus der veröffentlichten Zusammenfassung der Norm. Nike gibt Zoll an; die Zentimeter sind umgerechnet.",
+   "faqs": [
+    [
+     "Welchen Zahlen entspricht M?",
+     "Damengröße M entspricht meist US 8–10, UK 12–14 und EU 40–42. Manche Tabellen beginnen eine Größe tiefer, bei US 6, UK 10 und EU 38."
+    ],
+    [
+     "Ist Größe 8 ein M?",
+     "In US-Größen ja: US 8 ist die untere Hälfte von M. UK 8 ist S."
+    ],
+    [
+     "Ist Größe 10 ein M?",
+     "US 10 ist die obere Hälfte von M. UK 10 ist meist S, auch wenn manche britischen Tabellen es als M führen."
+    ],
+    [
+     "Ist Größe 6 ein M?",
+     "Meist nicht: US 6 ist normalerweise S. Einige Tabellen, darunter die von John Lewis, führen US 6 / UK 10 als M."
+    ],
+    [
+     "Ist Größe 12 M oder L?",
+     "Das hängt vom Land ab. UK 12 ist M, US 12 dagegen L."
+    ],
+    [
+     "Welche Taillenweite hat M?",
+     "Etwa 74–82 cm (29–32 Zoll). EN 13402 ordnet M einen Taillenumfang von 74–82 cm zu, und die Damentabelle von Nike nennt 29–31,5 Zoll."
+    ],
+    [
+     "Was ist M in cm?",
+     "Ein Brustumfang von etwa 90–99 cm, eine Taille von 74–82 cm und eine Hüfte von 98–106 cm. Die genaue Spanne hängt von der Tabelle der Marke ab."
+    ]
+   ]
+  }
  },
  {
   "slug": "jeans-size-28-waist",
