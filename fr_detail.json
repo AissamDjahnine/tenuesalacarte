@@ -1,7 +1,7 @@
 [
  {
   "slug": "womens-clothing-size-converter",
-  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, environ une taille S. Entre deux tailles, fiez-vous à vos mesures et pas seulement aux étiquettes.",
+  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, environ une taille S. Les tailles UK sont décalées de 4 au-dessus des US, et les EU de 28 au-dessus des UK. Entre deux tailles, fiez-vous à vos mesures et pas seulement aux étiquettes.",
   "decision": "Si vos mesures tombent sur deux lignes, choisissez selon le vêtement : pour une robe, la poitrine et les hanches ; pour un pantalon, la taille et les hanches ; pour une maille extensible, vous pouvez prendre la taille en dessous.",
   "mistakes": "Considérer que FR et EU sont identiques ; se fier à une taille en lettres sans prendre ses mesures ; oublier les tailles flatteuses pratiquées par les marques.",
   "why": "Les cinq systèmes sont de simples décalages les uns par rapport aux autres, pas des morphologies différentes : le UK se situe 4 au-dessus du US, le EU 28 au-dessus du UK, le FR 2 au-dessus du EU et le IT 4 au-dessus du EU. Ces décalages restent valables sur tout le tableau, mais pas le patron de base de chaque marque : c’est donc la colonne poitrine qui départage.",
@@ -49,6 +49,34 @@
      "Entrejambe",
      "de la fourche à la cheville"
     ]
+   ]
+  },
+  "extra": {
+   "label": "Comparer",
+   "heading": "Toutes les tailles du US 0 au US 18, ligne par ligne",
+   "intro": "Partez de la taille que vous connaissez et lisez la ligne. Les cinq systèmes avancent au même rythme : une ligne plus bas, c’est une taille au-dessus dans chacun.",
+   "cols": ["US", "UK", "EU", "FR", "IT", "Lettre"],
+   "rows": [
+    ["0", "4", "32", "34", "36", "XS"],
+    ["2", "6", "34", "36", "38", "XS"],
+    ["4", "8", "36", "38", "40", "S"],
+    ["6", "10", "38", "40", "42", "S"],
+    ["8", "12", "40", "42", "44", "M"],
+    ["10", "14", "42", "44", "46", "M"],
+    ["12", "16", "44", "46", "48", "L"],
+    ["14", "18", "46", "48", "50", "L"],
+    ["16", "20", "48", "50", "52", "XL"],
+    ["18", "22", "50", "52", "54", "XL"]
+   ],
+   "note": "UK = US + 4, EU = US + 32, FR = EU + 2, IT = EU + 4. Les tableaux femme de Nike et de John Lewis suivent les mêmes pas pour le UK, le US et le EU ; le tableau d’une marque peut tout de même décaler d’une taille.",
+   "faqs": [
+    ["Comment convertir une taille UK en taille US ?", "Retirez 4 à la taille UK : un UK 12 est un US 8. Pour passer du US au UK, ajoutez 4."],
+    ["À quoi correspond un UK 10 en taille US ?", "Un UK 10 est un US 6, soit un EU 38 ou un 40 français. C’est généralement un S."],
+    ["À quoi correspond un UK 12 en taille US ?", "Un UK 12 est un US 8, soit un EU 40 ou un 42 français. C’est généralement un M."],
+    ["À quoi correspond un UK 16 en taille US ?", "Un UK 16 est un US 12, soit un EU 44 ou un 46 français. C’est généralement un L."],
+    ["À quoi correspond un US 0 en taille UK ?", "Un US 0 est un UK 4, soit un EU 32 ou un 34 français. C’est la plus petite taille de la plupart des tableaux femme."],
+    ["À quoi correspond un EU 44 en taille US ?", "Un EU 44 est un US 12 et un UK 16."],
+    ["Comment convertir une taille EU en taille UK ?", "Retirez 28 à la taille EU : un EU 40 est un UK 12. Sur une étiquette française, retirez 30, car les tailles françaises sont décalées d’un cran vers le haut."]
    ]
   }
  },

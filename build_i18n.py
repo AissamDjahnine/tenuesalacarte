@@ -232,6 +232,8 @@ CALC_TERMS={
 '>Size finder<':('>Trouver ma taille<','>Größenfinder<'),
 '>Convert it<':('>Convertir<','>Umrechnen<'),
 '>Try it<':('>Essayez<','>Ausprobieren<'),
+'>Convert a size<':('>Convertir une taille<','>Eine Größe umrechnen<'),
+'UK is US + 4, EU is US + 32, FR is EU + 2 and IT is EU + 4. Measurements still decide fit.':('UK = US + 4, EU = US + 32, FR = EU + 2 et IT = EU + 4. Ce sont toujours les mesures qui décident.','UK = US + 4, EU = US + 32, FR = EU + 2 und IT = EU + 4. Über die Passform entscheiden weiterhin die Maße.'),
 '>Which 38 is on your label?<':('>Quel 38 figure sur votre étiquette ?<','>Welche 38 steht auf deinem Etikett?<'),
 '<label>Label country ':('<label>Pays de l’étiquette ','<label>Land des Etiketts '),
 '<label>Size on the label ':('<label>Taille sur l’étiquette ','<label>Größe auf dem Etikett '),

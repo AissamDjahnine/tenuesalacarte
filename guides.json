@@ -1,9 +1,9 @@
 [
  {
   "slug": "womens-clothing-size-converter",
-  "title": "Women's Clothing Size Converter: US, UK, EU, FR & IT",
+  "title": "Women's Clothing Size Converter: UK to US, EU, FR & IT Chart",
   "cluster": "Sizes",
-  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, about a letter S. Use measurements, not labels alone, when you are between sizes.",
+  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, about a letter S. UK sizes run 4 above US, and EU sizes 28 above UK. Use measurements, not labels alone, when you are between sizes.",
   "decision": "If your measurements fall in two rows, choose by garment: dresses by bust/hips, trousers by waist/hips, stretch knits can go down.",
   "mistakes": "Treating FR and EU as identical; trusting a letter size without measurements; ignoring vanity sizing.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
@@ -21,6 +21,34 @@
    [
     "What is a medium in EU sizes?",
     "A medium is usually EU 40–42. That matches US 8–10 and UK 12–14."
+   ],
+   [
+    "How do you convert UK sizes to US sizes?",
+    "Subtract 4 from the UK size: a UK 12 is a US 8. To go from US to UK, add 4."
+   ],
+   [
+    "What is a UK 10 in US sizes?",
+    "A UK 10 is a US 6, which is also an EU 38. It is usually a small."
+   ],
+   [
+    "What is a UK 12 in US sizes?",
+    "A UK 12 is a US 8, which is also an EU 40. It is usually a medium."
+   ],
+   [
+    "What is a UK 16 in US sizes?",
+    "A UK 16 is a US 12, which is also an EU 44. It is usually a large."
+   ],
+   [
+    "What is a US 0 in UK sizes?",
+    "A US 0 is a UK 4, which is also an EU 32. It is the smallest size on most women's charts."
+   ],
+   [
+    "What is an EU 44 in US sizes?",
+    "An EU 44 is a US 12 and a UK 16."
+   ],
+   [
+    "How do you convert EU sizes to UK sizes?",
+    "Subtract 28 from the EU size: an EU 40 is a UK 12. On a French label subtract 30, because French sizes run one size higher."
    ]
   ],
   "why": "The five systems are offsets of one another, not different bodies: UK runs 4 above US, EU 28 above UK, FR 2 above EU and IT 4 above EU. The offsets hold down the whole chart, but each brand's cutting block does not, so the bust column is the tie-breaker.",
@@ -75,7 +103,7 @@
    ]
   },
   "custom": [],
-  "extra": false,
+  "extra": true,
   "related": [
    "eu-38-clothing-size-in-us",
    "what-size-is-a-medium",

@@ -234,5 +234,34 @@
     "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."
    ]
   ]
+ },
+ "womens-clothing-size-converter": {
+  "label": "Compare",
+  "heading": "Every size from US 0 to US 18, one row each",
+  "intro": "Read across from the size you know. The five systems move in step, so one row down is one size up in all of them.",
+  "cols": ["US", "UK", "EU", "FR", "IT", "Letter"],
+  "rows": [
+   ["0", "4", "32", "34", "36", "XS"],
+   ["2", "6", "34", "36", "38", "XS"],
+   ["4", "8", "36", "38", "40", "S"],
+   ["6", "10", "38", "40", "42", "S"],
+   ["8", "12", "40", "42", "44", "M"],
+   ["10", "14", "42", "44", "46", "M"],
+   ["12", "16", "44", "46", "48", "L"],
+   ["14", "18", "46", "48", "50", "L"],
+   ["16", "20", "48", "50", "52", "XL"],
+   ["18", "22", "50", "52", "54", "XL"]
+  ],
+  "hot": 3,
+  "note": "UK = US + 4, EU = US + 32, FR = EU + 2, IT = EU + 4. Nike's and John Lewis's women's charts use the same UK, US and EU steps; a brand's own chart can still sit one size off.",
+  "faqs": [
+   ["How do you convert UK sizes to US sizes?", "Subtract 4 from the UK size: a UK 12 is a US 8. To go from US to UK, add 4."],
+   ["What is a UK 10 in US sizes?", "A UK 10 is a US 6, which is also an EU 38. It is usually a small."],
+   ["What is a UK 12 in US sizes?", "A UK 12 is a US 8, which is also an EU 40. It is usually a medium."],
+   ["What is a UK 16 in US sizes?", "A UK 16 is a US 12, which is also an EU 44. It is usually a large."],
+   ["What is a US 0 in UK sizes?", "A US 0 is a UK 4, which is also an EU 32. It is the smallest size on most women's charts."],
+   ["What is an EU 44 in US sizes?", "An EU 44 is a US 12 and a UK 16."],
+   ["How do you convert EU sizes to UK sizes?", "Subtract 28 from the EU size: an EU 40 is a UK 12. On a French label subtract 30, because French sizes run one size higher."]
+  ]
  }
 }
