@@ -3082,64 +3082,76 @@
  },
  {
   "slug": "tall-size-meaning",
-  "title": "Tall Size Meaning for Women",
+  "title": "Tall Size Meaning for Women: Height, Inseam & Extra Length",
   "cluster": "Sizes",
-  "answer": "<b>Tall sizing is usually for heights over 5'9\" / 175 cm</b>, with longer inseam, sleeves, torso and rise.",
-  "decision": "If sleeves and hems are short but waist fits, tall cut beats sizing up.",
-  "mistakes": "Sizing up for length and losing waist fit.",
+  "answer": "<b>Tall is a longer cut of the same size: it adds length to legs, sleeves and body without adding width.</b> Ranges start between 172 and 178 cm (about 5'8\" to 5'10\") depending on the retailer, and a tall inside leg is 34–36 in (86–91 cm).",
+  "decision": "If sleeves and hems are short but the waist fits, choose the tall cut in your usual size, not the next size up.",
+  "mistakes": "Sizing up for length and losing the fit at the waist; trusting the word Tall without checking the leg length in inches or centimetres.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
   "steps": [
-   "Check inseam need",
+   "Measure your inside leg",
    "Check sleeve length",
-   "Check rise/torso",
-   "Size up is not tall"
+   "Compare the brand's leg length",
+   "Keep your usual size number"
   ],
   "faqs": [
    [
-    "What is the difference between tall and long jeans?",
-    "Long refers to the inseam. Tall adjusts the proportions too."
+    "What height is tall in women's clothing?",
+    "It depends on the retailer. New Look cuts its Tall range for 5'9\" (175 cm) and over, Next for 5'10\" and over, and German long sizes at Otto and Baur start above 172 cm."
    ],
    [
-    "What inseam suits a height of 5'10\"?",
-    "Often L34. It depends on your leg length and your shoes."
+    "What inseam is a tall size?",
+    "34 to 36 in (86–91 cm) at the UK retailers checked: 34 in at Gap, 35 in at Next and 36 in at New Look. Their regular legs are 29 to 32 in."
    ],
    [
     "Is tall the same as long?",
-    "No. Long changes the inseam only. Tall also lengthens the rise, the torso and the sleeves, and moves the knee and waist shaping lower."
+    "Not always. Long usually changes the leg only, while a tall range also lengthens sleeves, body and rise. The words overlap between shops: New Look sells a 34 in leg as Long and 36 in as Tall, and Next sells 33 in as Extra Long."
+   ],
+   [
+    "Is tall a bigger size?",
+    "No. Tall changes lengths, not width, so you keep your usual size number. Baur's guide to German long sizes says the same: the longer cut does not affect the width of the garment."
+   ],
+   [
+    "How much longer are tall sleeves and dresses?",
+    "Next lengthens tall sleeves by 1.25 to 3 cm and dresses and skirts by up to 12 to 17 cm. New Look adds 5 cm to a full-length sleeve and 5 to 9 cm to dresses."
+   ],
+   [
+    "What inseam suits a height of 5'10\"?",
+    "Start at 34 to 36 in. New Look's chart pairs 5'9\" with a 36 in leg and 5'11\" with 38 in; Next offers 33 in or 35 in from 5'10\". Leg length varies at the same height, so measure trousers that fit."
    ],
    [
     "Can I wear tall trousers and regular tops?",
     "Yes, and many people do. Height is split differently between legs and torso from one person to the next, so choose each half by its own measurement."
    ],
    [
-    "Is tall a bigger size?",
-    "No. A tall 10 has the same bust, waist and hip measurements as a regular 10; only the lengths change."
+    "What are German Langgrößen?",
+    "They are long sizes written as double the regular number, so a 38 becomes a 76. Otto and Baur cut them for women taller than 172 cm; Otto lists a jeans leg of about 86 cm against 81 cm."
    ],
    [
-    "What height do tall ranges start at?",
-    "Most start around 5'8\" to 5'9\" (173–175 cm). Check the brand's own chart, because the cut-off and the extra length both vary."
+    "Is tall the same as plus size?",
+    "No. Plus size adds width; tall adds length. In French shops, « grande taille » means plus size, so look for the word Tall or for a longer leg length."
    ]
   ],
-  "why": "Tall ranges add length where it is needed, several centimetres in the leg and smaller amounts in the sleeve, torso and rise, while keeping the circumferences of the regular size. Sizing up instead adds width everywhere and still leaves the sleeves short.",
-  "expect": "Expect tall inseams of 34–36 inches against 30–32 for regular. If only your legs are long, a tall trouser with a regular top is a normal combination.",
+  "why": "A tall range adds length where a taller body needs it: most in the leg, less in the sleeve, the body and the rise. The width stays that of the regular size. Sizing up instead adds width everywhere and still leaves the sleeves short. There is no shared standard, so each retailer picks its own starting height and its own leg length.",
+  "expect": "Expect a tall inside leg of 34–36 in (86–91 cm) against 29–32 in for regular, and sleeves 1.5–5 cm longer. If only your legs are long, tall trousers with a regular top is a normal combination.",
   "check": [
-   "The inseam you need, measured on trousers that fit",
+   "Your inside leg, measured on trousers that fit",
+   "The retailer's tall leg length in inches or centimetres",
    "Sleeve length from shoulder to wrist",
-   "Whether tops ride up when you raise your arms",
-   "Height without shoes"
+   "Whether tops ride up when you raise your arms"
   ],
   "line": [
    [
-    "Height",
-    "over 5'9\" / 175 cm"
+    "Starts at",
+    "172–178 cm"
    ],
    [
-    "Inseam",
-    "34–36 in"
+    "Inside leg",
+    "34–36 in (86–91 cm)"
    ],
    [
-    "Sleeves & torso",
-    "longer"
+    "Sleeves",
+    "1.5–5 cm longer"
    ],
    [
     "Width",

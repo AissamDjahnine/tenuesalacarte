@@ -1884,92 +1884,130 @@
  },
  {
   "slug": "tall-size-meaning",
-  "answer": "<b>Tall-Größen sind meist für Körpergrößen über 5'9\" / 175 cm gedacht</b>, mit längerer Innenbeinlänge, längeren Ärmeln, längerem Oberkörper und höherer Leibhöhe.",
-  "decision": "Wenn Ärmel und Säume zu kurz sind, die Taille aber passt, ist ein Tall-Schnitt besser, als eine Nummer größer zu nehmen.",
-  "mistakes": "Wegen der Länge eine Nummer größer nehmen und dabei die Passform in der Taille verlieren.",
-  "why": "Tall-Linien geben Länge dort zu, wo sie gebraucht wird – mehrere Zentimeter am Bein, etwas weniger an Ärmel, Oberkörper und Leibhöhe – und behalten die Umfänge der Normalgröße bei. Eine Nummer größer bringt dagegen überall mehr Weite, und die Ärmel bleiben trotzdem zu kurz.",
-  "expect": "Rechne bei Tall mit Innenbeinlängen von 34–36 Zoll gegenüber 30–32 bei Normalgrößen. Sind nur deine Beine lang, ist eine Tall-Hose zu einem Oberteil in Normalgröße eine ganz übliche Kombination.",
+  "answer": "<b>Tall ist ein längerer Schnitt derselben Größe: Beine, Ärmel und Oberkörper werden länger, die Weite bleibt gleich.</b> Je nach Händler beginnen die Linien bei 172 bis 178 cm, und die Innenbeinlänge beträgt 86 bis 91 cm (34 bis 36 Zoll). Im deutschen Versandhandel heißen sie Langgrößen.",
+  "decision": "Wenn Ärmel und Säume zu kurz sind, die Taille aber passt, nimm den Tall-Schnitt in deiner üblichen Größe statt einer Nummer größer.",
+  "mistakes": "Wegen der Länge eine Nummer größer nehmen und dabei die Passform in der Taille verlieren; dem Wort „Tall“ vertrauen, ohne die Beinlänge in Zentimetern zu prüfen.",
+  "why": "Eine Tall-Linie gibt Länge dort zu, wo ein größerer Körper sie braucht: am meisten am Bein, etwas weniger an Ärmel, Oberkörper und Leibhöhe. Die Weite bleibt die der Normalgröße. Eine Nummer größer bringt dagegen überall mehr Weite, und die Ärmel bleiben trotzdem zu kurz. Eine gemeinsame Norm gibt es nicht: Jeder Händler legt seine Startgröße und seine Beinlänge selbst fest.",
+  "expect": "Rechne bei Tall mit einer Innenbeinlänge von 86 bis 91 cm gegenüber 74 bis 81 cm bei Normalgrößen und mit 1,5 bis 5 cm längeren Ärmeln. Sind nur deine Beine lang, ist eine Tall-Hose zu einem Oberteil in Normalgröße eine ganz übliche Kombination.",
   "check": [
-   "Die Innenbeinlänge, die du brauchst, an einer gut sitzenden Hose gemessen",
-   "Ärmellänge von der Schulter bis zum Handgelenk",
-   "Ob Oberteile hochrutschen, wenn du die Arme hebst",
-   "Körpergröße ohne Schuhe"
+    "Deine Innenbeinlänge, an einer gut sitzenden Hose gemessen",
+    "Die Tall-Beinlänge des Händlers in Zentimetern",
+    "Ärmellänge von der Schulter bis zum Handgelenk",
+    "Ob Oberteile hochrutschen, wenn du die Arme hebst"
   ],
   "line": [
-   [
-    "Körpergröße",
-    "über 5'9\" / 175 cm"
-   ],
-   [
-    "Innenbeinlänge",
-    "34–36 in"
-   ],
-   [
-    "Ärmel & Oberkörper",
-    "länger"
-   ],
-   [
-    "Weite",
-    "wie Normalgröße"
-   ]
+    [
+      "Beginnt bei",
+      "172–178 cm"
+    ],
+    [
+      "Innenbeinlänge",
+      "86–91 cm"
+    ],
+    [
+      "Ärmel",
+      "1,5–5 cm länger"
+    ],
+    [
+      "Weite",
+      "wie Normalgröße"
+    ]
   ],
   "extra": {
-   "label": "Vergleich",
-   "heading": "Welche Innenbeinlänge bei welcher Körpergröße",
-   "intro": "Ein Ausgangspunkt für Hosen, die du mit flachen Schuhen trägst. Die Beinlänge variiert bei gleicher Körpergröße, miss also eine Hose, die dir passt.",
-   "cols": [
-    "Körpergröße",
-    "Innenbein (cm)",
-    "Innenbein (Zoll)"
-   ],
-   "rows": [
-    [
-     "175 cm",
-     "84–86",
-     "33–34"
+    "label": "Vergleich",
+    "heading": "Was sieben Händler unter Tall verstehen",
+    "intro": "Im Dezember 2026 in der Größentabelle jedes Händlers nachgelesen. Keine Norm legt den Begriff fest: Die Startgröße reicht von 172 bis 178 cm, die Tall-Beinlänge von 85 bis 91 cm.",
+    "cols": [
+      "Händler",
+      "Name der Linie",
+      "Körpergröße",
+      "Innenbeinlänge Tall",
+      "Innenbeinlänge normal"
     ],
-    [
-     "178 cm",
-     "86",
-     "34"
+    "rows": [
+      [
+        "New Look (Großbritannien)",
+        "Tall",
+        "175 cm und mehr",
+        "91 cm (36 Zoll)",
+        "81 cm (32 Zoll)"
+      ],
+      [
+        "Next (Großbritannien)",
+        "Tall",
+        "177,5 cm und mehr",
+        "89 cm (35 Zoll)",
+        "74 cm (29 Zoll)"
+      ],
+      [
+        "Gap (britische Website)",
+        "Tall",
+        "Nicht angegeben",
+        "86 cm (34 Zoll)",
+        "76 cm (30 Zoll)"
+      ],
+      [
+        "Marks & Spencer",
+        "Long",
+        "Nicht angegeben",
+        "85 cm (33 Zoll)",
+        "79 cm (31 Zoll)"
+      ],
+      [
+        "bonprix (Deutschland)",
+        "Lang",
+        "173–181 cm",
+        "Etwa 88 cm",
+        "Etwa 81 cm"
+      ],
+      [
+        "Otto (Deutschland)",
+        "Langgrößen",
+        "Über 172 cm",
+        "Etwa 86 cm (Jeans)",
+        "Etwa 81 cm (Jeans)"
+      ],
+      [
+        "C&A (Deutschland)",
+        "Tall Jeans",
+        "Über 178 cm",
+        "Etwa 5 cm länger als Normalgrößen",
+        "Nicht angegeben"
+      ]
     ],
-    [
-     "180 cm",
-     "86–89",
-     "34–35"
-    ],
-    [
-     "183 cm",
-     "89–91",
-     "35–36"
-    ],
-    [
-     "185 cm und mehr",
-     "91 und mehr",
-     "36 und mehr"
+    "note": "Jeder Händler benennt seine Längen anders: Vergleiche die Zentimeter, nicht das Etikett. Die Tabelle von M&S nennt 85 und 33 ohne Einheit; sie sind hier als Zentimeter und Zoll gelesen.",
+    "faqs": [
+      [
+        "Ist Tall dasselbe wie Long?",
+        "Nicht immer. „Long“ ändert meist nur das Bein, während eine Tall-Linie auch Ärmel, Oberkörper und Leibhöhe verlängert. Die Begriffe überschneiden sich: New Look verkauft 86 cm Beinlänge als „Long“ und 91 cm als „Tall“, Next verkauft 84 cm als „Extra Long“."
+      ],
+      [
+        "Ist Tall eine größere Größe?",
+        "Nein. Tall ändert die Längen, nicht die Weite, du bleibst also bei deiner üblichen Größe. Das sagt auch der Langgrößen-Ratgeber von Baur: Der längere Schnitt beeinflusst die Breite des Kleidungsstücks nicht."
+      ],
+      [
+        "Wie viel länger sind Ärmel und Kleider in Tall?",
+        "Next verlängert Tall-Ärmel um 1,25 bis 3 cm und Kleider und Röcke um bis zu 12 bis 17 cm. New Look gibt bei langen Ärmeln 5 cm und bei Kleidern 5 bis 9 cm zu."
+      ],
+      [
+        "Welche Innenbeinlänge passt bei 1,78 m?",
+        "Beginne bei 86 bis 91 cm. Die Tabelle von New Look ordnet 175 cm eine Beinlänge von 91 cm zu und 180 cm eine von 96 cm; Next bietet ab 177,5 cm 84 oder 89 cm an. Die Beinlänge variiert bei gleicher Körpergröße, miss also eine Hose, die dir passt."
+      ],
+      [
+        "Kann ich Tall-Hosen mit normalen Oberteilen kombinieren?",
+        "Ja, das ist üblich. Die Körpergröße verteilt sich von Mensch zu Mensch unterschiedlich auf Beine und Oberkörper, wähle also jede Hälfte nach ihrem eigenen Maß."
+      ],
+      [
+        "Was sind Langgrößen?",
+        "Langgrößen werden als das Doppelte der üblichen Größe geschrieben: Aus einer 38 wird eine 76. Otto und Baur schneiden sie für Frauen über 172 cm; Otto nennt bei Jeans eine Schrittlänge von etwa 86 cm gegenüber 81 cm."
+      ],
+      [
+        "Ist Tall dasselbe wie Plus Size?",
+        "Nein. Plus Size gibt Weite zu, Tall gibt Länge zu. In französischen Shops bedeutet „grande taille“ Plus Size; achte dort auf das Wort „Tall“ oder auf eine längere Beinlänge."
+      ]
     ]
-   ],
-   "note": "Für Absätze 2–3 cm (etwa 1 Zoll) hinzurechnen.",
-   "faqs": [
-    [
-     "Ist Tall dasselbe wie Long?",
-     "Nein. „Long“ ändert nur die Innenbeinlänge. „Tall“ verlängert auch Leibhöhe, Oberkörper und Ärmel und setzt Knie und Taille tiefer."
-    ],
-    [
-     "Kann ich Tall-Hosen mit normalen Oberteilen kombinieren?",
-     "Ja, das ist üblich. Die Körpergröße verteilt sich von Mensch zu Mensch unterschiedlich auf Beine und Oberkörper, wähle also jede Hälfte nach ihrem eigenen Maß."
-    ],
-    [
-     "Ist Tall eine größere Größe?",
-     "Nein. Eine 38 in Tall hat denselben Brust-, Taillen- und Hüftumfang wie eine normale 38; nur die Längen ändern sich."
-    ],
-    [
-     "Ab welcher Körpergröße beginnen Tall-Linien?",
-     "Die meisten beginnen bei etwa 173–175 cm. Sieh in der Größentabelle der Marke nach, denn Grenze und zusätzliche Länge variieren."
-    ]
-   ]
   }
- },
+},
  {
   "slug": "how-to-wash-wool",
   "answer": "<b>Wollwaschgang oder Handwäsche bei höchstens 30°C</b> mit Wollwaschmittel, niedriger Schleuderzahl und liegend trocknen. Hitze plus Bewegung lässt Wolle verfilzen.",

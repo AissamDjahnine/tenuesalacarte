@@ -1884,92 +1884,130 @@
  },
  {
   "slug": "tall-size-meaning",
-  "answer": "<b>Les tailles tall sont généralement conçues pour les femmes de plus de 5'9\" / 175 cm</b>, avec un entrejambe, des manches, un buste et une hauteur de taille plus longs.",
-  "decision": "Si les manches et les ourlets sont trop courts mais que la taille vous va, une coupe tall vaut mieux qu'une taille au-dessus.",
-  "mistakes": "Prendre une taille au-dessus pour gagner en longueur et perdre l'ajustement à la taille.",
-  "why": "Les gammes tall ajoutent de la longueur là où il en faut, soit plusieurs centimètres à la jambe et un peu moins aux manches, au buste et à la fourche, tout en conservant les tours de la taille standard. Prendre une taille au-dessus ajoute au contraire de la largeur partout, et les manches restent trop courtes.",
-  "expect": "Comptez un entrejambe de 34–36 pouces en tall, contre 30–32 en standard. Si seules vos jambes sont longues, associer un pantalon tall à un haut standard est tout à fait courant.",
+  "answer": "<b>Tall est une coupe plus longue de la même taille : elle allonge les jambes, les manches et le buste sans ajouter de largeur.</b> Les gammes commencent entre 172 et 178 cm selon l'enseigne, et l'entrejambe tall mesure 86 à 91 cm (34 à 36 pouces).",
+  "decision": "Si les manches et les ourlets sont trop courts mais que la taille vous va, prenez la coupe tall dans votre taille habituelle plutôt que la taille au-dessus.",
+  "mistakes": "Prendre une taille au-dessus pour gagner en longueur et perdre l'ajustement à la taille ; se fier au mot « Tall » sans vérifier l'entrejambe en centimètres.",
+  "why": "Une gamme tall ajoute de la longueur là où un corps plus grand en a besoin : surtout à la jambe, un peu moins aux manches, au buste et à la fourche. La largeur reste celle de la taille standard. Prendre une taille au-dessus ajoute au contraire de la largeur partout, et les manches restent trop courtes. Aucune norme commune n'existe : chaque enseigne fixe sa stature de départ et sa longueur de jambe.",
+  "expect": "Comptez un entrejambe de 86 à 91 cm en tall, contre 74 à 81 cm en standard, et des manches plus longues de 1,5 à 5 cm. Si seules vos jambes sont longues, associer un pantalon tall à un haut standard est tout à fait courant.",
   "check": [
-   "L'entrejambe qu'il vous faut, mesuré sur un pantalon qui vous va",
-   "La longueur de manche, de l'épaule au poignet",
-   "Si vos hauts remontent quand vous levez les bras",
-   "Votre stature, sans chaussures"
+    "Votre entrejambe, mesuré sur un pantalon qui vous va",
+    "L'entrejambe tall indiqué par l'enseigne, en centimètres",
+    "La longueur de manche, de l'épaule au poignet",
+    "Si vos hauts remontent quand vous levez les bras"
   ],
   "line": [
-   [
-    "Stature",
-    "plus de 5'9\" / 175 cm"
-   ],
-   [
-    "Entrejambe",
-    "34–36 in"
-   ],
-   [
-    "Manches et buste",
-    "plus longs"
-   ],
-   [
-    "Largeur",
-    "comme en standard"
-   ]
+    [
+      "Début",
+      "172–178 cm"
+    ],
+    [
+      "Entrejambe",
+      "86–91 cm"
+    ],
+    [
+      "Manches",
+      "1,5 à 5 cm de plus"
+    ],
+    [
+      "Largeur",
+      "comme en standard"
+    ]
   ],
   "extra": {
-   "label": "Comparer",
-   "heading": "Quel entrejambe essayer selon votre taille",
-   "intro": "Un point de départ pour un pantalon porté avec des chaussures plates. À taille égale, la longueur des jambes varie : mesurez un pantalon qui vous va.",
-   "cols": [
-    "Taille",
-    "Entrejambe (cm)",
-    "Entrejambe (pouces)"
-   ],
-   "rows": [
-    [
-     "1,75 m",
-     "84–86",
-     "33–34"
+    "label": "Comparer",
+    "heading": "Ce que sept enseignes appellent « tall »",
+    "intro": "Relevé dans le guide des tailles de chaque enseigne en décembre 2026. Aucune norme ne fixe le mot : la stature de départ va de 172 à 178 cm et l'entrejambe tall de 85 à 91 cm.",
+    "cols": [
+      "Enseigne",
+      "Nom de la gamme",
+      "Stature visée",
+      "Entrejambe tall",
+      "Entrejambe standard"
     ],
-    [
-     "1,78 m",
-     "86",
-     "34"
+    "rows": [
+      [
+        "New Look (Royaume-Uni)",
+        "Tall",
+        "175 cm et plus",
+        "91 cm (36 pouces)",
+        "81 cm (32 pouces)"
+      ],
+      [
+        "Next (Royaume-Uni)",
+        "Tall",
+        "177,5 cm et plus",
+        "89 cm (35 pouces)",
+        "74 cm (29 pouces)"
+      ],
+      [
+        "Gap (site britannique)",
+        "Tall",
+        "Non précisée",
+        "86 cm (34 pouces)",
+        "76 cm (30 pouces)"
+      ],
+      [
+        "Marks & Spencer",
+        "Long",
+        "Non précisée",
+        "85 cm (33 pouces)",
+        "79 cm (31 pouces)"
+      ],
+      [
+        "bonprix (Allemagne)",
+        "Lang",
+        "173–181 cm",
+        "Environ 88 cm",
+        "Environ 81 cm"
+      ],
+      [
+        "Otto (Allemagne)",
+        "Langgrößen",
+        "Plus de 172 cm",
+        "Environ 86 cm (jeans)",
+        "Environ 81 cm (jeans)"
+      ],
+      [
+        "C&A (Allemagne)",
+        "Jeans Tall",
+        "Plus de 178 cm",
+        "Environ 5 cm de plus qu'en standard",
+        "Non précisé"
+      ]
     ],
-    [
-     "1,80 m",
-     "86–89",
-     "34–35"
-    ],
-    [
-     "1,83 m",
-     "89–91",
-     "35–36"
-    ],
-    [
-     "1,85 m et plus",
-     "91 et plus",
-     "36 et plus"
+    "note": "Chaque enseigne nomme ses longueurs à sa façon : comparez les centimètres, pas l'étiquette. Le tableau de M&S indique 85 et 33 sans unité ; ils sont lus ici comme des centimètres et des pouces.",
+    "faqs": [
+      [
+        "Tall et long, est-ce la même chose ?",
+        "Pas toujours. « Long » ne modifie en général que la jambe, alors qu'une gamme tall allonge aussi les manches, le buste et la fourche. Les mots se recoupent d'une enseigne à l'autre : New Look vend un entrejambe de 86 cm en « Long » et de 91 cm en « Tall », et Next vend 84 cm en « Extra Long »."
+      ],
+      [
+        "Tall, est-ce une taille plus grande ?",
+        "Non. Tall modifie les longueurs, pas la largeur : vous gardez votre taille habituelle. Le guide de Baur sur les tailles longues allemandes le dit aussi : la coupe plus longue ne change pas la largeur du vêtement."
+      ],
+      [
+        "De combien les manches et les robes tall sont-elles plus longues ?",
+        "Next allonge les manches tall de 1,25 à 3 cm et les robes et jupes jusqu'à 12 à 17 cm. New Look ajoute 5 cm à une manche longue et 5 à 9 cm aux robes."
+      ],
+      [
+        "Quel entrejambe pour 1,78 m ?",
+        "Commencez entre 86 et 91 cm. Le tableau de New Look associe 175 cm à un entrejambe de 91 cm et 180 cm à 96 cm ; Next propose 84 ou 89 cm à partir de 177,5 cm. À stature égale, la longueur des jambes varie : mesurez un pantalon qui vous va."
+      ],
+      [
+        "Peut-on porter un pantalon tall avec un haut standard ?",
+        "Oui, et c'est courant. La stature se répartit différemment entre jambes et buste d'une personne à l'autre : choisissez chaque moitié d'après sa propre mesure."
+      ],
+      [
+        "Que sont les « Langgrößen » allemandes ?",
+        "Ce sont des tailles longues notées en doublant la taille habituelle : un 38 devient un 76. Otto et Baur les coupent pour les femmes de plus de 172 cm ; Otto indique un entrejambe de jean d'environ 86 cm, contre 81 cm."
+      ],
+      [
+        "Tall veut-il dire « grande taille » ?",
+        "Non. En France, « grande taille » désigne les tailles rondes, qui ajoutent de la largeur ; tall ajoute de la longueur. Cherchez le mot « Tall » ou un entrejambe plus long."
+      ]
     ]
-   ],
-   "note": "Ajoutez 2 à 3 cm (environ 1 pouce) pour des talons.",
-   "faqs": [
-    [
-     "Tall et long, est-ce la même chose ?",
-     "Non. « Long » ne modifie que l'entrejambe. « Tall » allonge aussi la fourche, le buste et les manches, et place plus bas le genou et la taille."
-    ],
-    [
-     "Peut-on porter un pantalon tall avec un haut standard ?",
-     "Oui, et c'est courant. La taille se répartit différemment entre jambes et buste d'une personne à l'autre : choisissez chaque moitié d'après sa propre mesure."
-    ],
-    [
-     "Tall, est-ce une taille plus grande ?",
-     "Non. Un 38 tall a les mêmes tours de poitrine, de taille et de hanches qu'un 38 standard ; seules les longueurs changent."
-    ],
-    [
-     "À partir de quelle taille les gammes tall commencent-elles ?",
-     "La plupart commencent vers 1,73–1,75 m. Vérifiez le guide de la marque, car le seuil et la longueur ajoutée varient."
-    ]
-   ]
   }
- },
+},
  {
   "slug": "how-to-wash-wool",
   "answer": "<b>Programme laine ou lavage à la main à 30°C maximum</b>, avec une lessive spéciale laine, un essorage doux et un séchage à plat. La chaleur associée à l'agitation feutre la laine.",
