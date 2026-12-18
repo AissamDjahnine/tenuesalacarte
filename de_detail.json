@@ -58,10 +58,10 @@
   "decision": "Strukturiertes Kleid: eine Größe größer. Dehnbare Strickware: bei EU 38 bleiben.",
   "mistakes": "EU 38 bei Kleidung mit EU 38 bei Schuhen zu verwechseln; anzunehmen, FR 38 stehe für dieselbe Körpergröße.",
   "why": "Eine 38 auf einem deutschen oder niederländischen Etikett und eine 38 auf einem französischen Etikett sind unterschiedliche Kleidungsstücke: Die französische Größenskala liegt eine Stufe höher, eine französische 38 entspricht also eher einer EU 36. Das und die Schuhgröße mit derselben Zahl sind die Ursache der meisten Fehlbestellungen in dieser Größe.",
-  "expect": "Rechne damit, dass eine EU 38 bei einem Brustumfang von etwa 88–93 cm (34.5–36.5 in) passt. Liegt dein Brustumfang in diesem Bereich, deine Hüfte aber in der nächsten Zeile, kaufe bei Webstoffen nach dem größeren Maß.",
+  "expect": "Rechne damit, dass eine EU 38 bei einem Brustumfang von etwa 86–90 cm (34–35,5 Zoll) passt. Liegt dein Brustumfang in diesem Bereich, deine Hüfte aber in der nächsten Zeile, kaufe bei Webstoffen nach dem größeren Maß.",
   "check": [
    "Land auf dem Etikett: DE/NL 38 oder FR 38",
-   "Brustumfang zwischen 34.5 und 36.5 in",
+   "Brustumfang zwischen 86 und 90 cm",
    "Ein Angebot für Bekleidung, nicht für Schuhe",
    "Stretchanteil auf dem Materialetikett"
   ],
@@ -107,13 +107,13 @@
  },
  {
   "slug": "what-size-is-a-medium",
-  "answer": "<b>Damengröße M entspricht etwa US 8–10, UK 12–14 und EU 40–42.</b> In Körpermaßen ist das ein Brustumfang von rund 90–99 cm. Buchstabengrößen sind Spannen – deshalb sitzen zwei Teile in M unterschiedlich.",
+  "answer": "<b>Damengröße M entspricht etwa US 8–10, UK 12–14 und EU 40–42.</b> In Körpermaßen ist das ein Brustumfang von 90–98 cm. Buchstabengrößen sind Spannen – deshalb sitzen zwei Teile in M unterschiedlich.",
   "decision": "Liegst du zwischen S und M, brauchst du bei figurbetonten Teilen meist M; bei Oversize-Schnitten nicht unbedingt.",
   "mistakes": "Aus Gewohnheit in jedem Land M zu kaufen; zu übersehen, dass M zwei Zahlengrößen umfasst.",
   "why": "Ein Buchstabe deckt zwei Zahlengrößen ab. Eine Marke kann ihr M also am Ende von US 8 oder am Ende von US 10 ansetzen, und beides ist korrekt. Hinzu kommt die Bequemlichkeitszugabe, also die Weite, die in einen Oversize- oder Slim-Schnitt eingeplant ist – so können sich zwei Teile in M am Brustumfang um mehrere Zentimeter unterscheiden.",
-  "expect": "Rechne damit, bei manchen Marken M und bei anderen S oder L zu tragen, ohne dass sich dein Körper verändert. Ein Brustumfang von 94–99 cm (37–39 Zoll) liegt in der Mitte der Spanne dieser Tabelle; an beiden Rändern entscheidet der Schnitt des Kleidungsstücks.",
+  "expect": "Rechne damit, bei manchen Marken M und bei anderen S oder L zu tragen, ohne dass sich dein Körper verändert. Ein Brustumfang um 94 cm liegt in der Mitte der Spanne; an beiden Rändern, bei etwa 90 oder 98 cm, entscheidet der Schnitt des Kleidungsstücks.",
   "check": [
-   "Brustumfang im Vergleich zum Bereich 94–99 cm (37–39 Zoll)",
+   "Brustumfang im Vergleich zum Bereich 90–98 cm (35,5–38,5 Zoll)",
    "Ob der Schnitt schmal, normal oder oversize ist",
    "Die Zahlengröße, die die Marke ihrem M zuordnet",
    "Das Land, für das die Marke ihre Größen auslegt"
@@ -133,7 +133,7 @@
    ],
    [
     "Brust",
-    "94–99 cm"
+    "90–98 cm"
    ]
   ],
   "extra": {
@@ -198,7 +198,7 @@
     ],
     [
      "Was ist M in cm?",
-     "Ein Brustumfang von etwa 90–99 cm, eine Taille von 74–82 cm und eine Hüfte von 98–106 cm. Die genaue Spanne hängt von der Tabelle der Marke ab."
+     "Ein Brustumfang von 90–98 cm, eine Taille von 74–82 cm und eine Hüfte von 98–106 cm. Die genaue Spanne hängt von der Tabelle der Marke ab."
     ]
    ]
   }

@@ -26,7 +26,7 @@
     "quick": "EU 38 Kleidung = US 6, UK 10, FR 40, IT 42 — etwa Buchstabe S.",
     "steps": [
       "Bestätige: Kleidung, nicht Schuhe",
-      "Vergleiche Brust 34,5–36,5 in",
+      "Vergleiche Brustumfang 86–90 cm",
       "Prüfe Taille und Hüfte",
       "Zwischen Größen? Nach Stoff wählen"
     ],
@@ -44,7 +44,7 @@
   {
     "slug": "what-size-is-a-medium",
     "title": "Welche Größe ist M? Damengröße M in US-, UK- und EU-Zahlen",
-    "quick": "M ≈ US 8–10, UK 12–14, EU 40–42; Brustumfang etwa 90–99 cm.",
+    "quick": "M ≈ US 8–10, UK 12–14, EU 40–42; Brustumfang 90–98 cm.",
     "steps": [
       "Brust, Taille, Hüfte messen",
       "Finde deine Zeile",

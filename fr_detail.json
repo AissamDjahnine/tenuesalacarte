@@ -58,10 +58,10 @@
   "decision": "Robe structurée : prenez la taille au-dessus. Maille extensible : restez sur le EU 38.",
   "mistakes": "Confondre le EU 38 en vêtements avec le EU 38 en chaussures ; croire qu’un FR 38 correspond à la même morphologie.",
   "why": "Un 38 sur une étiquette allemande ou néerlandaise et un 38 sur une étiquette française ne désignent pas le même vêtement : les tailles françaises sont décalées d’un cran vers le haut, si bien qu’un 38 français se rapproche d’un EU 36. Cette différence, ajoutée à la pointure qui porte le même numéro, explique la plupart des erreurs de commande dans cette taille.",
-  "expect": "Comptez qu’un EU 38 convient à un tour de poitrine d’environ 88–93 cm (34.5–36.5 in). Si votre poitrine se situe dans cette fourchette mais que vos hanches relèvent de la ligne suivante, achetez en fonction de la mesure la plus grande pour les tissus chaîne et trame.",
+  "expect": "Comptez qu’un EU 38 convient à un tour de poitrine d’environ 86–90 cm (34–35,5 pouces). Si votre poitrine se situe dans cette fourchette mais que vos hanches relèvent de la ligne suivante, achetez en fonction de la mesure la plus grande pour les tissus chaîne et trame.",
   "check": [
    "Le pays sur l’étiquette : 38 DE/NL ou 38 FR",
-   "Un tour de poitrine entre 34.5 et 36.5 in",
+   "Un tour de poitrine entre 86 et 90 cm",
    "Une fiche produit de vêtement, pas de chaussures",
    "La part de fibres extensibles sur l’étiquette de composition"
   ],
@@ -107,13 +107,13 @@
  },
  {
   "slug": "what-size-is-a-medium",
-  "answer": "<b>Un M femme correspond à peu près à US 8–10, UK 12–14 et EU 40–42.</b> En mensurations, cela représente un tour de poitrine d’environ 90–99 cm. Les tailles en lettres sont des fourchettes : voilà pourquoi deux M ne vont pas de la même façon.",
+  "answer": "<b>Un M femme correspond à peu près à US 8–10, UK 12–14 et EU 40–42.</b> En mensurations, cela représente un tour de poitrine de 90–98 cm. Les tailles en lettres sont des fourchettes : voilà pourquoi deux M ne vont pas de la même façon.",
   "decision": "Entre S et M, les vêtements ajustés demandent généralement un M ; pas forcément les coupes oversize.",
   "mistakes": "Acheter du M par habitude d’un pays à l’autre ; oublier qu’un M couvre deux tailles numériques.",
   "why": "Une lettre couvre deux tailles numériques : une marque peut donc couper son M du côté du US 8 ou du côté du US 10, et les deux sont honnêtes. Ajoutez l’aisance, c’est-à-dire l’ampleur prévue dans un modèle oversize ou près du corps, et deux M peuvent différer de plusieurs centimètres à la poitrine.",
-  "expect": "Attendez-vous à faire du M chez certaines marques et du S ou du L chez d’autres, sans que votre corps ait changé. Un tour de poitrine de 94–99 cm (37–39 pouces) se situe au milieu de la fourchette de ce tableau ; aux deux extrémités, c’est la coupe du vêtement qui décide.",
+  "expect": "Attendez-vous à faire du M chez certaines marques et du S ou du L chez d’autres, sans que votre corps ait changé. Un tour de poitrine proche de 94 cm se situe au milieu de la fourchette ; aux deux extrémités, vers 90 ou 98 cm, c’est la coupe du vêtement qui décide.",
   "check": [
-   "Votre tour de poitrine par rapport à la fourchette 94–99 cm (37–39 pouces)",
+   "Votre tour de poitrine par rapport à la fourchette 90–98 cm (35,5–38,5 pouces)",
    "La coupe : près du corps, classique ou oversize",
    "La taille numérique que la marque associe au M",
    "Le pays pour lequel la marque taille"
@@ -133,7 +133,7 @@
    ],
    [
     "Poitrine",
-    "94–99 cm"
+    "90–98 cm"
    ]
   ],
   "extra": {
@@ -198,7 +198,7 @@
     ],
     [
      "À quoi correspond un M en cm ?",
-     "Un tour de poitrine d’environ 90–99 cm, un tour de taille de 74–82 cm et des hanches de 98–106 cm. La fourchette exacte dépend du tableau de la marque."
+     "Un tour de poitrine de 90–98 cm, un tour de taille de 74–82 cm et des hanches de 98–106 cm. La fourchette exacte dépend du tableau de la marque."
     ]
    ]
   }
