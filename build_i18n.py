@@ -19,12 +19,12 @@ TRUST={
 ('editorial-standards','Normes éditoriales','Mesures d\'abord, fourchettes honnêtes quand les conventions divergent, prix datés, sources ISO/GINETEX, FTC et American Cleaning Institute. Dernière vérification : 13 déc. 2026. Corrections bienvenues via la page contact.'),
 ('affiliate-disclosure','Transparence affiliation','Certains liens vers des outils et produits d\'entretien peuvent rapporter une commission, sans coût pour vous. Ils n\'apparaissent que sur les pages outils et achat, sont signalés, et ne changent jamais nos réponses. Aucun faux test, aucun avis inventé.'),
 ('privacy','Confidentialité','Site statique : pas de compte, pas de suivi publicitaire propre. Les statistiques de mesure, si activées, restent agrégées. Aucune donnée personnelle n\'est vendue.'),
-('contact','Nous contacter','Une correction, une taille qui ne correspond pas, un prix de retouche différent dans votre ville ? Écrivez-nous via le formulaire du site principal. Nous revérifions et datons chaque correction.')],
+('contact','Nous contacter','Une correction, une taille qui ne correspond pas, un prix de retouche différent dans votre ville ? Écrivez-nous à contact@tenuesalacarte.com. Nous revérifions et datons chaque correction.')],
 'de':[('about','Über uns','Tenues à la Carte veröffentlicht praktische Mode-Antworten für Frauen: Größenumrechnung, Stoffpflege, Fleckenentfernung und Änderungskosten. Kurze Antwort zuerst, Tabelle, Methode in vier Schritten, vertrauenswürdige Quellen. Keine Marken in informativen Inhalten, keine Fake-Bewertungen.'),
 ('editorial-standards','Redaktionelle Standards','Maße zuerst, ehrliche Spannen bei abweichenden Konventionen, datierte Preise, Quellen ISO/GINETEX, FTC und American Cleaning Institute. Zuletzt geprüft: 13. Dez. 2026. Korrekturen über die Kontaktseite willkommen.'),
 ('affiliate-disclosure','Affiliate-Offenlegung','Manche Links zu Werkzeugen und Pflegeprodukten können eine Provision bringen, ohne Kosten für dich. Sie erscheinen nur auf Werkzeug- und Kaufseiten, sind gekennzeichnet und ändern unsere Antworten nie. Keine Fake-Tests, keine erfundenen Bewertungen.'),
 ('privacy','Datenschutz','Statische Website: kein Konto, kein eigenes Werbetracking. Messstatistiken, falls aktiviert, bleiben aggregiert. Keine persönlichen Daten werden verkauft.'),
-('contact','Kontakt aufnehmen','Eine Korrektur, eine Größe, die nicht passt, ein anderer Änderungspreis in deiner Stadt? Schreib uns über das Formular der Hauptseite. Wir prüfen und datieren jede Korrektur.')]}
+('contact','Kontakt aufnehmen','Eine Korrektur, eine Größe, die nicht passt, ein anderer Änderungspreis in deiner Stadt? Schreib uns an contact@tenuesalacarte.com. Wir prüfen und datieren jede Korrektur.')]}
 
 pages=json.loads((ROOT/'pages.json').read_text())
 UI={
@@ -431,7 +431,7 @@ for lang in ('fr','de'):
         d=ROOT/lang/slug_t;d.mkdir(parents=True,exist_ok=True)
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title_t)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(body_t,150))}"><link rel="canonical" href="https://tenuesalacarte.com/{lang}/{slug_t}/">{alternate_links(slug_t,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(lang,slug_t,labels=nav_labels)}
-<main><div class="wrap"><section>{eyebrow(ui['trust'])}<h1 style="font-size:clamp(40px,6vw,72px)">{esc(title_t)}</h1><p style="font-size:18px;max-width:860px">{esc(body_t)}</p><p style="color:var(--grey)">{ui['updated']}.</p></section></div></main>
+<main><div class="wrap"><section>{eyebrow(ui['trust'])}<h1 style="font-size:clamp(40px,6vw,72px)">{esc(title_t)}</h1><p style="font-size:18px;max-width:860px">{esc(body_t).replace("contact@tenuesalacarte.com",'<a href="mailto:contact@tenuesalacarte.com" style="text-decoration:underline">contact@tenuesalacarte.com</a>')}</p><p style="color:var(--grey)">{ui['updated']}.</p></section></div></main>
 {footer_html('../')}</body></html>''')
 # Rebuild the sitemap from every generated page, with canonical URLs only.
 urls=[]
