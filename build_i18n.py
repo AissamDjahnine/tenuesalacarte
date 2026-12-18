@@ -149,6 +149,9 @@ EURO_ROWS={
 'cost-jeans-original-hem':[2,3],
 'bridesmaid-dress-alterations-cost':[7,'quote','quote','quote'],
 }
+HUB_CTA={'fabric-care':('laundry-care-symbols-chart',{'fr':'Lire une étiquette d’entretien','de':'Pflegeetikett lesen'}),
+'stains':('stain-removal-chart',{'fr':'Trouver ma tache','de':'Meinen Fleck finden'}),
+'alteration-costs':('clothing-alteration-price-list',{'fr':'Voir la grille de prix','de':'Preisliste ansehen'})}
 EURO_HEAD={'fr':'Fourchette France','de':'Spanne Deutschland'}
 # Published shop price lists shown as examples under the euro ranges; each was opened and read on 18 Dec 2026.
 EURO_SOURCES={
@@ -359,7 +362,7 @@ for lang in ('fr','de'):
         canonical='https://tenuesalacarte.com/'+lang+'/'+(hub+'/' if hub else '')
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(hub,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(lang,hub,hub if hub in NAV_PATHS else '',nav_labels)}
-<main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">{ui['cta']}</a></p></div>
+<main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}{HUB_CTA.get(hub,('womens-clothing-size-converter',))[0]}/">{HUB_CTA[hub][1][lang]+' ↗' if hub in HUB_CTA else ui['cta']}</a></p></div>
 <div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(items)} {ui['count']}</label></div></div>
 <div class="wrap">{kit}<section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section>{overview}</div></main>
 {footer_html(prefix)}</body></html>''')

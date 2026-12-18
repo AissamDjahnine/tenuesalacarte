@@ -1286,6 +1286,9 @@ def kit_section():
     cards="".join(f'<article class="card"><div class="body"><span class="mono">{esc(group)}</span><ul style="padding-left:18px;line-height:1.7">'+"".join(f"<li><b>{esc(a)}</b> — {esc(b)}</li>" for a,b in items)+f'</ul><p><a href="../{hub}/" style="text-decoration:underline">{esc(label)} ↗</a></p></div></article>' for group,hub,label,items in KIT_GROUPS)
     return f'<section><span class="mono" style="color:var(--accent)">The kit</span><h2>What each job needs</h2><div class="grid">{cards}</div><p style="color:var(--grey)">Categories only, no brands. Every guide is complete without buying anything.</p></section>'
 
+# Each hub's button leads to that section's main guide; the home and Tools pages keep the size converter.
+HUB_CTA={'':('womens-clothing-size-converter','Convert my size'),'fabric-care':('laundry-care-symbols-chart','Read a care label'),
+'stains':('stain-removal-chart','Find my stain'),'alteration-costs':('clothing-alteration-price-list','See the price list')}
 def listing(slug,title,cluster,img,intro,items):
     cards="".join(f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>' for x in items)
     prefix="../" if slug else ""
@@ -1293,7 +1296,7 @@ def listing(slug,title,cluster,img,intro,items):
     canonical=f"https://tenuesalacarte.com/{slug+'/' if slug else ''}"
     html_doc=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
-<main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}womens-clothing-size-converter/">Convert my size ↗</a></p></div>
+<main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}{HUB_CTA.get(slug,HUB_CTA[''])[0]}/">{HUB_CTA.get(slug,HUB_CTA[''])[1]} ↗</a></p></div>
 <div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(items)} visual guides</label></div></div>
 <div class="wrap">{kit_section() if slug=="tools" else ""}<section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section>{overview}</div></main>
 <footer><p style="color:#aaa59a">Size · Fabric · Care · Repair</p><p><a href="{prefix}about/">About</a> · <a href="{prefix}editorial-standards/">Editorial standards</a> · <a href="{prefix}affiliate-disclosure/">Affiliate disclosure</a> · <a href="{prefix}privacy/">Privacy</a> · <a href="{prefix}contact/">Contact</a></p></footer></body></html>"""
