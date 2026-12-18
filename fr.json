@@ -2,7 +2,7 @@
   {
     "slug": "womens-clothing-size-converter",
     "title": "Convertisseur de tailles femme : tableau UK, US, EU, FR et IT",
-    "quick": "US 6 = UK 10 = EU 38 = FR 40 = IT 42, environ une taille S.",
+    "quick": "US 6 = UK 10 = EU 38 (38 français) = IT 42, environ une taille S.",
     "steps": [
       "Trouvez la taille que vous connaissez",
       "Lisez la ligne correspondante",
@@ -23,7 +23,7 @@
   {
     "slug": "eu-38-clothing-size-in-us",
     "title": "Taille 38 EU en US et UK : conversion des vêtements femme",
-    "quick": "Vêtement EU 38 = US 6, UK 10, FR 40, IT 42 — environ une taille S ; poitrine 86–90 cm.",
+    "quick": "Vêtement EU 38 (38 français) = US 6, UK 10, IT 42 — environ une taille S ; poitrine 86–90 cm.",
     "steps": [
       "Vérifiez qu'il s'agit bien de vêtements, et non de chaussures",
       "Comparez avec un tour de poitrine de 86–90 cm",
@@ -86,7 +86,7 @@
   {
     "slug": "eu-39-shoe-size-in-us",
     "title": "Pointures femme EU 35 à 42 : tableau US, UK et cm",
-    "quick": "EU 35 à 42 correspondent environ aux pointures US femme 5 à 11 et UK 2,5 à 8,5. EU 39 équivaut souvent à US 8–8,5 / UK 6 ; la longueur du pied aide à trancher.",
+    "quick": "EU 35 à 42 correspondent environ aux pointures US femme 4 à 11,5 et UK 2 à 8,5. EU 39 équivaut souvent à US 8–8,5 et UK 5,5–6 ; la longueur du pied aide à trancher.",
     "steps": [
       "Mesurez votre pied du talon aux orteils",
       "Ajoutez 0.5 cm d'aisance",

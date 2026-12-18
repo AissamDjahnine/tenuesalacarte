@@ -1,14 +1,14 @@
 [
  {
   "slug": "womens-clothing-size-converter",
-  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, das entspricht etwa der Buchstabengröße S. UK-Größen liegen 4 über US, EU-Größen 28 über UK. Wenn du zwischen zwei Größen liegst, verlass dich auf deine Maße und nicht allein auf das Etikett.",
+  "answer": "<b>US 6 = UK 10 = EU 38 = IT 42</b>, das entspricht etwa der Buchstabengröße S. UK-Größen liegen 4 über US, EU-Größen 28 über UK; französische Etiketten tragen meist die EU-Zahl. Wenn du zwischen zwei Größen liegst, verlass dich auf deine Maße und nicht allein auf das Etikett.",
   "decision": "Fallen deine Maße in zwei Zeilen, entscheide nach Kleidungsstück: Kleider nach Brust und Hüfte, Hosen nach Taille und Hüfte; dehnbare Strickware darf eine Nummer kleiner sein.",
-  "mistakes": "FR und EU gleichzusetzen; einer Buchstabengröße ohne Maße zu vertrauen; Schmeichelgrößen (Vanity Sizing) außer Acht zu lassen.",
-  "why": "Die fünf Systeme sind gegeneinander verschobene Skalen und beschreiben keine unterschiedlichen Körper: UK liegt 4 über US, EU 28 über UK, FR 2 über EU und IT 4 über EU. Diese Abstände gelten für die gesamte Tabelle, der Grundschnitt der einzelnen Marke jedoch nicht – deshalb gibt die Spalte mit dem Brustumfang den Ausschlag.",
+  "mistakes": "Eine italienische Größe als EU-Zahl zu lesen; einer Buchstabengröße ohne Maße zu vertrauen; Schmeichelgrößen (Vanity Sizing) außer Acht zu lassen.",
+  "why": "Die Systeme sind gegeneinander verschobene Skalen und beschreiben keine unterschiedlichen Körper: UK liegt 4 über US, EU 28 über UK und IT 4 über EU, während französische Etiketten meist dieselbe Zahl wie EU tragen. Diese Abstände gelten für die gesamte Tabelle, der Grundschnitt der einzelnen Marke jedoch nicht – deshalb gibt die Spalte mit dem Brustumfang den Ausschlag.",
   "expect": "Rechne damit, dass die Zeile bei den meisten gängigen Modeketten stimmt und bei einem gelegentlich großzügig geschnittenen Label um eine Größe abweicht. Gibt eine Marke die Maße des Kleidungsstücks an, vergleiche diese lieber mit einem Teil, das du bereits besitzt, als mit dem Etikett.",
   "check": [
    "Brust, Taille und Hüfte in cm",
-   "Das auf dem Kleidungsstück angegebene System: EU oder FR?",
+   "Das auf dem Kleidungsstück angegebene System: EU/FR oder IT?",
    "Stoff: gewebt oder dehnbar",
    "Die Größentabelle der Marke, sofern sie eine veröffentlicht"
   ],
@@ -54,21 +54,21 @@
   "extra": {
    "label": "Vergleichen",
    "heading": "Alle Größen von US 0 bis US 18, Zeile für Zeile",
-   "intro": "Geh von der Größe aus, die du kennst, und lies die Zeile quer. Die fünf Systeme laufen im Gleichschritt: Eine Zeile tiefer ist in allen eine Größe größer.",
-   "cols": ["US", "UK", "EU", "FR", "IT", "Buchstabe"],
+   "intro": "Geh von der Größe aus, die du kennst, und lies die Zeile quer. Die Systeme laufen im Gleichschritt: Eine Zeile tiefer ist in allen eine Größe größer.",
+   "cols": ["US", "UK", "EU / FR", "IT", "Buchstabe"],
    "rows": [
-    ["0", "4", "32", "34", "36", "XS"],
-    ["2", "6", "34", "36", "38", "XS"],
-    ["4", "8", "36", "38", "40", "S"],
-    ["6", "10", "38", "40", "42", "S"],
-    ["8", "12", "40", "42", "44", "M"],
-    ["10", "14", "42", "44", "46", "M"],
-    ["12", "16", "44", "46", "48", "L"],
-    ["14", "18", "46", "48", "50", "L"],
-    ["16", "20", "48", "50", "52", "XL"],
-    ["18", "22", "50", "52", "54", "XL"]
+    ["0", "4", "32", "36", "XS"],
+    ["2", "6", "34", "38", "XS"],
+    ["4", "8", "36", "40", "S"],
+    ["6", "10", "38", "42", "S"],
+    ["8", "12", "40", "44", "M"],
+    ["10", "14", "42", "46", "M"],
+    ["12", "16", "44", "48", "L"],
+    ["14", "18", "46", "50", "L"],
+    ["16", "20", "48", "52", "XL"],
+    ["18", "22", "50", "54", "XL"]
    ],
-   "note": "UK = US + 4, EU = US + 32, FR = EU + 2, IT = EU + 4. Die Damentabellen von Nike und John Lewis nutzen dieselben Schritte für UK, US und EU; die Tabelle einer Marke kann trotzdem um eine Größe abweichen.",
+   "note": "UK = US + 4, EU = US + 32, IT = EU + 4. Französische Etiketten tragen meist die EU-Zahl (Sézane, John Lewis); die Tabelle von Nike führt sie eine Größe höher. Die Tabellen von Nike, John Lewis, M&S, Next und Gap nutzen dieselben Schritte für UK, US und EU; die Tabelle einer Marke kann trotzdem um eine Größe abweichen.",
    "faqs": [
     ["Wie rechnet man UK-Größen in US-Größen um?", "Zieh 4 von der UK-Größe ab: UK 12 ist US 8. Von US nach UK rechnest du 4 dazu."],
     ["Was ist UK 10 in US-Größen?", "UK 10 ist US 6 und entspricht EU 38. Das ist meist S."],
@@ -76,19 +76,19 @@
     ["Was ist UK 16 in US-Größen?", "UK 16 ist US 12 und entspricht EU 44. Das ist meist L."],
     ["Was ist US 0 in UK-Größen?", "US 0 ist UK 4 und entspricht EU 32. Das ist die kleinste Größe der meisten Damentabellen."],
     ["Was ist EU 44 in US-Größen?", "EU 44 ist US 12 und UK 16."],
-    ["Wie rechnet man EU-Größen in UK-Größen um?", "Zieh 28 von der EU-Größe ab: EU 40 ist UK 12. Bei einem französischen Etikett ziehst du 30 ab, weil französische Größen eine Stufe höher liegen."]
+    ["Wie rechnet man EU-Größen in UK-Größen um?", "Zieh 28 von der EU-Größe ab: EU 40 ist UK 12. Französische Etiketten tragen meist dieselben Zahlen. Bei einem italienischen Etikett ziehst du 32 ab, weil italienische Größen zwei Stufen höher liegen."]
    ]
   }
  },
  {
   "slug": "eu-38-clothing-size-in-us",
-  "answer": "<b>EU 38 bei Kleidung = US 6, UK 10, FR 40, IT 42</b> – etwa die Buchstabengröße S. Sie passt bei einem Brustumfang von etwa 86–90 cm, einer Taille von 70–74 cm und einer Hüfte von 94–98 cm. Gemeint ist die Konfektionsgröße für Kleider und Bekleidung, nicht die Schuhgröße.",
+  "answer": "<b>EU 38 bei Kleidung = US 6, UK 10, IT 42</b> – etwa die Buchstabengröße S. Eine französische 38 ist meist dieselbe Größe. Sie passt bei einem Brustumfang von etwa 86–90 cm, einer Taille von 70–74 cm und einer Hüfte von 94–98 cm. Gemeint ist die Konfektionsgröße für Kleider und Bekleidung, nicht die Schuhgröße.",
   "decision": "Strukturiertes Kleid: eine Größe größer. Dehnbare Strickware: bei EU 38 bleiben.",
-  "mistakes": "EU 38 bei Kleidung mit EU 38 bei Schuhen zu verwechseln; anzunehmen, FR 38 stehe für dieselbe Körpergröße.",
-  "why": "Eine 38 auf einem deutschen oder niederländischen Etikett und eine 38 auf einem französischen Etikett sind unterschiedliche Kleidungsstücke: Die französische Größenskala liegt eine Stufe höher, eine französische 38 entspricht also eher einer EU 36. Das und die Schuhgröße mit derselben Zahl sind die Ursache der meisten Fehlbestellungen in dieser Größe.",
+  "mistakes": "EU 38 bei Kleidung mit EU 38 bei Schuhen zu verwechseln; anzunehmen, eine italienische 38 sei dieselbe Größe.",
+  "why": "In den meisten Tabellen sind eine französische 38 und eine EU 38 dieselbe Größe: Die französische Marke Sézane setzt ihre 38 mit UK 10 / US 6 gleich, und John Lewis führt beide unter derselben Zahl. An den Rändern weichen die Tabellen aber ab: Nike führt französische Größen eine Stufe höher (EU 38 = FR 40), und Sézane ordnet ihrer 38 eine deutsche 36 zu. Das und die Schuhgröße mit derselben Zahl sind die Ursache der meisten Fehlbestellungen in dieser Größe – prüfe die Maße, wenn die Tabelle nicht von der Marke selbst stammt.",
   "expect": "Rechne damit, dass eine EU 38 bei einem Brustumfang von etwa 86–90 cm (34–35,5 Zoll) passt. Liegt dein Brustumfang in diesem Bereich, deine Hüfte aber in der nächsten Zeile, kaufe bei Webstoffen nach dem größeren Maß.",
   "check": [
-   "Land auf dem Etikett: DE/NL 38 oder FR 38",
+   "Land auf dem Etikett: EU/FR 38 oder IT 38",
    "Brustumfang zwischen 86 und 90 cm",
    "Ein Angebot für Bekleidung, nicht für Schuhe",
    "Stretchanteil auf dem Materialetikett"
@@ -100,7 +100,7 @@
    ],
    [
     "FR-Etikett",
-    "zeigt 40"
+    "meist 38"
    ],
    [
     "IT-Etikett",
@@ -136,104 +136,23 @@
    "label": "Vergleichen",
    "heading": "EU 38 neben den Nachbargrößen",
    "intro": "Eine Größe entspricht einem Schritt von 4 cm an Brust, Taille und Hüfte. Fällt eines deiner Maße in die nächste Zeile, ist bei Webstoffen diese Zeile deine Größe.",
-   "cols": [
-    "EU",
-    "US",
-    "UK",
-    "FR",
-    "IT",
-    "Brust",
-    "Taille",
-    "Hüfte"
-   ],
+   "cols": ["EU / FR", "US", "UK", "IT", "Brust", "Taille", "Hüfte"],
    "rows": [
-    [
-     "34",
-     "2",
-     "6",
-     "36",
-     "38",
-     "78–82 cm",
-     "62–66 cm",
-     "86–90 cm"
-    ],
-    [
-     "36",
-     "4",
-     "8",
-     "38",
-     "40",
-     "82–86 cm",
-     "66–70 cm",
-     "90–94 cm"
-    ],
-    [
-     "38",
-     "6",
-     "10",
-     "40",
-     "42",
-     "86–90 cm",
-     "70–74 cm",
-     "94–98 cm"
-    ],
-    [
-     "40",
-     "8",
-     "12",
-     "42",
-     "44",
-     "90–94 cm",
-     "74–78 cm",
-     "98–102 cm"
-    ],
-    [
-     "42",
-     "10",
-     "14",
-     "44",
-     "46",
-     "94–98 cm",
-     "78–82 cm",
-     "102–106 cm"
-    ],
-    [
-     "44",
-     "12",
-     "16",
-     "46",
-     "48",
-     "98–102 cm",
-     "82–86 cm",
-     "106–110 cm"
-    ]
+    ["34", "2", "6", "38", "78–82 cm", "62–66 cm", "86–90 cm"],
+    ["36", "4", "8", "40", "82–86 cm", "66–70 cm", "90–94 cm"],
+    ["38", "6", "10", "42", "86–90 cm", "70–74 cm", "94–98 cm"],
+    ["40", "8", "12", "44", "90–94 cm", "74–78 cm", "98–102 cm"],
+    ["42", "10", "14", "46", "94–98 cm", "78–82 cm", "102–106 cm"],
+    ["44", "12", "16", "48", "98–102 cm", "82–86 cm", "106–110 cm"]
    ],
-   "note": "Die Maße sind die Spannen der Norm EN 13402 für jede Größe.",
+   "note": "Die Maße folgen den Kleidergrößen der Norm EN 13402.",
    "faqs": [
-    [
-     "Was ist Größe 38 in US-Größen?",
-     "Eine europäische 38 ist bei Damenbekleidung US 6. Auf einem französischen Etikett ist eine 38 US 4, auf einem italienischen US 2."
-    ],
-    [
-     "Was ist Größe 38 in UK-Größen?",
-     "Eine europäische 38 ist UK 10. Eine französische 38 ist UK 8 und eine italienische 38 UK 6."
-    ],
-    [
-     "Ist eine französische 38 dasselbe wie EU 38?",
-     "Meist nicht: Französische Etiketten liegen eine Größe höher, eine französische 38 ist also EU 36. Manche Händlertabellen, darunter die von John Lewis, führen beide unter derselben Zahl – prüfe, welchem Land das Etikett folgt."
-    ],
-    [
-     "Was ist eine italienische 38 in US-Größen?",
-     "Etwa US 2 / UK 6. Italienische Etiketten liegen zwei Größen über EU, IT 38 ist also EU 34."
-    ],
-    [
-     "Welche Maße hat EU 38?",
-     "Brustumfang 86–90 cm, Taille 70–74 cm und Hüfte 94–98 cm nach EN 13402."
-    ],
-    [
-     "Welche Jeansweite entspricht EU 38?",
-     "Etwa W28, also eine Bundweite von 28 Zoll (71 cm) laut Etikett. Leibhöhe und Stretch verändern die Passform – miss eine Jeans, die dir passt."
-    ]
+    ["Was ist Größe 38 in US-Größen?", "Eine europäische oder französische 38 ist bei Damenbekleidung US 6. Auf einem italienischen Etikett ist eine 38 US 2."],
+    ["Was ist Größe 38 in UK-Größen?", "Eine europäische oder französische 38 ist UK 10. Eine italienische 38 ist UK 6."],
+    ["Ist eine französische 38 dasselbe wie EU 38?", "Meist ja. Die französische Marke Sézane setzt ihre 38 mit UK 10 / US 6 gleich, wie EU 38 in britischen und amerikanischen Tabellen, und John Lewis führt beide unter derselben Zahl. Die Tabelle von Nike ist eine Ausnahme: Sie führt französische Größen eine Stufe höher (EU 38 = FR 40)."],
+    ["Was ist eine italienische 38 in US-Größen?", "Etwa US 2 / UK 6. Italienische Etiketten liegen zwei Größen über EU, IT 38 ist also EU 34."],
+    ["Welche Maße hat EU 38?", "Brustumfang 86–90 cm, Taille 70–74 cm und Hüfte 94–98 cm nach EN 13402."],
+    ["Welche Jeansweite entspricht EU 38?", "Etwa W28, also eine Bundweite von 28 Zoll (71 cm) laut Etikett. Leibhöhe und Stretch verändern die Passform – miss eine Jeans, die dir passt."]
    ]
   }
  },
@@ -302,7 +221,7 @@
      "Keine Angabe"
     ]
    ],
-   "note": "Die Werte zu EN 13402 stammen aus der veröffentlichten Zusammenfassung der Norm. Nike gibt Zoll an; die Zentimeter sind umgerechnet.",
+   "note": "Die Werte zu EN 13402 stammen aus der veröffentlichten Zusammenfassung der Norm. Sie legt jeden Buchstaben nur über den Brustumfang fest; die genannten Taillen- und Hüftmaße sind die der beiden Kleidergrößen innerhalb dieses Bereichs. Nike gibt Zoll an; die Zentimeter sind umgerechnet.",
    "faqs": [
     [
      "Welchen Zahlen entspricht M?",
@@ -326,7 +245,7 @@
     ],
     [
      "Welche Taillenweite hat M?",
-     "Etwa 74–82 cm (29–32 Zoll). EN 13402 ordnet M einen Taillenumfang von 74–82 cm zu, und die Damentabelle von Nike nennt 29–31,5 Zoll."
+     "Etwa 74–82 cm (29–32 Zoll). EN 13402 legt M nur über den Brustumfang fest; die beiden Kleidergrößen in diesem Bereich haben einen Taillenumfang von 74–82 cm, und die Damentabelle von Nike nennt 29–31,5 Zoll."
     ],
     [
      "Was ist M in cm?",
@@ -390,11 +309,11 @@
  },
  {
   "slug": "eu-39-shoe-size-in-us",
-  "answer": "<b>EU 35–42 entsprechen etwa den US-Damengrößen 5–11 und UK 2.5–8.5.</b> EU 39 ist meist US 8–8.5 / UK 6; entscheide anhand der Fußlänge in Zentimetern zwischen den Bereichen der Tabelle.",
+  "answer": "<b>EU 35–42 entsprechen etwa den US-Damengrößen 4–11.5 und UK 2–8.5.</b> EU 39 ist meist US 8–8.5 und UK 5.5–6. An den Enden der Skala weichen die Marken um bis zu eine ganze Größe ab – richte dich deshalb nach der Fußlänge in Zentimetern.",
   "decision": "Richte dich zuerst nach dem Zentimeterbereich; zwischen zwei Größen kann bei breitem Fuß oder geschlossener Schuhspitze die größere nötig sein.",
   "mistakes": "Von der Größenangabe eines anderen Schuhs umzurechnen; morgens zu messen, wenn die Füße am kleinsten sind.",
   "why": "EU-Schuhgrößen zählen in Pariser Stich zu je zwei Dritteln eines Zentimeters, US- und UK-Größen dagegen in Dritteln eines Zolls und von unterschiedlichen Ausgangspunkten aus. Die Skalen decken sich nie genau – deshalb wird EU 39 sowohl US 8 als auch US 8.5 zugeordnet.",
-  "expect": "Rechne damit, dass die Marken um eine halbe Größe voneinander abweichen. Die Fußlänge in Zentimetern, abends im Stehen gemessen, schafft Klarheit: Etwa 24.5–25.0 cm entsprechen einer EU 39.",
+  "expect": "Rechne damit, dass die Marken um eine halbe Größe voneinander abweichen, bei EU 35 und EU 42 um bis zu eine ganze. Die Fußlänge in Zentimetern, abends im Stehen gemessen, schafft Klarheit: Etwa 24.5–25.0 cm entsprechen einer EU 39.",
   "check": [
    "Länge des längeren Fußes, im Stehen",
    "Am späten Nachmittag oder Abend gemessen",
@@ -438,6 +357,28 @@
      "EU 41",
      "25.7–26.4 cm"
     ]
+   ]
+  },
+  "extra": {
+   "label": "Vergleichen",
+   "heading": "Wie kennzeichnen Nike und Birkenstock dieselbe EU-Größe?",
+   "intro": "Das sind die Damentabellen der beiden Marken, abgerufen im Dezember 2026. In der Mitte der Skala stimmen sie überein, an beiden Enden gehen sie auseinander – deshalb nennt die Haupttabelle Bereiche.",
+   "cols": ["EU", "Nike US Damen", "Nike UK", "Birkenstock US Damen"],
+   "rows": [
+    ["35", "4.5", "2", "4–4.5"],
+    ["36", "5.5", "3", "5–5.5"],
+    ["37", "Keine ganze 37", "—", "6–6.5"],
+    ["38", "7", "4.5", "7–7.5"],
+    ["39", "8", "5.5", "8–8.5"],
+    ["40", "8.5", "6", "9–9.5"],
+    ["41", "9.5", "7", "10–10.5"],
+    ["42", "10", "7.5", "11–11.5"]
+   ],
+   "note": "Nike führt keine ganze EU 37; EU 37.5 entspricht dort US 6.5 / UK 4. Die Tabelle von Birkenstock hat keine UK-Spalte und nennt als Regel: US-Damengröße + 31 = EU-Größe.",
+   "faqs": [
+    ["Ist EU 39 UK 5.5 oder UK 6?", "Beides kommt vor. Nike kennzeichnet EU 39 als UK 5.5, viele allgemeine Umrechnungstabellen nennen UK 6. Nimm die Tabelle der Marke oder richte dich nach der Fußlänge: etwa 24.5–25.0 cm."],
+    ["Ist EU 42 eine US-Damengröße 10 oder 11?", "Das hängt von der Marke ab. Nike kennzeichnet EU 42 als US-Damengröße 10, Birkenstock als 11–11.5. An den Enden der Skala solltest du vor der Bestellung die Tabelle der Marke prüfen."],
+    ["Was ist EU 37 in US-Damenschuhgrößen?", "Etwa US 6–7. Birkenstock kennzeichnet EU 37 als US 6–6.5. Nike führt keine ganze 37, und EU 37.5 ist dort US 6.5."]
    ]
   }
  },

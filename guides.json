@@ -3,9 +3,9 @@
   "slug": "womens-clothing-size-converter",
   "title": "Women's Clothing Size Converter: UK to US, EU, FR & IT Chart",
   "cluster": "Sizes",
-  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, about a letter S. UK sizes run 4 above US, and EU sizes 28 above UK. Use measurements, not labels alone, when you are between sizes.",
+  "answer": "<b>US 6 = UK 10 = EU 38 = IT 42</b>, about a letter S. UK sizes run 4 above US and EU sizes 28 above UK; French labels usually carry the EU number. Use measurements, not labels alone, when you are between sizes.",
   "decision": "If your measurements fall in two rows, choose by garment: dresses by bust/hips, trousers by waist/hips, stretch knits can go down.",
-  "mistakes": "Treating FR and EU as identical; trusting a letter size without measurements; ignoring vanity sizing.",
+  "mistakes": "Reading an Italian size as an EU number; trusting a letter size without measurements; ignoring vanity sizing.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
   "steps": [
    "Find the size you know",
@@ -48,14 +48,14 @@
    ],
    [
     "How do you convert EU sizes to UK sizes?",
-    "Subtract 28 from the EU size: an EU 40 is a UK 12. On a French label subtract 30, because French sizes run one size higher."
+    "Subtract 28 from the EU size: an EU 40 is a UK 12. French labels usually use the same numbers. On an Italian label subtract 32, because Italian sizes run two sizes higher."
    ]
   ],
-  "why": "The five systems are offsets of one another, not different bodies: UK runs 4 above US, EU 28 above UK, FR 2 above EU and IT 4 above EU. The offsets hold down the whole chart, but each brand's cutting block does not, so the bust column is the tie-breaker.",
+  "why": "The systems are offsets of one another, not different bodies: UK runs 4 above US, EU 28 above UK and IT 4 above EU, while French labels usually carry the same number as EU. The offsets hold down the whole chart, but each brand's cutting block does not, so the bust column is the tie-breaker.",
   "expect": "Expect the row to be right for most high-street brands and one size out for the occasional label that cuts generously. If a brand lists garment measurements, compare them with a piece you already own rather than with the label.",
   "check": [
    "Bust, waist and hips in cm",
-   "The system printed on the garment: EU or FR?",
+   "The system printed on the garment: EU/FR or IT?",
    "Fabric: woven or stretch",
    "The brand's own chart, if it publishes one"
   ],
@@ -119,9 +119,9 @@
   "slug": "eu-38-clothing-size-in-us",
   "title": "EU Size 38 in US & UK: Women's Clothing Conversion",
   "cluster": "Sizes",
-  "answer": "<b>EU 38 clothing = US 6, UK 10, FR 40, IT 42</b> — about a letter S. It fits a bust of about 86–90 cm (34–35.5 in), a waist of 70–74 cm and hips of 94–98 cm. This is dress and clothing sizing, not shoes.",
+  "answer": "<b>EU 38 clothing = US 6, UK 10, IT 42</b> — about a letter S. A French 38 is usually the same size. It fits a bust of about 86–90 cm (34–35.5 in), a waist of 70–74 cm and hips of 94–98 cm. This is dress and clothing sizing, not shoes.",
   "decision": "Structured dress: size up. Stretch knit: stay with EU 38.",
-  "mistakes": "Confusing EU 38 clothing with EU 38 shoes; assuming FR 38 is the same body size.",
+  "mistakes": "Confusing EU 38 clothing with EU 38 shoes; assuming an Italian 38 is the same size.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
   "steps": [
    "Confirm it is clothing, not shoes",
@@ -140,15 +140,15 @@
    ],
    [
     "What is size 38 in US sizes?",
-    "A European 38 is a US 6 in women's clothing. On a French label a 38 is a US 4, and on an Italian label a US 2."
+    "A European or French 38 is a US 6 in women's clothing. On an Italian label, a 38 is a US 2."
    ],
    [
     "What is size 38 in UK sizes?",
-    "A European 38 is a UK 10. A French 38 is a UK 8 and an Italian 38 is a UK 6."
+    "A European or French 38 is a UK 10. An Italian 38 is a UK 6."
    ],
    [
     "Is a French 38 the same as an EU 38?",
-    "Usually not: French labels run one size higher, so a French 38 is an EU 36. Some retailers' charts, John Lewis's among them, list both under the same number, so check which country the label follows."
+    "Usually yes. Sézane, a French brand, puts its 38 at UK 10 / US 6, the same as EU 38 on UK and US charts, and John Lewis lists both under one number. Nike's chart is an exception: it lists French sizes one step higher (EU 38 = FR 40)."
    ],
    [
     "What is an Italian 38 in US sizes?",
@@ -163,10 +163,10 @@
     "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."
    ]
   ],
-  "why": "A 38 on a German or Dutch label and a 38 on a French label are different garments: French sizing sits one step higher, so a French 38 is closer to an EU 36. That, and the shoe size with the same number, causes most wrong orders for this size.",
+  "why": "On most charts a French 38 and an EU 38 are the same size: Sézane, a French brand, puts its 38 at UK 10 / US 6, and John Lewis lists both under one number. Charts still disagree at the edges: Nike lists French sizes one step higher (EU 38 = FR 40), and Sézane lists its 38 as a German 36. That, and the shoe size with the same number, causes most wrong orders for this size, so check the measurements when the chart is not the brand's own.",
   "expect": "Expect an EU 38 to fit a bust of roughly 86–90 cm (34–35.5 in). If your bust is in that band but your hips sit in the next row, buy for the larger measurement in woven fabrics.",
   "check": [
-   "Country on the label: DE/NL 38 or FR 38",
+   "Country on the label: EU/FR 38 or IT 38",
    "Bust between 34 and 35.5 in (86–90 cm)",
    "A clothing listing, not footwear",
    "Stretch content on the composition tag"
@@ -178,7 +178,7 @@
    ],
    [
     "FR label",
-    "reads 40"
+    "usually 38"
    ],
    [
     "IT label",
@@ -272,7 +272,7 @@
    ],
    [
     "What waist size is a medium?",
-    "About 29–32 in (74–82 cm). EN 13402 pairs M with a 74–82 cm waist, and Nike's women's chart gives 29–31.5 in."
+    "About 29–32 in (74–82 cm). EN 13402 sets M by bust only; the two dress sizes inside that bust range have a 74–82 cm waist, and Nike's women's chart gives 29–31.5 in."
    ],
    [
     "What is a medium in cm?",
@@ -411,7 +411,7 @@
   "slug": "eu-39-shoe-size-in-us",
   "title": "Women's EU Shoe Sizes 35–42: US, UK & cm Chart",
   "cluster": "Sizes",
-  "answer": "<b>EU 35–42 run from about US women's 5–11 and UK 2.5–8.5.</b> EU 39 is usually US 8–8.5 / UK 6; use foot length in centimetres to choose between chart ranges.",
+  "answer": "<b>EU 35–42 run from about US women's 4–11.5 and UK 2–8.5.</b> EU 39 is usually US 8–8.5 and UK 5.5–6. Brands differ by up to a full size at the ends of the scale, so use foot length in centimetres to choose.",
   "decision": "Use the centimetre range first; between sizes, a wider foot or closed toe may need the larger size.",
   "mistakes": "Converting from another shoe label; measuring in the morning when feet are smallest.",
   "kit": "Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide.",
@@ -429,10 +429,22 @@
    [
     "Which EU shoe sizes does this chart cover?",
     "It covers EU 35 to 42. Each comes with its US and UK size and a foot-length range."
+   ],
+   [
+    "Is EU 39 a UK 5.5 or a UK 6?",
+    "Both appear. Nike labels EU 39 as UK 5.5, and many general conversion charts give UK 6. Use the brand's own chart, or go by foot length: about 24.5–25.0 cm."
+   ],
+   [
+    "Is EU 42 a US women's 10 or 11?",
+    "It depends on the brand. Nike labels EU 42 as US women's 10, and Birkenstock labels it 11–11.5. At the ends of the scale, check the brand's chart before you order."
+   ],
+   [
+    "What is EU 37 in US women's shoes?",
+    "About US 6–7. Birkenstock labels EU 37 as US 6–6.5. Nike makes no whole 37, and its EU 37.5 is a US 6.5."
    ]
   ],
   "why": "EU shoe sizes count in Paris points of two-thirds of a centimetre, while US and UK sizes count in thirds of an inch from different starting points. The scales never line up exactly, which is why EU 39 maps to both US 8 and US 8.5.",
-  "expect": "Expect half-size disagreement between brands. Foot length in centimetres, measured standing in the evening, settles it: about 24.5–25.0 cm is an EU 39.",
+  "expect": "Expect half-size disagreement between brands, and up to a full size at EU 35 and EU 42. Foot length in centimetres, measured standing in the evening, settles it: about 24.5–25.0 cm is an EU 39.",
   "check": [
    "Length of the longer foot, standing",
    "Measured late in the day",
@@ -483,7 +495,7 @@
    ]
   },
   "custom": [],
-  "extra": false,
+  "extra": true,
   "related": [
    "bra-size-34c-sister-sizes",
    "ring-size-7-in-mm",

@@ -98,7 +98,7 @@
    ]
   ],
   "hot": 0,
-  "note": "EN 13402 figures come from the published summary of the standard. Nike lists inches; the centimetres are converted.",
+  "note": "EN 13402 figures come from the published summary of the standard. It sets each letter by bust only; the waist and hip ranges shown are those of the two dress sizes inside that bust range. Nike lists inches; the centimetres are converted.",
   "faqs": [
    [
     "What is a medium in numbers?",
@@ -122,7 +122,7 @@
    ],
    [
     "What waist size is a medium?",
-    "About 29–32 in (74–82 cm). EN 13402 pairs M with a 74–82 cm waist, and Nike's women's chart gives 29–31.5 in."
+    "About 29–32 in (74–82 cm). EN 13402 sets M by bust only; the two dress sizes inside that bust range have a 74–82 cm waist, and Nike's women's chart gives 29–31.5 in."
    ],
    [
     "What is a medium in cm?",
@@ -134,126 +134,45 @@
   "label": "Compare",
   "heading": "EU 38 next to the sizes around it",
   "intro": "One size is a 4 cm step at the bust, waist and hips. If one of your measurements lands in the next row, that row is your size in woven fabrics.",
-  "cols": [
-   "EU",
-   "US",
-   "UK",
-   "FR",
-   "IT",
-   "Bust",
-   "Waist",
-   "Hips"
-  ],
+  "cols": ["EU / FR", "US", "UK", "IT", "Bust", "Waist", "Hips"],
   "rows": [
-   [
-    "34",
-    "2",
-    "6",
-    "36",
-    "38",
-    "78–82 cm",
-    "62–66 cm",
-    "86–90 cm"
-   ],
-   [
-    "36",
-    "4",
-    "8",
-    "38",
-    "40",
-    "82–86 cm",
-    "66–70 cm",
-    "90–94 cm"
-   ],
-   [
-    "38",
-    "6",
-    "10",
-    "40",
-    "42",
-    "86–90 cm",
-    "70–74 cm",
-    "94–98 cm"
-   ],
-   [
-    "40",
-    "8",
-    "12",
-    "42",
-    "44",
-    "90–94 cm",
-    "74–78 cm",
-    "98–102 cm"
-   ],
-   [
-    "42",
-    "10",
-    "14",
-    "44",
-    "46",
-    "94–98 cm",
-    "78–82 cm",
-    "102–106 cm"
-   ],
-   [
-    "44",
-    "12",
-    "16",
-    "46",
-    "48",
-    "98–102 cm",
-    "82–86 cm",
-    "106–110 cm"
-   ]
+   ["34", "2", "6", "38", "78–82 cm", "62–66 cm", "86–90 cm"],
+   ["36", "4", "8", "40", "82–86 cm", "66–70 cm", "90–94 cm"],
+   ["38", "6", "10", "42", "86–90 cm", "70–74 cm", "94–98 cm"],
+   ["40", "8", "12", "44", "90–94 cm", "74–78 cm", "98–102 cm"],
+   ["42", "10", "14", "46", "94–98 cm", "78–82 cm", "102–106 cm"],
+   ["44", "12", "16", "48", "98–102 cm", "82–86 cm", "106–110 cm"]
   ],
   "hot": 2,
-  "note": "Measurements are the EN 13402 bands for each size. In inches, EU 38 is a 34–35.5 in bust, a 27.5–29 in waist and 37–38.5 in hips.",
+  "note": "Measurements follow the EN 13402 dress sizes. In inches, EU 38 is a 34–35.5 in bust, a 27.5–29 in waist and 37–38.5 in hips.",
   "faqs": [
-   [
-    "What is size 38 in US sizes?",
-    "A European 38 is a US 6 in women's clothing. On a French label a 38 is a US 4, and on an Italian label a US 2."
-   ],
-   [
-    "What is size 38 in UK sizes?",
-    "A European 38 is a UK 10. A French 38 is a UK 8 and an Italian 38 is a UK 6."
-   ],
-   [
-    "Is a French 38 the same as an EU 38?",
-    "Usually not: French labels run one size higher, so a French 38 is an EU 36. Some retailers' charts, John Lewis's among them, list both under the same number, so check which country the label follows."
-   ],
-   [
-    "What is an Italian 38 in US sizes?",
-    "About a US 2 / UK 6. Italian labels run two sizes above EU, so an IT 38 is an EU 34."
-   ],
-   [
-    "What are the measurements of an EU 38?",
-    "A bust of 86–90 cm (34–35.5 in), a waist of 70–74 cm (27.5–29 in) and hips of 94–98 cm (37–38.5 in), following EN 13402."
-   ],
-   [
-    "Which jeans waist is an EU 38?",
-    "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."
-   ]
+   ["What is size 38 in US sizes?", "A European or French 38 is a US 6 in women's clothing. On an Italian label, a 38 is a US 2."],
+   ["What is size 38 in UK sizes?", "A European or French 38 is a UK 10. An Italian 38 is a UK 6."],
+   ["Is a French 38 the same as an EU 38?", "Usually yes. Sézane, a French brand, puts its 38 at UK 10 / US 6, the same as EU 38 on UK and US charts, and John Lewis lists both under one number. Nike's chart is an exception: it lists French sizes one step higher (EU 38 = FR 40)."],
+   ["What is an Italian 38 in US sizes?", "About a US 2 / UK 6. Italian labels run two sizes above EU, so an IT 38 is an EU 34."],
+   ["What are the measurements of an EU 38?", "A bust of 86–90 cm (34–35.5 in), a waist of 70–74 cm (27.5–29 in) and hips of 94–98 cm (37–38.5 in), following EN 13402."],
+   ["Which jeans waist is an EU 38?", "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."]
   ]
  },
  "womens-clothing-size-converter": {
   "label": "Compare",
   "heading": "Every size from US 0 to US 18, one row each",
-  "intro": "Read across from the size you know. The five systems move in step, so one row down is one size up in all of them.",
-  "cols": ["US", "UK", "EU", "FR", "IT", "Letter"],
+  "intro": "Read across from the size you know. The systems move in step, so one row down is one size up in all of them.",
+  "cols": ["US", "UK", "EU / FR", "IT", "Letter"],
   "rows": [
-   ["0", "4", "32", "34", "36", "XS"],
-   ["2", "6", "34", "36", "38", "XS"],
-   ["4", "8", "36", "38", "40", "S"],
-   ["6", "10", "38", "40", "42", "S"],
-   ["8", "12", "40", "42", "44", "M"],
-   ["10", "14", "42", "44", "46", "M"],
-   ["12", "16", "44", "46", "48", "L"],
-   ["14", "18", "46", "48", "50", "L"],
-   ["16", "20", "48", "50", "52", "XL"],
-   ["18", "22", "50", "52", "54", "XL"]
+   ["0", "4", "32", "36", "XS"],
+   ["2", "6", "34", "38", "XS"],
+   ["4", "8", "36", "40", "S"],
+   ["6", "10", "38", "42", "S"],
+   ["8", "12", "40", "44", "M"],
+   ["10", "14", "42", "46", "M"],
+   ["12", "16", "44", "48", "L"],
+   ["14", "18", "46", "50", "L"],
+   ["16", "20", "48", "52", "XL"],
+   ["18", "22", "50", "54", "XL"]
   ],
   "hot": 3,
-  "note": "UK = US + 4, EU = US + 32, FR = EU + 2, IT = EU + 4. Nike's and John Lewis's women's charts use the same UK, US and EU steps; a brand's own chart can still sit one size off.",
+  "note": "UK = US + 4, EU = US + 32, IT = EU + 4. French labels usually carry the EU number (Sézane, John Lewis); Nike's chart lists them one size higher. Nike, John Lewis, M&S, Next and Gap charts use the same UK, US and EU steps; a brand's own chart can still sit one size off.",
   "faqs": [
    ["How do you convert UK sizes to US sizes?", "Subtract 4 from the UK size: a UK 12 is a US 8. To go from US to UK, add 4."],
    ["What is a UK 10 in US sizes?", "A UK 10 is a US 6, which is also an EU 38. It is usually a small."],
@@ -261,7 +180,30 @@
    ["What is a UK 16 in US sizes?", "A UK 16 is a US 12, which is also an EU 44. It is usually a large."],
    ["What is a US 0 in UK sizes?", "A US 0 is a UK 4, which is also an EU 32. It is the smallest size on most women's charts."],
    ["What is an EU 44 in US sizes?", "An EU 44 is a US 12 and a UK 16."],
-   ["How do you convert EU sizes to UK sizes?", "Subtract 28 from the EU size: an EU 40 is a UK 12. On a French label subtract 30, because French sizes run one size higher."]
+   ["How do you convert EU sizes to UK sizes?", "Subtract 28 from the EU size: an EU 40 is a UK 12. French labels usually use the same numbers. On an Italian label subtract 32, because Italian sizes run two sizes higher."]
+  ]
+ },
+ "eu-39-shoe-size-in-us": {
+  "label": "Compare",
+  "heading": "How do Nike and Birkenstock label the same EU size?",
+  "intro": "These are the two brands' own women's charts, read in December 2026. They agree in the middle of the scale and drift apart at both ends, which is why the main table gives ranges.",
+  "cols": ["EU", "Nike US women", "Nike UK", "Birkenstock US women"],
+  "rows": [
+   ["35", "4.5", "2", "4–4.5"],
+   ["36", "5.5", "3", "5–5.5"],
+   ["37", "No whole 37", "—", "6–6.5"],
+   ["38", "7", "4.5", "7–7.5"],
+   ["39", "8", "5.5", "8–8.5"],
+   ["40", "8.5", "6", "9–9.5"],
+   ["41", "9.5", "7", "10–10.5"],
+   ["42", "10", "7.5", "11–11.5"]
+  ],
+  "hot": 4,
+  "note": "Nike makes no whole EU 37; its EU 37.5 is US 6.5 / UK 4. Birkenstock's chart has no UK column and gives its rule as US women's size + 31 = EU size.",
+  "faqs": [
+   ["Is EU 39 a UK 5.5 or a UK 6?", "Both appear. Nike labels EU 39 as UK 5.5, and many general conversion charts give UK 6. Use the brand's own chart, or go by foot length: about 24.5–25.0 cm."],
+   ["Is EU 42 a US women's 10 or 11?", "It depends on the brand. Nike labels EU 42 as US women's 10, and Birkenstock labels it 11–11.5. At the ends of the scale, check the brand's chart before you order."],
+   ["What is EU 37 in US women's shoes?", "About US 6–7. Birkenstock labels EU 37 as US 6–6.5. Nike makes no whole 37, and its EU 37.5 is a US 6.5."]
   ]
  }
 }

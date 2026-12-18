@@ -1,14 +1,14 @@
 [
  {
   "slug": "womens-clothing-size-converter",
-  "answer": "<b>US 6 = UK 10 = EU 38 = FR 40 = IT 42</b>, environ une taille S. Les tailles UK sont décalées de 4 au-dessus des US, et les EU de 28 au-dessus des UK. Entre deux tailles, fiez-vous à vos mesures et pas seulement aux étiquettes.",
+  "answer": "<b>US 6 = UK 10 = EU 38 = IT 42</b>, environ une taille S. Les tailles UK sont décalées de 4 au-dessus des US, et les EU de 28 au-dessus des UK ; les étiquettes françaises portent généralement le chiffre EU. Entre deux tailles, fiez-vous à vos mesures et pas seulement aux étiquettes.",
   "decision": "Si vos mesures tombent sur deux lignes, choisissez selon le vêtement : pour une robe, la poitrine et les hanches ; pour un pantalon, la taille et les hanches ; pour une maille extensible, vous pouvez prendre la taille en dessous.",
-  "mistakes": "Considérer que FR et EU sont identiques ; se fier à une taille en lettres sans prendre ses mesures ; oublier les tailles flatteuses pratiquées par les marques.",
-  "why": "Les cinq systèmes sont de simples décalages les uns par rapport aux autres, pas des morphologies différentes : le UK se situe 4 au-dessus du US, le EU 28 au-dessus du UK, le FR 2 au-dessus du EU et le IT 4 au-dessus du EU. Ces décalages restent valables sur tout le tableau, mais pas le patron de base de chaque marque : c’est donc la colonne poitrine qui départage.",
+  "mistakes": "Lire une taille italienne comme un chiffre EU ; se fier à une taille en lettres sans prendre ses mesures ; oublier les tailles flatteuses pratiquées par les marques.",
+  "why": "Les systèmes sont de simples décalages les uns par rapport aux autres, pas des morphologies différentes : le UK se situe 4 au-dessus du US, le EU 28 au-dessus du UK et le IT 4 au-dessus du EU, tandis que les étiquettes françaises portent généralement le même chiffre que le EU. Ces décalages restent valables sur tout le tableau, mais pas le patron de base de chaque marque : c’est donc la colonne poitrine qui départage.",
   "expect": "Attendez-vous à ce que la ligne soit juste pour la plupart des enseignes grand public, et décalée d’une taille pour les quelques marques qui taillent large. Si une marque indique les mesures du vêtement, comparez-les à une pièce que vous possédez déjà plutôt qu’à l’étiquette.",
   "check": [
    "Poitrine, taille et hanches en cm",
-   "Le système indiqué sur le vêtement : EU ou FR ?",
+   "Le système indiqué sur le vêtement : EU/FR ou IT ?",
    "La matière : chaîne et trame ou extensible",
    "Le tableau de la marque, si elle en publie un"
   ],
@@ -54,41 +54,41 @@
   "extra": {
    "label": "Comparer",
    "heading": "Toutes les tailles du US 0 au US 18, ligne par ligne",
-   "intro": "Partez de la taille que vous connaissez et lisez la ligne. Les cinq systèmes avancent au même rythme : une ligne plus bas, c’est une taille au-dessus dans chacun.",
-   "cols": ["US", "UK", "EU", "FR", "IT", "Lettre"],
+   "intro": "Partez de la taille que vous connaissez et lisez la ligne. Les systèmes avancent au même rythme : une ligne plus bas, c’est une taille au-dessus dans chacun.",
+   "cols": ["US", "UK", "EU / FR", "IT", "Lettre"],
    "rows": [
-    ["0", "4", "32", "34", "36", "XS"],
-    ["2", "6", "34", "36", "38", "XS"],
-    ["4", "8", "36", "38", "40", "S"],
-    ["6", "10", "38", "40", "42", "S"],
-    ["8", "12", "40", "42", "44", "M"],
-    ["10", "14", "42", "44", "46", "M"],
-    ["12", "16", "44", "46", "48", "L"],
-    ["14", "18", "46", "48", "50", "L"],
-    ["16", "20", "48", "50", "52", "XL"],
-    ["18", "22", "50", "52", "54", "XL"]
+    ["0", "4", "32", "36", "XS"],
+    ["2", "6", "34", "38", "XS"],
+    ["4", "8", "36", "40", "S"],
+    ["6", "10", "38", "42", "S"],
+    ["8", "12", "40", "44", "M"],
+    ["10", "14", "42", "46", "M"],
+    ["12", "16", "44", "48", "L"],
+    ["14", "18", "46", "50", "L"],
+    ["16", "20", "48", "52", "XL"],
+    ["18", "22", "50", "54", "XL"]
    ],
-   "note": "UK = US + 4, EU = US + 32, FR = EU + 2, IT = EU + 4. Les tableaux femme de Nike et de John Lewis suivent les mêmes pas pour le UK, le US et le EU ; le tableau d’une marque peut tout de même décaler d’une taille.",
+   "note": "UK = US + 4, EU = US + 32, IT = EU + 4. Les étiquettes françaises portent généralement le chiffre EU (Sézane, John Lewis) ; le tableau de Nike les décale d’une taille vers le haut. Les tableaux de Nike, John Lewis, M&S, Next et Gap suivent les mêmes pas pour le UK, le US et le EU ; le tableau d’une marque peut tout de même décaler d’une taille.",
    "faqs": [
     ["Comment convertir une taille UK en taille US ?", "Retirez 4 à la taille UK : un UK 12 est un US 8. Pour passer du US au UK, ajoutez 4."],
-    ["À quoi correspond un UK 10 en taille US ?", "Un UK 10 est un US 6, soit un EU 38 ou un 40 français. C’est généralement un S."],
-    ["À quoi correspond un UK 12 en taille US ?", "Un UK 12 est un US 8, soit un EU 40 ou un 42 français. C’est généralement un M."],
-    ["À quoi correspond un UK 16 en taille US ?", "Un UK 16 est un US 12, soit un EU 44 ou un 46 français. C’est généralement un L."],
-    ["À quoi correspond un US 0 en taille UK ?", "Un US 0 est un UK 4, soit un EU 32 ou un 34 français. C’est la plus petite taille de la plupart des tableaux femme."],
+    ["À quoi correspond un UK 10 en taille US ?", "Un UK 10 est un US 6, soit un 38 français ou EU. C’est généralement un S."],
+    ["À quoi correspond un UK 12 en taille US ?", "Un UK 12 est un US 8, soit un 40 français ou EU. C’est généralement un M."],
+    ["À quoi correspond un UK 16 en taille US ?", "Un UK 16 est un US 12, soit un 44 français ou EU. C’est généralement un L."],
+    ["À quoi correspond un US 0 en taille UK ?", "Un US 0 est un UK 4, soit un 32 français ou EU. C’est la plus petite taille de la plupart des tableaux femme."],
     ["À quoi correspond un EU 44 en taille US ?", "Un EU 44 est un US 12 et un UK 16."],
-    ["Comment convertir une taille EU en taille UK ?", "Retirez 28 à la taille EU : un EU 40 est un UK 12. Sur une étiquette française, retirez 30, car les tailles françaises sont décalées d’un cran vers le haut."]
+    ["Comment convertir une taille EU en taille UK ?", "Retirez 28 à la taille EU : un EU 40 est un UK 12. Les étiquettes françaises portent généralement les mêmes chiffres. Sur une étiquette italienne, retirez 32, car les tailles italiennes sont décalées de deux crans vers le haut."]
    ]
   }
  },
  {
   "slug": "eu-38-clothing-size-in-us",
-  "answer": "<b>Vêtement EU 38 = US 6, UK 10, FR 40, IT 42</b> — environ une taille S. Il convient à un tour de poitrine d’environ 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm. Il s’agit de tailles de robes et de vêtements, pas de pointures.",
+  "answer": "<b>Vêtement EU 38 = US 6, UK 10, IT 42</b> — environ une taille S. Un 38 français désigne généralement la même taille. Il convient à un tour de poitrine d’environ 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm. Il s’agit de tailles de robes et de vêtements, pas de pointures.",
   "decision": "Robe structurée : prenez la taille au-dessus. Maille extensible : restez sur le EU 38.",
-  "mistakes": "Confondre le EU 38 en vêtements avec le EU 38 en chaussures ; croire qu’un FR 38 correspond à la même morphologie.",
-  "why": "Un 38 sur une étiquette allemande ou néerlandaise et un 38 sur une étiquette française ne désignent pas le même vêtement : les tailles françaises sont décalées d’un cran vers le haut, si bien qu’un 38 français se rapproche d’un EU 36. Cette différence, ajoutée à la pointure qui porte le même numéro, explique la plupart des erreurs de commande dans cette taille.",
+  "mistakes": "Confondre le EU 38 en vêtements avec le EU 38 en chaussures ; croire qu’un 38 italien désigne la même taille.",
+  "why": "Sur la plupart des tableaux, un 38 français et un EU 38 désignent la même taille : Sézane, marque française, place son 38 au UK 10 / US 6, et John Lewis range les deux sous le même chiffre. Les tableaux divergent toutefois à la marge : Nike décale les tailles françaises d’un cran vers le haut (EU 38 = FR 40), et Sézane fait correspondre son 38 à un 36 allemand. Ces écarts, ajoutés à la pointure qui porte le même numéro, expliquent la plupart des erreurs de commande dans cette taille : vérifiez les mensurations quand le tableau n’est pas celui de la marque.",
   "expect": "Comptez qu’un EU 38 convient à un tour de poitrine d’environ 86–90 cm (34–35,5 pouces). Si votre poitrine se situe dans cette fourchette mais que vos hanches relèvent de la ligne suivante, achetez en fonction de la mesure la plus grande pour les tissus chaîne et trame.",
   "check": [
-   "Le pays sur l’étiquette : 38 DE/NL ou 38 FR",
+   "Le pays sur l’étiquette : 38 EU/FR ou 38 IT",
    "Un tour de poitrine entre 86 et 90 cm",
    "Une fiche produit de vêtement, pas de chaussures",
    "La part de fibres extensibles sur l’étiquette de composition"
@@ -100,7 +100,7 @@
    ],
    [
     "Étiquette FR",
-    "indique 40"
+    "généralement 38"
    ],
    [
     "Étiquette IT",
@@ -136,104 +136,23 @@
    "label": "Comparer",
    "heading": "Le EU 38 et les tailles voisines",
    "intro": "Une taille représente un pas de 4 cm à la poitrine, à la taille et aux hanches. Si l’une de vos mesures tombe dans la ligne suivante, cette ligne est votre taille pour les tissus chaîne et trame.",
-   "cols": [
-    "EU",
-    "US",
-    "UK",
-    "FR",
-    "IT",
-    "Poitrine",
-    "Tour de taille",
-    "Hanches"
-   ],
+   "cols": ["EU / FR", "US", "UK", "IT", "Poitrine", "Tour de taille", "Hanches"],
    "rows": [
-    [
-     "34",
-     "2",
-     "6",
-     "36",
-     "38",
-     "78–82 cm",
-     "62–66 cm",
-     "86–90 cm"
-    ],
-    [
-     "36",
-     "4",
-     "8",
-     "38",
-     "40",
-     "82–86 cm",
-     "66–70 cm",
-     "90–94 cm"
-    ],
-    [
-     "38",
-     "6",
-     "10",
-     "40",
-     "42",
-     "86–90 cm",
-     "70–74 cm",
-     "94–98 cm"
-    ],
-    [
-     "40",
-     "8",
-     "12",
-     "42",
-     "44",
-     "90–94 cm",
-     "74–78 cm",
-     "98–102 cm"
-    ],
-    [
-     "42",
-     "10",
-     "14",
-     "44",
-     "46",
-     "94–98 cm",
-     "78–82 cm",
-     "102–106 cm"
-    ],
-    [
-     "44",
-     "12",
-     "16",
-     "46",
-     "48",
-     "98–102 cm",
-     "82–86 cm",
-     "106–110 cm"
-    ]
+    ["34", "2", "6", "38", "78–82 cm", "62–66 cm", "86–90 cm"],
+    ["36", "4", "8", "40", "82–86 cm", "66–70 cm", "90–94 cm"],
+    ["38", "6", "10", "42", "86–90 cm", "70–74 cm", "94–98 cm"],
+    ["40", "8", "12", "44", "90–94 cm", "74–78 cm", "98–102 cm"],
+    ["42", "10", "14", "46", "94–98 cm", "78–82 cm", "102–106 cm"],
+    ["44", "12", "16", "48", "98–102 cm", "82–86 cm", "106–110 cm"]
    ],
-   "note": "Les mensurations sont les fourchettes de la norme EN 13402 pour chaque taille.",
+   "note": "Les mensurations suivent les tailles de robe de la norme EN 13402.",
    "faqs": [
-    [
-     "À quoi correspond une taille 38 en tailles américaines ?",
-     "Un 38 européen est un US 6 en vêtements femme. Sur une étiquette française, un 38 est un US 4 ; sur une étiquette italienne, un US 2."
-    ],
-    [
-     "À quoi correspond une taille 38 en tailles britanniques ?",
-     "Un 38 européen est un UK 10. Un 38 français est un UK 8 et un 38 italien un UK 6."
-    ],
-    [
-     "Un 38 français est-il identique à un EU 38 ?",
-     "En général non : les étiquettes françaises taillent un cran au-dessus, si bien qu’un 38 français est un EU 36. Certains tableaux de marques, dont celui de John Lewis, donnent le même chiffre aux deux : vérifiez le pays que suit l’étiquette."
-    ],
-    [
-     "À quoi correspond un 38 italien en tailles américaines ?",
-     "Environ US 2 / UK 6. Les étiquettes italiennes taillent deux crans au-dessus du EU : un IT 38 est un EU 34."
-    ],
-    [
-     "Quelles sont les mensurations d’un EU 38 ?",
-     "Un tour de poitrine de 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm, d’après la norme EN 13402."
-    ],
-    [
-     "Quelle taille de jean correspond à un EU 38 ?",
-     "Environ W28, soit un tour de taille indiqué de 28 pouces (71 cm). La hauteur de taille et l’élasticité changent le tombé : mesurez un jean qui vous va."
-    ]
+    ["À quoi correspond une taille 38 en tailles américaines ?", "Un 38 français ou européen est un US 6 en vêtements femme. Sur une étiquette italienne, un 38 est un US 2."],
+    ["À quoi correspond une taille 38 en tailles britanniques ?", "Un 38 français ou européen est un UK 10. Un 38 italien est un UK 6."],
+    ["Un 38 français est-il identique à un EU 38 ?", "En général oui. Sézane, marque française, place son 38 au UK 10 / US 6, comme le EU 38 des tableaux britanniques et américains, et John Lewis range les deux sous le même chiffre. Le tableau de Nike fait exception : il décale les tailles françaises d’un cran vers le haut (EU 38 = FR 40)."],
+    ["À quoi correspond un 38 italien en tailles américaines ?", "Environ US 2 / UK 6. Les étiquettes italiennes taillent deux crans au-dessus du EU : un IT 38 est un EU 34."],
+    ["Quelles sont les mensurations d’un EU 38 ?", "Un tour de poitrine de 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm, d’après la norme EN 13402."],
+    ["Quelle taille de jean correspond à un EU 38 ?", "Environ W28, soit un tour de taille indiqué de 28 pouces (71 cm). La hauteur de taille et l’élasticité changent le tombé : mesurez un jean qui vous va."]
    ]
   }
  },
@@ -302,7 +221,7 @@
      "Non indiqué"
     ]
    ],
-   "note": "Les chiffres EN 13402 proviennent du résumé publié de la norme. Nike indique des pouces ; les centimètres sont convertis.",
+   "note": "Les chiffres EN 13402 proviennent du résumé publié de la norme. Elle définit chaque lettre par le seul tour de poitrine ; les tours de taille et de hanches indiqués sont ceux des deux tailles de robe comprises dans cette fourchette. Nike indique des pouces ; les centimètres sont convertis.",
    "faqs": [
     [
      "À quels chiffres correspond un M ?",
@@ -326,7 +245,7 @@
     ],
     [
      "Quel tour de taille correspond à un M ?",
-     "Environ 74–82 cm (29–32 pouces). La norme EN 13402 associe le M à un tour de taille de 74–82 cm, et le tableau femme de Nike indique 29–31,5 pouces."
+     "Environ 74–82 cm (29–32 pouces). La norme EN 13402 ne définit le M que par le tour de poitrine ; les deux tailles de robe comprises dans cette fourchette ont un tour de taille de 74–82 cm, et le tableau femme de Nike indique 29–31,5 pouces."
     ],
     [
      "À quoi correspond un M en cm ?",
@@ -390,11 +309,11 @@
  },
  {
   "slug": "eu-39-shoe-size-in-us",
-  "answer": "<b>Les pointures EU 35–42 vont environ du US femme 5–11 et du UK 2.5–8.5.</b> Un EU 39 équivaut généralement à un US 8–8.5 / UK 6 ; servez-vous de la longueur du pied en centimètres pour trancher entre deux fourchettes du tableau.",
+  "answer": "<b>Les pointures EU 35–42 vont environ du US femme 4 au 11.5 et du UK 2 au 8.5.</b> Un EU 39 équivaut généralement à un US 8–8.5 et à un UK 5.5–6. Aux extrémités de l’échelle, les marques peuvent différer d’une pointure entière : fiez-vous à la longueur du pied en centimètres.",
   "decision": "Partez d’abord de la fourchette en centimètres ; entre deux pointures, un pied large ou un bout fermé peut demander la plus grande.",
   "mistakes": "Convertir à partir de l’étiquette d’une autre chaussure ; mesurer le matin, quand les pieds sont au plus fin.",
   "why": "Les pointures EU se comptent en points de Paris, soit deux tiers de centimètre, alors que les pointures US et UK se comptent en tiers de pouce à partir de points de départ différents. Les échelles ne coïncident jamais exactement : voilà pourquoi un EU 39 correspond à la fois au US 8 et au US 8.5.",
-  "expect": "Attendez-vous à une demi-pointure d’écart d’une marque à l’autre. La longueur du pied en centimètres, mesurée debout et le soir, permet de trancher : environ 24.5–25.0 cm correspond à un EU 39.",
+  "expect": "Attendez-vous à une demi-pointure d’écart d’une marque à l’autre, et jusqu’à une pointure entière en EU 35 et EU 42. La longueur du pied en centimètres, mesurée debout et le soir, permet de trancher : environ 24.5–25.0 cm correspond à un EU 39.",
   "check": [
    "La longueur du pied le plus long, debout",
    "Une mesure prise en fin de journée",
@@ -438,6 +357,28 @@
      "EU 41",
      "25.7–26.4 cm"
     ]
+   ]
+  },
+  "extra": {
+   "label": "Comparer",
+   "heading": "Comment Nike et Birkenstock étiquettent-ils la même pointure EU ?",
+   "intro": "Voici les tableaux femme des deux marques, consultés en décembre 2026. Ils concordent au milieu de l’échelle et s’écartent aux deux extrémités : c’est pourquoi le tableau principal donne des fourchettes.",
+   "cols": ["EU", "Nike US femme", "Nike UK", "Birkenstock US femme"],
+   "rows": [
+    ["35", "4.5", "2", "4–4.5"],
+    ["36", "5.5", "3", "5–5.5"],
+    ["37", "Pas de 37 entier", "—", "6–6.5"],
+    ["38", "7", "4.5", "7–7.5"],
+    ["39", "8", "5.5", "8–8.5"],
+    ["40", "8.5", "6", "9–9.5"],
+    ["41", "9.5", "7", "10–10.5"],
+    ["42", "10", "7.5", "11–11.5"]
+   ],
+   "note": "Nike ne propose pas de 37 entier ; son EU 37.5 correspond au US 6.5 / UK 4. Le tableau de Birkenstock n’a pas de colonne UK et donne sa règle : pointure US femme + 31 = pointure EU.",
+   "faqs": [
+    ["Un EU 39 est-il un UK 5.5 ou un UK 6 ?", "Les deux existent. Nike étiquette le EU 39 en UK 5.5, et beaucoup de tableaux de conversion généraux donnent UK 6. Suivez le tableau de la marque, ou fiez-vous à la longueur du pied : environ 24.5–25.0 cm."],
+    ["Un EU 42 est-il un US femme 10 ou 11 ?", "Cela dépend de la marque. Nike étiquette le EU 42 en US femme 10, et Birkenstock en 11–11.5. Aux extrémités de l’échelle, vérifiez le tableau de la marque avant de commander."],
+    ["À quelle pointure US femme correspond un EU 37 ?", "Environ US 6–7. Birkenstock étiquette le EU 37 en US 6–6.5. Nike ne propose pas de 37 entier, et son EU 37.5 est un US 6.5."]
    ]
   }
  },

@@ -2,7 +2,7 @@
   {
     "slug": "womens-clothing-size-converter",
     "title": "Größenumrechner für Damenkleidung: Tabelle UK, US, EU, FR & IT",
-    "quick": "US 6 = UK 10 = EU 38 = FR 40 = IT 42, etwa Buchstabe S.",
+    "quick": "US 6 = UK 10 = EU 38 (französische 38) = IT 42, etwa Buchstabe S.",
     "steps": [
       "Finde die Größe, die du kennst",
       "Lies die Zeile quer",
@@ -23,7 +23,7 @@
   {
     "slug": "eu-38-clothing-size-in-us",
     "title": "Größe 38 (EU) in US & UK: Umrechnung für Damenbekleidung",
-    "quick": "EU 38 Kleidung = US 6, UK 10, FR 40, IT 42 — etwa Buchstabe S; Brustumfang 86–90 cm.",
+    "quick": "EU 38 Kleidung (französische 38) = US 6, UK 10, IT 42 — etwa Buchstabe S; Brustumfang 86–90 cm.",
     "steps": [
       "Bestätige: Kleidung, nicht Schuhe",
       "Vergleiche Brustumfang 86–90 cm",
@@ -86,7 +86,7 @@
   {
     "slug": "eu-39-shoe-size-in-us",
     "title": "Damen Schuhgrößen EU 35 bis 42: US, UK und cm",
-    "quick": "EU 35 bis 42 entsprechen ungefähr US Damen 5 bis 11 und UK 2,5 bis 8,5. EU 39 ist meist US 8–8,5 / UK 6; die Fußlänge hilft bei der Auswahl.",
+    "quick": "EU 35 bis 42 entsprechen ungefähr US Damen 4 bis 11,5 und UK 2 bis 8,5. EU 39 ist meist US 8–8,5 und UK 5,5–6; die Fußlänge hilft bei der Auswahl.",
     "steps": [
       "Fuß Ferse bis Zehen messen",
       "0,5 cm Tragezugabe addieren",
