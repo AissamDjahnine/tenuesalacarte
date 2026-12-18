@@ -2,17 +2,13 @@
 import html, json, pathlib, shutil
 import pathlib as _pathlib
 ROOT=pathlib.Path(__file__).parent
+import sys; sys.dont_write_bytecode=True
+import chrome
 CSS="""
 :root{--ink:#1d1430;--paper:#ffffff;--white:#fff;--accent:#6c3df5;--rose:#ffd166;--grey:#6f6880;--line:#eee7f5;--sand:#f4efff}
 *{box-sizing:border-box}body{margin:0;background:#ffffff;color:var(--ink);font-family:Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.65}
 a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}
 .mono{font-family:ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
-.top{position:sticky;top:0;z-index:20;height:80px;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;padding:0 34px}
-.logo{display:flex;align-items:center;gap:10px;min-height:44px;flex:none;color:var(--ink);font-family:Georgia,serif;font-size:21px;font-weight:700;white-space:nowrap}.logo-mark{width:38px;height:38px;flex:none}.logo-text{color:var(--ink)}
-.primary-nav{display:flex;align-items:center;gap:2px;min-width:0;font-size:13px}.primary-nav a,.language-switcher a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;border-radius:999px;white-space:nowrap;transition:background .15s,color .15s}.primary-nav a:hover,.language-switcher a:hover{background:var(--sand);color:#4d27c5}.primary-nav a[aria-current="page"]{background:var(--sand);color:#4d27c5;font-weight:700}
-.header-controls{display:flex;align-items:center;gap:8px;flex:none}.language-switcher{display:flex;align-items:center;gap:2px;font:700 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em}.language-switcher a{min-width:44px;padding:0 9px}.language-switcher a[aria-current="page"]{background:#6c3df5;color:#fff}.mobile-menu{display:none;position:relative}.mobile-menu summary{display:flex;align-items:center;justify-content:center;width:44px;height:44px;list-style:none;border-radius:50%;cursor:pointer}.mobile-menu summary::-webkit-details-marker{display:none}.menu-icon,.menu-icon:before,.menu-icon:after{display:block;position:relative;width:18px;height:2px;background:var(--ink);border-radius:2px}.menu-icon:before,.menu-icon:after{content:"";position:absolute;left:0}.menu-icon:before{top:-6px}.menu-icon:after{top:6px}.mobile-panel{position:absolute;top:calc(100% + 10px);right:0;display:grid;gap:4px;width:min(320px,calc(100vw - 32px));padding:10px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 40px rgba(29,20,48,.14)}.mobile-panel a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px}.mobile-panel a:hover,.mobile-panel a[aria-current="page"]{background:var(--sand);color:#4d27c5}.top a:focus-visible,.mobile-menu summary:focus-visible{outline:3px solid #6c3df5;outline-offset:3px}
-@media(max-width:960px){.top{padding:0 20px;gap:12px}.primary-nav{display:none}.mobile-menu{display:block}}
-@media(max-width:600px){.top{height:72px;padding:0 16px}.logo-text{display:none}}
 .hero>*{min-width:0}h1{overflow-wrap:break-word;hyphens:auto}.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:22px;padding:26px;max-width:1420px;margin:auto;align-items:stretch}@media(max-width:900px){.hero{grid-template-columns:1fr;padding:16px}}
 .copy{padding:48px 44px;background:#6c3df5;color:#fff;border-radius:38px}.copy .crumb{color:#fff;font-size:13px;margin-bottom:24px}.copy .mono{color:#fff!important}
 h1{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(42px,5.6vw,78px);line-height:.98;letter-spacing:-.03em;margin:14px 0}
@@ -29,10 +25,10 @@ h2{font-family:Inter,Helvetica,Arial,sans-serif;font-weight:800;font-size:clamp(
 .kit{background:linear-gradient(140deg,#f4efff,#ffe9f1);border-radius:32px;padding:32px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 .btn{display:inline-block;background:#ff5d8f;color:#1d1430;border-radius:999px;padding:13px 20px;font-weight:700}
 .diagram{background:#fff;border:1px solid var(--line);border-radius:32px;padding:30px;box-shadow:0 14px 34px rgba(80,40,160,.08)}
-footer{background:#1d1430;color:#fff;padding:44px 34px;margin-top:60px;border-radius:38px 38px 0 0}
 select,input{padding:13px;border:1px solid var(--line);border-radius:999px;background:white;font-size:16px;margin:6px 8px 6px 0}
 .calc{background:#fff;border:1px solid var(--line);border-radius:32px;padding:30px;box-shadow:0 14px 34px rgba(80,40,160,.08)}.calc-out{font-family:Georgia,serif;font-size:42px;margin-top:14px}
 """
+CSS+=chrome.CSS
 # slug,title,cluster,image,answer,table[(cols)],rows,steps,decision,mistakes,faqs,kit
 P=[]
 def add(slug,title,cluster,img,answer,cols,rows,steps,decision,mistakes,faqs,kit="Soft tape measure, mesh wash bag and a basic repair kit cover most jobs in this guide."):
@@ -942,11 +938,8 @@ def alternate_links(slug=""):
     slug=slug.strip("/")
     paths={"en":"/"+(slug+"/" if slug else ""),"fr":"/fr/"+(slug+"/" if slug else ""),"de":"/de/"+(slug+"/" if slug else ""),"x-default":"/"+(slug+"/" if slug else "")}
     return "".join(f'<link rel="alternate" hreflang="{locale}" href="https://tenuesalacarte.com{path}">' for locale,path in paths.items())
-def header_html(slug="",active="",lang="en",labels=NAV_LABELS):
-    slug=slug.strip("/")
-    nav="".join('<a href="/{}/"{}>{}</a>'.format(path,' aria-current="page"' if active==path else "",label) for path,label in labels.items())
-    languages="".join('<a href="/{}{}" lang="{}"{}>{}</a>'.format((locale+"/") if locale else "",(slug+"/") if slug else "",locale or "en",' aria-current="page"' if lang==(locale or "en") else "",(locale or "en").upper()) for locale in ("", "fr", "de"))
-    return f'''<header class="top"><a class="logo" href="/" aria-label="Tenues à la Carte home"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><nav class="primary-nav" aria-label="Main navigation">{nav}</nav><div class="header-controls"><nav class="language-switcher" aria-label="Choose language">{languages}</nav><details class="mobile-menu"><summary aria-label="Open navigation menu"><span class="menu-icon"></span></summary><nav class="mobile-panel" aria-label="Mobile navigation">{nav}</nav></details></div></header>'''
+def header_html(slug="",active="",lang="en",labels=None): return chrome.header(lang,slug,active)
+def hub_counts(): return {h:sum(p["cluster"]==chrome.CLUSTER_OF[h] for p in P) for h in chrome.HUBS}
 # Same-section links rotate through the section (the next three guides), so every guide is linked from
 # its neighbours instead of all guides pointing at the same three. related.json adds three hand-picked
 # guides from other sections.
@@ -1272,7 +1265,7 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"
 <section><span class="mono" style="color:var(--accent)">FAQ</span><h2>Quick answers</h2><div class="faq">{faqs}</div></section>
 <section><span class="mono" style="color:var(--accent)">Next guides</span><h2>Keep going</h2><div class="grid">{related(p)}</div></section>
 <section><span class="mono" style="color:var(--accent)">Related</span><h2>From other sections</h2><div class="grid">{related_cross(p)}</div></section>
-</div></main><footer><p style="color:#aaa59a">Size · Fabric · Care · Repair — visual answers, honest ranges, verified 13 Dec 2026.</p><p><a href="../about/">About</a> · <a href="../editorial-standards/">Editorial standards</a> · <a href="../affiliate-disclosure/">Affiliate disclosure</a> · <a href="../privacy/">Privacy</a> · <a href="../contact/">Contact</a></p></footer></body></html>"""
+</div></main>{chrome.footer('en',hub_counts(),p['slug'])}</body></html>"""
 import re
 for p in P:
     d=ROOT/p['slug']; d.mkdir(exist_ok=True); (d/'index.html').write_text(page(p))
@@ -1292,16 +1285,19 @@ def kit_section():
 HUB_CTA={'':('womens-clothing-size-converter','Convert my size'),'fabric-care':('laundry-care-symbols-chart','Read a care label'),
 'stains':('stain-removal-chart','Find my stain'),'alteration-costs':('clothing-alteration-price-list','See the price list')}
 def listing(slug,title,cluster,img,intro,items):
-    cards="".join(f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>' for x in items)
+    card=lambda x:f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(x["cluster"])}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>'
+    cards="".join(card(x) for x in items)
+    home=slug==""
+    if home: body=chrome.home_sections('en',hub_counts(),{h:"".join(card(x) for x in [p for p in P if p['cluster']==chrome.CLUSTER_OF[h]][:3]) for h in chrome.HUBS})
     prefix="../" if slug else ""
     overview=f'<section><span class="mono" style="color:var(--accent)">Deep dive</span><h2>The complete picture</h2><p style="font-size:18px;max-width:880px">{esc(cluster_info(cluster)[1])}</p></section>' if slug in ("sizes","fabric-care","stains","alteration-costs") else ""
     canonical=f"https://tenuesalacarte.com/{slug+'/' if slug else ''}"
     html_doc=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
-<main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}{HUB_CTA.get(slug,HUB_CTA[''])[0]}/">{HUB_CTA.get(slug,HUB_CTA[''])[1]} ↗</a></p></div>
-<div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(items)} visual guides</label></div></div>
-<div class="wrap">{kit_section() if slug=="tools" else ""}<section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">{cards}</div></section>{overview}</div></main>
-<footer><p style="color:#aaa59a">Size · Fabric · Care · Repair</p><p><a href="{prefix}about/">About</a> · <a href="{prefix}editorial-standards/">Editorial standards</a> · <a href="{prefix}affiliate-disclosure/">Affiliate disclosure</a> · <a href="{prefix}privacy/">Privacy</a> · <a href="{prefix}contact/">Contact</a></p></footer></body></html>"""
+<main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p>{chrome.hero_search('en') if home else ''}<p><a class="btn" href="{prefix}{HUB_CTA.get(slug,HUB_CTA[''])[0]}/">{HUB_CTA.get(slug,HUB_CTA[''])[1]} ↗</a></p></div>
+<div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(P) if home else len(items)} visual guides</label></div></div>
+<div class="wrap">{body if home else (kit_section() if slug=="tools" else "")+'<section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">'+cards+'</div></section>'+overview}</div></main>
+{chrome.footer('en',hub_counts(),slug)}</body></html>"""
     d=ROOT/slug if slug else ROOT; d.mkdir(exist_ok=True); (d/'index.html').write_text(html_doc)
 listing("","Find your size. Keep the dress.","Home","dresses.webp","Visual guides for dresses, shirts, knitwear, jeans and shoes — convert the size, decode the fabric, wash it correctly, repair it for less.",P[:12])
 listing("sizes","Sizes & Converters","Sizes","measuring.webp","US, UK, EU, FR and IT clothing, jeans, shoes, bras, rings and accessories — with measurements and honest ranges.",[p for p in P if p['cluster']=="Sizes"])
@@ -1322,12 +1318,14 @@ for slug,title,sub,body in TRUST:
     (d/'index.html').write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} | Tenues à la Carte</title><meta name="description" content="{sub}"><link rel="canonical" href="https://tenuesalacarte.com/{slug}/">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
 <main><div class="wrap"><section><span class="mono" style="color:var(--accent)">Trust</span><h1 style="font-size:clamp(40px,6vw,72px)">{title}</h1><p style="font-size:21px">{sub}</p><p style="font-size:18px;max-width:860px">{body}</p><p style="color:var(--grey)">Last updated 13 Dec 2026.</p></section></div></main>
-<footer><p style="color:#aaa59a">Size · Fabric · Care · Repair</p><p><a href="../about/">About</a> · <a href="../editorial-standards/">Editorial standards</a> · <a href="../affiliate-disclosure/">Affiliate disclosure</a> · <a href="../privacy/">Privacy</a> · <a href="../contact/">Contact</a></p></footer></body></html>""")
+{chrome.footer('en',hub_counts(),slug)}</body></html>""")
 
 urls=["https://tenuesalacarte.com/"]+[f"https://tenuesalacarte.com/{s}/" for s in ["sizes","fabric-care","stains","alteration-costs","tools","about","editorial-standards","affiliate-disclosure","privacy","contact"]]+[f"https://tenuesalacarte.com/{p['slug']}/" for p in P]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://tenuesalacarte.com/sitemap.xml\n')
 # Full English guide data: the source for the FR/DE translations and for build_i18n.py, which mirrors this layout.
 (ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over']),extra=p['slug'] in EXTRA,related=[x['slug'] for x in same_section(p)],cross=CROSS[p['slug']]) for p in P],ensure_ascii=False,indent=1))
+_hub_of={v:k for k,v in chrome.CLUSTER_OF.items()}
+chrome.write_index(ROOT/'search-en.json',[[p['title'],'/'+p['slug']+'/',chrome.S['en']['nav'][chrome.HUBS.index(_hub_of[p['cluster']])],p['slug'].replace('-',' ')+' '+re.sub('<[^>]+>','',p['answer'])] for p in P])
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))
 print(len(P),'guide pages + home + 5 hubs')

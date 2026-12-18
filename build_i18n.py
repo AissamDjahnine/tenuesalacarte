@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 import json,pathlib,re,html
 ROOT=pathlib.Path(__file__).parent
+import sys; sys.dont_write_bytecode=True
+import chrome
 CSS=re.search(r'<style>(.*?)</style>',(ROOT/'index.html').read_text(),re.S).group(1)
 
 DEEP={
@@ -123,13 +125,7 @@ def translate_table(table,lang):
         if ' cm' in m.group(0): return m.group(0)
         return re.sub(r'(\d+(?:,\d+)?)(?:–(\d+(?:,\d+)?))? (?:pouces|Zoll)',to_cm,m.group(0))
     return local_numbers(re.sub(r'<tr.*?</tr>',row,table,flags=re.S),lang)
-def header_html(lang,slug='',active='',labels=None):
-    slug=slug.strip('/')
-    labels=labels or NAV_PATHS
-    nav=''.join('<a href="/{}/"{}>{}</a>'.format(path,' aria-current="page"' if active==path else '',label) for path,label in labels.items())
-    languages=''.join('<a href="/{}{}" lang="{}"{}>{}</a>'.format((locale+'/') if locale else '',(slug+'/') if slug else '',locale or 'en',' aria-current="page"' if lang==(locale or 'en') else '',(locale or 'en').upper()) for locale in ('','fr','de'))
-    ui=UI[lang]
-    return f'<header class="top"><a class="logo" href="/" aria-label="Tenues à la Carte — {ui["home"]}"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><nav class="primary-nav" aria-label="{ui["nav"]}">{nav}</nav><div class="header-controls"><nav class="language-switcher" aria-label="{ui["language"]}">{languages}</nav><details class="mobile-menu"><summary aria-label="{ui["menu"]}"><span class="menu-icon"></span></summary><nav class="mobile-panel" aria-label="{ui["nav"]}">{nav}</nav></details></div></header>'
+def header_html(lang,slug='',active='',labels=None): return chrome.header(lang,slug,active)
 # Euro price ranges for the alteration guides. Source: published price lists of 22 French and 18 German
 # alteration shops, read in December 2026; each range is the middle half (25th-75th percentile) of the
 # observed prices. '*' marks a range resting on fewer than six shops. Never derive these by converting $ or £.
@@ -334,9 +330,9 @@ for lang in ('fr','de'):
     ui['srcnote']={'fr':'Dernière vérification : 13 déc. 2026','de':'Zuletzt geprüft: 13. Dez. 2026'}[lang]+f' · <a href="../editorial-standards/" style="text-decoration:underline">{esc(dict((a,b) for a,b,_ in TRUST[lang])["editorial-standards"])}</a>'
     nav_labels={path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()}
     def cluster_name(p): return ui['clusters'].get(p['cluster'],p['cluster'])
-    def footer_html(prefix):
-        links=' · '.join(f'<a href="{prefix}{slug_t}/">{esc(title_t)}</a>' for slug_t,title_t,_ in TRUST[lang])
-        return f'<footer><p style="color:#aaa59a">{ui["footer"]}</p><p>{links}</p></footer>'
+    counts={h:sum(p['cluster']==chrome.CLUSTER_OF[h] for p in pages) for h in chrome.HUBS}
+    def footer_html(slug=''): return chrome.footer(lang,counts,slug)
+    chrome.write_index(ROOT/f'search-{lang}.json',[[trans[p['slug']]['title'],f'/{lang}/{p["slug"]}/',chrome.S[lang]['nav'][chrome.HUBS.index(ACTIVE_BY_CLUSTER[p['cluster']])],p['slug'].replace('-',' ')+' '+re.sub('<[^>]+>','',trans[p['slug']]['quick'])] for p in pages])
     def card(p,prefix,assets,text=True):
         t=trans[p['slug']]
         body=f'<p>{esc(t["quick"])}</p>' if text else ''
@@ -348,6 +344,7 @@ for lang in ('fr','de'):
         prefix='../' if hub else ''
         assets=prefix+'../assets/'
         cards=''.join(card(p,prefix,assets) for p in items)
+        home_body=chrome.home_sections(lang,counts,{h:''.join(card(p,prefix,assets) for p in [p for p in pages if p['cluster']==chrome.CLUSTER_OF[h]][:3]) for h in chrome.HUBS}) if hub=='' else ''
         # The cluster overview appears once, on its hub, instead of on every guide.
         kit=''
         if hub=='tools':
@@ -362,10 +359,10 @@ for lang in ('fr','de'):
         canonical='https://tenuesalacarte.com/'+lang+'/'+(hub+'/' if hub else '')
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(hub,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(lang,hub,hub if hub in NAV_PATHS else '',nav_labels)}
-<main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p><p><a class="btn" href="{prefix}{HUB_CTA.get(hub,('womens-clothing-size-converter',))[0]}/">{HUB_CTA[hub][1][lang]+' ↗' if hub in HUB_CTA else ui['cta']}</a></p></div>
-<div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(items)} {ui['count']}</label></div></div>
-<div class="wrap">{kit}<section>{eyebrow(ui['guides'])}<h2>{ui['start']}</h2><div class="grid">{cards}</div></section>{overview}</div></main>
-{footer_html(prefix)}</body></html>''')
+<main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p>{chrome.hero_search(lang) if hub=='' else ''}<p><a class="btn" href="{prefix}{HUB_CTA.get(hub,('womens-clothing-size-converter',))[0]}/">{HUB_CTA[hub][1][lang]+' ↗' if hub in HUB_CTA else ui['cta']}</a></p></div>
+<div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(pages) if hub=='' else len(items)} {ui['count']}</label></div></div>
+<div class="wrap">{home_body if hub=='' else kit+'<section>'+eyebrow(ui['guides'])+'<h2>'+ui['start']+'</h2><div class="grid">'+cards+'</div></section>'+overview}</div></main>
+{footer_html(hub)}</body></html>''')
     detail={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
     missing=[g['slug'] for g in GUIDES if g['slug'] not in detail]
     if missing: raise SystemExit(f'{lang}_detail.json has no entry for: {missing}')
@@ -447,7 +444,7 @@ for lang in ('fr','de'):
 <section>{eyebrow(ui['e_next'])}<h2>{ui['next']}</h2><div class="grid">{relcards}</div></section>
 <section>{eyebrow(ui['e_cross'])}<h2>{ui['h_cross']}</h2><div class="grid">{crosscards}</div></section>
 </div></main>
-{footer_html('../')}</body></html>''')
+{footer_html(p['slug'])}</body></html>''')
     print(lang,'done')
 
     # trust pages: same block as the English ones
@@ -456,7 +453,7 @@ for lang in ('fr','de'):
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title_t)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(body_t,150))}"><link rel="canonical" href="https://tenuesalacarte.com/{lang}/{slug_t}/">{alternate_links(slug_t,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(lang,slug_t,labels=nav_labels)}
 <main><div class="wrap"><section>{eyebrow(ui['trust'])}<h1 style="font-size:clamp(40px,6vw,72px)">{esc(title_t)}</h1><p style="font-size:18px;max-width:860px">{esc(body_t).replace("contact@tenuesalacarte.com",'<a href="mailto:contact@tenuesalacarte.com" style="text-decoration:underline">contact@tenuesalacarte.com</a>')}</p><p style="color:var(--grey)">{ui['updated']}.</p></section></div></main>
-{footer_html('../')}</body></html>''')
+{footer_html(slug_t)}</body></html>''')
 # Rebuild the sitemap from every generated page, with canonical URLs only.
 urls=[]
 for path in sorted(ROOT.rglob('index.html')):
