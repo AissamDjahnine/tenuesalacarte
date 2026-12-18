@@ -632,6 +632,10 @@ for _p in P:
         if _pi < len(_pool): _p['img']=_pool[_pi]; _pi+=1
     _used.add(_p['img'])
 
+# Hand-picked covers: assets/cover-<slug>.webp, when present, is that guide's own photo (checked for subject, Dec 2026).
+for _p in P:
+    if (ROOT/"assets"/("cover-"+_p['slug']+".webp")).exists(): _p['img']="cover-"+_p['slug']+".webp"
+
 CLUSTERS=["Sizes","Fabric care","Stains","Alteration costs"]
 def esc(s): return html.escape(str(s))
 # Full-question FAQs for stain guides (same facts as before, written as complete questions and sentences).
