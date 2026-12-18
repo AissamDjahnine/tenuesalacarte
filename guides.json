@@ -509,7 +509,7 @@
  },
  {
   "slug": "bra-size-34c-sister-sizes",
-  "title": "Bra Size 34C Sister Sizes & Conversions",
+  "title": "Bra Size 34C: Sister Sizes & US, UK, EU, FR Converter",
   "cluster": "Sizes",
   "answer": "<b>34C sister sizes are 32D and 36B</b> — same cup volume, different band. 34C ≈ EU 75C, FR 90C.",
   "decision": "Band rides up: try 32D. Band digs in: try 36B.",
@@ -529,6 +529,26 @@
    [
     "Is a 36B bigger than a 34C?",
     "The cup volume is the same. The band of a 36B is longer."
+   ],
+   [
+    "What is a UK DD in US sizes?",
+    "A UK DD is a US DD, which some US brands write as E. In EU and French sizes it is an E."
+   ],
+   [
+    "What is a US DDD in UK sizes?",
+    "A US DDD, also written F, is a UK E. In EU and French sizes it is an F."
+   ],
+   [
+    "Is a UK F cup the same as a US F cup?",
+    "No. A UK F is a US G, one cup larger than a US F. A US F (DDD) is a UK E."
+   ],
+   [
+    "What is a 34DD in EU and French sizes?",
+    "A UK or US 34DD is an EU 75E and a French 90E."
+   ],
+   [
+    "What is a 36C in EU and French sizes?",
+    "A 36C is an EU 80C and a French 95C. Its sister sizes are 34D and 38B."
    ]
   ],
   "why": "Cup letters are not fixed volumes: a C cup on a 34 band holds the same volume as a D on a 32 and a B on a 36. Moving one band size down and one cup letter up therefore keeps the cup and changes only how firmly the band grips.",
@@ -559,7 +579,7 @@
   ],
   "diagram": null,
   "custom": [],
-  "extra": false,
+  "extra": true,
   "related": [
    "ring-size-7-in-mm",
    "necklace-length-18-inches",

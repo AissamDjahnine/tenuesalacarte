@@ -412,7 +412,31 @@
     "EU 75C",
     "gleiche Größe, Angabe in cm"
    ]
-  ]
+  ],
+  "extra": {
+   "label": "Vergleichen",
+   "heading": "Wie ändern sich die Cup-Buchstaben zwischen UK, USA und Europa?",
+   "intro": "Bis D ist der Buchstabe überall gleich. Nach D zählt jedes Land anders, sodass derselbe Cup drei verschiedene Buchstaben trägt.",
+   "cols": ["UK", "US", "EU und FR"],
+   "rows": [
+    ["A bis D", "A bis D", "A bis D"],
+    ["DD", "DD oder E", "E"],
+    ["E", "DDD oder F", "F"],
+    ["F", "G", "G"],
+    ["FF", "H", "H"],
+    ["G", "I", "I"],
+    ["GG", "J", "J"],
+    ["H", "K", "K"]
+   ],
+   "note": "Ab D stammen die Buchstaben aus der veröffentlichten Umrechnungstabelle von Brastop, abgerufen im Dezember 2026. US-Marken schreiben dieselbe Stufe als DD oder E und als DDD oder F. Unterbrustband: UK und US nutzen dieselbe Zahl, eine 34 entspricht EU 75 und der französischen 90, und jede Größe kommt mit 5 mehr.",
+   "faqs": [
+    ["Was ist ein britisches DD in US-Größen?", "Ein britisches DD ist ein US-DD, das manche US-Marken als E schreiben. In EU- und französischen Größen ist es ein E."],
+    ["Was ist ein US-DDD in UK-Größen?", "Ein US-DDD, auch F geschrieben, ist ein britisches E. In EU- und französischen Größen ist es ein F."],
+    ["Ist ein britischer F-Cup dasselbe wie ein US-F-Cup?", "Nein. Ein britisches F ist ein US-G, also einen Cup größer als ein US-F. Ein US-F (DDD) ist ein britisches E."],
+    ["Was ist 34DD in EU- und französischer Größe?", "Eine britische oder amerikanische 34DD ist EU 75E und die französische 90E."],
+    ["Was ist 36C in EU- und französischer Größe?", "36C ist EU 80C und die französische 95C. Die Schwestergrößen sind 34D und 38B."]
+   ]
+  }
  },
  {
   "slug": "ring-size-7-in-mm",

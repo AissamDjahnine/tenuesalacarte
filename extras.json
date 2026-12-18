@@ -205,5 +205,30 @@
    ["Is EU 42 a US women's 10 or 11?", "It depends on the brand. Nike labels EU 42 as US women's 10, and Birkenstock labels it 11–11.5. At the ends of the scale, check the brand's chart before you order."],
    ["What is EU 37 in US women's shoes?", "About US 6–7. Birkenstock labels EU 37 as US 6–6.5. Nike makes no whole 37, and its EU 37.5 is a US 6.5."]
   ]
+ },
+ "bra-size-34c-sister-sizes": {
+  "label": "Compare",
+  "heading": "How do bra cup letters change between the UK, US and Europe?",
+  "intro": "Up to D the letter is the same everywhere. After D each country counts its own way, so the same cup carries three different letters.",
+  "cols": ["UK", "US", "EU and FR"],
+  "rows": [
+   ["A to D", "A to D", "A to D"],
+   ["DD", "DD or E", "E"],
+   ["E", "DDD or F", "F"],
+   ["F", "G", "G"],
+   ["FF", "H", "H"],
+   ["G", "I", "I"],
+   ["GG", "J", "J"],
+   ["H", "K", "K"]
+  ],
+  "hot": 1,
+  "note": "From D upward, the letters are Brastop's published conversion chart, read in December 2026. US brands write the same step as DD or E, and DDD or F. Bands: UK and US use the same number, a 34 is an EU 75 and a French 90, and each band size adds 5.",
+  "faqs": [
+   ["What is a UK DD in US sizes?", "A UK DD is a US DD, which some US brands write as E. In EU and French sizes it is an E."],
+   ["What is a US DDD in UK sizes?", "A US DDD, also written F, is a UK E. In EU and French sizes it is an F."],
+   ["Is a UK F cup the same as a US F cup?", "No. A UK F is a US G, one cup larger than a US F. A US F (DDD) is a UK E."],
+   ["What is a 34DD in EU and French sizes?", "A UK or US 34DD is an EU 75E and a French 90E."],
+   ["What is a 36C in EU and French sizes?", "A 36C is an EU 80C and a French 95C. Its sister sizes are 34D and 38B."]
+  ]
  }
 }

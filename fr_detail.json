@@ -412,7 +412,31 @@
     "EU 75C",
     "même taille, étiquette en cm"
    ]
-  ]
+  ],
+  "extra": {
+   "label": "Comparer",
+   "heading": "Comment les lettres de bonnet changent-elles entre le Royaume-Uni, les États-Unis et l’Europe ?",
+   "intro": "Jusqu’au D, la lettre est la même partout. Après le D, chaque pays compte à sa manière : le même bonnet porte alors trois lettres différentes.",
+   "cols": ["UK", "US", "EU et FR"],
+   "rows": [
+    ["A à D", "A à D", "A à D"],
+    ["DD", "DD ou E", "E"],
+    ["E", "DDD ou F", "F"],
+    ["F", "G", "G"],
+    ["FF", "H", "H"],
+    ["G", "I", "I"],
+    ["GG", "J", "J"],
+    ["H", "K", "K"]
+   ],
+   "note": "À partir du D, les lettres proviennent du tableau de conversion publié par Brastop, consulté en décembre 2026. Les marques américaines écrivent le même cran DD ou E, et DDD ou F. Tours de dos : UK et US utilisent le même chiffre, un 34 correspond à un EU 75 et à un 90 français, et chaque taille ajoute 5.",
+   "faqs": [
+    ["À quoi correspond un DD britannique en taille US ?", "Un DD britannique est un DD américain, que certaines marques américaines écrivent E. En tailles EU et française, c’est un E."],
+    ["À quoi correspond un DDD américain en taille UK ?", "Un DDD américain, aussi écrit F, est un E britannique. En tailles EU et française, c’est un F."],
+    ["Un bonnet F britannique est-il identique à un F américain ?", "Non. Un F britannique est un G américain, soit un bonnet de plus qu’un F américain. Un F américain (DDD) est un E britannique."],
+    ["À quoi correspond un 34DD en tailles EU et française ?", "Un 34DD britannique ou américain est un EU 75E et un 90E français."],
+    ["À quoi correspond un 36C en tailles EU et française ?", "Un 36C est un EU 80C et un 95C français. Ses tailles équivalentes sont le 34D et le 38B."]
+   ]
+  }
  },
  {
   "slug": "ring-size-7-in-mm",

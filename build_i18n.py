@@ -244,7 +244,7 @@ CALC_TERMS={
 '>Size finder<':('>Trouver ma taille<','>Größenfinder<'),
 '>Convert it<':('>Convertir<','>Umrechnen<'),
 '>Try it<':('>Essayez<','>Ausprobieren<'),
-'>Convert a size<':('>Convertir une taille<','>Eine Größe umrechnen<'),
+'>Convert a bra size<':('>Convertir une taille de soutien-gorge<','>Eine BH-Größe umrechnen<'),'<label>Band ':('<label>Tour de dos ','<label>Unterbrustband '),'<label>Cup ':('<label>Bonnet ','<label>Cup '),'const T="Sister sizes"':('const T="Tailles équivalentes "','const T="Schwestergrößen"'),'UK and US bands share a number; EU bands are the underbust in cm and French bands are EU + 15. From D upward the cup letters differ by country.':('Les tours de dos UK et US portent le même chiffre ; le tour de dos EU est le dessous de poitrine en cm, et le français vaut EU + 15. À partir du D, les lettres de bonnet changent selon le pays.','UK- und US-Bänder tragen dieselbe Zahl; das EU-Band ist der Unterbrustumfang in cm, das französische EU + 15. Ab D unterscheiden sich die Cup-Buchstaben je nach Land.'),'>Convert a size<':('>Convertir une taille<','>Eine Größe umrechnen<'),
 'UK is US + 4, EU and FR are US + 32, and IT is EU + 4. Measurements still decide fit.':('UK = US + 4, EU et FR = US + 32, IT = EU + 4. Ce sont toujours les mesures qui décident.','UK = US + 4, EU und FR = US + 32, IT = EU + 4. Über die Passform entscheiden weiterhin die Maße.'),
 '>Which 38 is on your label?<':('>Quel 38 figure sur votre étiquette ?<','>Welche 38 steht auf deinem Etikett?<'),
 '<label>Label country ':('<label>Pays de l’étiquette ','<label>Land des Etiketts '),
