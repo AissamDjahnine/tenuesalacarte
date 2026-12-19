@@ -674,12 +674,12 @@
   {
     "slug": "clothing-alteration-price-list",
     "title": "Preisliste für Kleidungsänderungen (Deutschland, US & UK) + Rechner",
-    "quick": "Spannen verwenden, keine Einzelpreise.",
+    "quick": "Ein einfacher Hosensaum kostet in Deutschland etwa 8 bis 15 €, ein Kleidsaum 12 bis 20 €.",
     "steps": [
-      "Kleidungsstück und Arbeit wählen",
-      "Futter/Lagen addieren",
-      "Für Stadtstufe anpassen",
-      "Aufgeschlüsseltes Angebot holen"
+      "Wähle das Land",
+      "Wähle die Änderung und die Art des Saums",
+      "Gib die Stückzahl ein und prüfe die Summe",
+      "Bitte um ein detailliertes Angebot"
     ],
     "faqs": [
       [

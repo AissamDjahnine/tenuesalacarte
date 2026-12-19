@@ -130,25 +130,7 @@ def translate_table(table,lang):
         return re.sub(r'(\d+(?:,\d+)?)(?:–(\d+(?:,\d+)?))? (?:pouces|Zoll)',to_cm,m.group(0))
     return local_numbers(re.sub(r'<tr.*?</tr>',row,table,flags=re.S),lang)
 def header_html(lang,slug='',active='',labels=None): return chrome.header(lang,slug,active)
-# Euro price ranges for the alteration guides. Source: published price lists of 22 French and 18 German
-# alteration shops, read in December 2026; each range is the middle half (25th-75th percentile) of the
-# observed prices. '*' marks a range resting on fewer than six shops. Never derive these by converting $ or £.
-EURO_PRICES={
-'fr':{1:'10–13 €',2:'9–13 €',3:'15–20 € *',4:'13–20 €',5:'12–16 €',6:'18–26 €',7:'28–30 € *',8:'15–24 €',9:'10–16 €',10:'15–20 €',11:'17–24 €',12:'28–50 €',13:'9–10 € *',14:'15–25 €',15:'17–20 € *',16:'10–16 €',17:'12–20 €',18:'18–29 €',19:'24–30 €','zip':'15–50 €','sleeve':'12–30 €','quote':'Sur devis'},
-'de':{1:'8–15 €',2:'8–16 €',3:'13–18 €',4:'12–18 €',5:'12–20 €',6:'17–25 € *',7:'25–50 €',8:'14–21 €',9:'14–16 € *',10:'14–20 €',11:'12–24 €',12:'26–40 €',13:'6–10 € *',14:'12–18 €',15:'25–29 € *',16:'8–10 € *',17:'9–16 €',18:'15–20 €',19:'15–25 €','zip':'12–40 €','sleeve':'9–25 €','quote':'Nach Angebot'},
-}
-# Guide -> price key for each table row, in row order.
-EURO_ROWS={
-'cost-to-hem-pants':[1,2,3,4],
-'cost-to-alter-a-dress':[5,6,8,9,11],
-'cost-to-replace-zipper':[10,11,12,13],
-'cost-to-take-in-waist-pants':[14,15,16],
-'clothing-alteration-price-list':[1,5,14,'zip','sleeve'],
-'cost-to-hem-a-dress':[5,6,7],
-'cost-to-shorten-sleeves':[17,18,19],
-'cost-jeans-original-hem':[2,3],
-'bridesmaid-dress-alterations-cost':[7,'quote','quote','quote'],
-}
+from chrome import EURO_PRICES, EURO_ROWS
 HUB_CTA={'fabric-care':('laundry-care-symbols-chart',{'fr':'Lire une étiquette d’entretien','de':'Pflegeetikett lesen'}),
 'stains':('stain-removal-chart',{'fr':'Trouver ma tache','de':'Meinen Fleck finden'}),
 'alteration-costs':('clothing-alteration-price-list',{'fr':'Voir la grille de prix','de':'Preisliste ansehen'})}
@@ -200,8 +182,8 @@ GUIDES=json.loads((ROOT/'guides.json').read_text())
 PAGE={p['slug']:p for p in pages}
 UI['fr'].update(e_cross='À voir aussi',h_cross='Dans les autres rubriques')
 UI['de'].update(e_cross='Auch interessant',h_cross='Aus anderen Rubriken')
-UI['fr'].update(note_table='Les fourchettes sont de vraies fourchettes : marques, conventions et construction du vêtement varient. La ligne surlignée est le point de repère de ce guide.',e_decision='Règle de décision',h_decision='Vous hésitez entre deux options ?',h_mistakes='Les erreurs qui gâchent tout',e_diagram='Schéma',e_summary='Résumé visuel',h_summary='Tout le guide en une ligne',e_why='L’explication complète',h_why='Pourquoi ça marche',e_check='Avant de commencer',h_check='Liste de contrôle',method_note='Note de méthode : fourchettes et réglages vérifiés le 13 déc. 2026 d’après des tableaux publiés, des normes d’entretien et des grilles tarifaires de retoucheurs. L’étiquette et un devis détaillé priment sur les conseils généraux.',e_kit='Le kit',h_kit='Les outils utiles',affiliate='Transparence affiliation : les liens vers des catégories de produits peuvent nous rapporter une commission, sans coût supplémentaire pour vous. La réponse ci-dessus ne dépend jamais d’un achat.',kit_btn='Voir le kit ↗')
-UI['de'].update(note_table='Die Spannen sind ehrliche Spannen: Marken, Konventionen und Verarbeitung variieren. Die hervorgehobene Zeile ist der Bezugspunkt dieses Ratgebers.',e_decision='Entscheidungsregel',h_decision='Zwischen zwei Möglichkeiten?',h_mistakes='Fehler, die alles verderben',e_diagram='Diagramm',e_summary='Visuelle Zusammenfassung',h_summary='Der ganze Ratgeber in einer Zeile',e_why='Die ausführliche Erklärung',h_why='Warum das funktioniert',e_check='Bevor du anfängst',h_check='Checkliste',method_note='Hinweis zur Methode: Spannen und Einstellungen wurden am 13. Dez. 2026 anhand veröffentlichter Tabellen, Pflegenormen und Preislisten von Änderungsschneidereien geprüft. Etikett und Einzelangebot gehen allgemeinen Ratschlägen vor.',e_kit='Die Ausstattung',h_kit='Hilfreiche Werkzeuge',affiliate='Affiliate-Offenlegung: Links zu Produktkategorien können uns eine Provision einbringen, ohne Mehrkosten für dich. Die Antwort oben hängt nie von einem Kauf ab.',kit_btn='Zur Ausstattung ↗')
+UI['fr'].update(e_decision='Règle de décision',h_decision='Vous hésitez entre deux options ?',h_mistakes='Les erreurs qui gâchent tout',e_diagram='Schéma',e_summary='Résumé visuel',h_summary='Tout le guide en une ligne',e_why='L’explication complète',h_why='Pourquoi ça marche',e_check='Avant de commencer',h_check='Liste de contrôle',e_kit='Le kit',h_kit='Les outils utiles',affiliate='Transparence affiliation : les liens vers des catégories de produits peuvent nous rapporter une commission, sans coût supplémentaire pour vous. La réponse ci-dessus ne dépend jamais d’un achat.',kit_btn='Voir le kit ↗')
+UI['de'].update(e_decision='Entscheidungsregel',h_decision='Zwischen zwei Möglichkeiten?',h_mistakes='Fehler, die alles verderben',e_diagram='Diagramm',e_summary='Visuelle Zusammenfassung',h_summary='Der ganze Ratgeber in einer Zeile',e_why='Die ausführliche Erklärung',h_why='Warum das funktioniert',e_check='Bevor du anfängst',h_check='Checkliste',e_kit='Die Ausstattung',h_kit='Hilfreiche Werkzeuge',affiliate='Affiliate-Offenlegung: Links zu Produktkategorien können uns eine Provision einbringen, ohne Mehrkosten für dich. Die Antwort oben hängt nie von einem Kauf ab.',kit_btn='Zur Ausstattung ↗')
 # Kit sentence of each English guide -> (French, German)
 KIT={
 "Iron-on hem tape, fabric scissors, pins, tailor's chalk and a pressing cloth.":('Ruban thermocollant pour ourlets, ciseaux de couture, épingles, craie tailleur et pattemouille.','Saumband zum Aufbügeln, Stoffschere, Stecknadeln, Schneiderkreide und ein Bügeltuch.'),
@@ -212,6 +194,7 @@ KIT={
 }
 # Visible strings of the interactive converters -> (French, German). Script logic and option values stay untouched.
 CALC_TERMS={
+'Enter three positive measurements.':('Saisissez trois mesures supérieures à zéro.','Gib drei Maße größer als null ein.'),
 'Enter bust, waist and hips in cm. We match the largest measurement, then translate it — measurement-first, like the best size finders, with honest ranges.':('Saisissez votre tour de poitrine, de taille et de hanches en cm. Nous partons de la mesure la plus grande, puis nous la convertissons : les mesures d’abord, avec des fourchettes réalistes.','Gib Brust-, Taillen- und Hüftumfang in cm ein. Wir gehen vom größten Maß aus und rechnen es um – Maße zuerst, mit ehrlichen Spannen.'),
 'Slim fit: stay with this size for stretch, consider one down only in oversized cuts.':('Coupe ajustée : gardez cette taille pour les matières extensibles ; ne prenez la taille en dessous que pour les coupes oversize.','Schmale Passform: Bleib bei dehnbaren Stoffen bei dieser Größe; eine Nummer kleiner nur bei Oversize-Schnitten.'),
 'Loose fit: consider the next size up in structured garments.':('Coupe ample : envisagez la taille au-dessus pour les vêtements structurés.','Lockere Passform: Bei strukturierten Kleidungsstücken die nächstgrößere Größe erwägen.'),
@@ -331,7 +314,7 @@ for lang in ('fr','de'):
     trans={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}.json').read_text())}
     ui=UI[lang]
     # Guides carry a one-line trust note linking to the standards page, not the full paragraph on every page.
-    ui['srcnote']={'fr':'Dernière vérification : 13 déc. 2026','de':'Zuletzt geprüft: 13. Dez. 2026'}[lang]+f' · <a href="../editorial-standards/" style="text-decoration:underline">{esc(dict((a,b) for a,b,_ in TRUST[lang])["editorial-standards"])}</a>'
+    ui['srcnote']=f'<a href="../editorial-standards/" style="text-decoration:underline">{esc(dict((a,b) for a,b,_ in TRUST[lang])["editorial-standards"])}</a>'
     nav_labels={path:ui['clusters'][cluster] for path,cluster in NAV_PATHS.items()}
     def cluster_name(p): return ui['clusters'].get(p['cluster'],p['cluster'])
     counts={h:sum(p['cluster']==chrome.CLUSTER_OF[h] for p in pages) for h in chrome.HUBS}
@@ -340,7 +323,7 @@ for lang in ('fr','de'):
     def card(p,prefix,assets,text=True):
         t=trans[p['slug']]
         body=f'<p>{esc(t["quick"])}</p>' if text else ''
-        return f'<article class="card"><div class="ph"><img src="{assets}{IMG[p["slug"]]}" alt="{esc(t["title"])}"></div><div class="body"><span class="mono">{esc(cluster_name(p))}</span><h3><a href="{prefix}{p["slug"]}/">{esc(t["title"])}</a></h3>{body}</div></article>'
+        return f'<article class="card"><div class="ph"><img src="{assets}{IMG[p["slug"]]}" {chrome.image_size(IMG[p["slug"]])} loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">{esc(cluster_name(p))}</span><h3><a href="{prefix}{p["slug"]}/">{esc(t["title"])}</a></h3>{body}</div></article>'
     # home + hubs + tools: same hero and image cards as the English listing pages
     hubs=[('',ui['home_title'],ui['home_intro'],pages[:12]),('tools',ui['tools'],ui['tools_desc'],pages[::7][:6])]
     hubs+=[(hub,ui['clusters'][cluster],ui['hub_intro'][hub],[p for p in pages if p['cluster']==cluster]) for hub,cluster in NAV_PATHS.items()]
@@ -364,7 +347,7 @@ for lang in ('fr','de'):
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(hub,lang)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(lang,hub,hub if hub in NAV_PATHS else '',nav_labels)}
 <main><div class="hero"><div class="copy">{eyebrow(ui['eyebrow'])}<h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p>{chrome.hero_search(lang) if hub=='' else ''}<p><a class="btn" href="{prefix}{HUB_CTA.get(hub,('womens-clothing-size-converter',))[0]}/">{HUB_CTA[hub][1][lang]+' ↗' if hub in HUB_CTA else ui['cta']}</a></p></div>
-<div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" alt="{esc(title)}"><label>{len(pages) if hub=='' else len(items)} {ui['count']}</label></div></div>
+<div class="heroimg"><img src="{assets}{HUB_IMG[hub]}" {chrome.image_size(HUB_IMG[hub])} fetchpriority="high" alt="{esc(title)}"><label>{len(pages) if hub=='' else len(items)} {ui['count']}</label></div></div>
 <div class="wrap">{home_body if hub=='' else kit+'<section>'+eyebrow(ui['guides'])+'<h2>'+ui['start']+'</h2><div class="grid">'+cards+'</div></section>'+overview}</div></main>
 {footer_html(hub)}</body></html>''')
     detail={x['slug']:local_numbers(x,lang) for x in json.loads((ROOT/f'{lang}_detail.json').read_text())}
@@ -384,11 +367,13 @@ for lang in ('fr','de'):
         table,euro_note=add_euro(table,p['slug'],lang)
         euro_note=f'<p style="color:var(--grey)">{esc(euro_note)}</p>' if euro_note else ''
         # Interactive converters are taken from the English page and their visible strings translated.
-        calc=re.search(r'guide</label></div></div>\n(.*?)\n<div class="wrap">\n<section>',en,re.S).group(1)
+        calc=re.search(r'guide</label></div></div>\n(.*?)\n</div><div class="wrap">\n<section>',en,re.S).group(1)
         for src,dst in sorted(CALC_TERMS.items(),key=lambda kv:-len(kv[0])):
             calc=calc.replace(src,dst[0 if lang=='fr' else 1])
         # Calculated results use the decimal comma, like the rest of the page.
         calc=calc.replace('v.oninput=f;f();','const g=()=>{f();o.textContent=o.textContent.replace(/(\\d)\\.(\\d)/g,"$1,$2")};v.oninput=g;g();')
+        if p['slug']==chrome.PRICE_GUIDE:
+            calc=chrome.price_calculator(lang,p['rates'])
         icons=re.findall(r'<div class="step">(<svg.*?</svg>)',(ROOT/p['slug']/'index.html').read_text(),re.S)
         steps=''.join(f'<div class="step">{icons[i] if icons else ""}<div class="n">0{i+1}</div><p>{esc(s)}</p></div>' for i,s in enumerate(dt.get('steps',t['steps'])))
         extra=dt.get('extra') if p.get('extra') else None
@@ -414,7 +399,7 @@ for lang in ('fr','de'):
         relcards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['related'])
         crosscards=''.join(card(PAGE[x],'../','../../assets/',text=False) for x in p['cross'])
         description=meta_description(dt['answer'],extra=dt.get('decision','')+' '+dt['why']+' '+dt.get('expect',''))
-        _upd=chrome.updated(lang,p['slug'],[t,dt,table])
+        _upd=chrome.updated(lang,p['slug'],[t,dt,table]+([p['rates']] if 'rates' in p else []))
         article_schema={"@context":"https://schema.org","@type":"Article","headline":t['title'],"description":description,"dateModified":_upd,"inLanguage":lang,"mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{lang}/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
         d=ROOT/lang/p['slug']; d.mkdir(parents=True,exist_ok=True)
         (d/'index.html').write_text(f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -424,14 +409,14 @@ for lang in ('fr','de'):
 <script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script>
 {header_html(lang,p['slug'],ACTIVE_BY_CLUSTER.get(p['cluster'],''),nav_labels)}
-<main><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
+<main><div class="guide-intro"><div class="hero"><div class="copy"><div class="crumb"><a href="../">{ui['home']}</a> / {esc(cluster_name(p))} / {esc(t['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(cluster_name(p))} · {chrome.updated_label(lang,_upd)}</span><h1>{esc(t['title'])}</h1>
 <div class="answer"><span class="mono">{ui['quick']}</span>{answer}</div></div>
-<div class="heroimg"><img src="../../assets/{img}"{chrome.focus(p['slug'])} alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
+<div class="heroimg"><img src="../../assets/{img}" {chrome.image_size(img)}{chrome.focus(p['slug'])} alt="{esc(t['title'])}"><label>{ui['guide_label']} · {esc(cluster_name(p))}</label></div></div>
 {calc}
-<div class="wrap">
+</div><div class="wrap">
 <section>{eyebrow(ui['e_table'])}<h2>{ui['table']}</h2><div class="table-wrap">{table}</div>
-<p style="color:var(--grey)">{ui['note_table']}</p>{euro_note}</section>{extra_html}
+{euro_note}{chrome.next_tool(lang,p)}</section>{extra_html}
 <section>{eyebrow(ui['e_method'])}<h2>{esc(sh['method'])}</h2><div class="steps">{steps}</div></section>
 <section>{eyebrow(ui['e_decision'])}<h2>{sh['h_decision']}</h2><p style="font-size:20px;max-width:820px">{esc(dt['decision'])}</p>
 <h2 style="margin-top:44px">{sh['h_mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(lead(lang,sh['mis_lead'],dt['mistakes']))}</p></section>
@@ -442,7 +427,7 @@ for lang in ('fr','de'):
 <p style="font-size:18px;max-width:860px">{esc(dt['expect'])}</p></section>
 <section>{eyebrow(ui['e_check'])}<h2>{sh['h_check']}</h2>
 <ul style="font-size:18px;line-height:1.9">{checklist}</ul>
-<p style="color:var(--grey)">{ui['method_note']}</p></section>
+</section>
 <section><div class="kit"><div><span class="mono">{ui['e_kit']}</span><h2 style="margin:6px 0">{ui['h_kit']}</h2><p>{esc(KIT[p['kit']][0 if lang=='fr' else 1])}</p><p style="color:var(--grey);font-size:13px">{ui['affiliate']}</p></div><a class="btn" href="../tools/">{ui['kit_btn']}</a></div></section>
 <section>{eyebrow(ui['e_sources'])}<h2>{ui['sources']}</h2>{source_list}<p style="color:var(--grey);max-width:880px">{ui['srcnote']}</p></section>
 <section>{eyebrow(ui['e_faq'])}<h2>{ui['faq']}</h2><div class="faq">{faqs}</div></section>

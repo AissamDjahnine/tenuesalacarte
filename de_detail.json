@@ -1502,7 +1502,7 @@
  },
  {
   "slug": "clothing-alteration-price-list",
-  "answer": "<b>Arbeite mit Preisspannen, nicht mit Einzelpreisen.</b> Einfacher Saum 8–15 €; Kleidsaum 12–20 €; Reißverschluss 12–40 € je nach Kleidungsstück. Stand Dez. 2026, Methode siehe unten.",
+  "answer": "<b>Ein einfacher Hosensaum kostet in Deutschland etwa 8 bis 15 €.</b> Bei einem einfachen Kleidsaum sind es 12 bis 20 €. Im Rechner kannst du mehrere Änderungen zu den Preisen vom Dezember 2026 zusammenzählen.",
   "decision": "Das Ergebnis des Rechners ist eine Spanne für die Budgetplanung, niemals ein Angebot. Maßgeblich ist das aufgeschlüsselte Angebot der Schneiderei.",
   "mistakes": "„Ab“-Preise für typisch zu halten; US-Preise per Wechselkurs in UK-Preise umzurechnen.",
   "why": "Schneidereien veröffentlichen selten einen Einzelpreis, weil dieselbe Bezeichnung unterschiedlich viel Arbeit umfasst. Eine Spanne bildet den Abstand zwischen einem ungefütterten Teil von der Stange in einer Kleinstadt und einem gefütterten Stück in einer Großstadt ab; die Spannen für US und UK wurden getrennt erhoben, nicht umgerechnet.",

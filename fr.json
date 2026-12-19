@@ -674,12 +674,12 @@
   {
     "slug": "clothing-alteration-price-list",
     "title": "Tarifs des retouches de vêtements (France, US & UK) + calculateur",
-    "quick": "Utiliser des fourchettes, pas des prix uniques.",
+    "quick": "En France, comptez 10 à 13 € pour un ourlet simple de pantalon et 12 à 16 € pour une robe.",
     "steps": [
-      "Choisir le vêtement et le travail",
-      "Ajouter doublure/épaisseurs",
-      "Ajuster selon la ville",
-      "Obtenir un devis détaillé"
+      "Choisissez le pays",
+      "Sélectionnez la retouche et le type d’ourlet",
+      "Indiquez les quantités et vérifiez le total",
+      "Demandez un devis détaillé"
     ],
     "faqs": [
       [

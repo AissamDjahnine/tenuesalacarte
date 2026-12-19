@@ -80,7 +80,7 @@ cost("cost-to-alter-a-dress","How Much Does It Cost to Alter a Dress?","<b>Simpl
 cost("cost-to-replace-zipper","How Much Does It Cost to Replace a Zipper?","<b>Pants/skirt zip: about $15–45 US / £15–25 UK.</b> Dress and coat zips cost more; slider repair is cheaper than full replacement.",["Pants/skirt zip|$15–45|£15–25","Dress zip|$30–80|£18–35","Coat/jacket zip|$60–100|£25–50","Slider repair|$10–25|£8–18"],["Check slider vs teeth","Match zip type/length","Ask lining opening cost","Test zip at pickup"],"If teeth are intact and slider is loose, repair first. Broken teeth mean replacement.","Forcing a stuck zip, buying wrong zip type, ignoring lining labour.",[("Invisible zip cost more?","Usually yes, more precise work."),("Jeans zip?","Heavy-duty zip and denim labour; mid-range.")])
 cost("cost-to-take-in-waist-pants","How Much Does It Cost to Take In the Waist of Pants?","<b>About $18–55 US / £15–35 UK</b>, depending on waistband rebuild vs centre-back seam and pockets/belt loops.",["Centre-back take-in|$18–40|£15–30","Waistband rebuild|$35–65|£25–45","Elastic waistband|$15–35|£12–25"],["Pin exact excess","Ask method used","Check pockets stay aligned","Sit/stand test at fitting"],"Taking in more than ~5 cm / 2 in can distort pockets and rise; consider other size or fuller alteration.","Only pinching back seam for large changes; ignoring hip fit.",[("Can waist be let out?","Only if seam allowance exists."),("Jeans waist gap?","Centre-back take-in or waistband work; belt is the cheap fix.")])
 add("hem-pants-at-home-vs-tailor","Hem Pants at Home vs Tailor: Cost, Time & Result","Alteration costs","measuring.webp","<b>DIY hem tape: $5–10 upfront, 20–40 minutes. Tailor: $10–35, professional finish.</b> Choose DIY for straight unlined trousers, tailor for jeans/lined/formal.",["Option","Cost","Time","Best for"],["Hem tape|$5–10 kit|20–40 min|Straight trousers","Hand stitch|Needle/thread|45–90 min|Invisible hem","Machine|Own machine|30–60 min|Confident sewers","Tailor|$10–35|2–7 days|Jeans, lined, formal"],["Pin with shoes","Mark both legs","Press before fixing","Wash-test hem tape"],"Straight and unlined: DIY. Original-hem jeans, lining, cuffs or event wear: tailor.","Cutting before pinning both legs; hem tape on heavy denim; no pressing. Irreversible first cut, uneven legs, tape failing in wash.",[("Does hem tape survive washing?","Good tape on suitable fabric, several washes; stitching lasts longer."),("No-sew jeans hem?","Possible, but original-hem look needs sewing.")],"Iron-on hem tape, fabric scissors, pins, tailor's chalk and a pressing cloth.")
-cost("clothing-alteration-price-list","Clothing Alteration Price List (US & UK) + Calculator","<b>Use ranges, not single prices.</b> Plain hem $10–35 / £10–20; dress hem $25–60 / £15–35; zip $15–80 depending on garment. Dated Dec 2026, method below.",["Plain pants hem|$10–35|£10–20","Dress hem|$25–60|£15–35","Take in waist|$18–55|£15–35","Zip replacement|$15–80|£15–35","Sleeve shorten|$20–50|£15–35"],["Choose garment and job","Add lining/layers","Adjust for city tier","Get itemised quote"],"Calculator output is a range for budgeting, never a quote. Itemised tailor quote wins.","Treating 'from' prices as typical; converting US prices to UK by exchange rate.",[("Why do prices vary so much?","City, lining, layers, beading, rush and rent."),("Rush alterations?","Expect a surcharge; ask before committing.")])
+cost("clothing-alteration-price-list","Clothing Alteration Price List (US & UK) + Calculator","<b>A plain pants hem costs about $10–35 in the US or £10–20 in the UK.</b> A simple dress hem costs $25–60 or £15–35. Add several jobs below to estimate the total at December 2026 prices.",["Plain pants hem|$10–35|£10–20","Dress hem|$25–60|£15–35","Take in waist|$18–55|£15–35","Zip replacement|$15–80|£15–35","Sleeve shorten|$20–50|£15–35"],["Choose the country","Select each job and hem type","Enter quantities and check the total","Ask for an itemised quote"],"Calculator output is a range for budgeting, never a quote. Itemised tailor quote wins.","Treating 'from' prices as typical; converting US prices to UK by exchange rate.",[("Why do prices vary so much?","City, lining, layers, beading, rush and rent."),("Rush alterations?","Expect a surcharge; ask before committing.")])
 
 # ACCESSORIES / LABEL
 add("hat-size-7-1-4-in-cm","Hat Size 7 1/4 in cm","Sizes","shirt.webp","<b>US hat size 7¼ ≈ 58 cm head circumference</b>, about UK 7⅛ and letter L range. EU hat size is simply head cm.",["US","UK","EU (cm)","Letter"],["7|6⅞|56|L range","7¼|7⅛|58|L","7½|7⅜|60|XL range"],["Measure above ears/brow","Keep tape level","Match cm first","Between sizes? Size up with insert"],"Hair volume and hat style change fit; structured hats need exact cm.","Using clothing letter size for hats; measuring too low on forehead.",[("EU hat size meaning?","Head circumference in centimetres."),("US hat formula?","Head inches divided by pi.")])
@@ -893,7 +893,7 @@ STAIN_STEPS.update({'cost-to-hem-pants': 'shoe message-question clock hanger',
  'cost-to-replace-zipper': 'eye-search ruler-measure message-question inspect',
  'cost-to-take-in-waist-pants': 'pin message-question eye-search armchair',
  'hem-pants-at-home-vs-tailor': 'pin pencil ironing-1 wash',
- 'clothing-alteration-price-list': 'shirt stack-2 building-skyscraper receipt',
+ 'clothing-alteration-price-list': 'building-skyscraper shirt calculator receipt',
  'cost-to-hem-a-dress': 'shoe stack-2 receipt hanger',
  'cost-to-shorten-sleeves': 'pin eye-search receipt hanger',
  'cost-jeans-original-hem': 'shoe message-question eye-search hanger',
@@ -954,7 +954,7 @@ def same_section(p):
     return [sec[(i+k)%len(sec)] for k in (1,2,3)]
 def cross_section(p): return [_slugs[s] for s in CROSS[p['slug']]]
 def _cards(items):
-    return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(clabel(x["cluster"]))}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in items)
+    return "".join(f'<article class="card"><div class="ph"><img src="../assets/{x["img"]}" {chrome.image_size(x["img"])} loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">{esc(clabel(x["cluster"]))}</span><h3><a href="../{x["slug"]}/">{esc(x["title"])}</a></h3></div></article>' for x in items)
 def related(p): return _cards(same_section(p))
 def related_cross(p): return _cards(cross_section(p))
 
@@ -966,7 +966,7 @@ def extra_sections(p):
 <p style="font-size:18px;max-width:860px">{esc(expect)}</p></section>
 <section><span class="mono" style="color:var(--accent)">Before you start</span><h2>{headings(p)['check']}</h2>
 <ul style="font-size:18px;line-height:1.9">{items}</ul>
-<p style="color:var(--grey)">Method note: ranges and settings verified 13 Dec 2026 against published charts, care standards and tailor price lists. Labels and itemised quotes overrule generic guidance.</p></section>"""
+</section>"""
 
 
 def diagram_section(p):
@@ -1075,7 +1075,7 @@ def sources_section(p):
     lis="".join(f'<li><a href="{u}" rel="noopener" style="text-decoration:underline">{esc(t)}</a></li>' for t,u in src)
     return f"""<section><span class="mono" style="color:var(--accent)">Sources & trust</span><h2>Sources we relied on</h2>
 <ul style="font-size:17px;line-height:1.9">{lis}</ul>
-<p style="color:var(--grey);max-width:880px">Last verified 13 Dec 2026 · <a href="../editorial-standards/" style="text-decoration:underline">Editorial standards</a></p></section>"""
+<p style="color:var(--grey);max-width:880px"><a href="../editorial-standards/" style="text-decoration:underline">Editorial standards</a></p></section>"""
 
 
 def svg_diagram(p):
@@ -1124,7 +1124,7 @@ def page(p):
 <label>Size number <select id="cn"></select></label></div>
 <div class="calc-out" id="co" aria-live="polite"></div><p style="color:var(--grey)">UK is US + 4, EU and FR are US + 32, and IT is EU + 4. Measurements still decide fit.</p></div></section>
 <script>(()=>{const S=["US","UK","EU","FR","IT"],O=[0,4,32,32,36],L=u=>u<=2?"XS":u<=6?"S":u<=10?"M":u<=14?"L":"XL",$=id=>document.getElementById(id),cs=$("cs"),cn=$("cn");
-function fill(){const k=cs.selectedIndex;cn.innerHTML="";for(let u=0;u<=18;u+=2){const o=document.createElement("option");o.textContent=u+O[k];if(u===6)o.selected=true;cn.appendChild(o)}show()}
+function fill(){const k=cs.selectedIndex,keep=cn.selectedIndex;cn.innerHTML="";for(let u=0;u<=18;u+=2){const o=document.createElement("option");o.textContent=u+O[k];if(u===(keep<0?6:keep*2))o.selected=true;cn.appendChild(o)}show()}
 function show(){const k=cs.selectedIndex,u=+cn.value-O[k];$("co").textContent=S[k]+" "+cn.value+" → "+S.map((s,i)=>i===k?"":s+" "+(u+O[i])).filter(Boolean).join(" · ")+" · "+L(u)}
 cs.onchange=fill;cn.onchange=show;fill()})();</script>'''
 
@@ -1137,7 +1137,7 @@ cs.onchange=fill;cn.onchange=show;fill()})();</script>'''
 <div class="calc-out" id="bo" aria-live="polite"></div><p id="bx"></p><p style="color:var(--grey)">UK and US bands share a number; EU bands are the underbust in cm and French bands are EU + 15. From D upward the cup letters differ by country.</p></div></section>
 <script>(()=>{const T="Sister sizes",U=["A","B","C","D","DD","E","F","FF","G","GG","H","HH","J","JJ","K"],A=["A","B","C","D","DD/E","DDD/F","G","H","I","J","K","L","M","N","O"],E=["A","B","C","D","E","F","G","H","I","J","K","L","M","N","O"],
 S=["UK","US","EU","FR"],C=[U,A,E,E],B=i=>[28+2*i,28+2*i,60+5*i,75+5*i],$=id=>document.getElementById(id),bs=$("bs"),bb=$("bb"),bc=$("bc");
-function fill(){const k=bs.selectedIndex,i=Math.max(bb.selectedIndex,0)||3,j=Math.max(bc.selectedIndex,0)||2,f=bb.options.length;bb.innerHTML="";bc.innerHTML="";
+function fill(){const k=bs.selectedIndex,i=bb.selectedIndex,j=bc.selectedIndex,f=bb.options.length;bb.innerHTML="";bc.innerHTML="";
 for(let n=0;n<10;n++){const o=document.createElement("option");o.textContent=B(n)[k];bb.appendChild(o)}
 C[k].forEach(c=>{const o=document.createElement("option");o.textContent=c;bc.appendChild(o)});bb.selectedIndex=f?i:3;bc.selectedIndex=f?j:2;show()}
 function show(){const k=bs.selectedIndex,i=bb.selectedIndex,j=bc.selectedIndex,n=(s,x,y)=>B(x)[s]+C[s][y];
@@ -1169,14 +1169,14 @@ lc.onchange=fill;ln.onchange=show;fill()})();</script>"""
 <label>Size number <select id="mn"></select></label></div>
 <div class="calc-out" id="mo" aria-live="polite"></div><p id="mx"></p><p style="color:var(--grey)">Based on the chart on this page. A brand's own chart can move a size by one letter.</p></div></section>
 <script>(()=>{const R=ROWS,S=["US","UK","EU"],$=id=>document.getElementById(id),ms=$("ms"),mn=$("mn");
-function fill(){const k=S.indexOf(ms.value)+1,a=R[0][k][0],b=R[R.length-1][k][1],keep=k===1?8:k===2?12:40;mn.innerHTML="";for(let n=a;n<=b;n+=2){const o=document.createElement("option");o.textContent=n;if(n===keep)o.selected=true;mn.appendChild(o)}show()}
+function fill(){const k=S.indexOf(ms.value)+1,a=R[0][k][0],b=R[R.length-1][k][1],keep=a+2*(mn.selectedIndex<0?4:mn.selectedIndex);mn.innerHTML="";for(let n=a;n<=b;n+=2){const o=document.createElement("option");o.textContent=n;if(n===keep)o.selected=true;mn.appendChild(o)}show()}
 function show(){const k=S.indexOf(ms.value)+1,n=+mn.value,r=R.find(r=>n>=r[k][0]&&n<=r[k][1]);$("mo").textContent=ms.value+" "+n+" → "+r[0];$("mx").textContent=r[0]+" = "+S.map((s,i)=>s+" "+r[i+1][0]+"–"+r[i+1][1]).join(" · ")}
 ms.onchange=fill;mn.onchange=show;fill()})();</script>""".replace("ROWS",json.dumps(_lt))
 
     if p['slug']=="womens-clothing-size-converter":
         # Interactive size chart: each measurement lights up its own cell, the largest one picks the row.
         # Visible strings are translated for FR/DE through CALC_TERMS in build_i18n.py.
-        calc += """<section class="wrap"><div class="calc sf"><style>
+        calc += """<section class="wrap" id="measurements"><div class="calc sf"><style>
 .sf-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .sf-unit{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff}
 .sf-unit button{border:0;background:none;font:inherit;font-size:13px;font-weight:700;min-width:52px;min-height:38px;border-radius:999px;color:var(--grey);cursor:pointer}
@@ -1201,22 +1201,52 @@ ms.onchange=fill;mn.onchange=show;fill()})();</script>""".replace("ROWS",json.du
 <p>Enter your bust, waist and hips. Each measurement lights up its cell in the chart; your size is the largest of the three.</p>
 <div class="sf-grid"><div class="table-wrap"><table id="sft"><tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hips</th></tr></table></div>
 <div class="sf-in">
-<label class="sf-f">ICON_BUST<span>Bust</span><div><input id="fb" type="number" inputmode="decimal" value="94"><em>cm</em></div></label>
-<label class="sf-f">ICON_WAIST<span>Waist</span><div><input id="fw" type="number" inputmode="decimal" value="78"><em>cm</em></div></label>
-<label class="sf-f">ICON_HIPS<span>Hips</span><div><input id="fh" type="number" inputmode="decimal" value="102"><em>cm</em></div></label>
+<label class="sf-f">ICON_BUST<span>Bust</span><div><input id="fb" type="number" inputmode="decimal" min="0" step="any" required value="94"><em>cm</em></div></label>
+<label class="sf-f">ICON_WAIST<span>Waist</span><div><input id="fw" type="number" inputmode="decimal" min="0" step="any" required value="78"><em>cm</em></div></label>
+<label class="sf-f">ICON_HIPS<span>Hips</span><div><input id="fh" type="number" inputmode="decimal" min="0" step="any" required value="102"><em>cm</em></div></label>
 <label class="sf-fit">Fit <select id="ff"><option>Slim</option><option selected>Regular</option><option>Loose</option></select></label>
 </div></div>
-<div class="calc-out" id="fo" aria-live="polite"></div><p id="fn"></p><p id="fx" style="color:var(--grey)"></p></div></section>
+<div class="calc-out" id="fo" aria-live="polite"></div><p id="fn"></p><p id="fx" role="status" style="color:var(--grey)"></p></div></section>
 <script>(()=>{const R=[["XS",82,66,90,"US 0-2 · UK 4-6 · EU/FR 32-34"],["S",90,74,98,"US 4-6 · UK 8-10 · EU/FR 36-38"],["M",98,82,106,"US 8-10 · UK 12-14 · EU/FR 40-42"],["L",107,91,115,"US 12-14 · UK 16-18 · EU/FR 44-46"],["XL",119,103,125,"US 16-18 · UK 20-22 · EU/FR 48-50"]];
-const T={slim:"Slim fit: stay with this size for stretch, consider one down only in oversized cuts.",loose:"Loose fit: consider the next size up in structured garments.",regular:"Regular fit: start here; structured garments may need the next size up.",mixed:"Your measurements fall in different sizes: the largest one decides.",above:"Above this chart: look for the brand's extended sizes."};
+const T={invalid:"Enter three positive measurements.",slim:"Slim fit: stay with this size for stretch, consider one down only in oversized cuts.",loose:"Loose fit: consider the next size up in structured garments.",regular:"Regular fit: start here; structured garments may need the next size up.",mixed:"Your measurements fall in different sizes: the largest one decides.",above:"Above this chart: look for the brand's extended sizes."};
 const $=id=>document.getElementById(id),t=$("sft"),ids=["fb","fw","fh"],dec=document.documentElement.lang==="en"?".":",";let unit="cm";
-const show=c=>unit==="cm"?String(c):String(Math.round(c/2.54*2)/2).replace(".",dec);
-function draw(){t.querySelectorAll("tr.r").forEach(e=>e.remove());R.forEach((r,i)=>{const tr=document.createElement("tr");tr.className="r";tr.innerHTML="<td><b>"+r[0]+"</b></td>"+[1,2,3].map(k=>"<td>"+(i?show(R[i-1][k]+(unit==="cm"?1:0))+"–"+show(r[k]):"≤ "+show(r[k]))+"</td>").join("");t.appendChild(tr)})}
-function find(){const cm=ids.map(id=>{const v=parseFloat(String($(id).value).replace(",","."))||0;return unit==="cm"?v:v*2.54});const ix=cm.map((v,k)=>R.findIndex(r=>v<=r[k+1]));const above=ix.includes(-1);const sel=above?R.length-1:Math.max(...ix);
-t.querySelectorAll("tr.r").forEach((tr,i)=>{tr.classList.toggle("hot",i===sel);[...tr.children].forEach((td,k)=>td.classList.toggle("m",k>0&&ix[k-1]===i))});
-$("fo").textContent=R[sel][0]+" — "+R[sel][4];const fit=$("ff").value;$("fn").textContent=fit==="Slim"?T.slim:fit==="Loose"?T.loose:T.regular;$("fx").textContent=above?T.above:new Set(ix).size>1?T.mixed:""}
-function setUnit(u){if(u===unit)return;ids.forEach(id=>{const v=parseFloat($(id).value)||0;$(id).value=u==="in"?Math.round(v/2.54*2)/2:Math.round(v*2.54)});unit=u;$("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");document.querySelectorAll(".sf-f em").forEach(e=>e.textContent=$(u==="cm"?"ucm":"uin").textContent);draw();find()}
-$("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");ids.concat("ff").forEach(id=>$(id).oninput=find);draw();find()})();</script>""".replace("ICON_BUST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="21" rx="13" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_WAIST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="32" rx="10" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_HIPS",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="46" rx="14" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>')
+// Keep each original measurement in cm. A unit change only formats the display.
+const read=id=>$(id).valueAsNumber*(unit==="cm"?1:2.54);
+const cm=ids.map(read);
+const display=c=>Number((unit==="cm"?c:c/2.54).toFixed(2));
+const show=c=>String(display(c)).replace(".",dec);
+function draw(){
+  t.querySelectorAll("tr.r").forEach(e=>e.remove());
+  R.forEach((r,i)=>{
+    const tr=document.createElement("tr");tr.className="r";
+    tr.innerHTML="<td><b>"+r[0]+"</b></td>"+[1,2,3].map(k=>"<td>"+(i?"&gt; "+show(R[i-1][k])+"–":"≤ ")+show(r[k])+"</td>").join("");
+    t.appendChild(tr);
+  });
+}
+function find(){
+  const valid=cm.every(v=>Number.isFinite(v)&&v>0);
+  const ix=cm.map((v,k)=>v>0?R.findIndex(r=>v<=r[k+1]):-1);
+  const sel=valid&&!ix.includes(-1)?Math.max(...ix):-1;
+  t.querySelectorAll("tr.r").forEach((tr,i)=>{
+    tr.classList.toggle("hot",i===sel);
+    [...tr.children].forEach((td,k)=>td.classList.toggle("m",k>0&&ix[k-1]===i));
+  });
+  $("fo").textContent=sel<0?"":R[sel][0]+" — "+R[sel][4];
+  const fit=$("ff").value;
+  $("fn").textContent=sel<0?"":fit==="Slim"?T.slim:fit==="Loose"?T.loose:T.regular;
+  $("fx").textContent=!valid?T.invalid:sel<0?T.above:new Set(ix).size>1?T.mixed:"";
+}
+function setUnit(u){
+  if(u===unit)return;
+  unit=u;
+  ids.forEach((id,k)=>$(id).value=Number.isFinite(cm[k])?display(cm[k]):"");
+  $("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");
+  document.querySelectorAll(".sf-f em").forEach(e=>e.textContent=$(u==="cm"?"ucm":"uin").textContent);
+  draw();find();
+}
+$("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");
+ids.forEach((id,k)=>$(id).oninput=()=>{cm[k]=read(id);find()});
+$("ff").oninput=find;draw();find()})();</script>""".replace("ICON_BUST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="21" rx="13" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_WAIST",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="32" rx="10" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>').replace("ICON_HIPS",'<svg viewBox="0 0 48 64" width="44" height="58" aria-hidden="true"><path d="M13 5c3 3 7 5 11 5s8-2 11-5l5 13c-4 5-6 9-6 14 0 7 6 12 6 27H8c0-15 6-20 6-27 0-5-2-9-6-14z" fill="var(--sand)" stroke="var(--ink)" stroke-width="1.6" stroke-linejoin="round"/><ellipse cx="24" cy="46" rx="14" ry="3.4" fill="none" stroke="var(--accent)" stroke-width="2.4"/></svg>')
 
     elif p['slug']=="eu-39-shoe-size-in-us":
         # Interactive shoe chart: foot length lights up its row. Rows come from the guide's own table.
@@ -1260,12 +1290,15 @@ function draw(){t.querySelectorAll("tr.r").forEach(e=>e.remove());R.forEach(r=>{
 function find(){const v=parseFloat(String($("sl").value).replace(",","."))||0,lim=c=>unit==="cm"?c:+(c/2.54).toFixed(2);const i=v<lim(R[0][3])||v>lim(R[R.length-1][4])?-1:R.findIndex(r=>v<=lim(r[4]));
 t.querySelectorAll("tr.r").forEach((tr,k)=>tr.classList.toggle("hot",k===i));
 if(i<0){$("so").textContent="—";$("sn").textContent=T.out}else{$("so").textContent=loc("EU "+R[i][0]+" — US "+R[i][1]+" · UK "+R[i][2]);$("sn").textContent=T[$("sw").value]}}
-function setUnit(u){if(u===unit)return;const v=parseFloat($("sl").value)||0;$("sl").value=u==="in"?(v/2.54).toFixed(2):(v*2.54).toFixed(1);$("sl").step=u==="in"?"0.05":"0.1";unit=u;$("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");document.querySelector(".sf-f em").textContent=$(u==="cm"?"ucm":"uin").textContent;draw();find()}
+function setUnit(u){if(u===unit)return;const v=$("sl").valueAsNumber;if(Number.isFinite(v))$("sl").value=u==="in"?(v/2.54).toFixed(2):(v*2.54).toFixed(1);$("sl").step=u==="in"?"0.01":"0.1";unit=u;$("ucm").setAttribute("aria-pressed",u==="cm");$("uin").setAttribute("aria-pressed",u==="in");document.querySelector(".sf-f em").textContent=$(u==="cm"?"ucm":"uin").textContent;draw();find()}
 $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"].forEach(id=>$(id).oninput=find);draw();find()})();</script>""".replace("ROWS",json.dumps(_rows,ensure_ascii=False)).replace("ICON_SHOE",'<svg viewBox="0 0 24 24" width="52" height="52" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1" /><path d="M14 13l1 -2" /><path d="M8 18v-1a4 4 0 0 0 -4 -4h-1" /><path d="M10 12l1.5 -3" /></svg>')
     elif p['slug'] in ("ring-size-7-in-mm","what-does-200-gsm-mean","silk-19-momme-meaning","denim-12-oz-meaning"):
-        calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" value="'+{"ring-size-7-in-mm":"7","what-does-200-gsm-mean":"200","silk-19-momme-meaning":"19","denim-12-oz-meaning":"12"}.get(p['slug'],"39")+'" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const SHOE='+(json.dumps({r.split('|')[0]:r.split('|')[1:3] for r in p['rows']},ensure_ascii=False) if 'shoe' in p['slug'] else '{}')+';const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=parseFloat(v.value)||0;if(slug.includes("shoe")){const r=SHOE[Math.round(x)];if(r){o.textContent="EU "+Math.round(x)+" \u2248 US "+r[0]+", UK "+r[1];n.textContent="Foot centimetres decide half sizes."}else{o.textContent="\u2014";n.textContent="This chart covers EU 35 to 42."}}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}}v.oninput=f;f();</script>'
+        calc='<section class="wrap"><div class="calc"><span class="mono">Interactive tool</span><h2>Convert it</h2><label>Value <input id="v" type="number" step="any" min="0" value="'+{"ring-size-7-in-mm":"7","what-does-200-gsm-mean":"200","silk-19-momme-meaning":"19","denim-12-oz-meaning":"12"}.get(p['slug'],"39")+'" style="padding:13px;border:1px solid var(--line);border-radius:999px;font-size:16px;width:130px"></label><div class="calc-out" id="o"></div><p id="note"></p></div></section><script>const slug="'+p['slug']+'";const SHOE='+(json.dumps({r.split('|')[0]:r.split('|')[1:3] for r in p['rows']},ensure_ascii=False) if 'shoe' in p['slug'] else '{}')+';const v=document.getElementById("v"),o=document.getElementById("o"),n=document.getElementById("note");function f(){const x=v.valueAsNumber;if(!Number.isFinite(x)||x<0||(x===0&&!slug.includes("ring"))){o.textContent="—";n.textContent="";return}if(slug.includes("shoe")){const r=SHOE[Math.round(x)];if(r){o.textContent="EU "+Math.round(x)+" \u2248 US "+r[0]+", UK "+r[1];n.textContent="Foot centimetres decide half sizes."}else{o.textContent="\u2014";n.textContent="This chart covers EU 35 to 42."}}else if(slug.includes("ring")){o.textContent="US "+x+" = "+(11.63+0.8128*x).toFixed(1)+" mm diameter, "+(Math.PI*(11.63+0.8128*x)).toFixed(1)+" mm around";n.textContent="EU/ISO size is circumference in mm."}else if(slug.includes("gsm")){o.textContent=x+" gsm = "+(x/33.906).toFixed(1)+" oz/yd\u00b2";n.textContent="Compare within the same garment type."}else if(slug.includes("momme")){o.textContent=x+" momme \u2248 "+Math.round(x*4.34)+" g/m\u00b2";n.textContent="Momme is weight, not quality grade."}else if(slug.includes("denim")){o.textContent=x+" oz denim \u2248 "+Math.round(x*33.906)+" gsm";n.textContent="12 oz is the classic year-round weight."}}v.oninput=f;f();</script>'
+    if p['slug']==chrome.PRICE_GUIDE:
+        p['rates']=chrome.price_ranges(_slugs)
+        calc=chrome.price_calculator('en',p['rates'])
     description=meta_description(p['answer'],extra=p['decision']+' '+DETAIL[p['slug']]['why']+' '+DETAIL[p['slug']]['expect'])
-    _upd=chrome.updated('en',p['slug'],[{k:p[k] for k in ('title','answer','cols','rows','steps','decision','mistakes','faqs')},DETAIL[p['slug']],EXTRA.get(p['slug']),page_sources(p)])
+    _upd=chrome.updated('en',p['slug'],[{k:p[k] for k in ('title','answer','cols','rows','steps','decision','mistakes','faqs')},DETAIL[p['slug']],EXTRA.get(p['slug']),page_sources(p)]+([p['rates']] if 'rates' in p else []))
     article_schema={"@context":"https://schema.org","@type":"Article","headline":p['title'],"description":description,"dateModified":_upd,"inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":f"https://tenuesalacarte.com/{p['slug']}/"},"author":{"@type":"Organization","name":"Tenues à la Carte"}}
     faq_schema={"@context":"https://schema.org","@type":"FAQPage","inLanguage":"en","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in p['faqs']]}
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1279,15 +1312,15 @@ $("ucm").onclick=()=>setUnit("cm");$("uin").onclick=()=>setUnit("in");["sl","sw"
 <script type="application/ld+json">{json.dumps(article_schema,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(faq_schema,ensure_ascii=False).replace("</","<\\/")}</script></head><body>
 {header_html(p['slug'],{'Sizes':'sizes','Fabric care':'fabric-care','Stains':'stains','Alteration costs':'alteration-costs'}.get(p['cluster'],''))}
-<main><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(clabel(p['cluster']))} / {esc(p['title'])}</div>
+<main><div class="guide-intro"><div class="hero"><div class="copy"><div class="crumb"><a href="../">Home</a> / {esc(clabel(p['cluster']))} / {esc(p['title'])}</div>
 <span class="mono" style="color:var(--accent)">{esc(clabel(p['cluster']))} · {chrome.updated_label('en',_upd)}</span><h1>{esc(p['title'])}</h1>
 <div class="answer"><span class="mono">Quick answer</span>{p['answer']}</div></div>
-<div class="heroimg"><img src="../assets/{p['img']}"{chrome.focus(p['slug'])} alt="{esc(p['title'])}"><label>{esc(clabel(p['cluster']))} guide</label></div></div>
+<div class="heroimg"><img src="../assets/{p['img']}" {chrome.image_size(p['img'])}{chrome.focus(p['slug'])} alt="{esc(p['title'])}"><label>{esc(clabel(p['cluster']))} guide</label></div></div>
 {calc}
-<div class="wrap">
+</div><div class="wrap">
 <section><span class="mono" style="color:var(--accent)">The visual table</span><h2>At a glance</h2>
 <div class="table-wrap"><table><tr>{''.join(f'<th>{esc(c)}</th>' for c in p['cols'])}</tr>{rows}</table></div>
-<p style="color:var(--grey)">Ranges are honest ranges: brands, conventions and garment construction vary. The highlighted row is the reference point for this guide.</p></section>{extra_table(p)}
+{chrome.next_tool('en',p)}</section>{extra_table(p)}
 <section><span class="mono" style="color:var(--accent)">Method</span><h2>{headings(p)['steps']}</h2><div class="steps">{steps}</div></section>
 <section><span class="mono" style="color:var(--accent)">Decision rule</span><h2>{headings(p)['decision']}</h2><p style="font-size:20px;max-width:820px">{esc(p['decision'])}</p>
 <h2 style="margin-top:44px">{headings(p)['mistakes']}</h2><p style="font-size:18px;max-width:820px">{esc(lead(headings(p)['mis_lead'],p['mistakes']))}</p></section>
@@ -1319,7 +1352,7 @@ def kit_section():
 HUB_CTA={'':('womens-clothing-size-converter','Convert my size'),'fabric-care':('laundry-care-symbols-chart','Read a care label'),
 'stains':('stain-removal-chart','Find my stain'),'alteration-costs':('clothing-alteration-price-list','See the price list')}
 def listing(slug,title,cluster,img,intro,items):
-    card=lambda x:f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" alt="{esc(x["title"])}"></div><div class="body"><span class="mono">{esc(clabel(x["cluster"]))}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>'
+    card=lambda x:f'<article class="card"><div class="ph"><img src="{"../" if slug else ""}assets/{x["img"]}" {chrome.image_size(x["img"])} loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">{esc(clabel(x["cluster"]))}</span><h3><a href="{"../" if slug else ""}{x["slug"]}/">{esc(x["title"])}</a></h3><p>{esc(re.sub("<[^>]+>","",x["answer"]))[:130]}…</p></div></article>'
     cards="".join(card(x) for x in items)
     home=slug==""
     if home: body=chrome.home_sections('en',hub_counts(),{h:"".join(card(x) for x in [p for p in P if p['cluster']==chrome.CLUSTER_OF[h]][:3]) for h in chrome.HUBS})
@@ -1329,7 +1362,7 @@ def listing(slug,title,cluster,img,intro,items):
     html_doc=f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} | Tenues à la Carte</title><meta name="description" content="{esc(meta_description(intro))}"><link rel="canonical" href="{canonical}">{alternate_links(slug)}<link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>{CSS}</style></head><body>
 {header_html(slug,{'sizes':'sizes','fabric-care':'fabric-care','stains':'stains','alteration-costs':'alteration-costs'}.get(slug,''))}
 <main><div class="hero"><div class="copy"><span class="mono" style="color:var(--accent)">Practical fashion, shown not just told</span><h1>{esc(title)}</h1><p style="font-size:20px">{esc(intro)}</p>{chrome.hero_search('en') if home else ''}<p><a class="btn" href="{prefix}{HUB_CTA.get(slug,HUB_CTA[''])[0]}/">{HUB_CTA.get(slug,HUB_CTA[''])[1]} ↗</a></p></div>
-<div class="heroimg"><img src="{prefix}assets/{img}" alt="{esc(title)}"><label>{len(P) if home else len(items)} visual guides</label></div></div>
+<div class="heroimg"><img src="{prefix}assets/{img}" {chrome.image_size(img)} fetchpriority="high" alt="{esc(title)}"><label>{len(P) if home else len(items)} visual guides</label></div></div>
 <div class="wrap">{body if home else (kit_section() if slug=="tools" else "")+'<section><span class="mono" style="color:var(--accent)">Guides</span><h2>Start with the piece.</h2><div class="grid">'+cards+'</div></section>'+overview}</div></main>
 {chrome.footer('en',hub_counts(),slug)}</body></html>"""
     d=ROOT/slug if slug else ROOT; d.mkdir(exist_ok=True); (d/'index.html').write_text(html_doc)
@@ -1358,7 +1391,7 @@ urls=["https://tenuesalacarte.com/"]+[f"https://tenuesalacarte.com/{s}/" for s i
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+'\n'.join(f'<url><loc>{u}</loc></url>' for u in urls)+'\n</urlset>\n')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://tenuesalacarte.com/sitemap.xml\n')
 # Full English guide data: the source for the FR/DE translations and for build_i18n.py, which mirrors this layout.
-(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over']),extra=p['slug'] in EXTRA,related=[x['slug'] for x in same_section(p)],cross=CROSS[p['slug']]) for p in P],ensure_ascii=False,indent=1))
+(ROOT/'guides.json').write_text(json.dumps([dict(slug=p['slug'],title=p['title'],cluster=p['cluster'],answer=p['answer'],decision=p['decision'],mistakes=p['mistakes'],kit=p['kit'],steps=p['steps'],faqs=[list(f) for f in p['faqs']],why=DETAIL[p['slug']]['why'],expect=DETAIL[p['slug']]['expect'],check=DETAIL[p['slug']]['check'],line=[list(x) for x in DETAIL[p['slug']]['line']],diagram=p.get('diagram'),custom=sorted(DETAIL[p['slug']]['over']),extra=p['slug'] in EXTRA,related=[x['slug'] for x in same_section(p)],cross=CROSS[p['slug']],**({'rates':p['rates']} if 'rates' in p else {})) for p in P],ensure_ascii=False,indent=1))
 _hub_of={v:k for k,v in chrome.CLUSTER_OF.items()}
 chrome.write_index(ROOT/'search-en.json',[[p['title'],'/'+p['slug']+'/',chrome.S['en']['nav'][chrome.HUBS.index(_hub_of[p['cluster']])],p['slug'].replace('-',' ')+' '+re.sub('<[^>]+>','',p['answer'])] for p in P])
 (ROOT/'pages.json').write_text(json.dumps([{"slug":p['slug'],"title":p['title'],"cluster":p['cluster']} for p in P],indent=2))

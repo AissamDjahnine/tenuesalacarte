@@ -2435,15 +2435,15 @@
   "slug": "clothing-alteration-price-list",
   "title": "Clothing Alteration Price List (US & UK) + Calculator",
   "cluster": "Alteration costs",
-  "answer": "<b>Use ranges, not single prices.</b> Plain hem $10–35 / £10–20; dress hem $25–60 / £15–35; zip $15–80 depending on garment. Dated Dec 2026, method below.",
+  "answer": "<b>A plain pants hem costs about $10–35 in the US or £10–20 in the UK.</b> A simple dress hem costs $25–60 or £15–35. Add several jobs below to estimate the total at December 2026 prices.",
   "decision": "Calculator output is a range for budgeting, never a quote. Itemised tailor quote wins.",
   "mistakes": "Treating 'from' prices as typical; converting US prices to UK by exchange rate.",
   "kit": "Soft tape measure, tailor's chalk, fabric scissors, seam ripper and iron-on hem tape for DIY jobs.",
   "steps": [
-   "Choose garment and job",
-   "Add lining/layers",
-   "Adjust for city tier",
-   "Get itemised quote"
+   "Choose the country",
+   "Select each job and hem type",
+   "Enter quantities and check the total",
+   "Ask for an itemised quote"
   ],
   "faqs": [
    [
@@ -2493,6 +2493,135 @@
    "womens-clothing-size-converter",
    "fabric-care-chart",
    "stain-removal-chart"
+  ],
+  "rates": [
+   [
+    [
+     10,
+     35
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     8,
+     15
+    ]
+   ],
+   [
+    [
+     30,
+     60
+    ],
+    [
+     20,
+     40
+    ],
+    [
+     13,
+     20
+    ],
+    [
+     12,
+     18
+    ]
+   ],
+   [
+    [
+     25,
+     60
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     12,
+     16
+    ],
+    [
+     12,
+     20
+    ]
+   ],
+   [
+    [
+     40,
+     90
+    ],
+    [
+     30,
+     60
+    ],
+    [
+     18,
+     26
+    ],
+    [
+     17,
+     25,
+     true
+    ]
+   ],
+   [
+    [
+     18,
+     55
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     15,
+     25
+    ],
+    [
+     12,
+     18
+    ]
+   ],
+   [
+    [
+     15,
+     80
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     15,
+     50
+    ],
+    [
+     12,
+     40
+    ]
+   ],
+   [
+    [
+     20,
+     50
+    ],
+    [
+     15,
+     35
+    ],
+    [
+     12,
+     30
+    ],
+    [
+     9,
+     25
+    ]
+   ]
   ]
  },
  {
