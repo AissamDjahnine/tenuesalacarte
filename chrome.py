@@ -240,23 +240,41 @@ footer{background:#1d1430;color:#fff;margin-top:60px;border-radius:38px 38px 0 0
 """
 
 SCRIPT="""<script>(()=>{const L=document.documentElement.lang||"en";let idx;
-const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/ß/g,"ss")
+const fold=s=>s.toLowerCase().replace(/\\u00ad/g,"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/ß/g,"ss")
   .replace(/([a-z])(\\d)/g,"$1 $2").replace(/(\\d)([a-z])/g,"$1 $2").replace(/[^a-z0-9]+/g," ").trim();
 const h=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const load=()=>idx||(idx=fetch("/search-"+L+".json").then(r=>r.json()).then(d=>d.map(([t,u,c,k])=>({
   t,u,c,title:" "+fold(t)+" ",terms:" "+fold([t,c,k].join(" "))+" "
 }))).catch(()=>{idx=null;return null}));
 const stop=new Set(({en:"a the on from in to of how do i my",fr:"les le la de des du dans sur un une en d l",de:"aus auf der dem den die das im in von"})[L].split(" "));
+// Words people type that the guide titles spell another way.
+const syn=({en:{price:"cost",prices:"price cost",cost:"price",costs:"cost price"},
+  fr:{prix:"tarif cout",tarif:"prix cout",tarifs:"tarif prix cout",cout:"prix tarif",couts:"cout prix tarif"},
+  de:{preis:"kosten kostet",preise:"preis kosten kostet",kosten:"preis kostet",schneiderei:"schneider anderung",anderungsschneiderei:"anderung"}})[L]||{};
+const alts=t=>{const a=[t];if(L==="de"){const u=t.replace(/([aou])e/g,"$1");if(u!==t)a.push(u)}
+  for(const v of [...a])if(syn[v])a.push(...syn[v].split(" "));return a};
+// English matches from the start of a word, so "ring" does not find "wring".
+const one=(x,c,start)=>{const token=" "+c+" ",short=c.length===1||/^\\d+$/.test(c);
+  if(!x.terms.includes(short?token:start||L==="en"?" "+c:c))return 0;
+  return x.title.includes(token)?6:x.title.includes(" "+c)?4:x.title.includes(c)?3:1};
+// The typed word scores in full; a synonym never outranks an exact title match.
+const word=(x,t,start)=>Math.max(...alts(t).map((c,n)=>{const v=one(x,c,start);return c===t?v:Math.min(v,n>1?3:4)}));
 function rank(entries,ts){
   const hits=[],related=[];
   for(const x of entries){
     let score=0,matched=0,strong=false;
     for(const t of ts){
-      const token=" "+t+" ",exact=x.title.includes(token);
-      const short=t.length===1||/^\\d+$/.test(t);
-      if(!x.terms.includes(short?token:t))continue;
+      const exact=x.title.includes(" "+t+" ");
+      let best=word(x,t);
+      // German compounds: "Änderungskosten" matches a guide that has both parts.
+      if(!best&&L==="de"&&t.length>=9)for(let i=4;i<=t.length-5;i++){
+        const b=word(x,t.slice(i),1);if(!b)continue;
+        const a=word(x,t.slice(0,i),1)||(t[i-1]==="s"&&i>5?word(x,t.slice(0,i-1),1):0);
+        if(a)best=Math.max(best,Math.min(a,b));
+      }
+      if(!best)continue;
       matched++;
-      score+=exact?6:x.title.includes(" "+t)?4:x.title.includes(t)?3:1;
+      score+=best;
       if(exact&&t.length>=3&&!["size","stain","taille","tache","grosse","fleck"].includes(t))strong=true;
     }
     if(matched===ts.length)hits.push([score,x]);

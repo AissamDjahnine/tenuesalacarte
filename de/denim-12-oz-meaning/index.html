@@ -138,23 +138,41 @@ footer{background:#1d1430;color:#fff;margin-top:60px;border-radius:38px 38px 0 0
 <section><span class="mono" style="color:var(--accent)">Auch interessant</span><h2>Aus anderen Rubriken</h2><div class="grid"><article class="card"><div class="ph"><img src="../../assets/jeans.webp" width="1200" height="800" loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">Größen</span><h3><a href="../jeans-size-28-waist/">Jeansgrößen W26 bis W30: US, UK, EU und cm</a></h3></div></article><article class="card"><div class="ph"><img src="../../assets/cover-cost-jeans-original-hem.webp" width="1200" height="900" loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">Änderungen</span><h3><a href="../cost-jeans-original-hem/">Jeans-Originalsaum Kosten</a></h3></div></article><article class="card"><div class="ph"><img src="../../assets/cover-how-to-remove-grass-stain.webp" width="1200" height="900" loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">Flecken</span><h3><a href="../how-to-remove-grass-stain/">Grasflecken aus Kleidung entfernen</a></h3></div></article></div></section>
 </div></main>
 <footer><div class="foot"><div class="foot-brand"><a class="logo" href="/de/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><p>Praktische Antworten zu Größen, Stoffpflege, Flecken und Änderungen – gezeigt, belegt und datiert.</p><nav class="foot-lang" aria-label="Sprache wählen"><a href="/denim-12-oz-meaning/" lang="en" hreflang="en" title="English" aria-label="English">English</a><a href="/fr/denim-12-oz-meaning/" lang="fr" hreflang="fr" title="Français" aria-label="Français">Français</a><a href="/de/denim-12-oz-meaning/" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch" aria-current="page">Deutsch</a></nav></div><div><p class="foot-h">Rubriken</p><ul><li><a href="/de/sizes/">Größen<span class="foot-count">15</span></a></li><li><a href="/de/fabric-care/">Stoffpflege<span class="foot-count">25</span></a></li><li><a href="/de/stains/">Flecken<span class="foot-count">19</span></a></li><li><a href="/de/alteration-costs/">Änderungen &amp; Reparaturen<span class="foot-count">10</span></a></li></ul></div><div><p class="foot-h">Beliebte Ratgeber</p><ul><li><a href="/de/womens-clothing-size-converter/">Größenumrechner</a></li><li><a href="/de/eu-38-clothing-size-in-us/">EU 38 in US und UK</a></li><li><a href="/de/how-to-wash-cashmere/">Kaschmir waschen</a></li><li><a href="/de/how-to-remove-red-wine-stain/">Rotweinfleck entfernen</a></li><li><a href="/de/cost-to-hem-pants/">Hose kürzen: Kosten</a></li></ul></div><div><p class="foot-h">Über uns & Vertrauen</p><ul><li><a href="/de/about/">Über uns</a></li><li><a href="/de/editorial-standards/">Redaktionelle Standards</a></li><li><a href="/de/affiliate-disclosure/">Affiliate-Offenlegung</a></li><li><a href="/de/contact/">Kontakt</a></li></ul></div></div><div class="foot-bar"><span>© 2026 Tenues à la Carte</span><a href="/de/privacy/">Datenschutz</a></div></footer><script>(()=>{const L=document.documentElement.lang||"en";let idx;
-const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss")
+const fold=s=>s.toLowerCase().replace(/\u00ad/g,"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss")
   .replace(/([a-z])(\d)/g,"$1 $2").replace(/(\d)([a-z])/g,"$1 $2").replace(/[^a-z0-9]+/g," ").trim();
 const h=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const load=()=>idx||(idx=fetch("/search-"+L+".json").then(r=>r.json()).then(d=>d.map(([t,u,c,k])=>({
   t,u,c,title:" "+fold(t)+" ",terms:" "+fold([t,c,k].join(" "))+" "
 }))).catch(()=>{idx=null;return null}));
 const stop=new Set(({en:"a the on from in to of how do i my",fr:"les le la de des du dans sur un une en d l",de:"aus auf der dem den die das im in von"})[L].split(" "));
+// Words people type that the guide titles spell another way.
+const syn=({en:{price:"cost",prices:"price cost",cost:"price",costs:"cost price"},
+  fr:{prix:"tarif cout",tarif:"prix cout",tarifs:"tarif prix cout",cout:"prix tarif",couts:"cout prix tarif"},
+  de:{preis:"kosten kostet",preise:"preis kosten kostet",kosten:"preis kostet",schneiderei:"schneider anderung",anderungsschneiderei:"anderung"}})[L]||{};
+const alts=t=>{const a=[t];if(L==="de"){const u=t.replace(/([aou])e/g,"$1");if(u!==t)a.push(u)}
+  for(const v of [...a])if(syn[v])a.push(...syn[v].split(" "));return a};
+// English matches from the start of a word, so "ring" does not find "wring".
+const one=(x,c,start)=>{const token=" "+c+" ",short=c.length===1||/^\d+$/.test(c);
+  if(!x.terms.includes(short?token:start||L==="en"?" "+c:c))return 0;
+  return x.title.includes(token)?6:x.title.includes(" "+c)?4:x.title.includes(c)?3:1};
+// The typed word scores in full; a synonym never outranks an exact title match.
+const word=(x,t,start)=>Math.max(...alts(t).map((c,n)=>{const v=one(x,c,start);return c===t?v:Math.min(v,n>1?3:4)}));
 function rank(entries,ts){
   const hits=[],related=[];
   for(const x of entries){
     let score=0,matched=0,strong=false;
     for(const t of ts){
-      const token=" "+t+" ",exact=x.title.includes(token);
-      const short=t.length===1||/^\d+$/.test(t);
-      if(!x.terms.includes(short?token:t))continue;
+      const exact=x.title.includes(" "+t+" ");
+      let best=word(x,t);
+      // German compounds: "Änderungskosten" matches a guide that has both parts.
+      if(!best&&L==="de"&&t.length>=9)for(let i=4;i<=t.length-5;i++){
+        const b=word(x,t.slice(i),1);if(!b)continue;
+        const a=word(x,t.slice(0,i),1)||(t[i-1]==="s"&&i>5?word(x,t.slice(0,i-1),1):0);
+        if(a)best=Math.max(best,Math.min(a,b));
+      }
+      if(!best)continue;
       matched++;
-      score+=exact?6:x.title.includes(" "+t)?4:x.title.includes(t)?3:1;
+      score+=best;
       if(exact&&t.length>=3&&!["size","stain","taille","tache","grosse","fleck"].includes(t))strong=true;
     }
     if(matched===ts.length)hits.push([score,x]);

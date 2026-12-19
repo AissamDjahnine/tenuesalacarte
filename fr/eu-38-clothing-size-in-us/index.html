@@ -146,23 +146,41 @@ lc.onchange=fill;ln.onchange=show;fill()})();</script>
 <section><span class="mono" style="color:var(--accent)">À voir aussi</span><h2>Dans les autres rubriques</h2><div class="grid"><article class="card"><div class="ph"><img src="../../assets/cover-cost-to-alter-a-dress.webp" width="836" height="627" loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">Retouches</span><h3><a href="../cost-to-alter-a-dress/">Combien coûte la retouche d’une robe ?</a></h3></div></article><article class="card"><div class="ph"><img src="../../assets/cover-clothing-alteration-price-list.webp" width="1000" height="750" loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">Retouches</span><h3><a href="../clothing-alteration-price-list/">Tarifs des retouches de vêtements (France, US &amp; UK) + calculateur</a></h3></div></article><article class="card"><div class="ph"><img src="../../assets/cover-what-does-200-gsm-mean.webp" width="1200" height="900" loading="lazy" decoding="async" alt=""></div><div class="body"><span class="mono">Entretien des tissus</span><h3><a href="../what-does-200-gsm-mean/">Que signifie 200 g/m² ? Le grammage expliqué avec de vrais vêtements</a></h3></div></article></div></section>
 </div></main>
 <footer><div class="foot"><div class="foot-brand"><a class="logo" href="/fr/"><svg class="logo-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h8l7 7-8 8-7-7z" fill="#6c3df5"/><circle cx="10" cy="9" r="1.5" fill="#ffd166"/></svg><span class="logo-text">Tenues à la Carte</span></a><p>Des réponses pratiques sur les tailles, l’entretien, les taches et les retouches : montrées, sourcées et datées.</p><nav class="foot-lang" aria-label="Choisir la langue"><a href="/eu-38-clothing-size-in-us/" lang="en" hreflang="en" title="English" aria-label="English">English</a><a href="/fr/eu-38-clothing-size-in-us/" lang="fr" hreflang="fr" title="Français" aria-label="Français" aria-current="page">Français</a><a href="/de/eu-38-clothing-size-in-us/" lang="de" hreflang="de" title="Deutsch" aria-label="Deutsch">Deutsch</a></nav></div><div><p class="foot-h">Rubriques</p><ul><li><a href="/fr/sizes/">Tailles<span class="foot-count">15</span></a></li><li><a href="/fr/fabric-care/">Entretien des tissus<span class="foot-count">25</span></a></li><li><a href="/fr/stains/">Taches<span class="foot-count">19</span></a></li><li><a href="/fr/alteration-costs/">Retouches et réparations<span class="foot-count">10</span></a></li></ul></div><div><p class="foot-h">Guides populaires</p><ul><li><a href="/fr/womens-clothing-size-converter/">Convertisseur de tailles</a></li><li><a href="/fr/eu-38-clothing-size-in-us/">Taille 38 EU en US et UK</a></li><li><a href="/fr/how-to-wash-cashmere/">Laver le cachemire</a></li><li><a href="/fr/how-to-remove-red-wine-stain/">Enlever une tache de vin rouge</a></li><li><a href="/fr/cost-to-hem-pants/">Prix d’un ourlet de pantalon</a></li></ul></div><div><p class="foot-h">À propos et confiance</p><ul><li><a href="/fr/about/">À propos</a></li><li><a href="/fr/editorial-standards/">Normes éditoriales</a></li><li><a href="/fr/affiliate-disclosure/">Transparence affiliation</a></li><li><a href="/fr/contact/">Contact</a></li></ul></div></div><div class="foot-bar"><span>© 2026 Tenues à la Carte</span><a href="/fr/privacy/">Confidentialité</a></div></footer><script>(()=>{const L=document.documentElement.lang||"en";let idx;
-const fold=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss")
+const fold=s=>s.toLowerCase().replace(/\u00ad/g,"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss")
   .replace(/([a-z])(\d)/g,"$1 $2").replace(/(\d)([a-z])/g,"$1 $2").replace(/[^a-z0-9]+/g," ").trim();
 const h=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const load=()=>idx||(idx=fetch("/search-"+L+".json").then(r=>r.json()).then(d=>d.map(([t,u,c,k])=>({
   t,u,c,title:" "+fold(t)+" ",terms:" "+fold([t,c,k].join(" "))+" "
 }))).catch(()=>{idx=null;return null}));
 const stop=new Set(({en:"a the on from in to of how do i my",fr:"les le la de des du dans sur un une en d l",de:"aus auf der dem den die das im in von"})[L].split(" "));
+// Words people type that the guide titles spell another way.
+const syn=({en:{price:"cost",prices:"price cost",cost:"price",costs:"cost price"},
+  fr:{prix:"tarif cout",tarif:"prix cout",tarifs:"tarif prix cout",cout:"prix tarif",couts:"cout prix tarif"},
+  de:{preis:"kosten kostet",preise:"preis kosten kostet",kosten:"preis kostet",schneiderei:"schneider anderung",anderungsschneiderei:"anderung"}})[L]||{};
+const alts=t=>{const a=[t];if(L==="de"){const u=t.replace(/([aou])e/g,"$1");if(u!==t)a.push(u)}
+  for(const v of [...a])if(syn[v])a.push(...syn[v].split(" "));return a};
+// English matches from the start of a word, so "ring" does not find "wring".
+const one=(x,c,start)=>{const token=" "+c+" ",short=c.length===1||/^\d+$/.test(c);
+  if(!x.terms.includes(short?token:start||L==="en"?" "+c:c))return 0;
+  return x.title.includes(token)?6:x.title.includes(" "+c)?4:x.title.includes(c)?3:1};
+// The typed word scores in full; a synonym never outranks an exact title match.
+const word=(x,t,start)=>Math.max(...alts(t).map((c,n)=>{const v=one(x,c,start);return c===t?v:Math.min(v,n>1?3:4)}));
 function rank(entries,ts){
   const hits=[],related=[];
   for(const x of entries){
     let score=0,matched=0,strong=false;
     for(const t of ts){
-      const token=" "+t+" ",exact=x.title.includes(token);
-      const short=t.length===1||/^\d+$/.test(t);
-      if(!x.terms.includes(short?token:t))continue;
+      const exact=x.title.includes(" "+t+" ");
+      let best=word(x,t);
+      // German compounds: "Änderungskosten" matches a guide that has both parts.
+      if(!best&&L==="de"&&t.length>=9)for(let i=4;i<=t.length-5;i++){
+        const b=word(x,t.slice(i),1);if(!b)continue;
+        const a=word(x,t.slice(0,i),1)||(t[i-1]==="s"&&i>5?word(x,t.slice(0,i-1),1):0);
+        if(a)best=Math.max(best,Math.min(a,b));
+      }
+      if(!best)continue;
       matched++;
-      score+=exact?6:x.title.includes(" "+t)?4:x.title.includes(t)?3:1;
+      score+=best;
       if(exact&&t.length>=3&&!["size","stain","taille","tache","grosse","fleck"].includes(t))strong=true;
     }
     if(matched===ts.length)hits.push([score,x]);
