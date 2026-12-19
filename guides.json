@@ -16,7 +16,7 @@
   "faqs": [
    [
     "Is EU 38 a US 6 or a US 8?",
-    "For women's clothing, EU 38 is usually US 6 / UK 10. Some German charts label it differently, so your measurements decide."
+    "For women's clothing, EU 38 is usually US 6 / UK 10. Older German conversion tables put US 6 / UK 10 at a German 36, while Otto and bonprix measure their 38 at the EU 38 bust, so your measurements decide."
    ],
    [
     "What is a medium in EU sizes?",
@@ -49,6 +49,10 @@
    [
     "How do you convert EU sizes to UK sizes?",
     "Subtract 28 from the EU size: an EU 40 is a UK 12. French labels usually use the same numbers. On an Italian label subtract 32, because Italian sizes run two sizes higher."
+   ],
+   [
+    "Is a German 38 the same as an EU 38?",
+    "By body measurement, yes. Otto and bonprix, two German retailers, both put their size 38 at a bust of 86–89 cm, the same body as EU 38 / UK 10 in this chart, and bonprix groups 36/38 as S. Older conversion tables, such as the one from the German textbook publisher Europa-Lehrmittel and Wikipedia's comparison, list German 36 as UK 10, one size lower. When a chart shows a German column, check the bust in centimetres rather than the number."
    ]
   ],
   "why": "The systems are offsets of one another, not different bodies: UK runs 4 above US, EU 28 above UK and IT 4 above EU, while French labels usually carry the same number as EU. The offsets hold down the whole chart, but each brand's cutting block does not, so the bust column is the tie-breaker.",
@@ -161,6 +165,10 @@
    [
     "Which jeans waist is an EU 38?",
     "About W28, a labelled 28-inch waist. Rise and stretch change the fit, so measure a pair that fits."
+   ],
+   [
+    "Is a German 38 the same as an EU 38?",
+    "By body measurement, yes. Otto and bonprix, two German retailers, both put their size 38 at a bust of 86–89 cm, the same body as EU 38 / UK 10 in this chart, and bonprix groups 36/38 as S. Older conversion tables, such as the one from the German textbook publisher Europa-Lehrmittel and Wikipedia's comparison, list German 36 as UK 10, one size lower. When a chart shows a German column, check the bust in centimetres rather than the number."
    ]
   ],
   "why": "On most charts a French 38 and an EU 38 are the same size: Sézane, a French brand, puts its 38 at UK 10 / US 6, and John Lewis lists both under one number. Charts still disagree at the edges: Nike lists French sizes one step higher (EU 38 = FR 40), and Sézane lists its 38 as a German 36. That, and the shoe size with the same number, causes most wrong orders for this size, so check the measurements when the chart is not the brand's own.",
@@ -277,6 +285,10 @@
    [
     "What is a medium in cm?",
     "A bust of 90–98 cm, a waist of 74–82 cm and hips of 98–106 cm. The exact band depends on the brand's chart."
+   ],
+   [
+    "Is a German M the same size?",
+    "By body measurement, yes. Otto and bonprix both put German size 40 at a bust of 90–93 cm and 42 at 94–97 cm, the same body as the M row here, and bonprix groups 40/42 as M. Older conversion tables (Europa-Lehrmittel, Wikipedia's comparison) list German 38 as UK 12, one size lower than this chart's EU 40 = UK 12. Check the bust in centimetres rather than the number."
    ]
   ],
   "why": "A letter covers two numeric sizes, so a brand can cut its M at the US 8 end or the US 10 end and both are honest. Add ease, the room designed into an oversized or slim style, and two mediums can differ by several centimetres at the bust.",

@@ -717,7 +717,7 @@ FAQ_FULL.update({'cost-to-hem-pants': [('How long does it take to get pants hemm
                              ('Can you do an original hem yourself?', 'It is possible with a sewing machine and a denim needle.')],
  'bridesmaid-dress-alterations-cost': [('Who pays for bridesmaid dress alterations?', 'There is no fixed rule. Agree it with the bride upfront.'),
                                        ('How many fittings does a bridesmaid dress need?', 'A bridesmaid dress often needs one or two fittings.')]})
-FAQ_FULL.update({'womens-clothing-size-converter': [('Is EU 38 a US 6 or a US 8?', "For women's clothing, EU 38 is usually US 6 / UK 10. Some German charts label it differently, so your measurements decide."),
+FAQ_FULL.update({'womens-clothing-size-converter': [('Is EU 38 a US 6 or a US 8?', "For women's clothing, EU 38 is usually US 6 / UK 10. Older German conversion tables put US 6 / UK 10 at a German 36, while Otto and bonprix measure their 38 at the EU 38 bust, so your measurements decide."),
                                     ('What is a medium in EU sizes?', 'A medium is usually EU 40–42. That matches US 8–10 and UK 12–14.')],
  'eu-38-clothing-size-in-us': [('Is EU 38 a small or a medium?', "EU 38 is usually a small (S). Some charts, John Lewis's among them, label it M."),
                                ('What is EU 38 in shoes?', 'Shoe sizes use a different scale from clothing. See the shoe guide: EU 39 shoes are about US 8–8.5.')],
@@ -1014,6 +1014,10 @@ _DRESSES=[_IRONING,_HUMES,_AIRTASKER]
 _EN13402=("EN 13402 — European size designation of clothes: letter codes and dress-size steps (Wikipedia summary of the standard)","https://en.wikipedia.org/wiki/EN_13402")
 _NIKE_W=("Nike — women's tops size chart: letter sizes with US, UK and EU numbers and body measurements","https://www.nike.com/gb/size-fit/womens-tops-alpha")
 _JLEWIS=("John Lewis — international size conversion guide for women's clothing","https://www.johnlewis.com/buying-guides/intenational-size-conversion")
+_OTTO_SZ=("Otto — Größentabellen Damen: German women's sizes with bust, waist and hip in cm","https://www.otto.de/shoppages/groessentabellen_damen")
+_BONPRIX_SZ=("bonprix — Größentabellen Damen: German women's sizes with letter size, bust, waist and hip","https://www.bonprix.de/service/beratung/groessentabellen/damen/")
+_EUROPA_SZ=("Europa-Lehrmittel — DOB size table (1994 survey) with international comparison of women's sizes","https://www.europa-lehrmittel.de/media/dc/ce/g0/1756301265/DOB%20Groentabelle%201994%20+%20Internationale.pdf")
+_WIKI_SZ=("Wikipedia — Clothing sizes: comparison table of women's dress sizes by country","https://en.wikipedia.org/wiki/Clothing_sizes")
 _SEZANE=("Sézane — size guide 34/46: French sizes with US, UK, Italian and German equivalents","https://media.sezane.com/image/upload/v1639130197/website/guide_des_tailles/guides_des_tailles_EN.pdf")
 _NIKE_SHOE=("Nike — women's footwear size chart: US, UK, EU sizes and foot length","https://www.nike.com/size-fit/womens-footwear")
 _BIRK=("Birkenstock — size conversion chart: US women's sizes for each EU size","https://www.birkenstock.com/us/us-service-fittingguide.html")
@@ -1050,8 +1054,8 @@ PAGE_SOURCES={
 "bra-size-34c-sister-sizes":[_BRASTOP,_ISO_BODY,_METHOD],
 "eu-39-shoe-size-in-us":[_ISO_MONDO,_ISO_SHOE,_NIKE_SHOE,_BIRK,_METHOD],
 "ring-size-7-in-mm":[_ISO_RING,_METHOD],
-"womens-clothing-size-converter":[_EN13402,_NIKE_W,_JLEWIS,_SEZANE,_ISO_BODY,_METHOD],"eu-38-clothing-size-in-us":[_EN13402,_NIKE_W,_JLEWIS,_SEZANE,_ISO_BODY,_METHOD],
-"what-size-is-a-medium":[_EN13402,_NIKE_W,_JLEWIS,_ISO_BODY,_METHOD],
+"womens-clothing-size-converter":[_EN13402,_NIKE_W,_JLEWIS,_SEZANE,_OTTO_SZ,_BONPRIX_SZ,_EUROPA_SZ,_WIKI_SZ,_ISO_BODY,_METHOD],"eu-38-clothing-size-in-us":[_EN13402,_NIKE_W,_JLEWIS,_SEZANE,_OTTO_SZ,_BONPRIX_SZ,_EUROPA_SZ,_WIKI_SZ,_ISO_BODY,_METHOD],
+"what-size-is-a-medium":[_EN13402,_NIKE_W,_JLEWIS,_OTTO_SZ,_BONPRIX_SZ,_EUROPA_SZ,_WIKI_SZ,_ISO_BODY,_METHOD],
 "cost-to-hem-pants":_TROUSERS,"cost-jeans-original-hem":_TROUSERS,"cost-to-take-in-waist-pants":_TROUSERS,"hem-pants-at-home-vs-tailor":_TROUSERS,
 "cost-to-replace-zipper":[_PRICER,_HUMES,_IRONING],
 "cost-to-alter-a-dress":_DRESSES,"cost-to-hem-a-dress":_DRESSES,"bridesmaid-dress-alterations-cost":_DRESSES,

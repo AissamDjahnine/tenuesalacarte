@@ -76,7 +76,8 @@
     ["Was ist UK 16 in US-Größen?", "UK 16 ist US 12 und entspricht EU 44. Das ist meist L."],
     ["Was ist US 0 in UK-Größen?", "US 0 ist UK 4 und entspricht EU 32. Das ist die kleinste Größe der meisten Damentabellen."],
     ["Was ist EU 44 in US-Größen?", "EU 44 ist US 12 und UK 16."],
-    ["Wie rechnet man EU-Größen in UK-Größen um?", "Zieh 28 von der EU-Größe ab: EU 40 ist UK 12. Französische Etiketten tragen meist dieselben Zahlen. Bei einem italienischen Etikett ziehst du 32 ab, weil italienische Größen zwei Stufen höher liegen."]
+    ["Wie rechnet man EU-Größen in UK-Größen um?", "Zieh 28 von der EU-Größe ab: EU 40 ist UK 12. Französische Etiketten tragen meist dieselben Zahlen. Bei einem italienischen Etikett ziehst du 32 ab, weil italienische Größen zwei Stufen höher liegen."],
+   ["Ist eine deutsche 38 dasselbe wie EU 38?", "Nach den Körpermaßen ja. Otto und bonprix, zwei deutsche Händler, setzen ihre Größe 38 bei 86–89 cm Brustumfang an, also bei demselben Körper wie EU 38 / UK 10 in dieser Tabelle, und bonprix fasst 36/38 als S zusammen. Ältere Umrechnungstabellen, etwa die des Schulbuchverlags Europa-Lehrmittel oder der Vergleich bei Wikipedia, führen die deutsche 36 als UK 10, also eine Größe kleiner. Zeigt eine Tabelle eine deutsche Spalte, richte dich nach dem Brustumfang in Zentimetern statt nach der Zahl."]
    ]
   }
  },
@@ -152,7 +153,8 @@
     ["Ist eine französische 38 dasselbe wie EU 38?", "Meist ja. Die französische Marke Sézane setzt ihre 38 mit UK 10 / US 6 gleich, wie EU 38 in britischen und amerikanischen Tabellen, und John Lewis führt beide unter derselben Zahl. Die Tabelle von Nike ist eine Ausnahme: Sie führt französische Größen eine Stufe höher (EU 38 = FR 40)."],
     ["Was ist eine italienische 38 in US-Größen?", "Etwa US 2 / UK 6. Italienische Etiketten liegen zwei Größen über EU, IT 38 ist also EU 34."],
     ["Welche Maße hat EU 38?", "Brustumfang 86–90 cm, Taille 70–74 cm und Hüfte 94–98 cm nach EN 13402."],
-    ["Welche Jeansweite entspricht EU 38?", "Etwa W28, also eine Bundweite von 28 Zoll (71 cm) laut Etikett. Leibhöhe und Stretch verändern die Passform – miss eine Jeans, die dir passt."]
+    ["Welche Jeansweite entspricht EU 38?", "Etwa W28, also eine Bundweite von 28 Zoll (71 cm) laut Etikett. Leibhöhe und Stretch verändern die Passform – miss eine Jeans, die dir passt."],
+   ["Ist eine deutsche 38 dasselbe wie EU 38?", "Nach den Körpermaßen ja. Otto und bonprix, zwei deutsche Händler, setzen ihre Größe 38 bei 86–89 cm Brustumfang an, also bei demselben Körper wie EU 38 / UK 10 in dieser Tabelle, und bonprix fasst 36/38 als S zusammen. Ältere Umrechnungstabellen, etwa die des Schulbuchverlags Europa-Lehrmittel oder der Vergleich bei Wikipedia, führen die deutsche 36 als UK 10, also eine Größe kleiner. Zeigt eine Tabelle eine deutsche Spalte, richte dich nach dem Brustumfang in Zentimetern statt nach der Zahl."]
    ]
   }
  },
@@ -250,7 +252,8 @@
     [
      "Was ist M in cm?",
      "Ein Brustumfang von 90–98 cm, eine Taille von 74–82 cm und eine Hüfte von 98–106 cm. Die genaue Spanne hängt von der Tabelle der Marke ab."
-    ]
+    ],
+   ["Ist ein deutsches M dieselbe Größe?", "Nach den Körpermaßen ja. Otto und bonprix setzen die deutsche 40 bei 90–93 cm Brustumfang und die 42 bei 94–97 cm an, also in der M-Zeile dieser Tabelle, und bonprix fasst 40/42 als M zusammen. Ältere Umrechnungstabellen (Europa-Lehrmittel, Vergleich bei Wikipedia) führen die deutsche 38 als UK 12, also eine Größe unter EU 40 = UK 12 in dieser Tabelle. Richte dich nach dem Brustumfang in Zentimetern statt nach der Zahl."]
    ]
   }
  },

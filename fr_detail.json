@@ -76,7 +76,8 @@
     ["À quoi correspond un UK 16 en taille US ?", "Un UK 16 est un US 12, soit un 44 français ou EU. C’est généralement un L."],
     ["À quoi correspond un US 0 en taille UK ?", "Un US 0 est un UK 4, soit un 32 français ou EU. C’est la plus petite taille de la plupart des tableaux femme."],
     ["À quoi correspond un EU 44 en taille US ?", "Un EU 44 est un US 12 et un UK 16."],
-    ["Comment convertir une taille EU en taille UK ?", "Retirez 28 à la taille EU : un EU 40 est un UK 12. Les étiquettes françaises portent généralement les mêmes chiffres. Sur une étiquette italienne, retirez 32, car les tailles italiennes sont décalées de deux crans vers le haut."]
+    ["Comment convertir une taille EU en taille UK ?", "Retirez 28 à la taille EU : un EU 40 est un UK 12. Les étiquettes françaises portent généralement les mêmes chiffres. Sur une étiquette italienne, retirez 32, car les tailles italiennes sont décalées de deux crans vers le haut."],
+   ["Un 38 allemand est-il identique à un EU 38 ?", "D’après les mensurations, oui. Otto et bonprix, deux enseignes allemandes, placent leur 38 à un tour de poitrine de 86–89 cm, soit la même morphologie que le EU 38 / UK 10 de ce tableau, et bonprix regroupe 36/38 sous la lettre S. Des tableaux de conversion plus anciens, comme celui de l’éditeur scolaire allemand Europa-Lehrmittel ou le comparatif de Wikipédia, donnent le 36 allemand pour un UK 10, soit une taille en dessous. Si un tableau affiche une colonne allemande, fiez-vous au tour de poitrine en centimètres plutôt qu’au chiffre."]
    ]
   }
  },
@@ -152,7 +153,8 @@
     ["Un 38 français est-il identique à un EU 38 ?", "En général oui. Sézane, marque française, place son 38 au UK 10 / US 6, comme le EU 38 des tableaux britanniques et américains, et John Lewis range les deux sous le même chiffre. Le tableau de Nike fait exception : il décale les tailles françaises d’un cran vers le haut (EU 38 = FR 40)."],
     ["À quoi correspond un 38 italien en tailles américaines ?", "Environ US 2 / UK 6. Les étiquettes italiennes taillent deux crans au-dessus du EU : un IT 38 est un EU 34."],
     ["Quelles sont les mensurations d’un EU 38 ?", "Un tour de poitrine de 86–90 cm, un tour de taille de 70–74 cm et des hanches de 94–98 cm, d’après la norme EN 13402."],
-    ["Quelle taille de jean correspond à un EU 38 ?", "Environ W28, soit un tour de taille indiqué de 28 pouces (71 cm). La hauteur de taille et l’élasticité changent le tombé : mesurez un jean qui vous va."]
+    ["Quelle taille de jean correspond à un EU 38 ?", "Environ W28, soit un tour de taille indiqué de 28 pouces (71 cm). La hauteur de taille et l’élasticité changent le tombé : mesurez un jean qui vous va."],
+   ["Un 38 allemand est-il identique à un EU 38 ?", "D’après les mensurations, oui. Otto et bonprix, deux enseignes allemandes, placent leur 38 à un tour de poitrine de 86–89 cm, soit la même morphologie que le EU 38 / UK 10 de ce tableau, et bonprix regroupe 36/38 sous la lettre S. Des tableaux de conversion plus anciens, comme celui de l’éditeur scolaire allemand Europa-Lehrmittel ou le comparatif de Wikipédia, donnent le 36 allemand pour un UK 10, soit une taille en dessous. Si un tableau affiche une colonne allemande, fiez-vous au tour de poitrine en centimètres plutôt qu’au chiffre."]
    ]
   }
  },
@@ -250,7 +252,8 @@
     [
      "À quoi correspond un M en cm ?",
      "Un tour de poitrine de 90–98 cm, un tour de taille de 74–82 cm et des hanches de 98–106 cm. La fourchette exacte dépend du tableau de la marque."
-    ]
+    ],
+   ["Un M allemand correspond-il à la même taille ?", "D’après les mensurations, oui. Otto et bonprix placent le 40 allemand à 90–93 cm de tour de poitrine et le 42 à 94–97 cm, soit la ligne M de ce tableau, et bonprix regroupe 40/42 sous la lettre M. Des tableaux de conversion plus anciens (Europa-Lehrmittel, comparatif de Wikipédia) donnent le 38 allemand pour un UK 12, soit une taille en dessous du EU 40 = UK 12 de ce tableau. Fiez-vous au tour de poitrine en centimètres plutôt qu’au chiffre."]
    ]
   }
  },
